@@ -144,7 +144,10 @@ Quarto 1.11.9, Chromium from Playwright:
 The known `NativeMotionBrowserTests` flake from change `0093` did not reproduce, so no rerun was
 needed.
 
-CI evidence: **pending** — filled with the run of the final head after the pull request runs.
+CI evidence: the head `64daea9` passed run `46274801440`; all eight jobs succeeded (`checks`,
+`publication-build`, the three `edition-preview` jobs, `quickstart`, `template-install` and
+`wheel-install`). In `publication-build` the extended `test_every_guide_grid_keeps_a_readable_text_column`
+passed with `Ran 40 tests`.
 
 ## Known gaps
 
