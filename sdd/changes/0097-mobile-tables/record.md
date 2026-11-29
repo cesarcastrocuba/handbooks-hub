@@ -165,7 +165,7 @@ site, the "after" images the same pages with the final generated stylesheets.
   Solutions Architecture `book.pdf`
   `b59b09d948442b2a99b80282f72cf8964f3af0daaa23b87d876bbe7913611ea1`, `book.docx`
   `9bb29165dd4a3d24fd5816b0f7c32ad9a08fd3d26f37194752c1ae9e75d28bba`. They come from the base run
-  `46241926479` and the head run noted below, whose four values are the same.
+  `46241926479` and the head run `46294552290`, whose four values are the same.
 
 ## Files
 
@@ -216,7 +216,10 @@ Run in the hub venv, Python 3.12, Quarto 1.11.9, Playwright 1.60 Chromium:
 The known `NativeMotionBrowserTests` flake from change `0093` did not reproduce, so no rerun was
 needed.
 
-CI evidence of the final reviewed head: pending.
+CI evidence of the final reviewed head: the code head is `95bde99`; run `46294552290` passed all
+eight jobs (`checks`, `publication-build`, the three `edition-preview` jobs, `quickstart`,
+`template-install` and `wheel-install`). The `publication-build` log shows the required
+`Run the phone-table browser tests` step passing `PhoneTableBrowserTests` (`Ran 1 test ... ok`).
 
 ## Known gaps
 
