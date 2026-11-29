@@ -128,13 +128,16 @@ Run in the hub venv, Python 3.12, Quarto 1.11.9:
 | --- | --- |
 | `python -m handbook_toolkit.portal catalog/catalog.json --output … --engine quarto` | built the portal; the HTML, sitemap, robots and image were inspected as in the table |
 | `python -m unittest test_portal.PortalSearchMetadataTests test_portal.PortalSearchMetadataUnitTests -v` (in `tools/tests`) | 5 tests, OK |
-| `make check` | `Ran 695 tests in 1222.032s` — `OK`; `VERIFY: 5 check(s), 0 problem(s)`; `site-check: 1 page(s), 3 asset(s), all 200` |
+| `make check` | `Ran 716 tests in 960.526s` — `OK`; `VERIFY: 5 check(s), 0 problem(s)`; `site-check: 1 page(s), 3 asset(s), all 200` |
 | `make verify-full` | `VERIFY (full): 7 check(s), 0 problem(s)` (documentation links and currency included) |
 
 The known `NativeMotionBrowserTests` flake from change `0093` did not reproduce, so no rerun was
 needed.
 
-CI evidence: pending.
+CI evidence: the code head is `9be6b00`; the rebased docs head `c340912` passed run `46321675949`
+with all eight jobs (`checks`, `publication-build`, the three `edition-preview` jobs, `quickstart`,
+`template-install` and `wheel-install`). `publication-build` runs `test_portal.py`, so the new
+`PortalSearchMetadataTests` ran there.
 
 ## Known gaps
 
