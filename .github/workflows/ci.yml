@@ -134,7 +134,7 @@ jobs:
       - name: Run the remaining Quarto-dependent test files
         run: |
           for file in test_numbering_parity test_appendices_document_control \
-                      test_artifact_optimize test_glossary_build test_portal; do
+                      test_artifact_optimize test_glossary_build test_portal test_seo; do
             python3 -m unittest discover -s tools/tests -p "$file.py" -v
           done
 
