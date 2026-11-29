@@ -30,7 +30,8 @@ with the card count, so no single track floor can keep both rules.
     need 1266 px of grid, more than the 1087 px column, and would leave 174 px of text;
   - the eight-feature grid goes one column, two from 600 px, and four in a row from 1120 px, so
     every row is populated and the rows stay equal.
-- `PORTAL_METRICS` gains `columns-three` (860 px) and `columns-four` (1120 px). The `card-readable`
+- `PORTAL_METRICS` gains `columns-three` (860 px) and `columns-four` (1120 px); change `0100`
+  later moved them to 880 and 1140 px for scrollbar safety (see its record). The `card-readable`
   token from `0096` is removed: the explicit counts replace its only use. Neither breakpoint is an
   exact 200 px threshold: at 860 px a three-column grid gives 204.33 px of text and at 1120 px a
   four-column grid 204.25 px, which leaves a small margin above the floor (the exact thresholds
@@ -144,11 +145,11 @@ Quarto 1.11.9, Chromium from Playwright:
 The known `NativeMotionBrowserTests` flake from change `0093` did not reproduce, so no rerun was
 needed.
 
-CI evidence: the head `64daea9` passed run `46274801440`, and the final head `7432482` passed
-run `46276660381`; all eight jobs succeeded in both (`checks`, `publication-build`, the three
-`edition-preview` jobs, `quickstart`, `template-install` and `wheel-install`). In
-`publication-build` the extended `test_every_guide_grid_keeps_a_readable_text_column` passed with
-`Ran 40 tests`.
+CI evidence: the code/docs head `64daea9` passed run `46274801440`; all eight jobs succeeded
+(`checks`, `publication-build`, the three `edition-preview` jobs, `quickstart`, `template-install`
+and `wheel-install`). The later commits `7432482` and `b64f6bb` are docs-only and change no built
+file. In `publication-build` the extended `test_every_guide_grid_keeps_a_readable_text_column`
+passed with `Ran 40 tests`.
 
 ## Known gaps
 
@@ -157,8 +158,10 @@ run `46276660381`; all eight jobs succeeded in both (`checks`, `publication-buil
   fifth card and three columns would leave 134 to 190 px of text. This is the deliberate trade-off
   required by preferring the 200 px text floor.
 - The explicit breakpoints sit slightly after the exact 200 px thresholds (about 847 px for three
-  columns and 1103 px for four), so a 13 to 17 px band uses fewer columns than could fit. The small
-  margin keeps the floor safe against font and scrollbar differences.
+  columns and 1103 px for four), so a 13 to 17 px band uses fewer columns than could fit. The margin
+  did not cover a 15 px classic scrollbar: at 860 and 1120 px the narrowest card text fell to
+  199.33 and 198.5 px in a headed browser window. Change `0100` moved the breakpoints to 880 and
+  1140 px (206 and 203.5 px with the scrollbar); this record keeps the measurements of `0098`.
 - At exactly 600 px the phone card rules still apply (`max-width: 600px`), so four-card grids use
   the stacked mark layout in two columns (226.5 to 228.5 px of text), while five-card grids are one
   column.
