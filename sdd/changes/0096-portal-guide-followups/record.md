@@ -1,4 +1,4 @@
-# Change 0096 — Guide card layout on phones and the width-test breadth
+# Change 0096 — Readable guide grids at every width and the width-test breadth
 
 Implementer: oc7 (OpenCode). Reviewer and merger: a different agent. Branch
 `fix/0096-portal-guide-followups` from `main` `311df87`. Web only: no manuscript, PDF or Word
@@ -17,7 +17,15 @@ width, and the phone rule `.feature-grid { grid-template-columns: minmax(0,1fr) 
 not override it (two classes). The same phone rule stacked the icon beside the text in a
 `auto minmax(0,1fr)` card grid, which starved the text further at 320 px.
 
-Reviewer follow-ups (oc8, PR 161):
+The first revision of this change fixed 320 and 390 px but left the same class of problem above the
+phone breakpoint. oc8's review of PR 162 found the four-step pipeline on `contribute` and
+`publishing` kept four columns at 601–991 px: at 768 px each card was 116 px of text and 328 px
+tall. Measuring every width showed the same failure elsewhere: at 992 px the guide feature cards
+had 172 px of text, the edition strip and pipeline 127 px and the owner cards 170 px; at 1280 px the
+edition strip and five-step pipeline still had 164 px. So the rule is now "every guide grid keeps at
+least 200 px of text at every width from 320 to 1600 px", and the measurements below pin it.
+
+Reviewer follow-ups from PR 161:
 
 - **Optional 1 — test breadth.** The pinned width test covered 1280/1600 but not 992 (947 px); the
   chip test covered 320/390/1280; the FAQ measure was resolved from the page instead of also pinned
@@ -27,21 +35,29 @@ Reviewer follow-ups (oc8, PR 161):
 
 ## Decision
 
-- `.portal-guide .feature-grid` is one column below 600 px, two columns from 600 to 991.98 px and
-  four from 992 px. The phone value is explicit (not the base `auto-fit`), so no width below the
-  phone breakpoint can drift back to two columns. The home page keeps its base `auto-fit` and its
-  phone card layout.
+- Guide grids are one column below 600 px. From 600 px they use `auto-fit` tracks of at least the
+  new `card-readable` token (`PORTAL_METRICS`, 15.25rem = 244 px): the 40 px card padding, the two
+  1 px borders and 200 px of text. The token keeps the measure out of the stylesheet, which the
+  design conformance test requires.
+- The four owner cards keep two columns at the tablet widths so the last row stays populated, and
+  auto-fit from 992 px (three columns at 992–1050 px, four from about 1052 px). The five-card
+  edition strip and any pipeline longer than four steps use three columns from 992 px, so their last
+  row stays populated instead of a four-plus-one row.
 - On a phone, guide cards stack the mark above the title instead of using a mark column
   (`.portal-guide .feature`, `.portal-guide .edition`, `.portal-guide .pipeline > li` are block
   boxes; the mark keeps its `inset` gap). The text then spans the card. The owner cards have no mark
   and were already full width.
-- The new browser test drives the guide grids on the four guide pages that have them, and pins one
-  column, text starting at the card's content edge (within 1 px) and a card no taller than 420 px at
-  320 and 390 px.
+- The home page keeps its base `auto-fit`, its phone card layout and its markup: `index.html` is
+  byte-identical to `311df87`. Only `.portal-guide`-scoped rules change.
+- The browser test drives the guide grids on the four guide pages that have them at 320, 390, 600,
+  768, 900, 991, 992, 1280 and 1600 px. It asserts at least 200 px of text on every card, and at 320
+  and 390 px one column, text starting at the card's content edge (within 1 px) and a card no taller
+  than 420 px.
 
 ## Measurement (Chromium, local build of the portal with Quarto 1.11.9)
 
-Guide cards; text is the width of the title/text block, height the tallest card of that grid:
+Guide cards; text is the width of the title/text block, height the tallest card of that grid.
+Before is `311df87`; after is this change.
 
 | Width | Grid | Before text / height | After text / height |
 | --- | --- | --- | --- |
@@ -56,35 +72,56 @@ Guide cards; text is the width of the title/text block, height the tallest card 
 
 At 320 px the card is 275 px wide and its content box 235 px, so 233 px is the full text column. At
 390 px the card is 345 px and the text 303 px. Every page keeps
-`document.documentElement.scrollWidth` equal to the viewport at 320, 390, 600 and 768 px.
+`document.documentElement.scrollWidth` equal to the viewport at 320, 390, 600, 601, 768, 900, 991,
+992, 1050, 1100, 1280 and 1600 px.
 
-Unchanged: 600 px guide features stay two columns (270.5 px per card, text 228.5 px); 768 px stays
-as before (feature 2 columns, 330.5 px, text 288.5 px; edition and pipeline three columns; owner
-two); the home `index` feature cards keep their base text widths (189/259 px at 320/390) and the
-same first-row counts at 600/768/900/991/1280 px.
+Narrowest guide text column above the phone breakpoint (four-step pipeline in brackets where it
+differs from the five-step one):
 
-FAQ and Design were checked at 320/390/600/768: the FAQ is one column and its answers are at most
-the 612 px measure (275/345/555 px on the phone and tablet widths), and the Design page's tables and
-wrapping chips cause no horizontal overflow (`scrollWidth` equals the viewport). Neither grid had
-the two-column problem, so only the feature grid and the phone card layout change.
+| Width | feature | edition strip | pipeline | owner |
+| --- | --- | --- | --- | --- |
+| 601 before → after | 205 → 205 | 118 → 205 | 118 → 205 | 203 → 203 |
+| 768 before → after | 288.5 → 288.5 | 173.7 → 288.5 | 116.2 (4-step) / 173.7 (5-step) → 288.5 | 286.5 → 286.5 |
+| 900 before → after | 354.5 → 217.7 | 217.7 → 217.7 | 149.2 → 217.7 | 352.5 → 352.5 |
+| 991 before → after | 400 → 248 | 248 → 248 | 172 → 248 | 398 → 398 |
+| 992 before → after | 172.2 → 248.3 | 126.6 → 248.3 | 126.6 → 248.3 | 170.2 → 246.3 |
+| 1280 before → after | 219.2 → 219.2 | 164.2 → 311 | 164.2 (5-step) / 219.2 (4-step) → 311 / 219.2 | 217.2 → 217.2 |
+| 1600 before → after | 219.2 → 219.2 | 164.2 → 311 | 164.2 → 311 | 217.2 → 217.2 |
+
+The previous revision's 768 px claim ("edition and pipeline three columns") was wrong: the edition
+strip and the five-step pipelines had 174 px of text and the four-step pipelines only 116 px. The
+corrected state after this change is two columns at 768 px with 288.5 px of text for the feature
+grid, the edition strip, the pipeline and the owner grid.
+
+At 900 and 991 px the feature grid moves from two to three columns (text 217.7 and 248 px instead
+of 354.5 and 400 px); the card text stays readable and the new minimum applies. The home `index`
+feature cards keep their base text widths (189/259 px at 320/390) and the same first-row counts at
+600/768/900/991/1280 px (1/3/4/4/4), and its `main` is 275/345/555/723/855/946/947/1055/1135 px at
+320/390/600/768/900/991/992/1100/1280.
+
+FAQ and Design were checked at the same widths: the FAQ is one column below 992 px and its answers
+are at most the 612 px measure, and the Design page's tables and wrapping chips cause no horizontal
+overflow. Neither grid had the starved-text problem, so only the guide grids and the phone card
+layout change.
 
 ## Files
 
 | File | Change |
 | --- | --- |
-| `tools/src/handbook_toolkit/render_data/portal/portal.css` | Guide feature grid: one column on a phone, two on a tablet, four from 992 px; guide cards stack the mark above the text at phone widths, home unchanged. |
-| `tools/tests/test_portal.py` | New phone card test; width test pinned at 992/1280/1600; chip test at eight widths; FAQ measure pinned to 612 px; guide-nav anchors at 390 and 1280. |
+| `tools/src/handbook_toolkit/design.py` | New `PORTAL_METRICS` token `card-readable` (15.25rem). |
+| `tools/src/handbook_toolkit/render_data/portal/portal.css` | Guide grids: one column on a phone, auto-fit readable tracks from 600 px, two owner columns on a tablet, three edition-strip and long-pipeline columns from 992 px; guide cards stack the mark above the text at phone widths, home unchanged. |
+| `tools/tests/test_portal.py` | New `test_every_guide_grid_keeps_a_readable_text_column`; width test pinned at 992/1280/1600; chip test at eight widths; FAQ measure pinned to 612 px; guide-nav anchors at 390 and 1280. |
 | `sdd/changes/0095-guide-nav-targets-tests/record.md` | Adds the reviewed-head run `46241926479` of `772d44f` (oc8 Optional 2). |
 | `CHANGELOG.md` | `[Unreleased]` `Fixed` entry. |
 | `sdd/changes/0096-portal-guide-followups/record.md` | This record. |
 
 ## Tests
 
-`test_guide_cards_use_one_column_and_full_width_text_at_phone_widths` walks the feature grid, the
-edition strip, the owner grid and the pipeline on `how-it-works`, `create`, `publishing` and
-`contribute` at 320 and 390 px. For every grid it asserts one computed column, and for every card
-that the text block starts at the card's content edge (border and padding excluded, ±1 px) and that
-the card is at most 420 px tall. It also asserts the page does not overflow.
+`test_every_guide_grid_keeps_a_readable_text_column` walks the feature grid, the edition strip, the
+owner grid and the pipeline on `how-it-works`, `create`, `publishing` and `contribute` at 320, 390,
+600, 768, 900, 991, 992, 1280 and 1600 px. For every card it asserts at least 200 px of text, and at
+320 and 390 px also one first row, text starting at the card's content edge (border and padding
+excluded, ±1 px) and a card at most 420 px tall. It also asserts the page does not overflow.
 
 `test_home_and_every_guide_page_share_the_pinned_library_width` now pins `main` to 947 px at 992 px
 and 1135 px at 1280 and 1600 px on `index`, `design` and the five guide pages.
@@ -101,10 +138,10 @@ last one into view at 390 and 1280 px.
 ### Proof that the new test catches the bug
 
 In a scratch worktree at `311df87` with only this test file copied in,
-`test_guide_cards_use_one_column_and_full_width_text_at_phone_widths` fails with 80 failures: the
-feature grid reports two computed columns, the text offset is 44 px (mark column plus gap) and the
-feature cards reach 581 px at 320 px. On the head it passes. The worktree was removed afterwards;
-`git status` is clean.
+`test_every_guide_grid_keeps_a_readable_text_column` fails with 240 failures. The four-step pipeline
+on `contribute` at 768 px fails with `116.25 not greater than or equal to 200`, as do the feature
+cards at 320 px with `44.5 not greater than or equal to 200`. On the head it passes. The worktree
+was removed afterwards; `git status` is clean.
 
 ## Commands and results
 
@@ -113,29 +150,27 @@ Quarto 1.11.9, Chromium from Playwright:
 
 | Command | Result |
 | --- | --- |
-| `python -m unittest discover -s tools/tests -p 'test_portal.py' -v` | 40 tests in 157.459s, OK |
+| `python -m unittest discover -s tools/tests -p 'test_portal.py' -v` | 40 tests in 126.975s, OK |
 | `python -m unittest discover -s tools/tests -p 'test_design*.py'` | 38 tests, OK |
-| `make check` | `Ran 689 tests in 1037.525s` — `OK`; `site-check: 1 page(s), 3 asset(s), all 200`; `VERIFY: 5 check(s), 0 problem(s)` |
+| `make check` | `Ran 689 tests in 1056.463s` — `OK`; `site-check: 1 page(s), 3 asset(s), all 200`; `VERIFY: 5 check(s), 0 problem(s)` |
 | `make verify-full` | `VERIFY (full): 7 check(s), 0 problem(s)` (documentation links and currency included) |
 
 The known `NativeMotionBrowserTests` flake from change `0093` did not reproduce, so no rerun was
 needed.
 
-CI evidence: the code head is `b339006`; run `46253639434` passed all eight jobs (`checks`,
-`publication-build`, the three `edition-preview` jobs, `quickstart`, `template-install` and
-`wheel-install`). In `publication-build` the new phone test and the widened width, measure, anchor
-and chip tests ran with `Ran 40 tests` and all passed. The docs commit `96374b8` that records it
-also passed run `46255301682`, with the same eight jobs.
+CI evidence: pending the final head and its run.
 
 ## Known gaps
 
 - The measurements and the new test are Chromium-only, as every existing portal browser test is.
-- At exactly 600 px the phone card layout still applies (it is `max-width: 600px`), so guide feature
-  cards are two columns with the mark above the title; the guide grid switches to two columns at the
-  same width, which is why the cards are 270 px wide rather than 555 px. The layout is readable and
-  tested at 320 and 390 px, the widths the Owner reported.
+- At exactly 600 px the phone card rules still apply (`max-width: 600px`), so guide cards use the
+  stacked mark layout in two auto-fit columns. That is readable (228.5 px of text) and covered by
+  the 600 px assertion.
+- The 15.25rem token assumes the 20 px `card-padding` and 1 px `rule` tokens; a future change to
+  either would need the token updated with it.
 
 ## Screenshots
 
 `/tmp/claude-1001/-home-ubuntu-github-handbooks-hub/7b4fb8a3-4711-43a8-8238-6b2394596453/scratchpad/0096-shots/`
-holds `before/` and `after/` for `how-it-works` and `create` at 320 and 390 px, light and dark.
+holds `before/` and `after/` for `how-it-works` and `create` at 320 and 390 px and for
+`publishing` and `contribute` at 768 px, light and dark.
