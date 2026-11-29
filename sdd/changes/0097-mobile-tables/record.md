@@ -98,8 +98,9 @@ be readable on a phone, so it keeps the scroll; the shadow shows the remaining e
 the keyboard-focusable scroll container. Every table font in the built site is 13 px; no page
 overflows horizontally.
 
-Before/after screenshots at 390 and 360 px, taken from the live site and from the local build of the
-Solutions Architecture book, are in `0097-shots/`: `G.7-390-{before,after}.png`,
+Before/after screenshots at 390 and 360 px are in `0097-shots/`: the "before" images are the live
+site, the "after" images the same pages with the final generated stylesheets (the stylesheets the
+local build of the Solutions Architecture book ships). `G.7-390-{before,after}.png`,
 `12.5-390-{before,after}.png`, `5.3-390-{before,after}.png`, `0.5-390-{before,after}.png` (and the
 360 px set). `0.5-390-after-end.png` shows the RACI scrolled to its last column: the right shadow is
 gone and the left one appears.
@@ -168,7 +169,9 @@ conformance), a `!important` on the column override (removed because the measure
 percentages do not set a floor), and the portal's design-preview table (the new rules are now scoped
 to the book reading site so the portal keeps its released table).
 
-CI evidence of the final reviewed head: pending.
+CI evidence of the final reviewed head: the code head is `128b689`; run `46259470600` passed all
+eight jobs (`checks`, `publication-build`, the three `edition-preview` jobs, `quickstart`,
+`template-install` and `wheel-install`).
 
 ## Known gaps
 
