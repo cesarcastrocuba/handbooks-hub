@@ -115,7 +115,8 @@ needed.
 CI evidence: the reviewed code head is `5932289`; run `46238935035` passed all eight jobs (`checks`,
 `publication-build`, the three `edition-preview` jobs, `quickstart`, `template-install` and
 `wheel-install`). The docs-only citation commit `3a2c2b0` also passed run `46240613534`, with the
-same eight jobs.
+same eight jobs. The reviewed head `772d44f` passed run `46241926479`, again with the same eight
+jobs (review follow-up, oc8 Optional 2).
 
 ## Known gaps
 
