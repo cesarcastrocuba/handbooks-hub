@@ -147,7 +147,19 @@ needed.
 
 ## CI evidence
 
-TBD
+The branch head `ddecc14` (the code commit is `39b2c52`; `ddecc14` itself is the docs record commit)
+passed run `46294894645`; all eight jobs succeeded (`checks`, `publication-build`, the three
+`edition-preview` jobs, `quickstart`, `template-install` and `wheel-install`). In `publication-build`
+job `141446522077`:
+
+```
+test_every_guide_grid_keeps_a_readable_text_column (test_portal.QuartoPortalTests.…) ... ok
+test_every_pipeline_card_count_keeps_its_last_row_populated (test_portal.QuartoPortalTests.…) ... ok
+Ran 41 tests in 59.277s
+OK
+```
+
+This record's own commit is docs-only and changes no built file.
 
 ## Known gaps
 
