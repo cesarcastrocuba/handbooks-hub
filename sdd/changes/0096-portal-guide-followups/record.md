@@ -124,7 +124,8 @@ needed.
 CI evidence: the code head is `b339006`; run `46253639434` passed all eight jobs (`checks`,
 `publication-build`, the three `edition-preview` jobs, `quickstart`, `template-install` and
 `wheel-install`). In `publication-build` the new phone test and the widened width, measure, anchor
-and chip tests ran with `Ran 40 tests` and all passed.
+and chip tests ran with `Ran 40 tests` and all passed. The docs commit `96374b8` that records it
+also passed run `46255301682`, with the same eight jobs.
 
 ## Known gaps
 
