@@ -67,13 +67,11 @@ The toolkit enriches the reading site at build time and leaves every other editi
 
 ## Measurement
 
-The handbook head reading site was built locally with this branch's toolkit (`0.16.2`, Quarto
-1.11.9) from a clean checkout of `cesarcastrocuba/handbook-solutions-architecture` at `main`
-`c8e594cca4636f510e0d96087c28981d2580cdd0`. The before reading site is the base edition-preview
-artifact of run `46241926479` for the same book commit (the base toolkit has no SEO code), and the
-live `v6.0.1` site shows the same single description. The sample
-`cesarcastrocuba/handbook-sample-01` at `v0.6.0` `145f0cb` was built locally with both toolkits,
-each with `--no-optimize`, so the payload comparison isolates the SEO change.
+The after reading sites are the head edition-preview artifacts of run `46311667847` (head
+`b01dd7b`, both checkouts now `fetch-depth: 0`): Solutions Architecture at `c8e594c` and the sample
+at `145f0cb`. The before sites are the base edition-preview artifacts of run `46241926479` for the
+same book commits; the live `v6.0.1` site shows the same single description. Both artifact pairs are
+preview builds (`6.0.1-preview`, `0.6.0-preview`), so the payload comparison isolates the SEO change.
 
 | Book | Pages | Distinct descriptions before | Distinct descriptions after | Pages ≤ 160 characters after |
 | --- | --- | --- | --- | --- |
@@ -112,8 +110,9 @@ at `handbook-render/html/social-card.png` and its declared width and height matc
 `<lastmod>` values track the source history, not the build clock: Chapter 1 is
 `2026-11-21T20:19:15Z` (its last commit), Appendix J `2026-11-22T23:00:34Z`, and Document Control
 `2026-11-27T16:42:16Z`; the home, generated lists and index use the newest commit among their
-sources. A fixture sitemap stamped twice is byte-identical, and the build test asserts that the
-sitemap of two independent builds is identical.
+sources. The head artifact proves the preview now has per-source dates: 8 distinct values across
+the 39 SA URLs and 7 across the 18 sample URLs, not one head date. A fixture sitemap stamped twice is
+byte-identical, and the build test asserts that the sitemap of two independent builds is identical.
 
 The enricher changes only the head plus the sitemap and card; the PDF, DOCX and Markdown payloads and
 the visible `<body>` markup are not touched. A unit test asserts the text from `</head>` onward is
@@ -121,25 +120,25 @@ byte-identical, and the build test compares two archives byte for byte.
 
 ### Commands and payload hashes
 
-The handbook head site was built with the default optimized path; the sample pair used
-`--no-optimize` for both toolkits:
+The before/after comparison uses the edition-preview artifacts of runs `46241926479` and
+`46309801295`:
 
 ```bash
-python -m handbook_toolkit --root "$BOOK" build-book --repo "$BOOK" \
-  --commit "$COMMIT" --output "$OUT"
-PYTHONPATH=/tmp/opencode/base-0099/tools/src python -m handbook_toolkit --root "$BOOK" \
-  build-book --repo "$BOOK" --commit "$COMMIT" --output "$OUT" --no-optimize
 gh run download 46241926479 -R cesarcastrocuba/handbooks-hub \
   -n edition-preview-solutions-architecture -D "$BASE_ARTIFACT"
+gh run download 46311667847 -R cesarcastrocuba/handbooks-hub \
+  -n edition-preview-solutions-architecture -D "$HEAD_ARTIFACT"
 ```
 
-For the sample, the base and head builds produced identical SHA-256 values for every non-HTML
-payload: `book.pdf` `8de0cfbf376b78fe287032ef8046942000e86c118b328ea6c3b32b9c794e295f`, `book.docx`
-`31857d85324865a1db44fb58e658b26e2b6d7364506bb49423c47d4fe4d414a3`, `book.md`
-`073094fa660150707717db49430268c4964f34b4c4ab9b44270edffc13155251` and `book-source.zip`
-`4a5eb5a0955084e477452013a7a6b88714e6cef4decd9d59464d47284f0d8cd0`. The HTML archives differ only
-in the 18 page heads, `sitemap.xml` and the new `handbook-render/html/social-card.png`; every
-`</head>`-onward body is byte-identical.
+Base and head have identical SHA-256 values for every non-HTML payload. Sample: `book.pdf`
+`aedf1adb67c3f0799022988ec98cf91cdc3b1f1fdd56bc2eaa07a92307499bd4`, `book.docx`
+`1105f257d9ef4699f194df651a49de48298416936aa9112d7bc6b3fc0971587b`, `book.md`
+`28a704bdb5256616b4edd833611790d70cfd9bc6bf708708d1bf66b6f1696cf8` and `book-source.zip`
+`4a5eb5a0955084e477452013a7a6b88714e6cef4decd9d59464d47284f0d8cd0`. SA: `book.pdf`
+`b59b09d948442b2a99b80282f72cf8964f3af0daaa23b87d876bbe7913611ea1` and `book.docx`
+`9bb29165dd4a3d24fd5816b0f7c32ad9a08fd3d26f37194752c1ae9e75d28bba`. The HTML archives differ only
+in the page heads, `sitemap.xml` and the new `handbook-render/html/social-card.png`; all 18 sample and
+39 SA `</head>`-onward bodies are byte-identical.
 
 ## Tests
 
@@ -166,7 +165,7 @@ in the 18 page heads, `sitemap.xml` and the new `handbook-render/html/social-car
 
 ```
 $ python3 -m unittest discover -s tools/tests -p "test_seo.py"
-Ran 21 tests in 152.126s
+Ran 21 tests in 91.689s
 OK
 ```
 
@@ -175,7 +174,7 @@ new `<lastmod>`; it asserts every payload of two builds has the same SHA-256.
 
 ```
 $ make check
-Ran 710 tests in 1849.268s
+Ran 710 tests in 1038.847s
 OK (skipped=16)
 site-check: 1 page(s), 3 asset(s), all 200
 VERIFY: 5 check(s), 0 problem(s)
@@ -211,16 +210,20 @@ an unknown inline script.
 
 ## CI evidence
 
-The last code head `b779b34516ca857a337d99f638ff0b8ca3c915c2` passed run `46291965856`; all eight
-jobs succeeded (`checks`, `publication-build`, the three `edition-preview` jobs, `quickstart`,
-`template-install` and `wheel-install`). In `publication-build` (job `141437352033`), the SEO tests
+The final code head `b01dd7be23854e92ba096f0ce4664fc548808b72` passed run `46311667847`; all eight jobs
+succeeded (`checks`, `publication-build`, the three `edition-preview` jobs, `quickstart`,
+`template-install` and `wheel-install`). In `publication-build` (job `141499219015`), the SEO tests
 ran:
 
 ```
 test_pages_get_distinct_bounded_descriptions_valid_jsonld_and_stable_lastmod (...) ... ok
+test_published_date_and_publisher_come_only_from_metadata (...) ... ok
 test_lastmod_uses_the_git_commit_of_each_source (...) ... ok
-Ran 15 tests in 31.974s
+Ran 21 tests in 37.012s
 ```
 
-The record commit that follows this note is documentation only; it changes no toolkit or workflow
-file.
+The `edition-preview` artifacts of the same run carry the full-history sitemap: 8 distinct
+`<lastmod>` values across 39 SA URLs and 7 across 18 sample URLs; the SA Chapter 1
+(`2026-11-21T20:19:15Z`), Appendix J (`2026-11-22T23:00:34Z`) and Document Control
+(`2026-11-27T16:42:16Z`) values match the full clone. The record commit that follows is
+documentation only.
