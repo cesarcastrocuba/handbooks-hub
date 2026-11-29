@@ -182,8 +182,22 @@ an unknown inline script.
   same on every page, while the previous first-diagram image changed per page and was often absent.
 - **`llms.txt` is not a sitemap URL.** It is a text document, not a page, so it is intentionally not
   added to `sitemap.xml`; `downloads.html` and `llms.html` are.
-- **CI evidence** is added after the final head is pushed and its run completes.
+- **Shallow checkouts.** When the build checkout has shallow history, only the fetched commit is
+  known and its date is used; a full clone yields each source's own last-commit date. The fallback
+  is deterministic in both cases.
 
 ## CI evidence
 
-Pending the final head and its run.
+The last code head `b779b34516ca857a337d99f638ff0b8ca3c915c2` passed run `46291965856`; all eight
+jobs succeeded (`checks`, `publication-build`, the three `edition-preview` jobs, `quickstart`,
+`template-install` and `wheel-install`). In `publication-build` (job `141437352033`), the SEO tests
+ran:
+
+```
+test_pages_get_distinct_bounded_descriptions_valid_jsonld_and_stable_lastmod (...) ... ok
+test_lastmod_uses_the_git_commit_of_each_source (...) ... ok
+Ran 15 tests in 31.974s
+```
+
+The record commit that follows this note is documentation only; it changes no toolkit or workflow
+file.
