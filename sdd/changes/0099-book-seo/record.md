@@ -1,8 +1,8 @@
 # Change 0099 — Book search and social metadata
 
-Implementer: oc8 (OpenCode). Reviewer and merger: a different agent. Branch `feat/0099-book-seo` from
-`main` `eea37fc`. Toolkit and documentation only: no manuscript content, PDF, Word or Markdown
-edition change, no version bump, tag or release, and no `STATUS.md` edit.
+Implementer: oc8 (OpenCode). Reviewer and merger: a different agent. Branch `feat/0099-book-seo`,
+rebased on `main` `dfb6357`. Toolkit and documentation only: no manuscript content, PDF, Word or
+Markdown edition change, no version bump, tag or release, and no `STATUS.md` edit.
 
 ag1 (Antigravity) started this change and ran out of quota after leaving uncommitted edits in this
 worktree. oc8 inspected them critically, kept the sound parts (the metadata module shape), rewrote
@@ -26,8 +26,9 @@ The toolkit enriches the reading site at build time and leaves every other editi
 - **Per-page description.** An explicit `description:` in the page front matter wins. Otherwise the
   first real prose paragraph is converted to plain text (skipping callouts, captions, lists, tables,
   images, headings and raw HTML) and trimmed at a word boundary to at most 160 characters with `…`.
-  The book home keeps the catalog summary; generated list, controls and index pages get a specific
-  fallback.
+  A page with no prose uses its first table caption, then its first list item, then the book
+  summary; it never falls back to a bare page-title restatement. The book home keeps the catalog
+  summary; generated list, controls and index pages get a specific fallback.
 - **Share image.** An explicitly configured `cover_image` (or Quarto `book.cover-image`) is staged
   as the share image. Otherwise the build renders a deterministic 1200 × 630 PNG card from the
   packaged Inter fonts and design tokens. The page head gets `og:image`, `og:image:width`,
@@ -35,13 +36,17 @@ The toolkit enriches the reading site at build time and leaves every other editi
 - **Open Graph and JSON-LD.** `og:type` is `book` on the home and `article` on every other page;
   `og:site_name` and `og:locale` are always set, and `og:url` joins the existing canonical URL.
   The home gets Schema.org `Book`; every other page gets `Chapter` (chapters and appendices) or
-  `WebPage`, with `isPartOf` the Book and a `BreadcrumbList`. `publisher` appears only when the
-  metadata provides it; `author`, `inLanguage`, `license`, `url`, `bookEdition`, `version` and
-  `datePublished` come from real book metadata. JSON-LD is serialized with `<`, `>`, `&`, U+2028
-  and U+2029 escaped inside the `<script>` block.
+  `WebPage`, with `isPartOf` the Book and a `BreadcrumbList`. Appendices keep `Chapter`, because
+  Schema.org has no appendix type and they are numbered book parts with a position in the reading
+  order; the BreadcrumbList carries the "Appendix X —" label. `publisher` and `datePublished`
+  appear only when the book metadata provides them, never from the build clock or a commit;
+  `author`, `inLanguage`, `license`, `url`, `bookEdition` and `version` come from book metadata.
+  JSON-LD is serialized with `<`, `>`, `&`, U+2028 and U+2029 escaped inside the `<script>` block.
 - **Sitemap.** Quarto's render-time `<lastmod>` is replaced with the last git commit time of each
   page's source file at the build commit, falling back to `SOURCE_DATE_EPOCH`; `downloads.html` and
-  `llms.html` are added when present. The result stays byte-reproducible.
+  `llms.html` are added when present. The home `<loc>` is the canonical trailing-slash URL, and a
+  root `index.qmd` moved to `handbook-source-index.qmd` still uses its original git path. The
+  result stays byte-reproducible.
 - **Only the head changes.** The enricher edits tags between `<head>` and `</head>` and appends the
   card and sitemap stamps; the body, CSS and packaged print/Markdown/source payloads are untouched.
 
@@ -54,8 +59,9 @@ The toolkit enriches the reading site at build time and leaves every other editi
 | `tools/src/handbook_toolkit/build_html.py` | Applies book SEO to the staged site before archiving `book-html.zip`; keeps `omit_sitemap_times` as the fallback when no context is supplied. |
 | `tools/tests/test_seo.py` | New unit and real-build tests for descriptions, JSON-LD, head-only enrichment and sitemap timestamps. |
 | `tools/tests/test_artifact_optimize.py` | The reproducibility test now expects a `<lastmod>` instead of asserting its absence. |
-| `.github/workflows/ci.yml` | `publication-build` runs `test_seo` with the other Quarto-gated files. |
+| `.github/workflows/ci.yml` | `publication-build` runs `test_seo` with the other Quarto-gated files; both `edition-preview` checkouts use `fetch-depth: 0` so preview sitemaps get per-source `lastmod`. |
 | `docs/operations-runbook.md` | "Search engines" section: Owner registers the three pages properties and submits each sitemap; explains the subpath `robots.txt` limitation. |
+| `docs/publication-build.md` | The requirements state that a build needs git history for the sitemap `lastmod`. |
 | `CHANGELOG.md` | `[Unreleased]` entry. |
 | `sdd/changes/0099-book-seo/record.md` | This record. |
 
@@ -86,11 +92,20 @@ examples from the Solutions Architecture build:
 | Appendix A | Context and scope. The system accepts an order, reserves inventory, authorizes payment and notifies the customer. Actors are the customer, checkout API, Order… |
 | Document Control | Section and chapter numbers in this history follow the current numbering, so each reference leads to the content it describes. |
 
+Description sources in the 39-page Solutions Architecture build: 34 canonical manuscript pages use
+their first prose paragraph (including Document Control), Appendix E uses its only table caption
+("Cross-artifact consistency matrix"), the generated Tables, Figures and analytic Index pages use
+their specific fallbacks, and the home uses the catalog summary. No page uses a title restatement.
+The 18-page sample uses prose on all 15 canonical pages; its Tables and Figures pages use the
+generated fallbacks and its home the catalog summary.
+
 Every `<meta name="description">`, `og:description` and `twitter:description` value was decoded and
 measured: the longest is exactly 160 characters (Chapters 3 and 5 and the References page in the
 sample; several pages in the handbook). The enriched handbook build has 77 JSON-LD blocks in 39
 pages: one `Book` on the home, 30 `Chapter` and 8 `WebPage` entities, and 38 `BreadcrumbList` blocks;
-every block parses with `json.loads`, and the sample has 35 blocks in 18 pages. The generated card is a real
+every block parses with `json.loads`, and the sample has 35 blocks in 18 pages. `datePublished` is
+absent from both books because neither metadata file declares a published date; an unreleased
+edition never gets a build- or commit-derived date. The generated card is a real
 1200 × 630 PNG (42,371 bytes for the handbook, 51,083 for the sample). The meta `og:image` URL points
 at `handbook-render/html/social-card.png` and its declared width and height match the file.
 
@@ -128,23 +143,30 @@ in the 18 page heads, `sitemap.xml` and the new `handbook-render/html/social-car
 
 ## Tests
 
-`tools/tests/test_seo.py` adds 15 tests:
+`tools/tests/test_seo.py` adds 21 tests:
 
 - Description extraction: explicit front matter wins, callouts/lists/tables/captions are skipped,
-  generated-page fallbacks, the 160-character word-boundary trim, and locale fallbacks.
-- JSON-LD: `Book` without an invented publisher, publisher only from metadata, `Chapter` with
-  `isPartOf` and `BreadcrumbList`, and safe serialization of `<`, `>` and `&`.
+  a table-only page uses its caption, a list-only page uses its first item, an empty page uses the
+  book summary (never a title restatement), generated-page fallbacks, the 160-character word-boundary
+  trim, and locale fallbacks.
+- JSON-LD: `Book` without an invented publisher, publisher only from metadata, `datePublished` only
+  from an explicit metadata date (absent otherwise), `Chapter` with `isPartOf` and `BreadcrumbList`,
+  and safe serialization of `<`, `>` and `&`.
 - Head enrichment: stale description/OG/JSON-LD tags are replaced, the body from `</head>` onward is
   byte-identical, image dimensions and alt are emitted, and `twitter:card` falls back to `summary`
   without a card.
-- Sitemap: per-source git timestamps, `downloads.html` inclusion, `llms.txt` exclusion, fallback
-  epoch, and byte stability across two stamps.
-- Real build: distinct descriptions on every page, each ≤ 160 characters, valid JSON-LD types,
-  identical card and sitemap bytes across two independent builds, and one `<lastmod>` per URL.
+- Sitemap: per-source git timestamps, the root-index alias mapped back to `index.qmd`, the canonical
+  trailing-slash home `<loc>`, `downloads.html` inclusion, `llms.txt` exclusion, fallback epoch, and
+  byte stability across two stamps.
+- Real build: distinct descriptions on every page, each ≤ 160 characters, `og:type` book/article,
+  `og:url` equal to the canonical link, image dimensions 1200 × 630, publisher absent without
+  metadata, `datePublished` absent for an unreleased edition, and a second build with metadata date
+  and publisher that emits both exactly; identical card and sitemap bytes across two builds, and one
+  `<lastmod>` per URL.
 
 ```
 $ python3 -m unittest discover -s tools/tests -p "test_seo.py"
-Ran 15 tests in 87.041s
+Ran 21 tests in 152.126s
 OK
 ```
 
@@ -153,7 +175,7 @@ new `<lastmod>`; it asserts every payload of two builds has the same SHA-256.
 
 ```
 $ make check
-Ran 704 tests in 881.325s
+Ran 710 tests in 1849.268s
 OK (skipped=16)
 site-check: 1 page(s), 3 asset(s), all 200
 VERIFY: 5 check(s), 0 problem(s)
@@ -182,9 +204,10 @@ an unknown inline script.
   same on every page, while the previous first-diagram image changed per page and was often absent.
 - **`llms.txt` is not a sitemap URL.** It is a text document, not a page, so it is intentionally not
   added to `sitemap.xml`; `downloads.html` and `llms.html` are.
-- **Shallow checkouts.** When the build checkout has shallow history, only the fetched commit is
-  known and its date is used; a full clone yields each source's own last-commit date. The fallback
-  is deterministic in both cases.
+- **Git history.** The build needs a clean git checkout; a source tarball fails earlier at
+  `_require_clean_commit`. A shallow clone only knows the fetched commit, so its sitemap dates every
+  page with that commit; the `edition-preview` job now checks out with `fetch-depth: 0` and the book
+  release workflow already uses full history.
 
 ## CI evidence
 
