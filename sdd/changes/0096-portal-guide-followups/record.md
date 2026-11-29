@@ -121,7 +121,10 @@ Quarto 1.11.9, Chromium from Playwright:
 The known `NativeMotionBrowserTests` flake from change `0093` did not reproduce, so no rerun was
 needed.
 
-CI evidence: pending the first push; the record is updated to the run of the final head.
+CI evidence: the code head is `b339006`; run `46253639434` passed all eight jobs (`checks`,
+`publication-build`, the three `edition-preview` jobs, `quickstart`, `template-install` and
+`wheel-install`). In `publication-build` the new phone test and the widened width, measure, anchor
+and chip tests ran with `Ran 40 tests` and all passed.
 
 ## Known gaps
 
