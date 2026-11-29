@@ -94,6 +94,29 @@ A book's reading site is also compared file by file with its released HTML archi
 site is broken for readers even though the workflow built it: fix the cause and deploy again, or
 roll back as in section 3.
 
+### Search engines
+
+Each deployed book reading site publishes its own `sitemap.xml` with reproducible commit-derived
+`<lastmod>` timestamps, canonical URLs, Open Graph and Twitter Card tags, and Schema.org JSON-LD
+metadata. Because the portal and book reading sites live under GitHub Pages project
+subpaths (`https://cesarcastrocuba.github.io/<repository>/`), a `robots.txt` placed inside a
+project repository is served at `https://cesarcastrocuba.github.io/<repository>/robots.txt`. Under
+the Robots Exclusion Protocol (RFC 9309), crawlers read `robots.txt` **only from the origin root**
+(`https://cesarcastrocuba.github.io/robots.txt`) and ignore subpath `robots.txt` files, so a
+`Sitemap:` line inside a project subpath cannot register a sitemap on its own.
+
+**Owner registration procedure (Google Search Console):**
+
+1. Register each of the three deployed sites as a **URL-prefix property** in Google Search Console:
+   - `https://cesarcastrocuba.github.io/handbooks-hub/`
+   - `https://cesarcastrocuba.github.io/handbook-sample-01/`
+   - `https://cesarcastrocuba.github.io/handbook-solutions-architecture/`
+2. Verify ownership of each URL-prefix property using either the HTML verification file or the HTML
+   `<meta name="google-site-verification">` tag method.
+3. In each property's **Sitemaps** view, submit `sitemap.xml` (resolving to `<property-url>sitemap.xml`)
+   and confirm that Search Console reports a successful fetch. Repeat for any newly listed book
+   repository once its first approved release deploys Pages.
+
 ### Edition preview and Owner acceptance before tagging
 
 Neither gate above shows what a reader will see. A release is immutable, so the editions are
