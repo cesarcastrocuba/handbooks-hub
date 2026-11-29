@@ -151,6 +151,26 @@ OK
 `test_artifact_optimize.ArtifactOptimizeTests.test_build_book_reproducible_bytes` now passes with the
 new `<lastmod>`; it asserts every payload of two builds has the same SHA-256.
 
+```
+$ make check
+Ran 704 tests in 881.325s
+OK (skipped=16)
+site-check: 1 page(s), 3 asset(s), all 200
+VERIFY: 5 check(s), 0 problem(s)
+
+$ make verify-full
+VERIFY (full): 7 check(s), 0 problem(s)
+```
+
+The 16 skips are the Playwright browser tests (portal and reading site); they skip in this local venv
+because Playwright is not installed and run in the `edition-preview` job, which installs it. The known
+`NativeMotionBrowserTests` flake did not reproduce.
+
+The first `make check` run found two defects that the final run above covers, and both are fixed:
+the root `index.qmd` alias lost its canonical source in the SEO context (`KeyError:
+'handbook-source-index.qmd'`), and an existing cover-page test treated the new JSON-LD `<script>` as
+an unknown inline script.
+
 ## Known gaps
 
 - **`robots.txt` is an Owner action.** A `robots.txt` in a project repository is served under the
