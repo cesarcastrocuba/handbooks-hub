@@ -137,6 +137,10 @@ jobs:
                       test_artifact_optimize test_glossary_build test_portal; do
             python3 -m unittest discover -s tools/tests -p "$file.py" -v
           done
+      - name: Run the phone-table browser tests
+        run: |
+          cd tools/tests
+          python3 -m unittest test_reading_site.PhoneTableBrowserTests -v
 
   wheel-install:
     runs-on: ubuntu-24.04
