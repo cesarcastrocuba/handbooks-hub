@@ -1,153 +1,187 @@
 # Change 0097 — Reading-site tables on phones
 
-Implementer: oc9 (OpenCode). Reviewer and merger: a different agent. Branch
-`fix/0097-mobile-tables` from `main` `311df87`. Web only: no manuscript, PDF or Word edition change, no
-version bump, tag or release, and no `STATUS.md` edit.
+Implementer: oc9 (OpenCode). Reviewer: oc8 (OpenCode). Branch `fix/0097-mobile-tables` from `main`
+`311df87`. Web only: no manuscript, PDF or Word edition change, no version bump, tag or release, and
+no `STATUS.md` edit.
+
+## Review follow-up (oc8, delta review of PR 163)
+
+- **Major — short words and headers split mid-word.** The first version used `overflow-wrap:
+  anywhere`, which lowers a cell's min-content to one character; the table engine then squeezed
+  columns to the 4em floor and broke words even where a wider column was possible. The policy is
+  now `overflow-wrap: break-word` (a word breaks only when it cannot fit any line), `hyphens: auto`,
+  no forced break in `th`, and a floor that holds a normal word. The measurements below show 0
+  short-word breaks where the base has 3; the overflow count rises from 1 to 28 at 390 px as the
+  reviewer's readability priority requires.
+- **Minor — the RACI first column.** A table with six or more columns gives its first column 7em,
+  so the 0.5 activity labels read normally. Narrower scrolling tables keep the 5.25em floor, which
+  holds their first-column words whole.
+- **Optional 1/3/4 — evidence.** The byte-identity claim is scoped to the sample book; the PDF and
+  DOCX hashes are recomputed from the base and head CI artifacts (below); the record cites the final
+  head and its run after the last code push.
+- **Optional 2/6 — required test.** `publication-build` now runs
+  `test_reading_site.PhoneTableBrowserTests` directly, so a CSS regression fails a required job
+  without running the motion class. The test covers 360 and 390 px, short-word breaks in cells and
+  headers, the 7em first column, the shadow layers and 768/1280 px parity.
 
 ## Problem
 
-On a phone, 188 of the 416 tables of the Solutions Architecture reading site (`v6.0.1`) are wider
-than the 345 px content column at 390 px, and 292 at 360 px. The worst cases measured on the live
-site in Chromium (390 × 844) were Table G.7 (5 columns, 607 px), 12.5 (542), 5.3 (539), 11.3 (532),
-11.5 and 15.4 (518), 0.5 the RACI (9 columns, 508), 8.4 (505) and E.1 (496). The Owner asked for a
-smaller table font on phones; unstriped tables remain an Owner preference and are untouched.
+On a phone, 188 of the 416 tables of the Solutions Architecture reading site (`v6.0.1`) were wider
+than the 345 px content column at 390 px, and 292 at 360 px. Worst cases measured on the live site
+in Chromium: Table G.7 (5 columns, 607 px), 12.5 (542), 5.3 (539), 11.3 (532), 11.5 and 15.4 (518),
+0.5 the RACI (9 columns, 508), 8.4 (505) and E.1 (496). The Owner asked for fewer scrolling tables;
+unstriped tables remain an Owner preference and are untouched.
 
-## Why each table is wider than the column
+## Why each table was wider than the column
 
 The only table rule for phones was `#quarto-document-content table { display: block; width: 100%;
-overflow-x: auto; }` (`handbook.css`). The table cells carried:
+overflow-x: auto; }`. The table cells carried:
 
-- `font-size: var(--web-button-px)` (14 px) and `padding: 0.5rem 0.75rem` (8.8 px × 12 px); five
-  columns therefore spent 120 px on horizontal padding alone.
-- `table-layout: auto` (the initial value) and no `white-space: nowrap`, `min-width` or fixed
-  `table-layout` anywhere in the toolkit stylesheet, so no rule forced a width.
-- The percentages in the emitted `<col style="width: N%">` come from `table-layout.lua`. They are
-  soft print weights: under `table-layout: auto` they distribute the available width but do not set
-  a hard floor.
-- The hard floor is the minimum content width of each column: the longest unbreakable token (a word
-  or a code span) plus the cell padding. Because `display: block` leaves the internal table box at
-  that minimum when it exceeds the block, every table wider than the column became a scroll
-  container. G.7's 607 px were five minimum columns built from words such as "configuration",
-  "misconfiguration" and "phishing-resistant".
+- `font-size: var(--web-button-px)` (14 px) and `padding: 0.5rem 0.75rem` (8.8 px × 12 px);
+- `table-layout: auto` (the initial value), no `white-space: nowrap`, `min-width` or fixed
+  `table-layout` anywhere in the toolkit stylesheet;
+- percentages in the emitted `<col style="width: N%">` from `table-layout.lua`, which are soft
+  print weights under `table-layout: auto`.
 
-So the width came from words that could not break plus the 12 px side padding, not from an authored
-column width or a nowrap rule. A smaller font alone reduced that floor by only 7 %.
+The floor was each column's minimum content width: its longest unbreakable token plus the cell
+padding. `display: block` left the internal table box at that minimum when it exceeded the block,
+so every table wider than the column became a scroll container.
+
+The first attempt at a fix lowered that floor to one character with `overflow-wrap: anywhere`. That
+fits the column by breaking headers and short words, which the Owner did not ask for; the review
+rejected it, and this version keeps the min-content.
 
 ## Decision
 
-Below the existing 600 px breakpoint (`book-metric-36`):
+Below the existing 600 px breakpoint (`book-metric-36`), scoped to the book reading site
+(`body:not(.portal-guide)`):
 
-- Table text is 13 px from a new `web.table_phone_px` token (`tokens.json` and the design-token
-  schema, which now rejects a value below 12.5 px). The desktop size (`--web-button-px`, 14 px) is
-  untouched.
-- Cell padding is `0.4rem 0.35rem` (6.4 px × 5.6 px), reusing the existing `book-metric-10` and
-  `book-metric-34` values; the desktop padding is untouched.
-- `overflow-wrap: anywhere` lowers each column's minimum to one character (with `hyphens: auto` as
-  the nicer break where the browser has a hyphenation dictionary), so prose columns can shrink to
-  the column.
-- The emitted print column weights are left in place. They are percentages under
-  `table-layout: auto` and do not set a floor; the measurement above showed that the floor is the
-  longest unbreakable token, so no column width had to be removed. The change therefore uses no
-  `!important` either, as `test_web_lists` requires.
-- A cell floor of 4em (`book-metric-41`, 52 px at 13 px) keeps a column readable. Up to five
-  columns fit the 345 px column; six or more keep the scroll.
-- The new rules are scoped to `body:not(.portal-guide)`, so the portal's Design page keeps its
-  released table preview; the shared phone rule (`display: block; overflow-x: auto`) still makes
-  that preview a scroll container, as its browser test requires.
-- The scroll fallback now shows a scroll-position shadow, in CSS only: the table paints two
-  canvas-coloured cover gradients (`background-attachment: local`, so they scroll with the content)
-  over two radial edge shadows (`scroll`, fixed to the viewport). On phones the body cells are
-  transparent so the shadows show under the text; when the table fits, or when the reader reaches
-  an end, the cover hides that edge's shadow. `overscroll-behavior-x: contain` and
-  `scrollbar-width: thin` complete it.
-- The scroll container keeps keyboard focus: `reading.css` adds the table to its `:focus-visible`
-  ring selector, and browsers make an overflow container focusable. No `tabindex` was added: the
-  built HTML must stay byte-identical (scope item 2), and adding it to every table would add
-  hundreds of tab stops on desktop.
+- Table text is 13 px from the new `web.table_phone_px` token (`tokens.json`; the schema rejects a
+  value below 12.5 px). The desktop size stays 14 px.
+- Cell padding is `0.4rem 0.2rem` (6.4 px × 3.2 px), reusing `book-metric-10` and `book-metric-15`.
+- `td` uses `overflow-wrap: break-word` and `hyphens: auto`: a word breaks only when it cannot fit
+  a line, and hyphenates where the browser has a dictionary. `th` uses `overflow-wrap: normal`, so a
+  header never breaks and the table grows instead.
+- Every cell has a `5.25em` floor (`book-metric-41`). Under the site's border-box sizing that is
+  68.25 px total and about 62 px of text at 13 px, enough for a normal word; the earlier 4em
+  border-box floor left only about 41 px, which the review flagged.
+- A table with six or more columns (`:has(tr > :nth-child(6))`) gives its first column 7em
+  (`book-metric-43`) for its row labels. Browsers without `:has` keep the 5.25em floor, which still
+  holds a word.
+- Tables whose words cannot fit at 13 px keep the scroll. The scroll fallback paints scroll-position
+  shadows in CSS only: two canvas-coloured cover gradients (`background-attachment: local`, so they
+  scroll with the content) over two radial edge shadows (`scroll`). Body cells are transparent on
+  phones so the shadows show under the text; the cover hides an edge with nothing more to reveal.
+  `overscroll-behavior-x: contain`, a thin scrollbar and a `:focus-visible` ring complete it.
+- The portal guide pages keep their released preview: the new rules are scoped with
+  `body:not(.portal-guide)` while the shared scroll rule stays for both.
 
 No table, caption or check in the PDF and DOCX pipelines reads these web rules.
 
 ## Measurement
 
-Method: a Playwright script (Chromium) loaded every page of the deployed Solutions Architecture
-sitemap (39 pages) and every page of a local build of the sample (`handbook-sample-01` `145f0cb`,
-built with this toolkit and Quarto 1.11.9) at 360 and 390 px. For each `table` inside
-`#quarto-document-content` it recorded `scrollWidth - clientWidth`, the computed font size and cell
-padding. A table counts as overflowing when the difference is greater than 1 px.
+Method: a Playwright (Chromium) script loaded every page of the deployed Solutions Architecture
+sitemap (39 pages, 416 tables) and every page of the deployed sample (`v0.6.0`, 33 tables) at 360 and
+390 px, before and with the final generated stylesheets. For each table it recorded
+`scrollWidth - clientWidth` (overflow when greater than 1 px).
 
-| Book | Width | Tables | Overflow before | Overflow after |
-| --- | --- | --- | --- | --- |
-| Solutions Architecture `v6.0.1` | 360 | 416 | 292 | 1 |
-| Solutions Architecture `v6.0.1` | 390 | 416 | 188 | 1 |
-| Sample `145f0cb` (local build) | 360 | 33 | 28 | 0 |
-| Sample `145f0cb` (local build) | 390 | 33 | 14 | 0 |
+For mid-word breaks it walked every text node in every `td` and `th`, matched runs of letters, and
+built a `Range` over each run of up to 12 letters. A word counts as broken when the range's client
+rects have more than one distinct `top`, i.e. its letters paint on more than one line box. Matching
+letter runs only (not hyphens) means a break at an existing hyphen in a compound such as
+"event-driven" is not a mid-word break. Ranges do not cross inline element boundaries, so runs inside
+a link are measured on their own.
+
+| Book | Width | Tables | Overflow before | Overflow after | Short-word breaks before | After |
+| --- | --- | --- | --- | --- | --- | --- |
+| Solutions Architecture `v6.0.1` | 360 | 416 | 292 | 61 | 3 | 0 |
+| Solutions Architecture `v6.0.1` | 390 | 416 | 188 | 28 | 3 | 0 |
+| Sample `v0.6.0` | 360 | 33 | 28 | 1 | 0 | 0 |
+| Sample `v0.6.0` | 390 | 33 | 14 | 0 | 0 | 0 |
+
+The three base breaks are real and pre-existing: "Chapter" in Table 8.3 and "Appendix" twice in
+Table 0.2 both split in the released build. The head has none. The 13 px font and the 5.25em floor
+remove them.
 
 The named worst cases at 390 px:
 
 | Table | Columns | Before | After |
 | --- | --- | --- | --- |
-| G.7 | 5 | 607 px | 343 px (fits) |
-| 12.5 | 5 | 542 px | 343 px (fits) |
-| 5.3 | 5 | 539 px | 343 px (fits) |
-| 0.5 RACI | 9 | 508 px | 468 px (scrolls) |
+| G.7 | 5 | 607 px | 496 px (scrolls) |
+| 12.5 | 5 | 542 px | 436 px (scrolls) |
+| 5.3 | 5 | 539 px | 430 px (scrolls) |
+| 11.3 | 4 | 532 px | 431 px (scrolls) |
+| 0.5 RACI | 9 | 508 px | 637 px (scrolls) |
 
-The single remaining overflow in every run is Table 0.5, the RACI in
-`front-matter/solutions-architect-role.html`: nine columns (Activity, SA, EA, SWA, PO, TL, SecA, SRE,
-DPO) with a 4em floor are 468 px wide against 343 px at 390 and 313 px at 360. Nine columns cannot
-be readable on a phone, so it keeps the scroll; the shadow shows the remaining edge and the table is
-the keyboard-focusable scroll container. Every table font in the built site is 13 px; no page
-overflows horizontally.
+All words and headers in those tables are whole; the scroll reveals the remaining columns.
+
+The 28 remaining tables at 390 px are 21 four-column, 6 five-column and the 9-column RACI. Their
+longest unbreakable words per column add up to more than 343 px at 13 px: for example 11.3 carries
+identifiers such as `PAYMENT_PENDING`, and G.7's columns need "misconfiguration", "authentication"
+and "phishing-resistant" to stay whole. Breaking them is what the review rejects, and reducing the
+font below 12.5 px is not allowed, so they keep the scroll with the edge shadows. At 360 px the same
+tables plus seven three-column tables scroll (61 in total), because their words need more than the
+315 px column.
+
+A five-column table of normal-length words still fits at 390 px: 5 × 5.25em = 341.25 px inside the
+343 px column. At 360 px it scrolls, which the test asserts as expected.
 
 Before/after screenshots at 390 and 360 px are in `0097-shots/`: the "before" images are the live
-site, the "after" images the same pages with the final generated stylesheets (the stylesheets the
-local build of the Solutions Architecture book ships). `G.7-390-{before,after}.png`,
-`12.5-390-{before,after}.png`, `5.3-390-{before,after}.png`, `0.5-390-{before,after}.png` (and the
-360 px set). `0.5-390-after-end.png` shows the RACI scrolled to its last column: the right shadow is
-gone and the left one appears.
+site, the "after" images the same pages with the final generated stylesheets. `G.7-390-{before,
+after}.png`, `12.5-390-{before,after}.png`, `5.3-390-{before,after}.png`,
+`0.5-390-{before,after}.png` (and the 360 px set). `0.5-390-after-end.png` shows the RACI scrolled to
+its last column: the right shadow is gone and the left one appears.
 
 ### Desktop, PDF and Word are unchanged
 
-- Only the `@media (max-width: 600px)` block of `handbook.css` changed; nothing above 600 px
-  matches. The new token is web-only (`web.table_phone_px`), so no Typst or DOCX value reads it.
-- A local build of the sample with the `main` toolkit and with this branch differs only in three
-  CSS files (`design-tokens.css`, `handbook.css`, `reading.css`); every HTML page, manifest and
-  script is byte-identical (`diff -rq`).
-- `book.docx` and `book.pdf` of the two local sample builds are byte-identical:
-  `de6b3ea9…cb5dec` (DOCX) and `653f70b6…33b2c8` (PDF), from the same commit and epoch.
-- A full local build of the Solutions Architecture book with this toolkit (`6.0.1-preview`,
-  `c8e594c`) passed, including its Word pagination and table-fit passes (410/416 page-sized tables
-  kept together, the same value the print pipeline reported before this change).
+- Only the `@media (max-width: 600px)` block of `handbook.css` changed. Nothing above 600 px
+  matches; the new token is web-only, so no Typst or DOCX value reads it.
+- Sample book, base vs head CI artifacts: every HTML page, manifest and script is byte-identical;
+  only `design-tokens.css`, `handbook.css` and `reading.css` differ.
+- The Solutions Architecture HTML pages are not byte-identical between base and head: the hashed
+  Bootstrap theme links and the `site_libs/bootstrap` files differ, consistent with a regenerated
+  theme. At 768 and 1280 px the computed table and page styles are identical (font 14 px,
+  `display: table`, `overflow-x: hidden`, no shadow, `8.8px 12px` header padding, surface cells).
+- PDF and DOCX are byte-identical between the base and head CI artifacts in both books, confirmed
+  by the SHA-256 values below (recomputed from the downloaded artifacts, not copied):
+  sample `book.pdf` `aedf1adb67c3f0799022988ec98cf91cdc3b1f1fdd56bc2eaa07a92307499bd4`,
+  `book.docx` `1105f257d9ef4699f194df651a49de48298416936aa9112d7bc6b3fc0971587b`;
+  Solutions Architecture `book.pdf`
+  `b59b09d948442b2a99b80282f72cf8964f3af0daaa23b87d876bbe7913611ea1`, `book.docx`
+  `9bb29165dd4a3d24fd5816b0f7c32ad9a08fd3d26f37194752c1ae9e75d28bba`.
 
 ## Files
 
 | File | Change |
 | --- | --- |
-| `tools/src/handbook_toolkit/render_data/html/handbook.css` | The phone block: 13 px font, tighter padding, wrapping and hyphenation, the cell floor, the scroll shadows and the focus-visible outline, scoped to the book reading site. |
+| `tools/src/handbook_toolkit/render_data/html/handbook.css` | The phone block: 13 px font, tighter padding, `break-word` and hyphenation on cells, no break in headers, the cell floor, the 7em first column of wide tables, the scroll shadows and the focus ring, scoped to the book site. |
 | `tools/src/handbook_toolkit/render_data/html/reading.css` | The reading-site table joins the existing `:focus-visible` ring selector. |
 | `tools/src/handbook_toolkit/design/tokens.json` | `web.table_phone_px: 13`. |
 | `tools/src/handbook_toolkit/schemas/design-tokens.schema.json` | Requires `table_phone_px`, between 12.5 and 24 px. |
-| `tools/src/handbook_toolkit/design.py` | `book-metric-41: 4em`, the phone cell floor; `book-metric-42: 14px`, the edge-shadow width. |
-| `tools/tests/test_reading_site.py` | `PhoneTableBrowserTests`: a five-column table fits at 390 px with a font of at least 12.5 px; a nine-column table keeps the scroll and takes keyboard focus; at 1280 px the released table styles are unchanged. |
+| `tools/src/handbook_toolkit/design.py` | `book-metric-41: 5.25em` (cell floor), `book-metric-42: 14px` (shadow width), `book-metric-43: 7em` (wide-table first column). |
+| `tools/tests/test_reading_site.py` | `PhoneTableBrowserTests`: whole words at 360 and 390 px, a short-word five-column table fits at 390, the RACI first column and shadow layers, and 768/1280 px parity. |
+| `.github/workflows/ci.yml` | `publication-build` runs `PhoneTableBrowserTests` in a dedicated required step. |
 | `CHANGELOG.md` | `[Unreleased]` entry. |
 | `sdd/changes/0097-mobile-tables/record.md` | This record. |
 
 ## Tests
 
 `PhoneTableBrowserTests` builds a page from the generated design tokens, `book_layout_css()` and
-`reading_css()`, exactly the stylesheets the reading site serves, and drives it in Chromium. It
-asserts:
+`reading_css()`, exactly the stylesheets the reading site serves, and drives it in Chromium:
 
-- at 390 px a five-column prose table has `scrollWidth == clientWidth`, the page itself does not
-  overflow, the computed font is at least 12.5 px and the cells use `overflow-wrap: anywhere`, and
-  the table carries the edge-shadow backgrounds;
-- a nine-column table keeps `scrollWidth > clientWidth` and reaches `document.activeElement` with
-  one Tab press;
-- at 1280 px the table keeps the released desktop values: 14 px font, `display: table`,
-  `overflow-x: hidden`, no shadow backgrounds, `8.8px 12px` header padding and the surface cell
+- at 390 and 360 px every fixture table has a 13 px font, `td` uses `overflow-wrap: break-word`,
+  `th` uses `overflow-wrap: normal`, no cell or header word of up to 12 letters paints on two line
+  boxes, and the page itself does not overflow;
+- a five-column table of normal-length words fits at 390 px, the prose five-column table scrolls;
+- a nine-column table scrolls, its first cell has a 7em floor, the background layers are
+  `local, local, scroll, scroll`, the table scrolls to its end and takes keyboard focus;
+- at 768 and 1280 px the table keeps the released values: 14 px font, `display: table`,
+  `overflow-x: hidden`, no shadow background, `8.8px 12px` header padding and the surface cell
   background.
 
-The test skips when Playwright is not installed, like the existing portal browser tests, so `make
-check` in the `checks` job and the browser jobs both behave as before.
+The previous `overflow-wrap: anywhere` policy produced 131 short-word breaks at 390 px in the same
+measurement (172 at 360 px), so the break assertions fail on it; the base stylesheet fails the
+short-word fit at 390 px.
 
 ## Commands and results
 
@@ -155,35 +189,32 @@ Run in the hub venv, Python 3.12, Quarto 1.11.9, Playwright 1.60 Chromium:
 
 | Command | Result |
 | --- | --- |
-| `python -m unittest discover -s tools/tests -p 'test_design.py' -v` | 24 tests, OK |
-| `python -m unittest discover -s tools/tests -p 'test_reading_site.py' -v` | 16 tests, OK |
-| `handbook-toolkit build-book` for the sample, before and after the branch | both builds OK; HTML differs only in the three CSS files; DOCX and PDF SHA-256 equal |
-| `handbook-toolkit build-book` for Solutions Architecture (`6.0.1-preview`, `c8e594c`) | OK; local site measures 1/416 overflowing tables at 360 and 390 px |
-| `make check` | `Ran 689 tests in 1148.754s` — `OK`; `VERIFY: 5 check(s), 0 problem(s)`; `site-check: 1 page(s), 3 asset(s), all 200` |
+| `python -m unittest discover -s tools/tests -p 'test_design_conformance.py'` | 14 tests, OK |
+| `python -m unittest discover -s tools/tests -p 'test_web_lists.py'` | 4 tests, OK |
+| `python -m unittest test_reading_site.PhoneTableBrowserTests -v` (in `tools/tests`) | OK |
+| `make check` | `Ran 689 tests in 927.680s` — `OK`; `VERIFY: 5 check(s), 0 problem(s)`; `site-check: 1 page(s), 3 asset(s), all 200` |
 | `make verify-full` | `VERIFY (full): 7 check(s), 0 problem(s)` (documentation links and currency included) |
 
 The known `NativeMotionBrowserTests` flake from change `0093` did not reproduce, so no rerun was
-needed. An earlier `make check` before those fixes failed three contracts; they are fixed in the
-delivered files and the final run above is clean: raw CSS dimensions in the new block (design
-conformance), a `!important` on the column override (removed because the measurement showed the
-percentages do not set a floor), and the portal's design-preview table (the new rules are now scoped
-to the book reading site so the portal keeps its released table).
+needed.
 
-CI evidence of the final reviewed head: the code head is `128b689`; run `46259470600` passed all
-eight jobs (`checks`, `publication-build`, the three `edition-preview` jobs, `quickstart`,
-`template-install` and `wheel-install`). The documentation head `79fb2ce` also passed all eight jobs
-in run `46261368113`.
+CI evidence of the final reviewed head: pending.
 
 ## Known gaps
 
-- The browser measurement and the new test are Chromium-only, like every existing reading-site
-  browser test. Playwright's Linux Chromium has no hyphenation dictionary, so the screenshots show
-  raw word breaks where a phone browser hyphenates.
-- Fitting five prose columns in 345 px means columns of roughly 52 px of text; long words therefore
-  break or hyphenate. That is the deliberate trade-off against 188 horizontal scrolls, and the
-  Owner's suggested smaller font is used at its readable floor (13 px, not below 12.5 px).
+- The browser measurement and the tests are Chromium-only, like every existing reading-site browser
+  test. Playwright's Linux Chromium has no hyphenation dictionary, so the screenshots show whole
+  words where a phone browser would hyphenate a word too long for its column; a hyphenated break is
+  not a split.
+- Fitting the phone column is now a property of the words, not of the table: a four- or five-column
+  table of long technical words scrolls, 28 of 416 at 390 px. That is the deliberate cost of
+  keeping words and headers whole; the base scrolled 188.
+- The 5.25em floor and the 7em first column are border-box measurements under the site's
+  `box-sizing: border-box`. A consumer that overrides the box model would change the fit.
 - Keyboard focus of the scroll container relies on the browser treating an overflow element as
   focusable (current Chromium, Firefox and Safari do). Adding `tabindex` would change the built
-  HTML, which this change must keep CSS-only.
+  HTML, which this change keeps CSS-only.
+- `:has()` (the 7em first column) needs Chromium 105+, Safari 15.4+ or Firefox 121+; older browsers
+  fall back to the 5.25em first column, which still holds a word.
 - The edge shadow uses `color-mix()` (Chromium 111+, Safari 16.2+, Firefox 113+); older browsers
   still get the native scrollbar and the scroll container.
