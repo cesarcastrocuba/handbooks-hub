@@ -171,7 +171,8 @@ to the book reading site so the portal keeps its released table).
 
 CI evidence of the final reviewed head: the code head is `128b689`; run `46259470600` passed all
 eight jobs (`checks`, `publication-build`, the three `edition-preview` jobs, `quickstart`,
-`template-install` and `wheel-install`).
+`template-install` and `wheel-install`). The documentation head `79fb2ce` also passed all eight jobs
+in run `46261368113`.
 
 ## Known gaps
 
