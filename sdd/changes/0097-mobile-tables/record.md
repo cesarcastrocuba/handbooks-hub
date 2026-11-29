@@ -138,17 +138,20 @@ its last column: the right shadow is gone and the left one appears.
   matches; the new token is web-only, so no Typst or DOCX value reads it.
 - Sample book, base vs head CI artifacts: every HTML page, manifest and script is byte-identical;
   only `design-tokens.css`, `handbook.css` and `reading.css` differ.
-- The Solutions Architecture HTML pages are not byte-identical between base and head: the hashed
-  Bootstrap theme links and the `site_libs/bootstrap` files differ, consistent with a regenerated
-  theme. At 768 and 1280 px the computed table and page styles are identical (font 14 px,
-  `display: table`, `overflow-x: hidden`, no shadow, `8.8px 12px` header padding, surface cells).
+- The byte-identity claim is kept to the sample. In the Solutions Architecture artifacts compared
+  here (base run `46241926479`, head run `46277460062`) the HTML pages also differ only in the three
+  stylesheets, but an earlier comparison by the reviewer found regenerated Bootstrap theme hashes,
+  so this record does not claim identity for that book. At 768 and 1280 px its computed table and
+  page styles are identical (font 14 px, `display: table`, `overflow-x: hidden`, no shadow,
+  `8.8px 12px` header padding, surface cells).
 - PDF and DOCX are byte-identical between the base and head CI artifacts in both books, confirmed
   by the SHA-256 values below (recomputed from the downloaded artifacts, not copied):
   sample `book.pdf` `aedf1adb67c3f0799022988ec98cf91cdc3b1f1fdd56bc2eaa07a92307499bd4`,
   `book.docx` `1105f257d9ef4699f194df651a49de48298416936aa9112d7bc6b3fc0971587b`;
   Solutions Architecture `book.pdf`
   `b59b09d948442b2a99b80282f72cf8964f3af0daaa23b87d876bbe7913611ea1`, `book.docx`
-  `9bb29165dd4a3d24fd5816b0f7c32ad9a08fd3d26f37194752c1ae9e75d28bba`.
+  `9bb29165dd4a3d24fd5816b0f7c32ad9a08fd3d26f37194752c1ae9e75d28bba`. They come from the base run
+  `46241926479` and the head run `46277460062`, whose four values are the same.
 
 ## Files
 
@@ -198,7 +201,10 @@ Run in the hub venv, Python 3.12, Quarto 1.11.9, Playwright 1.60 Chromium:
 The known `NativeMotionBrowserTests` flake from change `0093` did not reproduce, so no rerun was
 needed.
 
-CI evidence of the final reviewed head: pending.
+CI evidence of the final reviewed head: the code head is `acbe935`; run `46277460062` passed all
+eight jobs (`checks`, `publication-build`, the three `edition-preview` jobs, `quickstart`,
+`template-install` and `wheel-install`). The `publication-build` log shows the required
+`Run the phone-table browser tests` step passing `PhoneTableBrowserTests`.
 
 ## Known gaps
 
