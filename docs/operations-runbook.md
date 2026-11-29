@@ -105,6 +105,12 @@ the Robots Exclusion Protocol (RFC 9309), crawlers read `robots.txt` **only from
 (`https://cesarcastrocuba.github.io/robots.txt`) and ignore subpath `robots.txt` files, so a
 `Sitemap:` line inside a project subpath cannot register a sitemap on its own.
 
+The portal publishes the same kinds of metadata for its own pages: a distinct description, Open
+Graph and Twitter Card tags with a 1200 × 630 social card, `WebSite`, `ItemList` and
+`BreadcrumbList` JSON-LD, a sitemap whose `lastmod` is each page's last commit, and a `robots.txt`
+that names it. The `portal-pages` workflow checks out full history so those dates exist. The
+procedure below covers the hub portal property as well as the two book sites (change `0101`).
+
 **Owner registration procedure (Google Search Console):**
 
 1. Register each of the three deployed sites as a **URL-prefix property** in Google Search Console:
