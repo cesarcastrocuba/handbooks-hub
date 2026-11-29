@@ -287,6 +287,14 @@ PDF and DOCX payloads are byte-identical base vs head in both books: sample `boo
 `b59b09d948442b2a99b80282f72cf8964f3af0daaa23b87d876bbe7913611ea1`, `book.docx`
 `9bb29165dd4a3d24fd5816b0f7c32ad9a08fd3d26f37194752c1ae9e75d28bba`.
 
+After the branch merged `origin/main` (`9cd0e59`, PR 166), the merge head `f1bd596` passed run
+`46322331888`; all eight jobs succeeded. The merge keeps both imports in `build.py`
+(`mark_table_scrollers`, `prepare_reading_site`, `restore_first_source`, `site_url` and
+`collect_book_seo_context`) with no other resolution change, and `ci.yml` keeps `test_seo` in the
+publication-build file list and both phone-table steps. The code head is therefore the merge
+`f1bd596`; the citation above names the pre-merge code head `2b925fa`.
+
+
 ## Known gaps
 
 - The measurement and tests cover the three engines on Linux; iOS Safari uses the same WebKit engine
