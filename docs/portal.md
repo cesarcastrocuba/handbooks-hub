@@ -37,8 +37,8 @@ builds. No rendered HTML is edited. Repeat-render tests compare every published 
 | Page/resource | Source and behavior |
 | --- | --- |
 | Library | Validated catalog data bound to packaged templates; generated category cover, title, summary, release date/version and only declared edition buttons |
-| Guides | Five packaged Markdown pages: how the platform works, creating a handbook, publishing/withdrawal, contributing and questions/answers |
-| Design | Living style guide generated from packaged tokens: role swatches, recomputed contrast, type, callouts, tables, code, buttons and cards |
+| Guides | Five packaged Markdown pages: how the platform works, creating a handbook, publishing/withdrawal, contributing and questions/answers. They use the library's full column: running prose keeps the body measure, cards, grids and action rows fill it |
+| Design | Living style guide generated from packaged tokens: role swatches, recomputed contrast, type, callouts, tables, code, buttons and cards, in the same full column, with a compact in-page navigation |
 | Navigation, search, metadata | Native Quarto website navbar, site search, light/dark toggle, description, favicon, social metadata and canonical URLs |
 | Library controls | Shared packaged inline filter, without a hosted script/library: case/accent-insensitive multiword search, category intersection and title/latest sorting |
 | Theme and motion | The book's exact generated Sass, CSS and self-hosted fonts; native CSS motion respects reduced motion |
