@@ -52,9 +52,10 @@ metadata.
 | `STATUS.md` | Toolkit row: 0.17.0 prepared and its Owner gates. Follow-ups: issues 168 and 169. |
 | `sdd/changes/0102-toolkit-0.17.0/record.md` | This record. |
 
-The in-repo template still pins toolkit `0.16.2`, and `README.md`, `template/book/README.md` and
-`docs/book-upgrade.md` still name 0.16.2. Those are bumped by the next template release after the
-tag; no book repository is touched here.
+The in-repo template still pins toolkit `0.16.2` in `template/book/book.yaml` and in the VCS pin and
+comment of `template/book/requirements.txt`; `README.md`, `template/book/README.md`,
+`docs/book-upgrade.md` and the Template row of `STATUS.md` still name 0.16.2. Those are bumped by
+the next template release after the tag; no book repository is touched here.
 
 ## Owner actions
 
@@ -91,9 +92,11 @@ The release head `7874049` passed run `46338614016`; all eight jobs succeeded (`
 ## Known gaps
 
 - The template and documentation pins listed above are not bumped in this release PR; the next
-  template release must set `toolkit: "0.17.0"` in `template/book/book.yaml`, update
-  `template/book/README.md` and the hub `README.md` status line, add the upgrade example in
-  `docs/book-upgrade.md`, and update the two `0.16.2` assertions in `tools/tests/test_template.py`.
+  template release must set `toolkit: "0.17.0"` in `template/book/book.yaml`, change the VCS pin
+  and the `toolkit-v0.16.2` comment in `template/book/requirements.txt`, update
+  `template/book/README.md`, the hub `README.md` status line and the Template row of `STATUS.md`,
+  add the upgrade example in `docs/book-upgrade.md`, and update the two `0.16.2` assertions in
+  `tools/tests/test_template.py`.
 - The two book repositories (`handbook-sample-01`, `handbook-solutions-architecture`) pin 0.16.2
   and are out of scope; they move on their own PRs after the tag.
 - Google Search Console registration is a manual Owner action, not verifiable from this repository.
