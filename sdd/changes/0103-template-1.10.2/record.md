@@ -72,6 +72,12 @@ checks:
 
 `NativeMotionBrowserTests` passed all three browser tests; no flake, no rerun.
 
+## CI evidence
+
+The release head `f15096e` passed run `46375536552`; all eight jobs succeeded (`checks`,
+`publication-build`, the three `edition-preview` jobs, `quickstart`, `template-install` and
+`wheel-install`). The commit that adds this evidence is docs-only and changes no runtime file.
+
 ## Rollback boundary
 
 Revert this commit. The tag, the mirror export and the book releases are separate steps.
