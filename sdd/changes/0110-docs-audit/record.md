@@ -93,11 +93,12 @@ Run in the worktree venv (`.venv`, Python 3.12.3, `pip install -r requirements-d
 | Command | Result |
 | --- | --- |
 | Relative-link script over `README.md` and `docs/*.md` | 0 missing targets |
-| `make check` | `Ran 718 tests in 1074.726s`, `OK (skipped=18)`; `site-check: 1 page(s), 3 asset(s), all 200`; `VERIFY: 5 check(s), 0 problem(s)` |
+| `make check` | `Ran 732 tests in 966.297s`, `OK (skipped=18)`; `site-check: 1 page(s), 3 asset(s), all 200`; `VERIFY: 5 check(s), 0 problem(s)` |
 | `make verify-full` | `VERIFY (full): 7 check(s), 0 problem(s)` (documentation links and currency included) |
 
-The known `NativeMotionBrowserTests` flake did not reproduce; no rerun was needed. An earlier
-`make check` was interrupted by a server restart before it reported a result and is not counted.
+The known `NativeMotionBrowserTests` flake did not reproduce; no rerun was needed. Both commands ran
+again on the merged head after `origin/main` (PR 176) was merged into the branch; the count rose from
+718 to 732 tests because of change `0105`'s new tests.
 
 ## CI evidence
 
