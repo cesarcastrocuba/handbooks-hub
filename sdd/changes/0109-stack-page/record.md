@@ -40,7 +40,7 @@ page adds it without new claims, using the audited versions.
 - The new components use the `{{token}}` system and `PORTAL_METRICS` only: no literal colour or new
   library. The stack groups and trust cards are one column on phones, three columns from 880 px;
   the docs links are two columns from 600 px.
-- `docs/portal.md` now lists six guide pages and names the new components.
+- `docs/portal.md` now lists seven guide pages and names the new components.
 
 ## Files
 
@@ -50,9 +50,9 @@ page adds it without new claims, using the audited versions.
 | `tools/src/handbook_toolkit/render_data/portal/index.qmd` | The "Under the hood" guide card. |
 | `tools/src/handbook_toolkit/render_data/portal/portal.css` | Journey, stack groups, trust cards and docs links. |
 | `tools/src/handbook_toolkit/portal_quarto.py` | `stack` in `PAGES` (navbar and page build). |
-| `tools/tests/test_portal.py` | The new page test; six home cards; eight sitemap/metadata pages; `stack.qmd` in the lastmod fixture. |
-| `.github/workflows/ci.yml` | The wheel-install portal staging assertion expects eight `.qmd` files. |
-| `docs/portal.md` | Six guide pages and the new components. |
+| `tools/tests/test_portal.py` | The new page test; seven home cards; nine sitemap/metadata pages; `stack.qmd` in the lastmod fixture. |
+| `.github/workflows/ci.yml` | The wheel-install portal staging assertion expects nine `.qmd` files. |
+| `docs/portal.md` | Seven guide pages and the new components. |
 | `CHANGELOG.md` | `[Unreleased]` `Added` entry. |
 | `sdd/changes/0109-stack-page/record.md` | This record. |
 | `sdd/changes/0109-stack-page/stack-{390,1280}-{light,dark}.png` | Full-page screenshots. |
