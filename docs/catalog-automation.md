@@ -112,5 +112,6 @@ to deploy, or from any ref with `deploy: false` to build only.
   first, then dispatch again.
 - **The `ci.yml` dispatch failed after the push.** Run
   `gh workflow run ci.yml --repo OWNER/handbooks-hub --ref catalog/batch-<run-id>`.
-- **Online verification failed with HTTP 403.** The verifier is unauthenticated and can hit GitHub's
-  shared rate limit. Re-run the job later; do not bypass the check.
+- **Online verification failed with HTTP 403.** The workflow authenticates its GitHub API reads with
+  its read-only `GITHUB_TOKEN`; a local run without one shares the anonymous rate limit. Re-run later
+  or export a read-only `GITHUB_TOKEN` in the local environment; do not bypass the check.
