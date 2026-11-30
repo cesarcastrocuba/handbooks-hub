@@ -22,11 +22,14 @@ page adds it without new claims, using the audited versions.
      and icons from `0107`. It is one wide line of eight stations from 1100 px and a vertical
      timeline with 40 px dots and connectors below that.
   2. **The stack** — five groups (Writing, Building, Checking, Publishing, Design) with what each
-     tool does and its real pin: Quarto 1.11.9, Pandoc 3.10, Typst 0.15.1, Python 3.12,
-     handbook-toolkit 0.17.0, qpdf 11.9.0, jsonschema 4.26.0, PyYAML 6.0.4, standard profile 1.1.0,
-     Playwright 1.60.0, Inter 4.1, Pillow 11.3.0, template 1.10.2 and the runner `ubuntu-24.04`.
-     Services and non-versioned entries carry a `service`, `workflow` or `shared` tag instead of a
-     false version.
+     tool does and its real version: Quarto 1.11.9, Pandoc 3.10, Typst 0.15.1, Python 3.12 (the CI
+     runtime; the toolkit requires 3.11 or later), handbook-toolkit 0.17.0, qpdf `11+` (the
+     documented minimum; Ubuntu 24.04 ships 11.9.0), jsonschema and PyYAML `resolved` (CI resolves
+     4.26.0 and 6.0.4 from their documented ranges), standard profile 1.1.0, Playwright 1.60.0,
+     template 1.10.2, Pillow 11.3.0 and the runner `ubuntu-24.04`. Inter 4.1 and JetBrains Mono
+     appear once, under Design, with their SIL OFL 1.1 licence. Services, platform packages and
+     non-versioned entries carry a `service`, `platform`, `workflow` or `shared` tag, and a note
+     explains exact, resolved and platform values.
   3. **Who owns what** — the existing four-zone ownership strip.
   4. **Trust boundaries** — five cards (untrusted data, exact supply chain, verifiable publication,
      no cross-repository credential, people review) in plain words.
@@ -54,27 +57,60 @@ page adds it without new claims, using the audited versions.
 | `sdd/changes/0109-stack-page/record.md` | This record. |
 | `sdd/changes/0109-stack-page/stack-{390,1280}-{light,dark}.png` | Full-page screenshots. |
 
+## Review follow-up (oc8 and the coordinator, Request changes at `24f4f8a`)
+
+- **Major 1 — the catalog station claimed a pull request.** `catalog-update.yml` never opens one: it
+  pushes `catalog/batch-<run-id>`, dispatches `ci.yml` and prints a compare URL. The station now says
+  the workflow verifies the bytes and pushes the branch, and a person opens the pull request.
+- **Major 2 — `make check` does not validate manuscript structure.** The template `make check`
+  validates the descriptor and reading order, then the cross-reference, label and local-image gate;
+  the editorial profile and manuscript structure run in `build-book`. The station now says so.
+- **Minor 3 — the file count.** The release has seven files including the manifest and
+  `SHA256SUMS.txt`, not seven plus two. The station now says "seven verified files, including the
+  manifest and SHA-256 checksums".
+- **Minor 4 — pins versus resolved/platform values.** qpdf is labelled `11+` (the documented minimum;
+  Ubuntu 24.04 ships 11.9.0), LibreOffice Writer is a `platform` tag, jsonschema and PyYAML are
+  `resolved` tags with their CI values and documented ranges, and the Python row says it is the CI
+  runtime. A note under the groups explains exact, resolved and platform labels.
+- **Minor 5 — the Pinned toolkit station clipped at 1280 px.** The long `requirements.txt` token was
+  replaced by "the requirements file", and the journey and stack code now use
+  `white-space: normal; overflow-wrap: anywhere` so no station or card text can overflow its column.
+  The browser test asserts `scrollWidth <= clientWidth + 1` for every journey station at 1280 px.
+- **Coordinator — duplicated fonts.** Inter and JetBrains Mono were listed under both Writing and
+  Design. Writing now keeps Quarto and Pandoc; both fonts appear once under Design, with their SIL
+  OFL 1.1 licence.
+- **Integration dependency, not handled here.** PR 182 adds the `agents` guide page. When it merges
+  first, this branch must merge `main`, add `agents` and `stack` to `PAGES` (six guide pages become
+  seven), update the home guide test and card order, `docs/portal.md` and the `CHANGELOG`, and keep
+  both entries.
+
 ## Commands and results
 
 | Command | Result |
 | --- | --- |
-| `python -m unittest test_portal.QuartoPortalTests test_portal.PortalSearchMetadataTests -v` | `Ran 27 tests in 164.877s` — `OK` |
-| `make check` | 'Ran 736 tests in 994.627s' — `OK`; `site-check: 1 page(s), 3 asset(s), all 200`; `VERIFY: 5 check(s), 0 problem(s)` |
+| `python -m unittest test_portal.QuartoPortalTests test_portal.PortalSearchMetadataTests -v` (merged tree, before the review fixes) | `Ran 27 tests in 164.877s` — `OK` |
+| `make check` (merged tree, before the review fixes) | `Ran 737 tests in 1047.661s` — `OK`; `site-check: 1 page(s), 3 asset(s), all 200`; `VERIFY: 5 check(s), 0 problem(s)` |
+| `python -m unittest test_portal test_design_conformance -v` (after the review fixes) | `Ran 63 tests in 176.164s` — `OK` |
 | `make verify-full` | `VERIFY (full): 7 check(s), 0 problem(s)` (documentation links and currency included) |
 
 ## Evidence
 
 - **Journey:** eight stations; one column with the vertical connector below 1100 px, eight columns
-  with the horizontal line at 1280 px; measured at 320, 390, 768 and 1280 px in light and dark.
+  with the horizontal line at 1280 px; measured at 320, 390, 768 and 1280 px in light and dark. Every
+  station's text fits its column at 1280 px (`scrollWidth <= clientWidth + 1`).
 - **Layout:** no page overflow at 320, 390, 768 or 1280 px in either theme; the stack and trust
   groups are one column below 880 px and three columns from 880 px; the docs links are two columns
   from 600 px.
 - **Content:** five stack groups; four owner zones; five trust cards; four documentation links; the
-  page description is under the 160-character limit and is distinct from the other seven pages.
+  page description is under the 160-character limit and is distinct from the other seven pages. The
+  catalog station says the workflow pushes a branch and a person opens the pull request; `make check`
+  validates the descriptor, reading order, labels, cross-references and local images while the
+  editorial profile and manuscript structure run in `build-book`; the release has seven verified
+  files including the manifest and checksums; Inter and JetBrains Mono appear once under Design.
 - **Sitemap:** eight HTML pages and eight `lastmod` entries in the test fixture, including
   `stack.html`.
 - **Screenshots:** `stack-390-light.png`, `stack-390-dark.png`, `stack-1280-light.png` and
-  `stack-1280-dark.png` in this directory.
+  `stack-1280-dark.png` re-shot after the review fixes.
 
 ## CI evidence
 
