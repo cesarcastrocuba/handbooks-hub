@@ -33,7 +33,12 @@ could be masked by an earlier failure.
   desktop while preserving the released no-JS behaviour for both table kinds.
 - The `--bare` wrapper is `display: contents` outside the phone breakpoint, so the desktop layout
   of a callout or bare table is unchanged; the phone block makes every wrapper a block scroll
-  container with the `0097` table, cell, shadow and focus rules.
+  container with the `0097` table, cell, shadow and focus rules. One exception needed a rule:
+  Quarto gives the last child of a callout body `padding-bottom: .5rem` and `margin-bottom: 0`, and
+  the new wrapper makes the table that last child even when the table was not last in the released
+  DOM. A scoped rule restores the released table box for a wrapper that is not the callout's last
+  child; a wrapper that is last keeps Quarto's values. Measured: the sample ch02 table returns to
+  its base 288.47 px height and 20 px margin, and the SA callout distribution is unchanged.
 
 ### The script
 
@@ -68,7 +73,37 @@ for pages at different depths and a root-absolute path would break project-page 
 
 ## Measurement
 
-{{MEASURE}}
+### The two books
+
+Base is the `edition-preview` artifacts of run `46414533311` (PR 174 at `f01d41b`, merged as
+`origin/main` `93fce09`; its toolkit is origin/main's). Head is a local build of the same script
+from this branch at the book repositories' current mains: sample `3220ba5`, Solutions Architecture
+`c8e594c`. The head CI artifacts of run `46446455832` (head `3315459`, SA book `e6dccd0`) gave the
+same payloads before the CSS-only desktop fix below.
+
+| Book | Wrappers | Bare/callout | 1280 stops / roles | 390 overflowing | Focus + ArrowRight |
+| --- | --- | --- | --- | --- | --- |
+| Sample v0.6.0 | 33 | 31 | 0 / 0 | 0 (all fit) | — |
+| Solutions Architecture 6.0.1 | 416 | 124 | 0 / 0 | 3 on Appendix G | 3, 20/20/21 px (Chromium/Firefox/WebKit) |
+
+Every wrapper has a non-empty label. Appendix G at 1280 px in all three engines: 11 wrappers, 0
+`tabindex`, 0 `role`. At 390 px: 3 wrappers overflow, all 3 have `tabindex="0"` and
+`role="region"`, the first scrolls 20/20/21 px with ArrowRight, and returning to 1280 px leaves 0
+stops. The sample ch02 page at 1280 px has 4 wrappers (3 bare), 0 stops; at 390 px all 4 fit, so
+none is a stop. A bare or callout table that overflows at 390 px is covered by the fixture test
+(no real book has one: all 124 SA and 31 sample bare wrappers fit at 390).
+
+### Desktop parity
+
+- Sample ch02: the four table positions, heights, `padding-bottom` and `margin-bottom` and the page
+  height (7426 px) are identical between the base artifact and the final local head.
+- Solutions Architecture: the callout tables compute 118 × (`8px` padding-bottom, `0` margin) and
+  3 × (`0`, `20px`) in both the base artifact and the final local head, matching Quarto's
+  last-child rule for the ones that were the callout's last child.
+- The edition-preview screenshots of some pages differ at the byte level between base and head.
+  The computed table and page geometry is identical on the pages measured, and the build reads the
+  GitHub star counts at build time, so the navbar (and therefore every screenshot) can differ
+  between two builds of the same commit; the earlier rounds recorded the same capture noise.
 
 ## Files
 
@@ -88,7 +123,20 @@ for pages at different depths and a root-absolute path would break project-page 
 
 ## Payloads and desktop parity
 
-{{PAYLOADS}}
+Base and head are the CI artifacts of runs `46414533311` and `46446455832` (same book commits:
+sample `3220ba5`; SA `e6dccd0`). All four payloads are byte-identical base vs head in both books.
+The local final-head build (sample `3220ba5`, SA `c8e594c`) produced the same bytes for the sample;
+the SA local build used a different book commit (`c8e594c` vs `e6dccd0`), so its payloads differ
+from the artifact pair for book-content reasons, not this change. The CSS-only desktop fix cannot
+change a print payload.
+
+| Book | `book.pdf` | `book.docx` | `book.md` | `book-source.zip` |
+| --- | --- | --- | --- | --- |
+| Sample | `bfdaa69d…f3109` | `cf0ff780…64204` | `d2831f7a…c065e` | `f2c9c000…dd31` |
+| Solutions Architecture | `e86431ac…c0efd` | `d30aa9ef…8e317` | `5226f6c7…bed1e` | `02c3f5c9…1d8e3` |
+
+The exact full values are in the PR body. The sample's local final-head payloads are
+`bfdaa69d…`, `cf0ff780…`, `d2831f7a…` and `f2c9c000…` as well.
 
 ## Commands and results
 
