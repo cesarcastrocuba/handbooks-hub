@@ -144,10 +144,10 @@ Run in the hub venv, Python 3.12, Quarto 1.11.9:
 The known `NativeMotionBrowserTests` flake from change `0093` did not reproduce, so no rerun was
 needed.
 
-CI evidence: the code head is `9be6b00`; the rebased docs head `c340912` passed run `46321675949`
-with all eight jobs (`checks`, `publication-build`, the three `edition-preview` jobs, `quickstart`,
-`template-install` and `wheel-install`). `publication-build` runs `test_portal.py`, so the new
-`PortalSearchMetadataTests` ran there.
+CI evidence: the code head is `2413e8d` (after the merge of `main` and the review follow-up); the
+docs head `c08a798` passed run `46333254191` with all eight jobs (`checks`, `publication-build`,
+the three `edition-preview` jobs, `quickstart`, `template-install` and `wheel-install`).
+`publication-build` runs `test_portal.py`, so the new `PortalSearchMetadataTests` ran there.
 
 ## Known gaps
 
