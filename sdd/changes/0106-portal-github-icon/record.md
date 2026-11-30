@@ -61,7 +61,7 @@ and at 1280 px beside the star menu item. Its colour is `rgb(29, 42, 44)` in lig
 | `make check` | `Ran 719 tests in 1296.582s` — OK; `site-check: 1 page(s), 3 asset(s), all 200`; `VERIFY: 5 check(s), 0 problem(s)` |
 | `make verify-full` | `VERIFY (full): 7 check(s), 0 problem(s)` |
 
-CI evidence is added after the pull request run.
+The branch head `e09e901` (code `02f605f` plus the main merge) passed CI run `46464020464`; all eight jobs succeeded (`checks`, `publication-build`, the three `edition-preview` jobs, `quickstart`, `template-install` and `wheel-install`). `publication-build` ran the portal tests. This evidence commit is documentation only.
 
 
 ## Known gaps
