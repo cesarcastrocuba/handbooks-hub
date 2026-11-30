@@ -91,7 +91,8 @@ the 44 px target.
 Contrast, from `design.load_tokens()` and `design.contrast_ratio`: role label and tree-marker
 colours on their tints are 5.48 (note), 5.03 (tip) and 4.57 (warning) in light, and 7.22, 7.96 and
 8.14 in dark. Muted body text on the canvas is 5.34 in light and 7.87 in dark. The file badges use
-the same accent-on-tint pairs. No text-bearing element introduces a colour outside the palette.
+the same accent-on-tint pairs. The ownership labels on their 5% zone tint are 4.56 or higher in
+light and 6.5 or higher in dark. No text-bearing element introduces a colour outside the palette.
 
 ## Files
 
