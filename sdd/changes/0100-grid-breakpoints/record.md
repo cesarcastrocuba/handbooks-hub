@@ -90,12 +90,15 @@ A cell is `columns / row counts / narrowest text in px`.
 | 6 | 1 / 1×6 / 218 | 2 / 2+2+2 / 221 | 3 / 3+3 / 206 | 3 / 3+3 / 292.66 | 3 / 3+3 / 311 |
 | 7 | 1 / 1×7 / 218 | 1 / 1×7 / 498 | 1 / 1×7 / 730 | 4 / 4+3 / 205.5 | 4 / 4+3 / 219.25 |
 
-At 860 and 1120 the same counts are unchanged from 880 and 1140 on the other side of the breakpoint;
-the full run covers all 13 widths.
+At 860 a five-step pipeline is one column and at 1120 a four-step pipeline is `2 × 2` — the
+counts below the moved breakpoints, as on the base; the full run covers all 13 widths.
 
-The home page is unchanged: `index.html` is byte-identical to `dfb6357` (sha256
-`d87611b8…011788`), and the built diff is `portal.css` plus the four guide HTML files that carry the
-new pipeline modifiers. FAQ and Design are byte-identical.
+The home page is unchanged: `index.html` is byte-identical to `dfb6357` when both builds use the
+same catalog and star counts, and the built diff is `portal.css` plus the four guide HTML files that
+carry the new pipeline modifiers. FAQ and Design are byte-identical. The absolute hash is not a
+reproducible constant: the portal reads the GitHub star counts at build time, so two builds of the
+same commit can hash differently; the identity claim is the base/head comparison, not a fixed
+value.
 
 ## Files
 
@@ -147,19 +150,20 @@ needed.
 
 ## CI evidence
 
-The branch head `ddecc14` (the code commit is `39b2c52`; `ddecc14` itself is the docs record commit)
-passed run `46294894645`; all eight jobs succeeded (`checks`, `publication-build`, the three
-`edition-preview` jobs, `quickstart`, `template-install` and `wheel-install`). In `publication-build`
-job `141446522077`:
+The reviewed head `63da405` passed run `46296538784`; all eight jobs succeeded (`checks`,
+`publication-build`, the three `edition-preview` jobs, `quickstart`, `template-install` and
+`wheel-install`). In `publication-build` job `141451696043`:
 
 ```
 test_every_guide_grid_keeps_a_readable_text_column (test_portal.QuartoPortalTests.…) ... ok
 test_every_pipeline_card_count_keeps_its_last_row_populated (test_portal.QuartoPortalTests.…) ... ok
-Ran 41 tests in 59.277s
+Ran 41 tests in 55.168s
 OK
 ```
 
-This record's own commit is docs-only and changes no built file.
+The earlier docs commit `ddecc14` (run `46294894645`) also passed; the review followed that run and
+`63da405` is the reviewed head. The record-correction commit is docs-only and changes no built
+file.
 
 ## Known gaps
 
@@ -173,5 +177,10 @@ This record's own commit is docs-only and changes no built file.
   subtracts the live card padding and borders, so a token change cannot silently shrink the text.
 - An unlabelled pipeline is one column by design. A page that adds a pipeline must set its arity
   modifier; the structural test catches a missing modifier on the pages that exist.
+- The structural check accepts a duplicated, conflicting modifier such as
+  `pipeline--four pipeline--five`: it only asserts that the modifier matching the step count is
+  present. The guide-grid browser test would expose the wrong layout on an existing page (at 900 px
+  a four-step pipeline would take the `--five` three-column rule and leave `3 + 1`), but no test
+  asserts that a pipeline carries exactly one modifier.
 - The moved breakpoint bands are covered by the `15 / columns` reservation rather than a second
   headed browser run in CI; a change to the 15 px assumption would need the headed run repeated.
