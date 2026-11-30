@@ -76,6 +76,14 @@ page adds it without new claims, using the audited versions.
 - **Screenshots:** `stack-390-light.png`, `stack-390-dark.png`, `stack-1280-light.png` and
   `stack-1280-dark.png` in this directory.
 
+## CI evidence
+
+The merged-tree head `624ee0e` passed run `46507962024`; all eight jobs succeeded (`checks`,
+`publication-build`, the three `edition-preview` jobs, `quickstart`, `template-install` and
+`wheel-install`, whose portal staging assertion now expects eight `.qmd` files). The merge of
+`origin/main` (`0111`, home and FAQ visuals) kept both `PORTAL_METRICS` additions and the six
+guide cards with their thumbnails.
+
 ## Known gaps
 
 - The versions are the audited pins of 2026-11-30. A toolkit, template, Quarto or dependency bump
