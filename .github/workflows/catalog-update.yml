@@ -6,12 +6,8 @@ name: catalog-update
 on:
   workflow_dispatch:
     inputs:
-      slug:
-        description: Slug of a book already listed in the catalog
-        type: string
-        required: true
-      tag:
-        description: Published stable release tag (vMAJOR.MINOR.PATCH)
+      releases:
+        description: One or more slug=tag pairs, comma separated (for example book-a=v1.2.3, book-b=v0.4.5)
         type: string
         required: true
       dry_run:
@@ -33,9 +29,9 @@ jobs:
       contents: read
     outputs:
       changed: ${{ steps.update.outputs.changed }}
+      summary: ${{ steps.request.outputs.summary }}
     env:
-      SLUG: ${{ inputs.slug }}
-      TAG: ${{ inputs.tag }}
+      RELEASES: ${{ inputs.releases }}
       DRY_RUN: ${{ inputs.dry_run }}
     steps:
       - name: Refuse a real run outside main
@@ -58,24 +54,39 @@ jobs:
         run: test "$(qpdf --version | head -1 | cut -d' ' -f3 | cut -d. -f1)" -ge 11
       - name: Install the toolkit
         run: python3 -m pip install -r requirements-dev.txt
-      - name: Validate the request and resolve the source repository
+      - name: Validate every request and resolve the source repositories
         id: request
         run: |
-          source_repo="$(python3 tools/scripts/update_catalog.py source-repo --catalog catalog/catalog.json --slug "$SLUG" --tag "$TAG")"
-          echo "source_repo=$source_repo" >> "$GITHUB_OUTPUT"
-      - name: Fetch the published release
+          python3 tools/scripts/update_catalog.py plan --catalog catalog/catalog.json \
+            --releases "$RELEASES" > "$RUNNER_TEMP/plan.tsv"
+          summary=""
+          while IFS=$'\t' read -r slug tag _; do
+            summary="${summary:+$summary, }${slug}=${tag}"
+          done < "$RUNNER_TEMP/plan.tsv"
+          echo "summary=$summary" >> "$GITHUB_OUTPUT"
+          {
+            echo "### Catalog batch"
+            echo ""
+            echo '```'
+            cat "$RUNNER_TEMP/plan.tsv"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Fetch the published releases
         env:
           GH_TOKEN: ${{ github.token }}
-          SOURCE_REPO: ${{ steps.request.outputs.source_repo }}
-        run: gh api "repos/$SOURCE_REPO/releases/tags/$TAG" > "$RUNNER_TEMP/release.json"
+        run: |
+          while IFS=$'\t' read -r slug tag source_repo; do
+            gh api "repos/$source_repo/releases/tags/$tag" > "$RUNNER_TEMP/release-$slug.json"
+          done < "$RUNNER_TEMP/plan.tsv"
       - name: Update the catalog
         id: update
-        env:
-          SOURCE_REPO: ${{ steps.request.outputs.source_repo }}
         run: |
-          result="$(python3 tools/scripts/update_catalog.py apply --catalog catalog/catalog.json --slug "$SLUG" --tag "$TAG" \
-            --source-repo "$SOURCE_REPO" --release-json "$RUNNER_TEMP/release.json")"
-          echo "$result" | tee -a "$GITHUB_STEP_SUMMARY"
+          while IFS=$'\t' read -r slug tag source_repo; do
+            result="$(python3 tools/scripts/update_catalog.py apply --catalog catalog/catalog.json \
+              --slug "$slug" --tag "$tag" --source-repo "$source_repo" \
+              --release-json "$RUNNER_TEMP/release-$slug.json")"
+            echo "$result" | tee -a "$GITHUB_STEP_SUMMARY"
+          done < "$RUNNER_TEMP/plan.tsv"
           if git diff --quiet -- catalog/catalog.json; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else
@@ -111,9 +122,8 @@ jobs:
       contents: write # push the catalog/* branch
       actions: write # dispatch ci.yml on that branch
     env:
-      SLUG: ${{ inputs.slug }}
-      TAG: ${{ inputs.tag }}
-      BRANCH: catalog/${{ inputs.slug }}-${{ inputs.tag }}
+      SUMMARY: ${{ needs.prepare.outputs.summary }}
+      BRANCH: catalog/batch-${{ github.run_id }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
@@ -132,7 +142,7 @@ jobs:
           git config user.email "41898583+github-actions[bot]@users.noreply.github.com"
           git switch -c "$BRANCH"
           git add catalog/catalog.json
-          git commit -m "feat(catalog): list $SLUG release $TAG"
+          git commit -m "feat(catalog): list $SUMMARY"
           git push origin "HEAD:refs/heads/$BRANCH"
       - name: Trigger the required checks on the branch
         env:
