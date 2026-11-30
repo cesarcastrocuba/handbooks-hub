@@ -1,0 +1,97 @@
+# Change 0113 — Toolkit 0.17.1
+
+Implementer: oc9 (OpenCode). Reviewer and merger: a different agent. Branch
+`release/0113-toolkit-0.17.1` from `main` `081b43d`. Release preparation only: version files,
+`CHANGELOG.md`, version statements and this record. No runtime code change, no tag, no template
+release and no book repository.
+
+## Included changes
+
+Everything merged after `toolkit-v0.17.0` (tag `8b94672`) that belongs to this release:
+
+| Change | PR / merge | What it adds |
+| --- | --- | --- |
+| `0104` | 177 / `c9e90e7` | Reading-site table focus: one scroll wrapper for float, callout and bare tables; `table-scrollers.js` sets `tabindex`/`role` only while a wrapper overflows and removes them at desktop; the script ships in the wheel. |
+| `0112` | 185 / `f392c8f` | Test-only: the phone-table browser test waits for the script to mark the wrappers, removing the WebKit flake. No product change. |
+| `0105` | 176 / `25117a5` | Hub catalog automation accepts several `slug=tag` pairs in one run and one `catalog/batch-<run-id>` branch. |
+| `0106` | 180 / `c2f21ad` | The portal's collapsed navbar shows the GitHub icon in the top bar, with the 44 px target and the book tool. |
+| `0107` | 179 / `369db70` | The portal guide visual system: transit lines, edition fan, automation split, annotated tree, home doors and ownership strip. |
+| `0108` | 182 / `b054146` | The "Work with AI agents" portal guide page and its home card. |
+| `0109` | 183 / `081b43d` | The "Under the hood" portal guide page with the stack, journey, ownership and trust boundaries. |
+| `0111` | 181 / `7e4a16c` | The portal home feature band, guide-card thumbnails and grouped FAQ accordions. |
+| `0110` | 178 / `be25626` | Documentation audit: corrected stale claims and rewrote `docs/architecture.md`. |
+
+Two merges after the tag are outside the toolkit payload: template `1.10.2` (`0103`, PR 172,
+`8a8ee4e`) pins the tagged `0.17.0`, and the `0100` record corrections (PR 173, `d3e5731`) are
+documentation only. The catalog listing PR 174 (`93fce09`) changes the catalog, not the toolkit.
+
+## Patch rationale
+
+`0.17.1` is a patch because the only book-facing output change is the reading-site table focus
+script of `0104` (with the test-only `0112`); the portal pages, catalog automation, documentation
+and CI changes are hub-side. The `0104` record measured that the manuscript, PDF and Word editions
+are unchanged, and `0112` changes a test only. No command, descriptor field, profile rule or payload
+set changes.
+
+## What books get
+
+A book that pins `toolkit: "0.17.1"` gets the same reading site as `0.17.0` with one behavioural
+change: table wrappers become a `tabindex="0"`/`role="region"` stop only while they overflow on a
+phone, and callout and bare tables get the same wrapper, label, edge shadow and focus ring as
+captioned tables. The PDF, Word, Markdown and source payloads are unchanged.
+
+Books are **not** re-released for this patch. The Owner decided on 2026-11-30 that the sample and
+the Solutions Architecture Handbook pick `0.17.1` up in their next content edition; this change
+does not touch either book repository.
+
+## Template
+
+The template stays `1.10.2` and keeps pinning toolkit `0.17.0` in `template/book/book.yaml` and
+`template/book/requirements.txt`; the agents page card also keeps "Pinned toolkit 0.17.0" because it
+describes the template's pin. No template release is part of this change. The next template release
+moves the pin to `0.17.1` and updates `tools/tests/test_template.py`, the template README and the hub
+status statements.
+
+## Files
+
+| File | Change |
+| --- | --- |
+| `tools/pyproject.toml` | `version = "0.17.1"`. |
+| `tools/src/handbook_toolkit/__init__.py` | `__version__ = "0.17.1"`. |
+| `tools/tests/test_build.py` | The build fixture's toolkit pin and its replace strings move to `0.17.1`. |
+| `tools/tests/test_cli.py` | The `version` output reads `handbook-toolkit 0.17.1`. |
+| `CHANGELOG.md` | Everything under `[Unreleased]` moves to `[0.17.1] - 2026-11-30`, with the release summary; `[Unreleased]` stays empty. The stale "sixth home guide card" wording now says one of the seven cards. |
+| `STATUS.md` | Toolkit row: `0.17.1` merged, awaiting the Owner's tag; the existing `0.17.0` history is kept. |
+| `README.md` | Status line: `0.17.1` merged and awaiting its tag. |
+| `docs/architecture.md` | Toolkit scope, context node and build-stack row move to `0.17.1` (tag pending). |
+| `docs/design.md` | Current toolkit statement moves to `0.17.1` (release prepared; tag pending). |
+| `docs/implementation-plan.md` | Contract summary and Appendix A name `0.17.1`. |
+| `sdd/changes/0113-toolkit-0.17.1/record.md` | This record. |
+
+## Commands and results
+
+Run in the worktree venv (`.venv`, Python 3.12.3, editable `tools`, Playwright 1.60.0, Chromium,
+Quarto 1.11.9).
+
+| Command | Result |
+| --- | --- |
+| `handbook-toolkit version` | `handbook-toolkit 0.17.1` |
+| `python -m unittest discover -s tools/tests -p 'test_cli.py' -v` | 9 tests, `OK` (0.549 s) |
+| `make check` | `Ran 739 tests in 1715.794s`, `OK`; `site-check: 1 page(s), 3 asset(s), all 200`; `VERIFY: 5 check(s), 0 problem(s)` |
+| `make verify-full` | `VERIFY (full): 7 check(s), 0 problem(s)` (documentation links and currency included) |
+
+No full book build was run; CI `edition-preview` covers the books.
+
+## CI evidence
+
+<!-- filled after the PR push -->
+
+## Known gaps
+
+- The template and the agents page keep the `0.17.0` pin until the next template release.
+- The two book repositories are not re-released; they stay on `0.17.0` until their next content
+  edition (Owner decision 2026-11-30).
+- The tag `toolkit-v0.17.1` and any Owner approval are outside this change; the status statements
+  say the tag is pending.
+- The `0104` browser evidence covers the reading site; no new PDF, Word or Markdown measurement was
+  needed because the change does not touch those builders.
