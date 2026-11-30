@@ -6,7 +6,7 @@ in the toolkit as `--engine legacy` for rollback. The Owner accepted the measure
 See [change 0033](../sdd/changes/0033-portal-quarto/record.md) for the parity table.
 
 > **2026-11-14 — deployed engine changed.** `HUB-DEC-041` deploys the Quarto website. The parity
-> evidence of change `0033` is unchanged; its page-weight row (481,658 to 2,425,994 bytes) is the
+> evidence of change `0033` is unchanged; its page-weight row (481,658 to 2,426,150 bytes) is the
 > cost the Owner accepted.
 
 ## Build locally
@@ -37,7 +37,7 @@ builds. No rendered HTML is edited. Repeat-render tests compare every published 
 | Page/resource | Source and behavior |
 | --- | --- |
 | Library | Validated catalog data bound to packaged templates; generated category cover, title, summary, release date/version and only declared edition buttons |
-| Guides | Five packaged Markdown pages: how the platform works, creating a handbook, publishing/withdrawal, contributing and questions/answers. They use the library's full column: running prose keeps the body measure, cards, grids and action rows fill it |
+| Guides | Five packaged Markdown pages: how the platform works, creating a handbook, publishing/withdrawal, contributing and questions/answers. They use the library's full column: running prose keeps the body measure, while the change `0107` components (transit lines, edition fan, automation split, annotated tree, home doors and ownership strip) and the cards, grids and action rows fill it |
 | Design | Living style guide generated from packaged tokens: role swatches, recomputed contrast, type, callouts, tables, code, buttons and cards, in the same full column, with a compact in-page navigation |
 | Navigation, search, metadata | Native Quarto website navbar, site search, light/dark toggle, description, favicon, social metadata and canonical URLs |
 | Library controls | Shared packaged inline filter, without a hosted script/library: case/accent-insensitive multiword search, category intersection and title/latest sorting |
@@ -49,11 +49,11 @@ the generator does not assume the platform's content licence applies to every bo
 stay empty, and planned topics never become fictional entries. Generated covers need no remote
 image. Existing guide fragments and public font-notice URLs remain available.
 
-The single-page generator's templates remain while it is deployed. Its shared filter resource was
-extracted without changing the generated page bytes. The new guides, markup and styles are package
-data rather than Python strings. Both consumers use the same theme factories; the portal carries
-only its own layout rules. Cosmo's Google Fonts import is explicitly disabled in the shared Sass;
-all type assets are self-hosted and all three OFL notices travel with them.
+The single-page generator's templates remain in the toolkit for rollback. Its shared filter resource
+was extracted without changing the generated page bytes. The new guides, markup and styles are
+package data rather than Python strings. Both consumers use the same theme factories; the portal
+carries only its own layout rules. Cosmo's Google Fonts import is explicitly disabled in the shared
+Sass; all type assets are self-hosted and all three OFL notices travel with them.
 
 ## Verify and inspect
 
