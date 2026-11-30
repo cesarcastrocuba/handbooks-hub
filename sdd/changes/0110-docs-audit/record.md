@@ -102,7 +102,10 @@ again on the merged head after `origin/main` (PR 176) was merged into the branch
 
 ## CI evidence
 
-<!-- filled after the push -->
+The head `abc3e74` passed run `46465022875`; all eight jobs succeeded: `checks`, `publication-build`,
+`quickstart`, `template-install`, `wheel-install` and the three `edition-preview` jobs (template,
+sample and Solutions Architecture). The docs content is in `0610e31`/`b0cc2a7`; the final commit adds
+only this evidence to the record and changes no built file.
 
 ## Known gaps
 
