@@ -43,11 +43,10 @@ one search entry each.
 - Each answer is a native `<details class="faq-item">` with the question as its `<summary>`. No
   JavaScript and no scripted accordion is added. The plus/minus marker is a CSS pseudo-element; the
   closed state is the default.
-- At 992 px and wider the five groups flow in two CSS columns (`columns: 2`) with
-  `break-inside: avoid` on each group. The Publishing group, which holds three questions, spans both
-  columns with `column-span: all`. The earlier two-column grid aligned equal rows, so short groups
-  left large gaps and Licensing sat alone in a third row; the column flow keeps the five groups as
-  one balanced list. Below 992 px the groups stack in one column.
+- At 992 px and wider the five groups form a two-column grid with one `gap` used for both axes, and
+  the three-question Publishing group spans both columns with `grid-column: 1 / -1`. The single gap
+  separates every adjacent pair, including Reading and Publishing; the earlier column flow let those
+  two borders touch. Below 992 px the groups stack in one column with the same gap.
 - Keep one markdown `##` heading per question, visually hidden with `.faq-anchor`, so the existing
   question IDs and Quarto's one-search-entry-per-question index keep working. Quarto indexes
   rendered headings, not `<summary>` text, and a heading placed in raw HTML is not an indexed
@@ -91,7 +90,8 @@ The 360 px summary is taller because "Which formats does a handbook have?" wraps
 values are above the 44 px target. At 768 px the four feature cells are 336 px wide in two rows,
 with no empty track. There are five guide thumbnails, five FAQ groups and seven `details` elements
 at every width. The seven question IDs are the same seven slugs as before. At 1280 px the FAQ grid
-reports `display: block`, `column-count: 2`; the Publishing group reports `column-span: all`.
+reports `display: grid`, two tracks and a 28 px row and column gap; the Publishing group starts at
+column 1 and ends at column -1.
 
 Contrast, from `design.load_tokens()` and `design.contrast_ratio`:
 
@@ -144,7 +144,10 @@ and 1280 px in light and dark. It asserts:
 - five guide cards with the existing titles in order, each with one decorative thumbnail SVG and
   `aria-hidden="true"`;
 - five FAQ groups with the expected visible titles and an icon at most 18 px;
-- at 1280 px the FAQ grid reports two CSS columns and the Publishing group spans both;
+- at 1280 px the FAQ grid has two tracks and the Publishing group spans both, the horizontal gap
+  between Reading and Writing equals the computed column gap, and the vertical gap between Reading
+  and Publishing equals the computed row gap; below 1280 px the vertical gap between the first two
+  groups equals the row gap;
 - seven closed `details.faq-item` elements, each with a non-empty summary and answer, and one
   element for each of the seven old question IDs;
 - the first summary opens on click and its answer becomes visible.
@@ -159,7 +162,8 @@ whole-card links and their title, description and arrow spans.
 
 ## Review follow-up
 
-Review of `63967a7` requested one Major and three Minors; all are fixed in the follow-up commit.
+Review of `63967a7` requested one Major and three Minors; the delta review of `5a29b0a` added one
+more Minor. All are fixed in the follow-up commits.
 
 1. **Major, tablet band.** At 768 px the inherited three-track grid put the fourth fact beside two
    painted empty tracks. The band now uses two tracks between 601 and 899 px and four from 900 px,
@@ -168,12 +172,16 @@ Review of `63967a7` requested one Major and three Minors; all are fixed in the f
 2. **Minor, search wording.** The record now states that the seven search entries are the same set
    but appear in group order and repeat the question in their text, instead of claiming the order
    was unchanged.
-3. **Minor, FAQ desktop gaps.** The wide FAQ is a two-column flow (`columns: 2`,
-   `break-inside: avoid`) and the three-question Publishing group spans both columns. The short
-   groups no longer leave empty row space, and Licensing is no longer alone in its own row. The
-   test checks `column-count: 2` and the Publishing group's `column-span: all` at 1280 px.
+3. **Minor, FAQ desktop gaps.** The wide FAQ is a two-column grid and the three-question Publishing
+   group spans both columns. The short groups no longer leave empty row space, and Licensing is no
+   longer alone in its own row. The test checks the two tracks and the spanning group at 1280 px.
 4. **Minor, AI icon.** The AI and formats group now uses the new `spark` icon instead of `hash`, so
    it no longer reads as a keyboard key.
+5. **Minor (delta review), consistent group gap.** After the first follow-up the wide FAQ used a
+   columns flow, and the Reading and Publishing borders touched at 1280 px. The wide FAQ is back to
+   a grid with one `gap` for both axes, and Publishing spans with `grid-column: 1 / -1`. The test
+   measures the Reading-to-Publishing vertical gap and the Reading-to-Writing horizontal gap
+   against the computed row and column gap; the FAQ screenshots were re-shot.
 
 The optional `aria-hidden="true"` experiment was run and rejected: Quarto copies a heading's
 attributes to the generated section wrapper, so the attribute also hid the question's `details`
@@ -188,9 +196,9 @@ Run in the hub venv (`source /home/ubuntu/hub0111-venv/bin/activate`, editable `
 | Command | Result |
 | --- | --- |
 | `python -m handbook_toolkit.portal catalog/catalog.json --output /tmp/opencode/r0111 --engine quarto` | portal built |
-| `python -m unittest test_portal test_design_conformance` (merged tree) | 62 tests, `OK` (151.227 s) |
+| `python -m unittest test_portal test_design_conformance` (final tree) | 62 tests, `OK` (169.014 s) |
 | `make check` (first commit `63967a7`) | 734 tests, `OK` (975.912 s), plus `verify`: 5 checks, 0 problems |
-| `make verify-full` (merged tree) | 7 checks, 0 problems |
+| `make verify-full` (final tree) | 7 checks, 0 problems |
 
 The follow-up did not rebuild a book. The branch was then merged with `main` `c9e90e7` so the pull
 request is up to date, and the portal tests and `verify-full` were rerun on the merged tree. CI runs
@@ -200,6 +208,5 @@ Known gaps: the browser assertions run in Chromium only, as the rest of the port
 screenshots are component crops, not full-page captures; the pages themselves were checked for
 overflow at every required width. The hidden question headings duplicate the summary text for
 screen readers, which is the price of keeping Quarto's search entries and the old anchors; the
-`aria-hidden` alternative was tested and rejected because it hides the answer too. `column-span`
-is supported by current browsers; a browser that ignores it still gets the column flow without the
-wide Publishing group, not a broken page.
+`aria-hidden` alternative was tested and rejected because it hides the answer too. The FAQ uses a
+plain grid `gap`; no masonry or column-span feature is required.
