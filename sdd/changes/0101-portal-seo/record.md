@@ -39,8 +39,10 @@ Book reading-site SEO (change `0099`, PR 166) is separate; its `book_seo.py` is 
   tagline "Independent technical handbooks published as verified releases." and the site address.
 - `tools/scripts/generate_portal_og_image.py` is its source. It reads the semantic colour tokens
   from `design/tokens.json` and the packaged Inter TTF, so it uses no third-party asset. Regenerate
-  it after a brand or token change with `python tools/scripts/generate_portal_og_image.py` (Pillow
-  11.3.0 was used; the script only runs when a new image is needed).
+  it after a brand or token change with
+  `pip install -r tools/scripts/requirements-image.txt` and
+  `python tools/scripts/generate_portal_og_image.py` (Pillow 11.3.0 is pinned there; the script
+  only runs when a new image is needed).
 
 ### JSON-LD
 
@@ -59,7 +61,9 @@ Book reading-site SEO (change `0099`, PR 166) is separate; its `book_seo.py` is 
   `index.html`), adds any built page Quarto did not list, and leaves the date out when git cannot
   answer (a temp catalog or a history-less checkout).
 - `.github/workflows/portal-pages.yml` now checks out with `fetch-depth: 0`, so the deployed build
-  sees each page's last commit.
+  sees each page's last commit. Its `push` trigger also lists the portal sources (the portal qmd,
+  css and asset directories, `portal*.py`, `design.py`/`design/**`, the image generator and the
+  workflow itself), so a portal change deploys on merge instead of waiting for the daily rebuild.
 - `portal_seo.write_robots` writes `User-agent: *`, `Allow: /` and the `Sitemap:` line
   deterministically (Quarto already wrote the same Sitemap line).
 
@@ -68,13 +72,16 @@ Book reading-site SEO (change `0099`, PR 166) is separate; its `book_seo.py` is 
 `tools/tests/test_portal.py` gains two classes:
 
 - `PortalSearchMetadataTests` (Quarto-gated, so it runs in `publication-build` like the other
-  portal browser/HTML tests) builds the portal from a fixture catalog and asserts, for all seven
+  portal browser/HTML tests) builds the portal from a fixture catalog committed in a temporary git
+  repository at `2020-01-02`, so the real build must write a date for every page, and asserts, for
+  all seven
   pages: a unique non-empty description of at most 160 characters, matching OG/Twitter
   descriptions, `og:url` equal to the canonical link, `og:type=website`, the site name, the image
   URL and alt, `og:image:width=1200`/`height=630`, and `twitter:card=summary_large_image`. It also
   parses every JSON-LD block with `json.loads` (`@context`, `@type`), matches the home `ItemList`
   to the fixture catalog and each `BreadcrumbList` to the page, and asserts that the sitemap lists
-  every top-level HTML page once with the canonical home URL and valid `lastmod` values, that
+  every top-level HTML page once with the canonical home URL and that every page has a `lastmod`,
+  that
   `robots.txt` names the sitemap, and that the PNG on disk is 1200 × 630 (`IHDR`).
 - `PortalSearchMetadataUnitTests` covers the sitemap helpers without Quarto: a temporary git
   repository with a dated commit gives that date as `lastmod`, and a sitemap without the home page
@@ -93,12 +100,13 @@ Live portal before (`dfb6357` deployment) vs the local build of this branch
 | `og:image` / `og:image:alt` / width / height | absent | `…/og-image.png`, alt text, 1200 × 630 on 7 of 7 |
 | `twitter:card` | `summary` | `summary_large_image` on 7 of 7 |
 | JSON-LD | none | `WebSite` + `ItemList` with 2 books on the home; `BreadcrumbList` on 6 pages |
-| Sitemap URLs | 7, without `lastmod` | 7 canonical URLs (home = directory), one `lastmod` each |
+| Sitemap URLs | 7, without `lastmod` | 7 canonical URLs (home = directory), `2026-11-29` on every page |
 | `robots.txt` | Sitemap line (Quarto) | Sitemap line written by the build |
 
-At the local build the sitemap dates were `2026-11-28` for the home (the latest of its sources) and
-`2026-11-29` for the other six pages; they are the last commit dates of their source files and move
-with future commits. `og-image.png` is 29,292 bytes and 1200 × 630 pixels.
+The final head build gives `2026-11-29` for all seven pages: the home's sources (`index.qmd`,
+`library.html`, `portal_markup.py`, `catalog/catalog.json`) and each page's source were last
+committed on `2026-11-29` (the baseline source map, not the render clock). The dates are the last
+commit dates of the source files and move with future commits. `og-image.png` is 29,292 bytes and 1200 × 630 pixels.
 
 ## Files
 
@@ -111,7 +119,9 @@ with future commits. `og-image.png` is 29,292 bytes and 1200 × 630 pixels.
 | `tools/scripts/generate_portal_og_image.py` | The image's source: tokens and the packaged Inter TTF. |
 | `tools/pyproject.toml` | Ships `render_data/portal/*.png` in the wheel. |
 | `tools/tests/test_portal.py` | `PortalSearchMetadataTests` and `PortalSearchMetadataUnitTests`. |
-| `.github/workflows/portal-pages.yml` | `fetch-depth: 0` for the sitemap dates. |
+| `.github/workflows/portal-pages.yml` | `fetch-depth: 0` and the portal source paths in the push trigger. |
+| `tools/tests/test_portal_pages_workflow.py` | Pins the catalog and portal source paths in that trigger. |
+| `tools/scripts/requirements-image.txt` | Pins Pillow 11.3.0 for the image generator. |
 | `docs/operations-runbook.md` | The "Search engines" section (from PR 166) also describes the portal metadata. |
 | `CHANGELOG.md` | `[Unreleased]` `Added` entry. |
 | `sdd/changes/0101-portal-seo/record.md` | This record. |
@@ -128,7 +138,7 @@ Run in the hub venv, Python 3.12, Quarto 1.11.9:
 | --- | --- |
 | `python -m handbook_toolkit.portal catalog/catalog.json --output … --engine quarto` | built the portal; the HTML, sitemap, robots and image were inspected as in the table |
 | `python -m unittest test_portal.PortalSearchMetadataTests test_portal.PortalSearchMetadataUnitTests -v` (in `tools/tests`) | 5 tests, OK |
-| `make check` | `Ran 716 tests in 960.526s` — `OK`; `VERIFY: 5 check(s), 0 problem(s)`; `site-check: 1 page(s), 3 asset(s), all 200` |
+| `make check` | `Ran 718 tests in 934.350s` — `OK`; `VERIFY: 5 check(s), 0 problem(s)`; `site-check: 1 page(s), 3 asset(s), all 200` |
 | `make verify-full` | `VERIFY (full): 7 check(s), 0 problem(s)` (documentation links and currency included) |
 
 The known `NativeMotionBrowserTests` flake from change `0093` did not reproduce, so no rerun was
@@ -143,10 +153,18 @@ with all eight jobs (`checks`, `publication-build`, the three `edition-preview` 
 
 - Registering the three sites in Google Search Console is the Owner's action (the runbook records
   the URL-prefix procedure); this change only makes the portal pages and sitemap ready for it.
-- `lastmod` is the source file's last commit date, not the build date, and it is omitted when git
-  cannot answer (tests build from a temp catalog). `portal-pages` now fetches full history; any
-  other builder with a shallow checkout will get dates for the pages whose files exist in HEAD only
-  if `git log -1` can still see them, and none otherwise.
+- `lastmod` is the source file's last commit date, not the build date, and it is omitted when the
+  catalog is outside a git checkout (the design preview, a wheel-install smoke build or a fixture
+  without history). `portal-pages` now fetches full history.
+- The page → source map deliberately names each page's own qmd (plus the home's library sources and
+  the design's generator): a change to shared code such as `portal.css` or `portal_quarto.py` can
+  change a rendered page without moving its `lastmod`. Widening the map would make every page move
+  together, which is less precise, so the narrower meaning of "page source" is intended.
+- The sitemap XML mixes one-line and multi-line closing tags because it is written with
+  `ElementTree`; it is valid, deterministic and accepted by crawlers.
+- `og:url`/`og:type` and the JSON-LD are inserted only when absent. If Quarto later emits a JSON-LD
+  block of its own, the home `WebSite` block (and the `BreadcrumbList` on an inner page) would be
+  skipped; the tests would then fail on the missing type, so the conflict is visible.
 - The Open Graph image is a committed artifact. A token or brand change needs the generator script
   run again; the tests check its size and that the card references it, not its pixels.
 - The home `ItemList` contains the listed catalog facts only (name, reading URL, summary); no
