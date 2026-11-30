@@ -79,10 +79,10 @@ page adds it without new claims, using the audited versions.
 - **Coordinator — duplicated fonts.** Inter and JetBrains Mono were listed under both Writing and
   Design. Writing now keeps Quarto and Pandoc; both fonts appear once under Design, with their SIL
   OFL 1.1 licence.
-- **Integration dependency, not handled here.** PR 182 adds the `agents` guide page. When it merges
-  first, this branch must merge `main`, add `agents` and `stack` to `PAGES` (six guide pages become
-  seven), update the home guide test and card order, `docs/portal.md` and the `CHANGELOG`, and keep
-  both entries.
+- **Integration with PR 182 (`agents` page).** PR 182 merged first at `b054146`. The merge keeps
+  both guide pages in `PAGES` and the home grid (seven guide pages, agents card with its thumbnail
+  and the stack card), both `CHANGELOG` entries, the nine-page sitemap and the seven-page guide
+  count in `docs/portal.md` and `tools/tests/test_portal.py`.
 
 ## Commands and results
 
@@ -90,7 +90,7 @@ page adds it without new claims, using the audited versions.
 | --- | --- |
 | `python -m unittest test_portal.QuartoPortalTests test_portal.PortalSearchMetadataTests -v` (merged tree, before the review fixes) | `Ran 27 tests in 164.877s` — `OK` |
 | `make check` (merged tree, before the review fixes) | `Ran 737 tests in 1047.661s` — `OK`; `site-check: 1 page(s), 3 asset(s), all 200`; `VERIFY: 5 check(s), 0 problem(s)` |
-| `python -m unittest test_portal test_design_conformance -v` (after the review fixes) | `Ran 63 tests in 176.164s` — `OK` |
+| `python -m unittest test_portal test_design_conformance -v` (after the review fixes) | `Ran 65 tests in 190.474s` — `OK` |
 | `make verify-full` | `VERIFY (full): 7 check(s), 0 problem(s)` (documentation links and currency included) |
 
 ## Evidence
@@ -107,8 +107,8 @@ page adds it without new claims, using the audited versions.
   validates the descriptor, reading order, labels, cross-references and local images while the
   editorial profile and manuscript structure run in `build-book`; the release has seven verified
   files including the manifest and checksums; Inter and JetBrains Mono appear once under Design.
-- **Sitemap:** eight HTML pages and eight `lastmod` entries in the test fixture, including
-  `stack.html`.
+- **Sitemap:** nine HTML pages and nine `lastmod` entries in the test fixture, including
+  `stack.html` and `agents.html`.
 - **Screenshots:** `stack-390-light.png`, `stack-390-dark.png`, `stack-1280-light.png` and
   `stack-1280-dark.png` re-shot after the review fixes.
 
