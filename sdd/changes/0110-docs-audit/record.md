@@ -123,10 +123,11 @@ The branch also merged `origin/main` at `369db70`; `CHANGELOG.md` keeps the `010
 
 ## CI evidence
 
-The head `abc3e74` passed run `46465022875`; all eight jobs succeeded: `checks`, `publication-build`,
-`quickstart`, `template-install`, `wheel-install` and the three `edition-preview` jobs (template,
-sample and Solutions Architecture). The docs content is in `0610e31`/`b0cc2a7`; the final commit adds
-only this evidence to the record and changes no built file.
+The head `d9028c9` (review fixes on top of `e264e6d`) passed run `46480768631`; all eight jobs
+succeeded: `checks`, `publication-build`, `quickstart`, `template-install`, `wheel-install` and the
+three `edition-preview` jobs (template, sample and Solutions Architecture). The docs content is in
+`0610e31`/`b0cc2a7` and `d9028c9`; the final commit adds only this evidence to the record and changes
+no built file.
 
 ## Known gaps
 
