@@ -1,0 +1,123 @@
+# Change 0104 — Phone-table focus stops and keyboard consistency
+
+Implementer: oc10 (OpenCode). Reviewer and merger: a different agent. Branch `fix/0104-table-focus`
+from `main` `93fce09`. Reading-site HTML, CSS, script and tests only: no manuscript, PDF or Word
+edition change, no version bump, tag or release, and no `STATUS.md` edit. Follow-up of issue #169
+(from oc8's review of PR 163, change `0097`).
+
+## Problem
+
+Change `0097` gave every captioned float table a scroll wrapper and marked it `tabindex="0"`
+`role="region"` in the built HTML at every width. At desktop the wrapper does not scroll, so a
+keyboard user met inert stops: 292 of them on the Solutions Architecture book, 11 on Appendix G
+alone. The 121 callout tables and 3 bare tables kept the table scroll but had no wrapper role,
+label, edge shadow or focus ring, so keyboard access was inconsistent. The WebKit last-column and
+focus probes in the browser test ran only after the hyphenation assertions, so a WebKit regression
+could be masked by an earlier failure.
+
+## Decision
+
+### One wrapper for every table
+
+- The HTML post-processing puts the class `handbook-table-scroller` on every table wrapper. A
+  captioned float table already has Quarto's `div[aria-describedby]`; a callout or bare table gets
+  a new `<div class="handbook-table-scroller handbook-table-scroller--bare" aria-label="…">`
+  around the table. Only top-level tables are wrapped; a table nested in a cell stays inside its
+  outer table's wrapper.
+- The label is the float caption, else the table's `<caption>`, else its first `<th>`, else
+  `Table`.
+- The float wrapper keeps the build-time `tabindex`, `role` and `aria-label` it had in `0097`, so a
+  reader without JavaScript keeps today's keyboard access. The new wrapper gets only the label and
+  class at build time: without JavaScript it adds no stop, and with JavaScript the script adds the
+  stop only when the wrapper overflows. This avoids an invisible `display: contents` focus stop at
+  desktop while preserving the released no-JS behaviour for both table kinds.
+- The `--bare` wrapper is `display: contents` outside the phone breakpoint, so the desktop layout
+  of a callout or bare table is unchanged; the phone block makes every wrapper a block scroll
+  container with the `0097` table, cell, shadow and focus rules.
+
+### The script
+
+`render_data/html/table-scrollers.js` is staged in `handbook-render/html/` and inlined after the
+body (`<script id="handbook-table-scrollers">`) by `_render_config`. On load and on every change it
+walks `.handbook-table-scroller`:
+
+- on a phone (`matchMedia('(max-width: 600px)')`) a wrapper whose `scrollWidth > clientWidth + 1`
+  gets `tabindex="0"` and `role="region"`; otherwise both attributes are removed;
+- above the phone breakpoint every stop is removed, fitting or not, because the wrapper does not
+  scroll there;
+- a `ResizeObserver` watches each wrapper and its table, a window `resize` listener and the media
+  query's `change` event provide fallbacks.
+
+`aria-label` stays on every wrapper. The script is inline because a relative `src` would be wrong
+for pages at different depths and a root-absolute path would break project-page deployments.
+
+### Tests
+
+- `ReadingSiteTests.test_every_table_wrapper_becomes_a_named_keyboard_region` covers the
+  post-processing: float, callout, captioned bare and nested tables, their labels, the `--bare`
+  class and idempotence; a figure wrapper is untouched.
+- `PhoneTableBrowserTests.test_only_overflowing_table_wrappers_are_tab_stops` runs in Chromium,
+  Firefox and WebKit with five wrappers (three float, one bare, one callout): at 1280 px no wrapper
+  has `tabindex` or `role`; at 390 px exactly the four overflowing wrappers have both; a bare
+  wrapper takes focus, ArrowRight scrolls it, and its last header is inside the wrapper after
+  scrolling to the end; resizing 1280 → 390 adds the stops and 390 → 1280 removes them. The last
+  column and focus checks run before any text-policy assertion, which addresses the issue's third,
+  optional point independently of hyphenation.
+- The existing surface, word, shadow and 768/1280 parity test now also asserts that the script
+  removes the stop from a fitting wrapper at 768 and 1280.
+
+## Measurement
+
+{{MEASURE}}
+
+## Files
+
+| File | Change |
+| --- | --- |
+| `tools/src/handbook_toolkit/reading_site.py` | `mark_table_scrollers_html`: class and label on every table wrapper; new `--bare` wrapper for callout and bare tables; float wrappers keep the build attributes. |
+| `tools/src/handbook_toolkit/render_data/html/table-scrollers.js` | New script: phone overflow detection, `tabindex`/`role` add and remove, `ResizeObserver`, resize and media-query fallbacks. |
+| `tools/src/handbook_toolkit/render_data/html/handbook.css` | Selectors generalized from `div[aria-describedby]` to `.handbook-table-scroller`; `--bare` is `display: contents` at desktop and the phone block makes it the scroll container. |
+| `tools/src/handbook_toolkit/render_data/html/reading.css` | The focus ring selector names the wrapper class. |
+| `tools/src/handbook_toolkit/render_resources.py` | Stages `html/table-scrollers.js`. |
+| `tools/src/handbook_toolkit/build_staging.py` | Inlines the script after the body with the `handbook-table-scrollers` id. |
+| `tools/src/handbook_toolkit/design.py` | `table_scrollers_js()` exposes the packaged script text. |
+| `tools/tests/test_reading_site.py` | The wrapper unit test and the three-engine focus/resize test. |
+| `tools/tests/test_build.py` | The inline-script allowlist learns the `handbook-table-scrollers` id. |
+| `CHANGELOG.md` | `[Unreleased]` `Changed` entry. |
+| `sdd/changes/0104-table-focus/record.md` | This record. |
+
+## Payloads and desktop parity
+
+{{PAYLOADS}}
+
+## Commands and results
+
+| Command | Result |
+| --- | --- |
+| `make check` | `Ran 719 tests in 2472.413s` — one known `NativeMotionBrowserTests` flake (`'static' != 'relative'` in `test_motion_finishes_once_reduced_motion_is_static_and_progress_reaches_end`); the single test reran `OK`; `site-check: 1 page(s), 3 asset(s), all 200`; `VERIFY: 5 check(s), 0 problem(s)` |
+| `make verify-full` | `VERIFY (full): 7 check(s), 0 problem(s)` (documentation links and currency included) |
+
+## CI evidence
+
+TBD
+
+## Known gaps
+
+- Without JavaScript the new callout and bare wrappers add no stop, so those tables are not
+  keyboard-reachable (they were not before this change either); the float wrappers keep the
+  `0097` stops at every width, which is the released no-JS behaviour.
+- Desktop tables that overflow keep the released `overflow: hidden` clip: the script removes every
+  stop above 600 px because the wrapper does not scroll there, so such a table has no keyboard
+  scroll at desktop. This change does not add desktop scrolling.
+- The script repeats the 600 px breakpoint that the CSS block uses; a breakpoint change must update
+  both.
+- The script watches wrapper and table boxes with `ResizeObserver` and falls back to `resize` and
+  the media-query change event. A content change that alters only `scrollWidth` while both boxes
+  stay the same would need the next resize to re-mark it; the static site has no such mutation.
+- Only top-level tables are wrapped. A table nested in a cell keeps the table's own phone scroll
+  inside the outer wrapper; no current book has one.
+- The wrapper adds a block box around callout and bare tables on phones; their desktop layout is
+  unchanged through `display: contents`. A book that selects `table` as a direct child of a callout
+  or prose block in its own CSS would see the wrapper in the tree.
+- The inline script adds a small fixed size to every reading-site page (one copy per page); it is
+  not a separate request.
