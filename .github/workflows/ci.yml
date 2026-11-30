@@ -178,6 +178,28 @@ jobs:
           assert not missing, f"wheel is missing packaged schemas: {missing}"
           print(f"wheel contains {len(required)} schemas")
           PY
+      - name: Verify the wheel contains every render resource
+        run: |
+          python - "$RUNNER_TEMP" <<'PY'
+          import glob
+          import os
+          import sys
+          from pathlib import Path
+          import zipfile
+
+          wheels = glob.glob(os.path.join(sys.argv[1], "wheelhouse", "*.whl"))
+          assert len(wheels) == 1, wheels
+          with zipfile.ZipFile(wheels[0]) as archive:
+              names = set(archive.namelist())
+          source = Path("tools/src/handbook_toolkit")
+          expected = {
+              f"handbook_toolkit/{path.relative_to(source).as_posix()}"
+              for path in (source / "render_data").rglob("*") if path.is_file()
+          }
+          missing = sorted(expected - names)
+          assert not missing, f"wheel is missing render resources: {missing}"
+          print(f"wheel contains {len(expected)} render resources")
+          PY
       - name: Install the wheel in an isolated environment
         run: |
           python -m venv "$RUNNER_TEMP/toolkit-venv"
@@ -206,6 +228,13 @@ jobs:
               assert (site / "design.qmd").is_file()
               assert len(list(site.glob("*.qmd"))) == 7
               assert len(list((site / "handbook-render/fonts").rglob("*.woff2"))) == 7
+          from handbook_toolkit.render_resources import RESOURCE_NAMES, stage_render_resources
+          with tempfile.TemporaryDirectory() as directory:
+              staged = stage_render_resources(pathlib.Path(directory) / "render")
+              missing = [name for name in RESOURCE_NAMES if not staged[name].is_file()]
+              assert not missing, f"installed wheel is missing resources: {missing}"
+              assert staged["html/table-scrollers.js"].is_file()
+              print(f"installed wheel staged {len(RESOURCE_NAMES)} resources")
           PY
       - name: Validate an independent book outside the checkout
         run: |
