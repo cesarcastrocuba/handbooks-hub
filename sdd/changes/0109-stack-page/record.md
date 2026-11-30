@@ -114,11 +114,14 @@ page adds it without new claims, using the audited versions.
 
 ## CI evidence
 
-The merged-tree head `624ee0e` passed run `46507962024`; all eight jobs succeeded (`checks`,
-`publication-build`, the three `edition-preview` jobs, `quickstart`, `template-install` and
-`wheel-install`, whose portal staging assertion now expects eight `.qmd` files). The merge of
-`origin/main` (`0111`, home and FAQ visuals) kept both `PORTAL_METRICS` additions and the six
-guide cards with their thumbnails.
+The review-fix and 0108-merge head `e1252d9` passed run `46521426511`; all eight jobs succeeded
+(`checks`, `publication-build`, the three `edition-preview` jobs, `quickstart`, `template-install`
+and `wheel-install`, whose portal staging assertion now expects nine `.qmd` files). The template
+edition-preview job's first attempt hit the PR 177 WebKit table-observer flake
+(`test_only_overflowing_table_wrappers_are_tab_stops`, four 390 px subtests `None != '0'`); its
+rerun passed in 5m59s. The `0111` merge kept both `PORTAL_METRICS` additions and the guide-card
+thumbnails; the `0108` merge kept both guide pages, the seven-card home grid and the nine-page
+sitemap.
 
 ## Known gaps
 
