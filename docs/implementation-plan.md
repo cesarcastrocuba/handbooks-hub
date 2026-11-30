@@ -139,10 +139,10 @@ book repository (independent)
 | Contract | Artifact | Versioned by | Consumer |
 | --- | --- | --- | --- |
 | Book descriptor | `book.yaml` | Schema `1.0` | Toolkit, catalog, portal |
-| Editorial profile | `profile.yaml` | Profile `1.0.0` | Toolkit, reviewers, books |
-| Catalog | `catalog/catalog.json` | Schema `1.0` | Portal, reviewers |
-| Publication manifest | `publication-manifest.json` (Phase 4) | Schema `1.0` (planned) | Toolkit, catalog, auditors |
-| Toolkit CLI | `handbook-toolkit` | Semver `0.5.0` | Books, CI, portal |
+| Editorial profile | `profile.yaml` | Profile `1.1.0` | Toolkit, reviewers, books |
+| Catalog | `catalog/catalog.json` | Schema `1.2` | Portal, reviewers |
+| Publication manifest | `publication-manifest.json` | Schema `1.1` (`1.0` still verifies) | Toolkit, catalog, auditors |
+| Toolkit CLI | `handbook-toolkit` | Semver `0.17.0` | Books, CI, portal |
 
 A book pins the toolkit and profile versions it was written and verified against. The toolkit never
 silently upgrades a book's profile.
@@ -164,7 +164,7 @@ silently upgrades a book's profile.
 | 3 | Sample book | Approved brief, outline and pilot, then full manuscript | Gate 3a brief, 3b outline, 3c pilot, 3d manuscript |
 | 4 | Catalog and publication | Artifact build, manifest, checksums, catalog, portal, Pages/Releases | Owner authorizes publication; independent artifact review |
 | 5 | Adapters, automation, stabilization | Optional agent adapters, catalog automation, clean-clone matrix, runbook | Clean-clone verification + owner acceptance |
-| 6 | Migration evaluation | Read-only assessment, parity plan and cost/benefit | Separate owner decision; no migration by default |
+| 6 | Migration to a new repository | Read-only assessment, then the new public repository and parity gate | Owner decision: approved as a new repository (`HUB-DEC-043`); no in-place migration |
 
 The phase numbers follow the handoff. The first milestone is Phase 1. It is split into a hub portion
 (completed in this session) and a sample-repository portion handled by a separate session; this
@@ -479,12 +479,16 @@ it survives clean clones and routine upgrades.
 
 ---
 
-## 13. Phase 6 — Migration evaluation (deferred)
+## 13. Phase 6 — Migration to a new repository (approved)
 
 ### Objective
 
 Decide whether to migrate `solutions-architecture-handbook` to the platform, with evidence and a
-separate owner authorization. **No migration happens by default.**
+separate owner authorization. **No in-place migration happens by default.** `HUB-DEC-043` resolved
+this phase by approving a new public repository, `cesarcastrocuba/handbook-solutions-architecture`,
+created from the template mirror, with content imported from the frozen `v3.0.0` tag of the private
+reference. The reference repository stays read-only. The work packages below are the assessment that
+supported that decision.
 
 ### Work packages
 
@@ -534,20 +538,22 @@ book consumes it.
 
 | Command | Type | What it does |
 | --- | --- | --- |
-| `make check` | Fast | Runs toolkit unit tests and the catalog/profile/book validators |
-| `make full` | Full (current scope) | Runs `check` plus repository-contract and template reading-order checks |
-| `handbook-toolkit --root . verify` | Fast | Validates catalog, profile and template descriptor |
-| `handbook-toolkit --root . verify --full` | Full | Adds required repository files and manuscript path checks |
+| `make check` | Fast | Runs the toolkit tests and `handbook-toolkit verify` (repository files, schemas, catalog, profile, template) |
+| `make full` | Full | Runs `check` plus documentation-link, documentation-currency and full template checks |
+| `handbook-toolkit --root . verify` | Fast | Validates repository files, catalog, profile and template descriptor |
+| `handbook-toolkit --root . verify --full` | Full | Adds documentation links and currency and the full template checks |
 
-### Planned book commands (Phase 2–4)
+### Shipped book commands
+
+The planned `handbook-toolkit book ...` names were not implemented. The template and books use:
 
 | Command | Type | What it does |
 | --- | --- | --- |
-| `handbook-toolkit book check .` | Fast | Validates descriptor, reading order and profile skeleton |
-| `handbook-toolkit book references .` | Fast | Checks section, figure and table targets |
-| `handbook-toolkit book build .` | Full | Builds HTML, PDF, DOCX and source bundle once |
-| `handbook-toolkit artifacts verify dist/` | Full | Verifies manifest, checksums and expected artifacts |
-| `handbook-toolkit portal build` | Full | Builds and link-checks the static portal |
+| `handbook-toolkit validate-book --full` | Fast | Validates the descriptor and that every manuscript file is listed once |
+| `handbook-toolkit validate-references book.yaml` | Fast | Checks explicit labels, cross-references and local images |
+| `handbook-toolkit validate-manuscript ... --profile PATH` | Fast | Applies the profile-shaped chapter, section or appendix rules |
+| `handbook-toolkit build-book ...` | Full | Builds and verifies the seven-file release directory; the template `make full`/`make build` wrap it |
+| `handbook-toolkit.catalog_verification catalog/catalog.json` | Online | Verifies every listed release's bytes and live reading site |
 
 The distinction is deliberate: fast checks are suitable for every commit; full checks include
 artifacts and are required before a release.
@@ -616,7 +622,7 @@ Rules:
 | Authorize GitHub repositories and Pages | Before Phase 4 | **Approved** under delegation (`HUB-DEC-016`) |
 | Authorize publication and release | Gate 4 | **Approved** for `v0.1.0` (`HUB-DEC-017`) and later releases (`HUB-DEC-019`) |
 | Bundled render resources | Rights review | **Approved**: replace those in doubt (`HUB-DEC-020`) |
-| Decide on migration | Gate 6 | Deferred (`HUB-DEC-012`) |
+| Decide on migration | Gate 6 | **Approved** as a new repository (`HUB-DEC-043`; supersedes the deferral of `HUB-DEC-012`) |
 
 ## 19. Definition of done for this milestone
 
@@ -634,40 +640,43 @@ Rules:
 
 ## 20. Immediate next actions
 
-See [`STATUS.md`](../STATUS.md#next-actions). In summary: close the post-Phase-4 remediation, move the
-sample book to toolkit `0.5.0`, then start Phase 5 with owner authorization.
+See [`STATUS.md`](../STATUS.md#next-actions) for the current open follow-ups. Phases 1 to 6 are
+complete; the plan is kept as history and the status file, not this summary, owns what happens next.
 
 ---
 
 ## Appendix A — Handoff mapping
 
+Statuses in this table started as the **Phase 1 scaffold** mapping and are updated to the current
+platform. Current state is in [`STATUS.md`](../STATUS.md).
+
 | Handoff requirement | Artifact in this scaffold | Status |
 | --- | --- | --- |
-| Independent book repositories own canonical sources | `docs/architecture.md`, `HUB-DEC-001`, template | Contract defined; sample lane separate |
-| Hub owns static portal | `docs/catalog-contract.md`, `catalog/`, planned portal | Phase 4 |
-| Shared versioned toolkit under `tools/` | `tools/`, `handbook-toolkit` 0.4.0 | Validators implemented |
-| Schemas | `tools/src/handbook_toolkit/schemas/*.json` | Book, profile, catalog |
-| Common profiles | `profiles/standard/profile.yaml` | Approved `0.2.0` |
-| Template | `template/book/` | Minimal; Phase 2 completes |
-| Documentation | `docs/` | Complete for Phase 1 |
-| Agent-neutral editorial instructions | `AGENTS.md`, `docs/editorial-contract.md` | Complete; adapters deferred |
+| Independent book repositories own canonical sources | `docs/architecture.md`, `HUB-DEC-001`, template | Implemented: sample and Solutions Architecture repositories |
+| Hub owns static portal | `docs/catalog-contract.md`, `catalog/`, `tools/` | Implemented: Quarto portal (`HUB-DEC-041`) |
+| Shared versioned toolkit under `tools/` | `tools/`, `handbook-toolkit` `0.17.0` | Validators, build and portal implemented |
+| Schemas | `tools/src/handbook_toolkit/schemas/*.json` | Book, profile, catalog, manifest and design tokens |
+| Common profiles | `profiles/standard/profile.yaml` | Approved `1.1.0` |
+| Template | `template/book/` | Template `1.10.2` |
+| Documentation | `docs/` | Complete and audited (change `0110`) |
+| Agent-neutral editorial instructions | `AGENTS.md`, `docs/editorial-contract.md` | Complete; adapters are optional projections |
 | Books install pinned toolkit versions | `docs/architecture.md`, `book.schema.json`, `HUB-DEC-002` | Enforced by validator |
-| Hub validates catalog and publication | Catalog validator implemented; manifest planned | Partial by design |
-| Book-specific tests stay in book; shared tests in toolkit | `docs/architecture.md`, test layout | Contract defined |
-| Fast vs full verify | `Makefile`, `docs/implementation-plan.md` | Implemented for hub scope |
-| Lightweight SDD | `sdd/`, `HUB-DEC-010` | Scaffolded |
-| Book brief, outline, pilot before expansion | Phase 3 gates | Planned |
-| Standard profile elements | `profiles/standard/profile.yaml`, `docs/editorial-contract.md` | Approved `0.2.0` |
+| Hub validates catalog and publication | Catalog validator and `catalog_verification` | Implemented |
+| Book-specific tests stay in book; shared tests in toolkit | `docs/architecture.md`, test layout | Implemented |
+| Fast vs full verify | `Makefile`, `docs/implementation-plan.md` | Implemented |
+| Lightweight SDD | `sdd/`, `HUB-DEC-010` | In use |
+| Book brief, outline, pilot before expansion | Phase 3 gates | Done; sample book published |
+| Standard profile elements | `profiles/standard/profile.yaml`, `docs/editorial-contract.md` | Approved `1.1.0` |
 | Explicit cross-references, no indiscriminate links | `HUB-DEC-005`, profile | Approved |
-| Proportional readable diagrams, adaptive tables | `HUB-DEC-006`, profile | Approved; validators in Phase 2 |
-| HTML, PDF, DOCX, source bundle, manifest, checksums | `docs/publication-contract.md` | Contract defined; pipeline Phase 4 |
-| Build once, publish identical artifacts | `HUB-DEC-007`, publication contract | Proposed |
-| Pages for reading, Releases for downloads | `docs/publication-contract.md` | Phase 4 |
+| Proportional readable diagrams, adaptive tables | `HUB-DEC-006`, profile | Approved; validators implemented |
+| HTML, PDF, DOCX, source bundle, manifest, checksums | `docs/publication-contract.md` | Implemented (seven files) |
+| Build once, publish identical artifacts | `HUB-DEC-007`, publication contract | Approved and implemented |
+| Pages for reading, Releases for downloads | `docs/publication-contract.md` | Implemented |
 | Catalog references approved releases | `docs/catalog-contract.md`, schema | Enforced for entries |
 | CC BY-SA 4.0 content, MIT code, notices | `LICENSE`, `LICENSE-CODE`, `NOTICE.md` | Done |
 | Pin versions, no generated artifacts committed | `.gitignore`, contracts | Done |
-| Phases 1–6 | This plan, Sections 8–13 | Defined |
-| Migration deferred | `HUB-DEC-012`, Phase 6 | Deferred |
+| Phases 1–6 | This plan, Sections 8–13 | Complete |
+| Migration | `HUB-DEC-043`, Phase 6 | Approved as a new repository, not in-place |
 | No merge/release without owner | `AGENTS.md`, this plan | Enforced by process |
 
 ## Appendix B — Work-package write sets
