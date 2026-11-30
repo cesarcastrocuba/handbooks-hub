@@ -179,7 +179,10 @@ is not reproducible locally. The earlier run `46446455832` on `3315459` failed t
 surface pixel because the reveal animation left the figure translucent; the reduced-motion fixture
 fix removed that flake.
 
-The head `06e1f52` is the code head; a later record-only commit does not change a built file.
+After oc8's Request changes, the review-fix head `ddf19bb` passed run `46481346895`; all eight jobs
+succeeded, including `wheel-install` with the new wheel-content and installed-wheel staging
+assertions. The `0104` code head is `ddf19bb`; a later record-only commit does not change a built
+file.
 
 ## Known gaps
 
