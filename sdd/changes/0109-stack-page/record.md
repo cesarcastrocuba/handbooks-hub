@@ -1,0 +1,87 @@
+# Change 0109 — Portal page "Under the hood"
+
+Implementer: oc10 (OpenCode). Reviewer and merger: a different agent. Branch `feat/0109-stack-page`
+from `main` `be25626` (the merge of change `0110`, docs audit). Portal content, styles and tests
+only: no manuscript, PDF or Word edition change, no version bump, tag or release, and no `STATUS.md`
+edit.
+
+## Context
+
+The portal's visual system from change `0107` (transit lines, role colours, ownership strip and the
+tokens-only CSS) is the house style. The docs audit in change `0110` made `docs/architecture.md`
+current at toolkit `0.17.0`, template `1.10.2` and the pins in its build-stack table. The portal had
+no page that showed readers the actual stack, the delivery journey or the trust boundaries; this
+page adds it without new claims, using the audited versions.
+
+## Change
+
+- New `render_data/portal/stack.qmd`, a guide page titled "Under the hood" with a distinct
+  description and four sections:
+  1. **The journey** — eight transit stations (book repository, pinned toolkit, checks, five
+     editions, manifest and checksums, external site check, catalog, portal) with the role colours
+     and icons from `0107`. It is one wide line of eight stations from 1100 px and a vertical
+     timeline with 40 px dots and connectors below that.
+  2. **The stack** — five groups (Writing, Building, Checking, Publishing, Design) with what each
+     tool does and its real pin: Quarto 1.11.9, Pandoc 3.10, Typst 0.15.1, Python 3.12,
+     handbook-toolkit 0.17.0, qpdf 11.9.0, jsonschema 4.26.0, PyYAML 6.0.4, standard profile 1.1.0,
+     Playwright 1.60.0, Inter 4.1, Pillow 11.3.0, template 1.10.2 and the runner `ubuntu-24.04`.
+     Services and non-versioned entries carry a `service`, `workflow` or `shared` tag instead of a
+     false version.
+  3. **Who owns what** — the existing four-zone ownership strip.
+  4. **Trust boundaries** — five cards (untrusted data, exact supply chain, verifiable publication,
+     no cross-repository credential, people review) in plain words.
+  5. **For depth** — four links to `docs/architecture.md`, `docs/publication-contract.md`,
+     `docs/book-upgrade.md` and `docs/template-distribution.md` on GitHub, plus two action buttons.
+- The page is in `PAGES` (navbar Guides menu), has a home guide card, and therefore its own sitemap
+  entry and per-page metadata.
+- The new components use the `{{token}}` system and `PORTAL_METRICS` only: no literal colour or new
+  library. The stack groups and trust cards are one column on phones, three columns from 880 px;
+  the docs links are two columns from 600 px.
+- `docs/portal.md` now lists six guide pages and names the new components.
+
+## Files
+
+| File | Change |
+| --- | --- |
+| `tools/src/handbook_toolkit/render_data/portal/stack.qmd` | The new page. |
+| `tools/src/handbook_toolkit/render_data/portal/index.qmd` | The "Under the hood" guide card. |
+| `tools/src/handbook_toolkit/render_data/portal/portal.css` | Journey, stack groups, trust cards and docs links. |
+| `tools/src/handbook_toolkit/portal_quarto.py` | `stack` in `PAGES` (navbar and page build). |
+| `tools/tests/test_portal.py` | The new page test; six home cards; eight sitemap/metadata pages; `stack.qmd` in the lastmod fixture. |
+| `.github/workflows/ci.yml` | The wheel-install portal staging assertion expects eight `.qmd` files. |
+| `docs/portal.md` | Six guide pages and the new components. |
+| `CHANGELOG.md` | `[Unreleased]` `Added` entry. |
+| `sdd/changes/0109-stack-page/record.md` | This record. |
+| `sdd/changes/0109-stack-page/stack-{390,1280}-{light,dark}.png` | Full-page screenshots. |
+
+## Commands and results
+
+| Command | Result |
+| --- | --- |
+| `python -m unittest test_portal.QuartoPortalTests test_portal.PortalSearchMetadataTests -v` | `Ran 26 tests in 138.038s` — `OK` |
+| `make check` | 'Ran 736 tests in 994.627s' — `OK`; `site-check: 1 page(s), 3 asset(s), all 200`; `VERIFY: 5 check(s), 0 problem(s)` |
+| `make verify-full` | `VERIFY (full): 7 check(s), 0 problem(s)` (documentation links and currency included) |
+
+## Evidence
+
+- **Journey:** eight stations; one column with the vertical connector below 1100 px, eight columns
+  with the horizontal line at 1280 px; measured at 320, 390, 768 and 1280 px in light and dark.
+- **Layout:** no page overflow at 320, 390, 768 or 1280 px in either theme; the stack and trust
+  groups are one column below 880 px and three columns from 880 px; the docs links are two columns
+  from 600 px.
+- **Content:** five stack groups; four owner zones; five trust cards; four documentation links; the
+  page description is under the 160-character limit and is distinct from the other seven pages.
+- **Sitemap:** eight HTML pages and eight `lastmod` entries in the test fixture, including
+  `stack.html`.
+- **Screenshots:** `stack-390-light.png`, `stack-390-dark.png`, `stack-1280-light.png` and
+  `stack-1280-dark.png` in this directory.
+
+## Known gaps
+
+- The versions are the audited pins of 2026-11-30. A toolkit, template, Quarto or dependency bump
+  must update this page, `docs/architecture.md` and the tests together.
+- The documentation links point at the `main` branch of the public hub, not at a released tag.
+- The page is part of the Quarto portal; the legacy rollback generator (`--engine legacy`) does not
+  render it, like the other guide pages.
+- The wide journey needs 1100 px; between 601 and 1099 px it uses the vertical form, which is
+  longer but readable and needs no horizontal scroll.
