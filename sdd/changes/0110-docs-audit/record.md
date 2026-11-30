@@ -1,8 +1,9 @@
 # Change 0110 — Documentation audit of README and docs
 
 Implementer: oc9 (OpenCode). Reviewer and merger: a different agent. Branch
-`docs/0110-docs-audit` from `main` `93fce09`. Documentation only: no policy, decision, workflow,
-toolkit or template change, no version bump, tag or release, and no `STATUS.md` edit.
+`docs/0110-docs-audit` from `main` `93fce09`, merged with `main` `25117a5` (PR 176) and `369db70`
+(PR 179, change `0107`). Documentation only: no policy, decision, workflow, toolkit or template
+change, no version bump, tag or release, and no `STATUS.md` edit.
 
 ## Scope
 
@@ -93,12 +94,32 @@ Run in the worktree venv (`.venv`, Python 3.12.3, `pip install -r requirements-d
 | Command | Result |
 | --- | --- |
 | Relative-link script over `README.md` and `docs/*.md` | 0 missing targets |
-| `make check` | `Ran 732 tests in 966.297s`, `OK (skipped=18)`; `site-check: 1 page(s), 3 asset(s), all 200`; `VERIFY: 5 check(s), 0 problem(s)` |
+| `make check` | `Ran 733 tests in 939.284s`, `OK (skipped=19)`; `site-check: 1 page(s), 3 asset(s), all 200`; `VERIFY: 5 check(s), 0 problem(s)` |
 | `make verify-full` | `VERIFY (full): 7 check(s), 0 problem(s)` (documentation links and currency included) |
 
 The known `NativeMotionBrowserTests` flake did not reproduce; no rerun was needed. Both commands ran
-again on the merged head after `origin/main` (PR 176) was merged into the branch; the count rose from
-718 to 732 tests because of change `0105`'s new tests.
+again after `origin/main` (PR 176 then PR 179, change `0107`) was merged into the branch; the count
+rose from 718 to 733 tests because of the new tests from changes `0105` and `0107`.
+
+## Review follow-up (oc8, PR 178)
+
+Review of `8400b79` requested four items; all are addressed in the follow-up commit:
+
+1. **Major — batch catalog update.** `docs/architecture.md` now describes the `releases` input with
+   one or more `slug=tag` pairs, applies each pair, verifies the combined catalog once and pushes
+   `catalog/batch-<run-id>`. The delivery diagram says "Update latest_release for each pair", and the
+   workflow list no longer calls the job single-book.
+2. **Minor — `tinycss2`.** `docs/setup.md` now lists `tinycss2` with `fonttools` and `brotli` for the
+   font, archive and reading-site CSS tests.
+3. **Minor — page-weight figure.** `docs/design.md` cites `HUB-DEC-041` and the change `0033`
+   evidence without restating a conflicting byte count. `docs/portal.md` was corrected from
+   2,425,994 to the measured **2,426,150** bytes in the same evidence.
+4. **Optional — change `0107`.** `docs/design.md` and `docs/portal.md` name the transit line, edition
+   fan, automation split, annotated tree, home doors and ownership strip as change `0107` components
+   that reuse the tokens and `PORTAL_METRICS`.
+
+The branch also merged `origin/main` at `369db70`; `CHANGELOG.md` keeps the `0105`, `0107` and `0110`
+`[Unreleased]` entries.
 
 ## CI evidence
 
@@ -110,8 +131,8 @@ only this evidence to the record and changes no built file.
 ## Known gaps
 
 - The audit judges documentation against this commit. The branch is merged with `origin/main` after
-  PR 176, so the catalog documentation keeps the batch `releases` input from change `0105` and adds
-  the authenticated-verification correction on top of it.
+  PRs 176 and 179, so the catalog documentation keeps the batch `releases` input from change `0105`
+  and the guide/portal wording names the change `0107` components.
 - `STATUS.md` was not edited (task rule), even though its catalog versions (`v0.6.0`, `v6.0.1`)
   predate the merged catalog (`v0.6.1`, `v6.0.2`, PR 174); the catalog contract and architecture point
   to the catalog as the machine-readable source.
