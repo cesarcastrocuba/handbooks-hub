@@ -147,7 +147,16 @@ The exact full values are in the PR body. The sample's local final-head payloads
 
 ## CI evidence
 
-TBD
+The head `06e1f52` (the merge of `origin/main` plus the reduced-motion test fix and the desktop
+callout fix) passed run `46467879402`; all eight jobs succeeded (`checks`, `publication-build`, the
+three `edition-preview` jobs, `quickstart`, `template-install` and `wheel-install`). The template
+edition-preview job's first attempt failed with a transient
+`Page.captureScreenshot: Unable to capture screenshot`; its rerun passed in 3m30s, and the failure
+is not reproducible locally. The earlier run `46446455832` on `3315459` failed the dark 390 px
+surface pixel because the reveal animation left the figure translucent; the reduced-motion fixture
+fix removed that flake.
+
+The head `06e1f52` is the code head; a later record-only commit does not change a built file.
 
 ## Known gaps
 
