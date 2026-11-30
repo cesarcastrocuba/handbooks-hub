@@ -76,9 +76,9 @@ Quarto 1.11.9).
 
 | Command | Result |
 | --- | --- |
-| `python -m unittest discover -s tools/tests -p 'test_portal.py' -v` | 47 tests, `OK` (149.845 s) |
+| `python -m unittest discover -s tools/tests -p 'test_portal.py' -v` | 48 tests, `OK` (152.382 s) on the merged head; 47 tests, `OK` (149.845 s) before merging PR 180 |
 | `python -m handbook_toolkit.portal catalog/catalog.json --output /tmp/opencode/0108-site --engine quarto` | Built the site; `agents.html` present |
-| `make check` | `Ran 733 tests in 1045.974s`, `OK`; `site-check: 1 page(s), 3 asset(s), all 200`; `VERIFY: 5 check(s), 0 problem(s)` |
+| `make check` | `Ran 734 tests`, `OK` on the merged head (`733` before merging PR 180); `site-check: 1 page(s), 3 asset(s), all 200`; `VERIFY: 5 check(s), 0 problem(s)` |
 | `make verify-full` | `VERIFY (full): 7 check(s), 0 problem(s)` (documentation links and currency included) |
 
 ## Evidence and measurements
@@ -94,7 +94,7 @@ Measured on the built site with `reduced_motion='reduce'`:
 
 | Width | Scheme | `scrollWidth` | Page height | Stop dot | Feature cards | Prompt box |
 | --- | --- | --- | --- | --- | --- | --- |
-| 390 | light/dark | 390 | 4964 px | 40 × 40 px | 6, one column | 345 px wide, scrolls to 644 px inside |
+| 390 | light/dark | 390 | 4969 px | 40 × 40 px | 6, one column | 345 px wide, scrolls to 644 px inside |
 | 1280 | light/dark | 1280 | 2659 px | 60 × 60 px | 6, one row | 1087 px wide, no internal scroll |
 
 The six status tags are 23 px high; the two conditional cards carry "Required to start" and
