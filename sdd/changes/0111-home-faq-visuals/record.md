@@ -15,13 +15,15 @@ was one flat two-column list of seven questions, with no visible grouping. The O
 3. the seven questions grouped by Reading, Writing, Publishing, AI and formats, and Licensing, with
    an icon per group and each answer in a native accordion.
 
-The facts, questions, answers, links, anchors and search entries must not change.
+The facts, questions, answers, links and anchors must not change, and the seven questions must keep
+one search entry each.
 
 ## Decision
 
 - Keep the semantic list and the existing `.feature-grid` class, and add a `.feature-band` wrapper
-  class for the visual band. The band uses the existing grid tracks, so the old column behaviour
-  and `test_home_feature_grid_keeps_the_base_columns` are preserved. The gap and the outer border
+  class for the visual band. The band uses two tracks from 601 px, a 2 × 2 tablet layout, and four
+  tracks from 900 px. The earlier auto-fit gave three tracks at 768 px and left the fourth fact
+  alone beside two painted empty tracks; the band now fills both rows. The gap and the outer border
   paint the separators from `--border`; each cell loses its own border and radius. No fact changes.
 - Use four existing or new inline icons in the feature marks, one per fact: `chapter` for the
   manuscript and its editions, `check` for the checks, `shield` for verification and `door` for the
@@ -35,11 +37,17 @@ The facts, questions, answers, links, anchors and search entries must not change
   the card keeps its single accessible name, title, description and arrow.
 - Group the FAQ into five `.faq-topic` groups with `role="group"` and `aria-labelledby` pointing at
   the visible group heading. The group headings are real `h2` elements with a small `note`-coloured
-  icon: Reading (`editions`), Writing (`pencil`), Publishing (`check`), AI and formats (`hash`) and
-  Licensing (`shield`).
+  icon: Reading (`editions`), Writing (`pencil`), Publishing (`check`), AI and formats (`spark`) and
+  Licensing (`shield`). `spark` is a new inline icon; the former `#` read as a keyboard key, not as
+  AI.
 - Each answer is a native `<details class="faq-item">` with the question as its `<summary>`. No
   JavaScript and no scripted accordion is added. The plus/minus marker is a CSS pseudo-element; the
   closed state is the default.
+- At 992 px and wider the five groups flow in two CSS columns (`columns: 2`) with
+  `break-inside: avoid` on each group. The Publishing group, which holds three questions, spans both
+  columns with `column-span: all`. The earlier two-column grid aligned equal rows, so short groups
+  left large gaps and Licensing sat alone in a third row; the column flow keeps the five groups as
+  one balanced list. Below 992 px the groups stack in one column.
 - Keep one markdown `##` heading per question, visually hidden with `.faq-anchor`, so the existing
   question IDs and Quarto's one-search-entry-per-question index keep working. Quarto indexes
   rendered headings, not `<summary>` text, and a heading placed in raw HTML is not an indexed
@@ -48,8 +56,11 @@ The facts, questions, answers, links, anchors and search entries must not change
   than removed, so the anchor still resolves and a screen reader reads the question heading before
   the identical collapsed control.
 - Keep every answer, question and link word for word. The only text change is the removal of the
-  old generic section wrapper; the seven answers, the `llms.txt` link and the order of the search
-  entries are unchanged.
+  old generic section wrapper. The set of seven search entries is unchanged and none is added,
+  removed or retitled, but their order now follows the five groups and each entry's text repeats the
+  question because both the hidden heading and the summary are indexed. This wording and order
+  change is recorded here; the duplicate text is the same tradeoff as the screen-reader
+  announcement.
 
 ## Components and content
 
@@ -69,7 +80,7 @@ viewport width on both pages; there is no horizontal page overflow.
 
 | Item | 360 | 390 | 768 | 1280 |
 | --- | --- | --- | --- | --- |
-| Feature band columns | 1 | 1 | 3 | 4 |
+| Feature band columns | 1 | 1 | 2 | 4 |
 | Feature icon | 18 × 18 | 18 × 18 | 18 × 18 | 18 × 18 |
 | Guide thumbnail box | 56 × 44 | 56 × 44 | 56 × 44 | 56 × 44 |
 | FAQ group icon | 18 × 18 | 18 × 18 | 18 × 18 | 18 × 18 |
@@ -77,8 +88,10 @@ viewport width on both pages; there is no horizontal page overflow.
 | FAQ columns | 1 | 1 | 1 | 2 |
 
 The 360 px summary is taller because "Which formats does a handbook have?" wraps to two lines; both
-values are above the 44 px target. There are five guide thumbnails, five FAQ groups and seven
-`details` elements at every width. The seven question IDs are the same seven slugs as before.
+values are above the 44 px target. At 768 px the four feature cells are 336 px wide in two rows,
+with no empty track. There are five guide thumbnails, five FAQ groups and seven `details` elements
+at every width. The seven question IDs are the same seven slugs as before. At 1280 px the FAQ grid
+reports `display: block`, `column-count: 2`; the Publishing group reports `column-span: all`.
 
 Contrast, from `design.load_tokens()` and `design.contrast_ratio`:
 
@@ -99,35 +112,39 @@ and therefore no text-contrast requirement.
 | `tools/src/handbook_toolkit/render_data/portal/index.qmd` | Feature band wrapper and four feature icons; one thumbnail per guide card. |
 | `tools/src/handbook_toolkit/render_data/portal/faq.qmd` | Five topic groups, group headings and icons, native details/summary, hidden question headings. |
 | `tools/src/handbook_toolkit/render_data/portal/portal.css` | Feature-band separators, guide thumbnail grid, FAQ group card, summary marker and phone rules. |
-| `tools/src/handbook_toolkit/portal_markup.py` | `chapter` and `door` inline icons. |
-| `tools/src/handbook_toolkit/design.py` | `guide-thumb` and `guide-thumb-height` metrics. |
-| `tools/tests/test_portal.py` | New browser test for the band, thumbnails and groups; updated FAQ body-measure and search-order expectations. |
+| `tools/src/handbook_toolkit/portal_markup.py` | `chapter`, `door` and `spark` inline icons. |
+| `tools/src/handbook_toolkit/design.py` | `guide-thumb`, `guide-thumb-height` and `band-wide` metrics. |
+| `tools/tests/test_portal.py` | New browser test for the band, thumbnails and groups; 768 px band and FAQ column assertions; updated FAQ body-measure and search-order expectations. |
 | `CHANGELOG.md` | `[Unreleased]` `Changed` entry. |
 | `sdd/changes/0111-home-faq-visuals/record.md` | This record. |
-| `sdd/changes/0111-home-faq-visuals/*.png` | Band, guide and FAQ screenshots at 390 and 1280 px, light and dark. |
+| `sdd/changes/0111-home-faq-visuals/*.png` | Band, guide and FAQ screenshots at 390, 768 and 1280 px, light and dark. |
 
 ## Screenshots
 
-Captured from the built portal at 390 and 1280 px, in light and dark. The FAQ capture opens the
-first answer so both the summary and the answer styling are visible.
+Captured from the built portal at 390, 768 and 1280 px, in light and dark. The FAQ capture opens
+the first answer so both the summary and the answer styling are visible, and it is a crop of
+`.faq-grid` so the sticky navbar is not in the image.
 
-| Component | 390 light | 390 dark | 1280 light | 1280 dark |
-| --- | --- | --- | --- | --- |
-| Feature band | `features-390-light.png` | `features-390-dark.png` | `features-1280-light.png` | `features-1280-dark.png` |
-| Guide thumbnails | `guides-390-light.png` | `guides-390-dark.png` | `guides-1280-light.png` | `guides-1280-dark.png` |
-| Grouped FAQ | `faq-390-light.png` | `faq-390-dark.png` | `faq-1280-light.png` | `faq-1280-dark.png` |
+| Component | 390 light | 390 dark | 768 light | 768 dark | 1280 light | 1280 dark |
+| --- | --- | --- | --- | --- | --- | --- |
+| Feature band | `features-390-light.png` | `features-390-dark.png` | `features-768-light.png` | `features-768-dark.png` | `features-1280-light.png` | `features-1280-dark.png` |
+| Guide thumbnails | `guides-390-light.png` | `guides-390-dark.png` | `guides-768-light.png` | `guides-768-dark.png` | `guides-1280-light.png` | `guides-1280-dark.png` |
+| Grouped FAQ | `faq-390-light.png` | `faq-390-dark.png` | `faq-768-light.png` | `faq-768-dark.png` | `faq-1280-light.png` | `faq-1280-dark.png` |
 
 ## Tests
 
-`test_home_feature_band_guide_thumbnails_and_faq_groups` opens `index` and `faq` at 360, 390 and
-1280 px in light and dark. It asserts:
+`test_home_feature_band_guide_thumbnails_and_faq_groups` opens `index` and `faq` at 360, 390, 768
+and 1280 px in light and dark. It asserts:
 
 - no page overflow at any width;
 - four feature cells in the band with the existing titles in order, and each mark icon at most
   18 px;
+- at 768 px the band has two tracks and the fourth cell sits in the second row, in the second
+  column; at 1280 px it has four tracks;
 - five guide cards with the existing titles in order, each with one decorative thumbnail SVG and
   `aria-hidden="true"`;
 - five FAQ groups with the expected visible titles and an icon at most 18 px;
+- at 1280 px the FAQ grid reports two CSS columns and the Publishing group spans both;
 - seven closed `details.faq-item` elements, each with a non-empty summary and answer, and one
   element for each of the seven old question IDs;
 - the first summary opens on click and its answer becomes visible.
@@ -135,9 +152,33 @@ first answer so both the summary and the answer styling are visible.
 `test_faq_answers_keep_the_body_measure_at_every_width` now opens the `details` elements before
 measuring the answer paragraphs. `test_faq_search_index_keeps_one_titled_entry_per_question` keeps
 the same seven questions and now expects the grouped order (Reading, Writing, Publishing, AI,
-Licensing). `test_home_feature_grid_keeps_the_base_columns` still measures `.feature-grid` and keeps
-its `{600:1, 768:3, 900:4, 991:4, 1280:4}` expectation. `test_home_guides_are_whole_card_links`
-still checks the five whole-card links and their title, description and arrow spans.
+Licensing). `test_home_feature_band_columns` (renamed from `test_home_feature_grid_keeps_the_base_columns`)
+now expects `{600:1, 768:2, 900:4, 991:4, 1280:4}`, because the band uses a 2 × 2 tablet layout to
+avoid the empty third track. `test_home_guides_are_whole_card_links` still checks the five
+whole-card links and their title, description and arrow spans.
+
+## Review follow-up
+
+Review of `63967a7` requested one Major and three Minors; all are fixed in the follow-up commit.
+
+1. **Major, tablet band.** At 768 px the inherited three-track grid put the fourth fact beside two
+   painted empty tracks. The band now uses two tracks between 601 and 899 px and four from 900 px,
+   producing a 2 × 2 tablet band with no empty cell. The browser test now covers 768 px and asserts
+   two tracks plus the second-row placement; `features-768-*.png` was added.
+2. **Minor, search wording.** The record now states that the seven search entries are the same set
+   but appear in group order and repeat the question in their text, instead of claiming the order
+   was unchanged.
+3. **Minor, FAQ desktop gaps.** The wide FAQ is a two-column flow (`columns: 2`,
+   `break-inside: avoid`) and the three-question Publishing group spans both columns. The short
+   groups no longer leave empty row space, and Licensing is no longer alone in its own row. The
+   test checks `column-count: 2` and the Publishing group's `column-span: all` at 1280 px.
+4. **Minor, AI icon.** The AI and formats group now uses the new `spark` icon instead of `hash`, so
+   it no longer reads as a keyboard key.
+
+The optional `aria-hidden="true"` experiment was run and rejected: Quarto copies a heading's
+attributes to the generated section wrapper, so the attribute also hid the question's `details`
+element from assistive technology. The heading stays clipped but exposed, and the duplication is
+kept as the documented tradeoff.
 
 ## Commands and results
 
@@ -147,11 +188,17 @@ Run in the hub venv (`source /home/ubuntu/hub0111-venv/bin/activate`, editable `
 | Command | Result |
 | --- | --- |
 | `python -m handbook_toolkit.portal catalog/catalog.json --output /tmp/opencode/r0111 --engine quarto` | portal built |
-| `python -m unittest test_portal test_design_conformance` | 62 tests, `OK` (164.207 s) |
-| `make check` | 734 tests, `OK` (975.912 s), plus `verify`: 5 checks, 0 problems |
-| `make verify-full` | 7 checks, 0 problems |
+| `python -m unittest test_portal test_design_conformance` (follow-up tree) | 62 tests, `OK` (161.260 s) |
+| `make check` (first commit `63967a7`) | 734 tests, `OK` (975.912 s), plus `verify`: 5 checks, 0 problems |
+| `make verify-full` (follow-up tree) | 7 checks, 0 problems |
+
+The follow-up did not rebuild a book. CI runs the full repository checks and the book previews on
+the pull request head.
 
 Known gaps: the browser assertions run in Chromium only, as the rest of the portal suite does. The
 screenshots are component crops, not full-page captures; the pages themselves were checked for
 overflow at every required width. The hidden question headings duplicate the summary text for
-screen readers, which is the price of keeping Quarto's search entries and the old anchors.
+screen readers, which is the price of keeping Quarto's search entries and the old anchors; the
+`aria-hidden` alternative was tested and rejected because it hides the answer too. `column-span`
+is supported by current browsers; a browser that ignores it still gets the column flow without the
+wide Publishing group, not a broken page.
