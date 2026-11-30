@@ -70,11 +70,18 @@ The known `NativeMotionBrowserTests` flake did not reproduce; no rerun was neede
 
 ## CI evidence
 
-<!-- filled after the push -->
+The head `c310731` passed run `46442242721`; all eight jobs succeeded: `checks`, `publication-build`,
+`quickstart`, `template-install`, `wheel-install` and the three `edition-preview` jobs.
 
 ## Dry-run evidence
 
-<!-- filled after the workflow dispatch -->
+Run `46442255853` on `feat/0105-catalog-batch` at head `c310731`, dispatched with
+`releases='solutions-architecture-handbook=v6.0.2, handbook-authoring-and-publishing=v0.6.1'` and
+`dry_run=true`. The `prepare` job succeeded: it resolved both pairs, reported
+`no-op: solutions-architecture-handbook already lists v6.0.2` and
+`no-op: handbook-authoring-and-publishing already lists v0.6.1`, then `release verification: OK`,
+`make full` (`Ran 732 tests`, `OK (skipped=80)`, `VERIFY (full): 7 check(s), 0 problem(s)`) and
+`Nothing was pushed (dry run: true)`. The `publish` job was skipped.
 
 ## Known gaps
 
