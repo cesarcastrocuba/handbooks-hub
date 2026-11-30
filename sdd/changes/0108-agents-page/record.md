@@ -106,7 +106,9 @@ inside its own box rather than widening the page.
 
 The first CI run (`46492379687`) failed the `wheel-install` job: its staged-site assertion still
 expected 7 packaged `.qmd` files, now 8 with `agents.qmd`. The assertion is updated; the other seven
-jobs passed on that run. The final head and its run are cited in the pull request.
+jobs passed on that run. The fixed head `19ab5d4` passed run `46496608495` with all eight jobs
+(`checks`, `publication-build`, `quickstart`, `template-install`, `wheel-install` and the three
+`edition-preview` jobs). The last commit adds only this evidence and changes no built file.
 
 ## Known gaps
 
