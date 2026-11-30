@@ -1,7 +1,8 @@
 # Change 0107 — Portal visual system
 
 Implementer: oc8 (OpenCode). Reviewer and merger: a different agent. Branch
-`feat/0107-portal-visuals` from `main` `93fce09`. Web only: no manuscript, PDF or Word edition
+`feat/0107-portal-visuals` from `main` `93fce09`, rebased onto `25117a5` (the merge of PR 176)
+before handoff. Web only: no manuscript, PDF or Word edition
 change, no version bump, tag or release, and no `STATUS.md` edit.
 
 ## Problem
@@ -152,9 +153,10 @@ Python 3.12, Quarto 1.11.9), Chromium:
 
 | Command | Result |
 | --- | --- |
-| `make check` | pending |
-| `make verify-full` | pending |
+| `make check` | 732 tests, `OK` (1291.366 s), plus `verify`: 5 checks, 0 problems |
+| `make verify-full` | 7 checks, 0 problems |
 
 Known gap: the browser assertions run in Chromium only, as the rest of the portal test suite does.
 The screenshots are component crops, not full-page captures; the full pages were checked for
-overflow at every required width but are not committed.
+overflow at every required width but are not committed. The local runs above are on code head
+`ae0b29a`; the pull-request CI run is recorded in the pull request when it finishes.
