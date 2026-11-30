@@ -188,12 +188,13 @@ Run in the hub venv (`source /home/ubuntu/hub0111-venv/bin/activate`, editable `
 | Command | Result |
 | --- | --- |
 | `python -m handbook_toolkit.portal catalog/catalog.json --output /tmp/opencode/r0111 --engine quarto` | portal built |
-| `python -m unittest test_portal test_design_conformance` (follow-up tree) | 62 tests, `OK` (161.260 s) |
+| `python -m unittest test_portal test_design_conformance` (merged tree) | 62 tests, `OK` (151.227 s) |
 | `make check` (first commit `63967a7`) | 734 tests, `OK` (975.912 s), plus `verify`: 5 checks, 0 problems |
-| `make verify-full` (follow-up tree) | 7 checks, 0 problems |
+| `make verify-full` (merged tree) | 7 checks, 0 problems |
 
-The follow-up did not rebuild a book. CI runs the full repository checks and the book previews on
-the pull request head.
+The follow-up did not rebuild a book. The branch was then merged with `main` `c9e90e7` so the pull
+request is up to date, and the portal tests and `verify-full` were rerun on the merged tree. CI runs
+the full repository checks and the book previews on the pull request head.
 
 Known gaps: the browser assertions run in Chromium only, as the rest of the portal suite does. The
 screenshots are component crops, not full-page captures; the pages themselves were checked for
