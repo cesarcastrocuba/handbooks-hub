@@ -46,6 +46,7 @@ stay vendor-neutral and cite only repository facts.
 | `tools/src/handbook_toolkit/render_data/portal/index.qmd` | Sixth guide card. |
 | `tools/src/handbook_toolkit/render_data/portal/create.qmd` | Action link to `agents.html`. |
 | `tools/tests/test_portal.py` | Guide-card count and set, agent page content, relay and prompt, SEO page count, sitemap set and lastmod count, fixture sources and width/overflow coverage. |
+| `.github/workflows/ci.yml` | The `wheel-install` staged-site assertion expects the eighth packaged `.qmd` page. |
 | `CHANGELOG.md` | `[Unreleased]` `Added` entry. |
 | `sdd/changes/0108-agents-page/record.md` | This record. |
 | `sdd/changes/0108-agents-page/agents-390-light.png` etc. | Four full-page screenshots. |
@@ -100,6 +101,12 @@ Measured on the built site with `reduced_motion='reduce'`:
 The six status tags are 23 px high; the two conditional cards carry "Required to start" and
 "Local build". The page has no horizontal overflow at either width, and the long code prompt scrolls
 inside its own box rather than widening the page.
+
+## CI follow-up
+
+The first CI run (`46492379687`) failed the `wheel-install` job: its staged-site assertion still
+expected 7 packaged `.qmd` files, now 8 with `agents.qmd`. The assertion is updated; the other seven
+jobs passed on that run. The final head and its run are cited in the pull request.
 
 ## Known gaps
 
