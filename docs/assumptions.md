@@ -1,7 +1,11 @@
 # Assumptions and verified inputs
 
-This file distinguishes what was verified from what is assumed. The implementation plan depends on
-both; a reviewer should challenge the assumptions before Gate 1.
+This file records the **Phase 1 scaffold** (2026-11-06): what was verified then and what was still
+assumed. It is kept as the audit trail of that milestone. Current facts live in
+[`STATUS.md`](../STATUS.md) and decisions in [`decisions.md`](decisions.md); the open questions at the
+bottom were resolved during Phases 2 to 6, and the assumptions below are not current constraints.
+
+The implementation plan depends on both; a reviewer should challenge the assumptions before Gate 1.
 
 ## Verified during the scaffold
 
@@ -34,18 +38,19 @@ The reference repository was inspected read-only. No file in it was created, mod
 | A-07 | An empty catalog is valid before the first approved release. | The portal would need a placeholder or a pre-release state. | Portal tests in Phase 4. |
 | A-08 | One toolkit release can serve both the sample book and future books. | Books may need divergent behavior; profiles and versioned options should absorb it, not forks. | Clean-clone test with two books in Phase 5. |
 | A-09 | The existing handbook remains read-only and is not a build dependency. | Migration would contaminate the new platform. | Review check at every phase; `HUB-DEC-012`. |
-| A-10 | No GitHub organization or repository names are fixed yet. | Catalog URLs and Pages domains are placeholders. | Owner supplies names before Phase 4. |
+| A-10 | No GitHub organization or repository names were fixed at the scaffold. | Catalog URLs and Pages domains would be placeholders. | Resolved: the hub, template, sample and Solutions Architecture repositories exist and are recorded in `STATUS.md`; `HUB-DEC-043` fixed the new repository. |
 
 ## Open questions for the owner
 
-1. Confirm the dual-license scope in `NOTICE.md`, including whether hub documentation should be
-   CC BY-SA 4.0 or a permissive documentation license.
-2. Confirm the standard profile direction and the required section closure before Phase 2 freezes
-   `1.0.0`.
-3. The sample repository was scaffolded by a separate session during this milestone. Confirm that its
-   review and approval are separate from this hub review.
-4. Confirm the GitHub owner/organization and repository names before any catalog URL is written.
-5. Confirm the release cadence and who may authorize a release after the initial owner-gated setup.
+These were open at the Phase 1 scaffold and are recorded here for history:
+
+1. The dual-license scope in `NOTICE.md` was confirmed (`HUB-DEC-009`, `HUB-DEC-015`).
+2. The standard profile direction was approved (`0.2.0` at Gate 1, `1.0.0` in Phase 2, `1.1.0` in
+   `HUB-DEC-044`).
+3. The sample repository's review was handled in its own lane.
+4. The GitHub owner and repository names were supplied before Phase 4; see `STATUS.md`.
+5. The release cadence and authorization are recorded in `HUB-DEC-013`, `HUB-DEC-016` and later
+   decisions.
 
 ## Source precedence
 

@@ -49,11 +49,11 @@ the generator does not assume the platform's content licence applies to every bo
 stay empty, and planned topics never become fictional entries. Generated covers need no remote
 image. Existing guide fragments and public font-notice URLs remain available.
 
-The single-page generator's templates remain while it is deployed. Its shared filter resource was
-extracted without changing the generated page bytes. The new guides, markup and styles are package
-data rather than Python strings. Both consumers use the same theme factories; the portal carries
-only its own layout rules. Cosmo's Google Fonts import is explicitly disabled in the shared Sass;
-all type assets are self-hosted and all three OFL notices travel with them.
+The single-page generator's templates remain in the toolkit for rollback. Its shared filter resource
+was extracted without changing the generated page bytes. The new guides, markup and styles are
+package data rather than Python strings. Both consumers use the same theme factories; the portal
+carries only its own layout rules. Cosmo's Google Fonts import is explicitly disabled in the shared
+Sass; all type assets are self-hosted and all three OFL notices travel with them.
 
 ## Verify and inspect
 

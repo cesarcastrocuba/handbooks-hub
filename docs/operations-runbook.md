@@ -355,7 +355,7 @@ Reverting a catalog entry to a previous release requires extreme caution due to 
    In the book repository, resolve the defect on a working branch, run `make full`, and obtain
    approval for a new patch version tag (e.g., `v0.2.2`).
 2. **Publish new release [Owner / CI]**:
-   Trigger the publication workflow on the book's `main` branch to generate the 6 verified assets
+   Trigger the publication workflow on the book's `main` branch to generate the seven verified assets
    and deploy the updated reading site.
 3. **Update hub catalog [Implementer]**:
    In the hub repository, submit a PR updating `catalog/catalog.json` directly to the new version tag.
