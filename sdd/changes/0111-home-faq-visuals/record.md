@@ -1,0 +1,157 @@
+# Change 0111 — Home feature band, guide thumbnails and grouped FAQ
+
+Implementer: oc7 (OpenCode). Reviewer and merger: a different agent. Branch
+`feat/0111-home-faq-visuals` from `main` `c2f21ad`. Web only: no manuscript, PDF or Word edition
+change, no toolkit or template version bump, no tag or release, and no `STATUS.md` edit.
+
+## Problem
+
+Change `0107` replaced the guide-page card grids with a visual system, but the home page still
+showed the four platform facts as four plain cards and the five guides as text-only cards. The FAQ
+was one flat two-column list of seven questions, with no visible grouping. The Owner asked for:
+
+1. the four "What the platform does" facts in one illustrated band, each with a small drawing;
+2. a small drawing on each guide card, taken from the page it opens;
+3. the seven questions grouped by Reading, Writing, Publishing, AI and formats, and Licensing, with
+   an icon per group and each answer in a native accordion.
+
+The facts, questions, answers, links, anchors and search entries must not change.
+
+## Decision
+
+- Keep the semantic list and the existing `.feature-grid` class, and add a `.feature-band` wrapper
+  class for the visual band. The band uses the existing grid tracks, so the old column behaviour
+  and `test_home_feature_grid_keeps_the_base_columns` are preserved. The gap and the outer border
+  paint the separators from `--border`; each cell loses its own border and radius. No fact changes.
+- Use four existing or new inline icons in the feature marks, one per fact: `chapter` for the
+  manuscript and its editions, `check` for the checks, `shield` for verification and `door` for the
+  open, free platform. `chapter` and `door` are added to `portal_markup.ICONS`; the other two were
+  already used by the guide pages. Every icon is decorative and `aria-hidden`.
+- Give each of the five existing guide cards a `.guide-thumb` box with one inline SVG miniature of
+  that page's main picture: the manuscript and edition grid (`how-it-works`), the folder and pages
+  (`create`), the release line with the approval check (`publishing`), the two contributors
+  (`contribute`) and the question bubbles (`faq`). Only the five existing cards are changed; no card
+  or link is added. The thumbnails are decorative (`aria-hidden="true"`, `focusable="false"`), so
+  the card keeps its single accessible name, title, description and arrow.
+- Group the FAQ into five `.faq-topic` groups with `role="group"` and `aria-labelledby` pointing at
+  the visible group heading. The group headings are real `h2` elements with a small `note`-coloured
+  icon: Reading (`editions`), Writing (`pencil`), Publishing (`check`), AI and formats (`hash`) and
+  Licensing (`shield`).
+- Each answer is a native `<details class="faq-item">` with the question as its `<summary>`. No
+  JavaScript and no scripted accordion is added. The plus/minus marker is a CSS pseudo-element; the
+  closed state is the default.
+- Keep one markdown `##` heading per question, visually hidden with `.faq-anchor`, so the existing
+  question IDs and Quarto's one-search-entry-per-question index keep working. Quarto indexes
+  rendered headings, not `<summary>` text, and a heading placed in raw HTML is not an indexed
+  heading; a markdown heading is therefore the only supported way to keep the seven entries. The
+  visible control is the summary with the same question text. The hidden heading is clipped rather
+  than removed, so the anchor still resolves and a screen reader reads the question heading before
+  the identical collapsed control.
+- Keep every answer, question and link word for word. The only text change is the removal of the
+  old generic section wrapper; the seven answers, the `llms.txt` link and the order of the search
+  entries are unchanged.
+
+## Components and content
+
+| Component | Page | Content source |
+| --- | --- | --- |
+| Illustrated feature band | `index` | The four existing facts and their existing descriptions. |
+| Guide-card thumbnails | `index` | The five existing guide cards and destinations. |
+| Grouped FAQ | `faq` | The seven existing questions and answers, in their previous reading order. |
+
+The five thumbnails are drawings, not screenshots: no external image, font or library is added, and
+every colour comes from a design token.
+
+## Measurements (Chromium, local Quarto build)
+
+At 360, 390, 768 and 1280 px, in light and dark, `document.documentElement.scrollWidth` equals the
+viewport width on both pages; there is no horizontal page overflow.
+
+| Item | 360 | 390 | 768 | 1280 |
+| --- | --- | --- | --- | --- |
+| Feature band columns | 1 | 1 | 3 | 4 |
+| Feature icon | 18 × 18 | 18 × 18 | 18 × 18 | 18 × 18 |
+| Guide thumbnail box | 56 × 44 | 56 × 44 | 56 × 44 | 56 × 44 |
+| FAQ group icon | 18 × 18 | 18 × 18 | 18 × 18 | 18 × 18 |
+| FAQ summary height | 67.4 | 55 | 55 | 55 |
+| FAQ columns | 1 | 1 | 1 | 2 |
+
+The 360 px summary is taller because "Which formats does a handbook have?" wraps to two lines; both
+values are above the 44 px target. There are five guide thumbnails, five FAQ groups and seven
+`details` elements at every width. The seven question IDs are the same seven slugs as before.
+
+Contrast, from `design.load_tokens()` and `design.contrast_ratio`:
+
+| Pair | Light | Dark |
+| --- | --- | --- |
+| Heading on surface | 14.55 | 12.57 |
+| Muted answer on surface | 5.91 | 7.0 |
+| Group-icon accent on note tint | 7.02 | 8.45 |
+| Feature icon on accent solid | 7.65 | 5.28 |
+
+The decorative guide drawings use the same token palette as the 0107 components; they carry no text
+and therefore no text-contrast requirement.
+
+## Files
+
+| File | Change |
+| --- | --- |
+| `tools/src/handbook_toolkit/render_data/portal/index.qmd` | Feature band wrapper and four feature icons; one thumbnail per guide card. |
+| `tools/src/handbook_toolkit/render_data/portal/faq.qmd` | Five topic groups, group headings and icons, native details/summary, hidden question headings. |
+| `tools/src/handbook_toolkit/render_data/portal/portal.css` | Feature-band separators, guide thumbnail grid, FAQ group card, summary marker and phone rules. |
+| `tools/src/handbook_toolkit/portal_markup.py` | `chapter` and `door` inline icons. |
+| `tools/src/handbook_toolkit/design.py` | `guide-thumb` and `guide-thumb-height` metrics. |
+| `tools/tests/test_portal.py` | New browser test for the band, thumbnails and groups; updated FAQ body-measure and search-order expectations. |
+| `CHANGELOG.md` | `[Unreleased]` `Changed` entry. |
+| `sdd/changes/0111-home-faq-visuals/record.md` | This record. |
+| `sdd/changes/0111-home-faq-visuals/*.png` | Band, guide and FAQ screenshots at 390 and 1280 px, light and dark. |
+
+## Screenshots
+
+Captured from the built portal at 390 and 1280 px, in light and dark. The FAQ capture opens the
+first answer so both the summary and the answer styling are visible.
+
+| Component | 390 light | 390 dark | 1280 light | 1280 dark |
+| --- | --- | --- | --- | --- |
+| Feature band | `features-390-light.png` | `features-390-dark.png` | `features-1280-light.png` | `features-1280-dark.png` |
+| Guide thumbnails | `guides-390-light.png` | `guides-390-dark.png` | `guides-1280-light.png` | `guides-1280-dark.png` |
+| Grouped FAQ | `faq-390-light.png` | `faq-390-dark.png` | `faq-1280-light.png` | `faq-1280-dark.png` |
+
+## Tests
+
+`test_home_feature_band_guide_thumbnails_and_faq_groups` opens `index` and `faq` at 360, 390 and
+1280 px in light and dark. It asserts:
+
+- no page overflow at any width;
+- four feature cells in the band with the existing titles in order, and each mark icon at most
+  18 px;
+- five guide cards with the existing titles in order, each with one decorative thumbnail SVG and
+  `aria-hidden="true"`;
+- five FAQ groups with the expected visible titles and an icon at most 18 px;
+- seven closed `details.faq-item` elements, each with a non-empty summary and answer, and one
+  element for each of the seven old question IDs;
+- the first summary opens on click and its answer becomes visible.
+
+`test_faq_answers_keep_the_body_measure_at_every_width` now opens the `details` elements before
+measuring the answer paragraphs. `test_faq_search_index_keeps_one_titled_entry_per_question` keeps
+the same seven questions and now expects the grouped order (Reading, Writing, Publishing, AI,
+Licensing). `test_home_feature_grid_keeps_the_base_columns` still measures `.feature-grid` and keeps
+its `{600:1, 768:3, 900:4, 991:4, 1280:4}` expectation. `test_home_guides_are_whole_card_links`
+still checks the five whole-card links and their title, description and arrow spans.
+
+## Commands and results
+
+Run in the hub venv (`source /home/ubuntu/hub0111-venv/bin/activate`, editable `tools`, Playwright
+1.60.0, Python 3.12, Quarto 1.11.9), Chromium:
+
+| Command | Result |
+| --- | --- |
+| `python -m handbook_toolkit.portal catalog/catalog.json --output /tmp/opencode/r0111 --engine quarto` | portal built |
+| `python -m unittest test_portal test_design_conformance` | 62 tests, `OK` (164.207 s) |
+| `make check` | 734 tests, `OK` (975.912 s), plus `verify`: 5 checks, 0 problems |
+| `make verify-full` | 7 checks, 0 problems |
+
+Known gaps: the browser assertions run in Chromium only, as the rest of the portal suite does. The
+screenshots are component crops, not full-page captures; the pages themselves were checked for
+overflow at every required width. The hidden question headings duplicate the summary text for
+screen readers, which is the price of keeping Quarto's search entries and the old anchors.
