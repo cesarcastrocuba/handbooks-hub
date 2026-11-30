@@ -2,8 +2,8 @@
 
 Implementer: oc8 (OpenCode). Reviewer and merger: a different agent. Branch
 `feat/0107-portal-visuals` from `main` `93fce09`, rebased onto `25117a5` (the merge of PR 176)
-before handoff. Web only: no manuscript, PDF or Word edition
-change, no version bump, tag or release, and no `STATUS.md` edit.
+and updated after review. Web only: no manuscript, PDF or Word edition change, no version bump, tag
+or release, and no `STATUS.md` edit.
 
 ## Problem
 
@@ -53,7 +53,8 @@ in light and dark themes.
 - Phone rules: below 600 px the transit line becomes one column, the connector runs between
   stations, the dot is 40 px and the icon 18 px. The edition fan, split, tree, owner strip and doors
   become one column, and the tree keeps its own horizontal scroll only if the code line is wider
-  than the screen.
+  than the screen. Door drawings follow the 300:120 viewBox at phone widths, so none is cropped, and
+  every stacked ownership zone keeps its coloured top band as the separator.
 - No motion is added, so the reduced-motion guard is trivially satisfied; the components render
   identically with `prefers-reduced-motion: reduce`. No page transitions are added.
 
@@ -86,8 +87,12 @@ At 768 px the five-step lines use five tracks of 123.8 px and the four-step line
 158.25 px. At 1280 px they use 206.2 px and 261.25 px respectively. The step text, title and meta
 never exceed their own column (`scrollWidth <= clientWidth + 1`).
 
-Door height at 360/390 px is 172.6 px; at 768 px 241.8 px and at 1280 px 222.2 px. All are above
-the 44 px target.
+The "You do" card is content-height instead of stretching to the platform list: 155.1 px against
+457.3 px at 1280, and 198.4 px against 609.1 px at 768. At 360 and 390 px the minimum door height is
+207.8 px and 219.8 px; at 768 px it is 241.8 px and at 1280 px 222.2 px. All are above the 44 px
+target. At phone widths the door drawing box is 315 × 126 px at 360 and 345 × 138 px at 390, the
+300:120 viewBox ratio, so the whole drawing shows. All four ownership zones report a 6 px coloured
+top border at 360 and 390 px.
 
 Contrast, from `design.load_tokens()` and `design.contrast_ratio`: role label and tree-marker
 colours on their tints are 5.48 (note), 5.03 (tip) and 4.57 (warning) in light, and 7.22, 7.96 and
@@ -141,10 +146,28 @@ light and dark. It asserts:
 - every role label uses its token colour in both themes.
 
 `test_home_doors_lead_to_library_create_and_help` checks the three doors at the same widths and
-themes: their hrefs, 44 px targets, an opaque background, the hidden SVG and no overflow.
+themes: their hrefs, 44 px targets, an opaque background, the hidden SVG and no overflow. At phone
+widths it also checks that each drawing box keeps the 300:120 viewBox ratio.
+
+The guide test additionally keeps the "You do" card shorter than the platform list when the split
+is side by side, and checks that every stacked ownership zone has a coloured top border.
 
 `test_guide_pages_show_actions_steps_and_features` now expects the six component classes, keeps the
 step-count arity check and still rejects an unexpanded `{{icon:...}}`.
+
+## Review follow-up
+
+Review of `3eb3592` requested three Minors. All three are fixed in the follow-up commit:
+
+1. The automation split now aligns its columns at the start, so the three-item "You do" card is
+   content-height instead of a large empty tinted area.
+2. The phone door drawing box now follows the SVG viewBox ratio instead of a fixed 90 px height;
+   the book, page and pencil are no longer cropped at 360/390 px.
+3. The phone ownership rule no longer replaces the coloured top border with a dashed separator;
+   all four zones keep their `--c` band when stacked.
+
+The automation-split, ownership-strip and home-door screenshots were re-shot at 390 and 1280 px in
+light and dark. The other six groups are unchanged.
 
 ## Commands and results
 
@@ -153,10 +176,12 @@ Python 3.12, Quarto 1.11.9), Chromium:
 
 | Command | Result |
 | --- | --- |
-| `make check` | 732 tests, `OK` (1291.366 s), plus `verify`: 5 checks, 0 problems |
-| `make verify-full` | 7 checks, 0 problems |
+| `make check` (head `ae0b29a`, before the review fixes) | 732 tests, `OK` (1291.366 s), plus `verify`: 5 checks, 0 problems |
+| `make verify-full` (final review-fix tree) | 7 checks, 0 problems |
+| `python -m unittest test_portal test_design_conformance` (after the review fixes) | 60 tests, `OK` (145.749 s) |
 
 Known gap: the browser assertions run in Chromium only, as the rest of the portal test suite does.
 The screenshots are component crops, not full-page captures; the full pages were checked for
-overflow at every required width but are not committed. The local runs above are on code head
-`ae0b29a`; the pull-request CI run is recorded in the pull request when it finishes.
+overflow at every required width but are not committed. The full `make check` was not rerun after
+the three CSS-only review fixes, as the handoff instruction scoped the rerun to the portal tests;
+CI runs `make check` on the final head. The pull-request CI run is recorded in the pull request.
