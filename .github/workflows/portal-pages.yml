@@ -12,6 +12,15 @@ on:
       - main
     paths:
       - "catalog/**"
+      # Every portal source that changes a rendered page or its assets (change 0101).
+      - "tools/src/handbook_toolkit/render_data/portal/**"
+      - "tools/src/handbook_toolkit/render_data/html/**"
+      - "tools/src/handbook_toolkit/render_data/fonts/**"
+      - "tools/src/handbook_toolkit/design/**"
+      - "tools/src/handbook_toolkit/design.py"
+      - "tools/src/handbook_toolkit/portal*.py"
+      - "tools/scripts/generate_portal_og_image.py"
+      - ".github/workflows/portal-pages.yml"
   # Daily rebuild so the GitHub star counts baked into the pages stay current (issue 141).
   schedule:
     - cron: "23 4 * * *"
