@@ -137,6 +137,12 @@ jobs:
                       test_artifact_optimize test_glossary_build test_portal test_seo; do
             python3 -m unittest discover -s tools/tests -p "$file.py" -v
           done
+      - name: Install the phone-table browsers
+        run: python -m playwright install --with-deps firefox webkit
+      - name: Run the phone-table browser tests
+        run: |
+          cd tools/tests
+          python3 -m unittest test_reading_site.PhoneTableBrowserTests -v
 
   wheel-install:
     runs-on: ubuntu-24.04
@@ -263,6 +269,9 @@ jobs:
           python -m pip install --upgrade pip
           python -m pip install -r requirements-dev.txt -r tools/scripts/requirements-edition-preview.txt
           python -m playwright install --with-deps chromium
+      - name: Install the phone-table browsers
+        if: matrix.book == 'template'
+        run: python -m playwright install --with-deps firefox webkit
       - name: Verify native CSS motion behavior in Chromium
         if: matrix.book == 'template'
         run: python3 -m unittest discover -s tools/tests -p test_reading_site.py -v
