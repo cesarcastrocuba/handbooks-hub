@@ -105,8 +105,9 @@ The known `NativeMotionBrowserTests` flake did not reproduce; no rerun was neede
 
 ## Known gaps
 
-- The audit judges documentation against this commit. The `0105` catalog-batch change is not merged,
-  so the catalog workflow is documented as the single-book run that `main` actually has.
+- The audit judges documentation against this commit. The branch is merged with `origin/main` after
+  PR 176, so the catalog documentation keeps the batch `releases` input from change `0105` and adds
+  the authenticated-verification correction on top of it.
 - `STATUS.md` was not edited (task rule), even though its catalog versions (`v0.6.0`, `v6.0.1`)
   predate the merged catalog (`v0.6.1`, `v6.0.2`, PR 174); the catalog contract and architecture point
   to the catalog as the machine-readable source.

@@ -364,6 +364,39 @@ Reverting a catalog entry to a previous release requires extreme caution due to 
 5. **Merge [Owner]**:
    Owner merges the PR to update the portal.
 
+### 3.3 Updating the catalog for several releases at once
+
+When two or more books are released and redeployed at the same time, move them in one
+`catalog-update` batch. A one-book run verifies every listed release, including that each live
+reading site serves the listed release's HTML; the other book's site already serves its new edition,
+so the run fails with `remote asset exceeds its allowed byte limit`. Applying and verifying the
+whole batch together avoids that false failure.
+
+1. **Dry run the batch [Implementer]**:
+   ```bash
+   gh workflow run catalog-update.yml --repo OWNER/handbooks-hub --ref main \
+     -f releases='solutions-architecture-handbook=v6.0.2, handbook-authoring-and-publishing=v0.6.1'
+   ```
+   Pairs are `slug=tag`, separated by commas or whitespace. Each slug must already be listed and
+   each tag must be an exact stable `vMAJOR.MINOR.PATCH`; a malformed pair, an unlisted slug or a
+   duplicate slug fails the run before anything is applied.
+2. **Check the summary [Implementer]**:
+   The job summary lists each pair with its source repository, one `updated:` or `no-op:` line per
+   pair, then `release verification: OK` and the `make full` result. Verification runs once, on the
+   combined catalog.
+3. **Push the branch [Implementer]**:
+   Repeat the dispatch with `-f dry_run=false`. The workflow pushes one branch
+   `catalog/batch-<run-id>` with a single commit that lists every pair and triggers `ci.yml` on it.
+4. **Review and merge [Reviewer & Owner]**:
+   A different reviewer verifies the links and release evidence, then the Owner merges the pull
+   request. The catalog push triggers `portal-pages` (`HUB-DEC-024`).
+
+If the workflow cannot be used, the manual fallback is the same procedure on a branch: run
+`tools/scripts/update_catalog.py apply` once per book, then run
+`python -m handbook_toolkit.catalog_verification catalog/catalog.json` **once** on the combined
+catalog, then `make full`, and open the pull request. See
+[`catalog-automation.md`](catalog-automation.md) for the rules and the recovery steps.
+
 ---
 
 ## 4. Procedure: Release withdrawal
