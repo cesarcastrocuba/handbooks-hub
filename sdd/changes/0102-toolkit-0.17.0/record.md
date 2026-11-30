@@ -84,7 +84,9 @@ bumped version, fixtures and changelog do not break the toolkit.
 
 ## CI evidence
 
-TBD
+The release head `7874049` passed run `46338614016`; all eight jobs succeeded (`checks`,
+`publication-build`, the three `edition-preview` jobs, `quickstart`, `template-install` and
+`wheel-install`). The commit that adds this evidence is docs-only and changes no runtime file.
 
 ## Known gaps
 
