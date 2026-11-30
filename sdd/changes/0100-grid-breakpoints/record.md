@@ -91,7 +91,9 @@ A cell is `columns / row counts / narrowest text in px`.
 | 7 | 1 / 1×7 / 218 | 1 / 1×7 / 498 | 1 / 1×7 / 730 | 4 / 4+3 / 205.5 | 4 / 4+3 / 219.25 |
 
 At 860 a five-step pipeline is one column and at 1120 a four-step pipeline is `2 × 2` — the
-counts below the moved breakpoints, as on the base; the full run covers all 13 widths.
+counts below the moved breakpoints. These differ from the base, which had three columns at 860
+and four at 1120 (the `Before` column above and `portal.css` at `dfb6357`); the full run covers
+all 13 widths.
 
 The home page is unchanged: `index.html` is byte-identical to `dfb6357` when both builds use the
 same catalog and star counts, and the built diff is `portal.css` plus the four guide HTML files that
