@@ -119,7 +119,14 @@ The first CI run (`46492379687`) failed the `wheel-install` job: its staged-site
 expected 7 packaged `.qmd` files, now 8 with `agents.qmd`. The assertion is updated; the other seven
 jobs passed on that run. The fixed head `19ab5d4` passed run `46496608495` with all eight jobs
 (`checks`, `publication-build`, `quickstart`, `template-install`, `wheel-install` and the three
-`edition-preview` jobs). The last commit adds only this evidence and changes no built file.
+`edition-preview` jobs).
+
+On the review-fix head `5ed796a`, run `46506966989` passed after one rerun. The first
+`publication-build` attempt failed in WebKit on
+`test_reading_site.PhoneTableBrowserTests.test_only_overflowing_table_wrappers_are_tab_stops`
+(`None != '0'`), a timing assertion in the reading-site table script unrelated to the portal page;
+the other seven jobs passed, and the rerun of the failed job passed. The last commit adds only this
+evidence and changes no built file.
 
 ## Review follow-up (oc8 and coordinator, PR 182)
 
