@@ -61,6 +61,8 @@ for pages at different depths and a root-absolute path would break project-page 
 - `ReadingSiteTests.test_every_table_wrapper_becomes_a_named_keyboard_region` covers the
   post-processing: float, callout, captioned bare and nested tables, their labels, the `--bare`
   class and idempotence; a figure wrapper is untouched.
+- `RenderResourceTests.test_package_data_globs_cover_every_render_resource` fails if any file
+  under `render_data/` is not matched by a `package-data` glob; it names the new script explicitly.
 - `PhoneTableBrowserTests.test_only_overflowing_table_wrappers_are_tab_stops` runs in Chromium,
   Firefox and WebKit with five wrappers (three float, one bare, one callout): at 1280 px no wrapper
   has `tabindex` or `role`; at 390 px exactly the four overflowing wrappers have both; a bare
@@ -70,6 +72,24 @@ for pages at different depths and a root-absolute path would break project-page 
   optional point independently of hyphenation.
 - The existing surface, word, shadow and 768/1280 parity test now also asserts that the script
   removes the stop from a fitting wrapper at 768 and 1280.
+
+## Review follow-up (oc8, Request changes at `609fd38`)
+
+- **Major 1 — the script was missing from the wheel.** `tools/pyproject.toml` listed
+  `render_data/html/*.css` and `*.svg` but not `*.js`, so an installed wheel could not stage
+  `html/table-scrollers.js` and `stage_render_resources` failed before Quarto ran. The package data
+  now includes `render_data/html/*.js`. Two guards were added: a unit test compares every file
+  under `render_data/` with the `package-data` globs (it fails for any unlisted file), and the
+  `wheel-install` job now (a) compares every `render_data/` file in the checkout with the built
+  wheel and (b) installs the wheel in an isolated venv and stages every `RESOURCE_NAMES` entry,
+  asserting `html/table-scrollers.js` is present. Locally the built wheel carried all 55 render
+  files and the installed venv staged all 31 resources, including the 1,681-byte script.
+- **Optional 2 — the observer could mark the wrong element.** The `ResizeObserver` observes each
+  wrapper and its table; the callback now resolves
+  `entry.target.closest('.handbook-table-scroller')` before marking, so a table resize re-marks its
+  wrapper and never puts `tabindex`/`role` on the table. The three-engine test grows a fitting
+  table to 600 px at 390 px, asserts the wrapper becomes the stop and the table has neither
+  attribute; with the old callback the test fails (`None != '0'`).
 
 ## Measurement
 
@@ -116,7 +136,10 @@ none is a stop. A bare or callout table that overflows at 390 px is covered by t
 | `tools/src/handbook_toolkit/render_resources.py` | Stages `html/table-scrollers.js`. |
 | `tools/src/handbook_toolkit/build_staging.py` | Inlines the script after the body with the `handbook-table-scrollers` id. |
 | `tools/src/handbook_toolkit/design.py` | `table_scrollers_js()` exposes the packaged script text. |
-| `tools/tests/test_reading_site.py` | The wrapper unit test and the three-engine focus/resize test. |
+| `tools/tests/test_reading_site.py` | The wrapper unit test, the three-engine focus/resize test and the table-resize observer case. |
+| `tools/tests/test_render_resources.py` | The `package-data` glob coverage test. |
+| `tools/pyproject.toml` | `render_data/html/*.js` joins the package data. |
+| `.github/workflows/ci.yml` | `wheel-install` checks every render file in the wheel and stages every `RESOURCE_NAMES` entry from the installed wheel. |
 | `tools/tests/test_build.py` | The inline-script allowlist learns the `handbook-table-scrollers` id. |
 | `CHANGELOG.md` | `[Unreleased]` `Changed` entry. |
 | `sdd/changes/0104-table-focus/record.md` | This record. |
