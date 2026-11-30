@@ -58,7 +58,7 @@ page adds it without new claims, using the audited versions.
 
 | Command | Result |
 | --- | --- |
-| `python -m unittest test_portal.QuartoPortalTests test_portal.PortalSearchMetadataTests -v` | `Ran 26 tests in 138.038s` — `OK` |
+| `python -m unittest test_portal.QuartoPortalTests test_portal.PortalSearchMetadataTests -v` | `Ran 27 tests in 164.877s` — `OK` |
 | `make check` | 'Ran 736 tests in 994.627s' — `OK`; `site-check: 1 page(s), 3 asset(s), all 200`; `VERIFY: 5 check(s), 0 problem(s)` |
 | `make verify-full` | `VERIFY (full): 7 check(s), 0 problem(s)` (documentation links and currency included) |
 
