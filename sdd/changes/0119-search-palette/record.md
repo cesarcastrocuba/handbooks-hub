@@ -66,9 +66,10 @@ search records; the record states this rather than inventing a group.
   Escape closes, and Enter navigates with `?q=alpha`. A 390 px dark run asserts the full-screen
   dialog, the input at the top and no page overflow.
 - `test_portal.py::...::test_search_palette_groups_highlights_and_traps_focus` repeats the portal
-  flow in all three engines, checks the `Sections`/`Pages` groups and total, arrow movement, Escape
-  focus restoration and Enter navigation, and at 390 px in both themes checks the full-screen
-  dialog, no overflow and the active title/excerpt and mark contrast (≥ 4.5:1).
+  flow in Chromium (the only engine installed before the portal test file runs in `publication-build`),
+  checks the `Sections`/`Pages` groups and total, arrow movement, Escape focus restoration and Enter
+  navigation, and at 390 px in both themes checks the full-screen dialog, no overflow and the active
+  title/excerpt and mark contrast (≥ 4.5:1).
 - `test_build.py` keeps the packaged `handbook-search-palette` script id in its allow-list and
   asserts the built page contains the overlay search configuration and the script.
 - `test_design_conformance.py` passes with the new CSS (tokens only, no raw dimensions or colours).
@@ -87,6 +88,8 @@ search records; the record states this rather than inventing a group.
 | `tools/tests/test_search_palette.py` | Book asset and three-engine browser tests. |
 | `tools/tests/test_portal.py` | Portal three-engine browser test. |
 | `tools/tests/test_build.py` | Script id and overlay-config assertions. |
+| `.github/workflows/ci.yml` | Runs the three-engine search palette test after the browsers install. |
+| `tools/scripts/portal_preview.py` | The edition preview opens the palette input instead of Quarto's autocomplete input. |
 | `docs/design.md`, `docs/portal.md` | Palette documentation. |
 | `CHANGELOG.md` | `[Unreleased]` entry. |
 | `sdd/changes/0119-search-palette/*.png` | Screenshots. |
@@ -128,5 +131,6 @@ commits after the pull request is open, so this record does not add a later comm
   the reference palette, not with Tab.
 - Ranking is a simple title/section/text token score, not Fuse's fuzzy score; a query must match every
   token. `limit` is 50.
-- The browser tests run all three engines locally, but this is a Chromium-shaped DOM/CSS design; no
-  separate Safari hardware was used.
+- The portal browser test runs in Chromium; the book palette test runs in Chromium, Firefox and
+  WebKit. The `publication-build` workflow runs the book test after installing all three browsers.
+  No separate Safari hardware was used.

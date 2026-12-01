@@ -139,6 +139,8 @@ jobs:
           done
       - name: Install the phone-table browsers
         run: python -m playwright install --with-deps firefox webkit
+      - name: Run the search palette browser tests
+        run: python3 -m unittest discover -s tools/tests -p "test_search_palette.py" -v
       - name: Run the phone-table browser tests
         run: |
           cd tools/tests
