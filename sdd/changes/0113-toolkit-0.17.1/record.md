@@ -88,9 +88,10 @@ No full book build was run; CI `edition-preview` covers the books.
 
 ## CI evidence
 
-The release head `73b4ebc` passed run `46541003950`; all eight jobs succeeded (`checks`,
-`publication-build`, `quickstart`, `template-install`, `wheel-install` and the three
-`edition-preview` jobs). The last commit adds only this evidence and changes no built file.
+The release head `0c81923` (review fixes) passed run `46577729991`; all eight jobs succeeded
+(`checks`, `publication-build`, `quickstart`, `template-install`, `wheel-install` and the three
+`edition-preview` jobs). The earlier release head `73b4ebc` had also passed run `46541003950`. The
+last commit adds only this evidence and changes no built file.
 
 ## Review follow-up (oc8, PR 186)
 
