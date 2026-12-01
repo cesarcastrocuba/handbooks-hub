@@ -87,7 +87,9 @@ toolkit change.
 
 ## CI evidence
 
-<!-- filled after the PR push -->
+The release head `2d17690` passed run `46629612540`; all eight jobs succeeded (`checks`,
+`publication-build`, `quickstart`, `template-install`, `wheel-install` and the three
+`edition-preview` jobs). The last commit adds only this evidence and changes no built file.
 
 ## Known gaps
 
