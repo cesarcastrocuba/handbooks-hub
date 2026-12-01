@@ -101,10 +101,10 @@ Firefox and WebKit, Quarto 1.11.9).
 
 | Command | Result |
 | --- | --- |
-| `python -m unittest test_search_palette test_portal.QuartoPortalTests.test_search_palette_groups_highlights_and_traps_focus` | 3 tests, `OK` (85.003 s) |
+| `python -m unittest test_search_palette test_portal.QuartoPortalTests.test_search_palette_groups_highlights_and_traps_focus` | 3 tests, `OK` (76.428 s) after the review fixes |
 | `python -m unittest test_build` | 35 tests, `OK` (554.719 s) |
 | `python -m unittest test_design_conformance test_search_palette` | 16 tests, `OK` (21.054 s) |
-| `make check` | `Ran 748 tests in 2528.798s`, `OK`; `site-check: 1 page(s), 3 asset(s), all 200`; `VERIFY: 5 check(s), 0 problem(s)` |
+| `make check` | `Ran 748 tests in 2245.043s`, `OK`; `site-check: 1 page(s), 3 asset(s), all 200`; `VERIFY: 5 check(s), 0 problem(s)` (review-fix head) |
 | `make verify-full` | `VERIFY (full): 7 check(s), 0 problem(s)` |
 
 No full book build was run; `edition-preview` covers the books.
@@ -115,6 +115,20 @@ Viewport captures with the palette open after searching `format`, at 1280 and 39
 dark: `search-1280-light.png`, `search-1280-dark.png`, `search-390-light.png`,
 `search-390-dark.png`. The 390 px dialog fills the 390 × 844 viewport; the input is at the top; the
 page reports `scrollWidth` 390.
+
+## Review follow-up (PR 191)
+
+- **Major 1 — keys handled twice.** `onPaletteKey` is attached only to the palette root; the input
+  no longer has its own listener. The handler ignores arrows and Enter unless the input is the
+  target, so Enter on the close button still closes. The portal test now asserts that one
+  `ArrowDown` selects exactly the second result, one `ArrowUp` returns to the first, and `Tab`
+  moves from the input to the close button (Shift+Tab returns).
+- **Minor 2 — repeated HTML parsing.** `loadIndex` normalises title, section, text and crumbs once
+  into `paletteTitle`, `paletteSection`, `paletteText` and `paletteCrumbs`; scoring, excerpts,
+  grouping and sorting read those cached strings, so a keystroke no longer re-parses every record.
+- **Minor 3 — Home/End caret.** Plain `Home`/`End` now keep their text-input caret behaviour; the
+  result list uses `Ctrl`/`Cmd`+`Home`/`End`. The portal test asserts Home and End move the caret
+  to 0 and 6 without changing the active result.
 
 ## CI evidence
 
