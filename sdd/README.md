@@ -10,6 +10,9 @@ formatting or dependency-bump changes do not need one; the commit and pull reque
 3. **Tasks** — work packages with exclusive write sets, dependencies and status.
 4. **Evidence** — exact commit, commands, results, checks not run and review findings.
 
+A change that alters documented behaviour, a version or a workflow also updates the documentation and
+the portal pages it describes, or records why none is affected, as required by [`AGENTS.md`](../AGENTS.md).
+
 A change record is closed when the owner merges it and the evidence names the reviewed commit. Keep
 it as durable history; do not rewrite it after closure. A later change supersedes it with a new ID.
 
