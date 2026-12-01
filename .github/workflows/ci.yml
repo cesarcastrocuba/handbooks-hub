@@ -131,14 +131,14 @@ jobs:
           python3 -m unittest discover -s tools/tests -p test_tables_figures_build.py -v
       - name: Copy and build the template in a temporary repository
         run: python3 -m unittest discover -s tools/tests -p test_template.py -v
+      - name: Install the phone-table and theme browsers
+        run: python -m playwright install --with-deps firefox webkit
       - name: Run the remaining Quarto-dependent test files
         run: |
           for file in test_numbering_parity test_appendices_document_control \
                       test_artifact_optimize test_glossary_build test_portal test_seo; do
             python3 -m unittest discover -s tools/tests -p "$file.py" -v
           done
-      - name: Install the phone-table browsers
-        run: python -m playwright install --with-deps firefox webkit
       - name: Run the phone-table browser tests
         run: |
           cd tools/tests
