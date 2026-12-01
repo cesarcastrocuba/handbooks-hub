@@ -94,8 +94,8 @@ Run in `/home/ubuntu/github/hub-0120` with `/home/ubuntu/hub0120-venv` (editable
 | --- | --- |
 | Page-transition tests, 5 consecutive runs (portal content test, book content/theme test, hash test) | all `OK` |
 | Theme reveal tests, 3 consecutive runs (portal and book) | all `OK` |
-| `make check` | 752 tests, `OK` (2325.507 s), plus `verify`: 5 checks, 0 problems |
-| `make verify-full` | 7 checks, 0 problems |
+| `make check` (merged tree) | 755 tests, `OK` (1182.383 s), plus `verify`: 5 checks, 0 problems |
+| `make verify-full` (merged tree) | 7 checks, 0 problems |
 
 No full book build was run. `publication-build` installs Firefox before the portal theme test in
 CI; the local runs used the same Playwright version and all three engines.
