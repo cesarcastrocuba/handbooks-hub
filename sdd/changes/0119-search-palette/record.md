@@ -130,6 +130,15 @@ page reports `scrollWidth` 390.
   result list uses `Ctrl`/`Cmd`+`Home`/`End`. The portal test asserts Home and End move the caret
   to 0 and 6 without changing the active result.
 
+## Merge with change 0118
+
+`origin/main` at `cc70843` (change 0118, theme transition) was merged on top of the review fixes.
+Both features are kept: `search-palette.js` and `theme-transition.js` are both resource names, both
+are injected after the body in books and portal, both CI steps run, and the changelog and design
+entries sit side by side. The palette and theme browser tests pass together (4 tests, `OK`, 82.096 s),
+and `make check` reports 751 tests, `OK` (2381.917 s). The known `NativeMotionBrowserTests` flake
+reproduced once in the first run and passed on rerun.
+
 ## CI evidence
 
 The final CI run is recorded in the pull request. The task asked not to push CI-evidence-only
