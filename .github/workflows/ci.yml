@@ -139,6 +139,8 @@ jobs:
                       test_artifact_optimize test_glossary_build test_portal test_seo; do
             python3 -m unittest discover -s tools/tests -p "$file.py" -v
           done
+      - name: Run the search palette browser tests
+        run: python3 -m unittest discover -s tools/tests -p "test_search_palette.py" -v
       - name: Run the phone-table browser tests
         run: |
           cd tools/tests
