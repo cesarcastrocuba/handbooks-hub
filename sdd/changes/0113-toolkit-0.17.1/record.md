@@ -114,3 +114,14 @@ last commit adds only this evidence and changes no built file.
   say the tag is pending.
 - The `0104` browser evidence covers the reading site; no new PDF, Word or Markdown measurement was
   needed because the change does not touch those builders.
+
+## Tag
+
+The annotated tag `toolkit-v0.17.1` is object `a059696abe3ca415f530a800ee167efa94e1adf5`, created by
+the coordinator after the Owner's approval (`HUB-DEC-047`) on 2026-12-01, and points at the merge
+commit `e491dcec26289a3ec4abf3b46a984fa1cfa75b3d` (PR 186). Verified with
+`git ls-remote origin 'refs/tags/toolkit-v0.17.1*'`, which reported the tag object and the peeled
+commit, and with `git cat-file -p toolkit-v0.17.1`.
+
+The Files table above describes the release preparation, when the tag was still pending; this
+section records the later tag. No version file, built payload or book repository changed with it.
