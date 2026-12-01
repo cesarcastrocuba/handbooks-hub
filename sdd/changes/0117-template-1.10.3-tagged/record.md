@@ -50,7 +50,9 @@ It returned `1ef9808c67468383f3a4e8a3daa737637a321edd refs/tags/template-v1.10.3
 
 ## CI evidence
 
-<!-- filled after the PR push -->
+The head `922308d` passed run `46675070927`; all eight jobs succeeded (`checks`, `publication-build`,
+`quickstart`, `template-install`, `wheel-install` and the three `edition-preview` jobs). The last
+commit adds only this evidence and changes no built file.
 
 ## Known gaps
 
