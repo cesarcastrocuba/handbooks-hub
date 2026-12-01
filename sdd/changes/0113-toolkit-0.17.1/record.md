@@ -40,9 +40,9 @@ change: table wrappers become a `tabindex="0"`/`role="region"` stop only while t
 phone, and callout and bare tables get the same wrapper, label, edge shadow and focus ring as
 captioned tables. The PDF, Word, Markdown and source payloads are unchanged.
 
-Books are **not** re-released for this patch. The Owner decided on 2026-11-30 that the sample and
-the Solutions Architecture Handbook pick `0.17.1` up in their next content edition; this change
-does not touch either book repository.
+Books are **not** re-released for this patch. `HUB-DEC-047` records the Owner's decision of
+2026-11-30 that the sample and the Solutions Architecture Handbook pick `0.17.1` up in their next
+content edition; this change does not touch either book repository.
 
 ## Template
 
@@ -66,6 +66,9 @@ status statements.
 | `docs/architecture.md` | Toolkit scope, context node and build-stack row move to `0.17.1` (tag pending). |
 | `docs/design.md` | Current toolkit statement moves to `0.17.1` (release prepared; tag pending). |
 | `docs/implementation-plan.md` | Contract summary and Appendix A name `0.17.1`. |
+| `docs/decisions.md` | `HUB-DEC-047`: the books are not re-released only for the table-focus fix, they pick `0.17.1` up in their next content edition, and the Owner approved the tag after review and merge. |
+| `tools/src/handbook_toolkit/render_data/portal/stack.qmd` | The three live "Under the hood" toolkit rows name `0.17.1`. |
+| `tools/tests/test_portal.py` | The stack page test asserts every toolkit row equals `handbook_toolkit.__version__`. |
 | `sdd/changes/0113-toolkit-0.17.1/record.md` | This record. |
 
 ## Commands and results
@@ -77,8 +80,9 @@ Quarto 1.11.9).
 | --- | --- |
 | `handbook-toolkit version` | `handbook-toolkit 0.17.1` |
 | `python -m unittest discover -s tools/tests -p 'test_cli.py' -v` | 9 tests, `OK` (0.549 s) |
-| `make check` | `Ran 739 tests in 1715.794s`, `OK`; `site-check: 1 page(s), 3 asset(s), all 200`; `VERIFY: 5 check(s), 0 problem(s)` |
-| `make verify-full` | `VERIFY (full): 7 check(s), 0 problem(s)` (documentation links and currency included) |
+| `make check` | `Ran 739 tests in 1715.794s`, `OK`; `site-check: 1 page(s), 3 asset(s), all 200`; `VERIFY: 5 check(s), 0 problem(s)` (before the review fixes) |
+| `python -m unittest test_cli test_build test_portal` (review head) | 95 tests, `OK` (704.146 s) |
+| `make verify-full` | `VERIFY (full): 7 check(s), 0 problem(s)` (documentation links and currency included, after the review fixes) |
 
 No full book build was run; CI `edition-preview` covers the books.
 
@@ -88,11 +92,23 @@ The release head `73b4ebc` passed run `46541003950`; all eight jobs succeeded (`
 `publication-build`, `quickstart`, `template-install`, `wheel-install` and the three
 `edition-preview` jobs). The last commit adds only this evidence and changes no built file.
 
+## Review follow-up (oc8, PR 186)
+
+- **Major 1 — stack page version.** The three `handbook-toolkit` rows of `stack.qmd` now read
+  `0.17.1`, and `test_stack_page_is_mobile_first_and_links_the_docs` asserts each row equals
+  `handbook_toolkit.__version__`, so the next bump cannot miss it. A grep of `render_data/portal`
+  leaves only the agents page's `0.17.0` card, which is the template pin and stays.
+- **Major 2 — Owner decision recorded.** `docs/decisions.md` gains `HUB-DEC-047` (Approved) with the
+  Owner's words and the no-book-re-release decision; `STATUS.md`, `CHANGELOG.md` and this record cite
+  it instead of an unrecorded "Owner decision".
+- **Minor 3 — prepared, not merged.** `STATUS.md` and `README.md` say `0.17.1` is prepared; the
+  coordinator updates them to "merged and tagged" after the tag.
+
 ## Known gaps
 
 - The template and the agents page keep the `0.17.0` pin until the next template release.
 - The two book repositories are not re-released; they stay on `0.17.0` until their next content
-  edition (Owner decision 2026-11-30).
+  edition (`HUB-DEC-047`).
 - The tag `toolkit-v0.17.1` and any Owner approval are outside this change; the status statements
   say the tag is pending.
 - The `0104` browser evidence covers the reading site; no new PDF, Word or Markdown measurement was
