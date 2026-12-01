@@ -91,10 +91,18 @@ The release head `2d17690` passed run `46629612540`; all eight jobs succeeded (`
 `publication-build`, `quickstart`, `template-install`, `wheel-install` and the three
 `edition-preview` jobs). The last commit adds only this evidence and changes no built file.
 
+## Mirror and tag
+
+The coordinator exported the merged template, published the mirror
+`cesarcastrocuba/handbooks-template` at commit `89fd6b3` and created `template-v1.10.3` (tag object
+`1ef9808`) on 2026-12-01, after the Owner's approval (`HUB-DEC-048`). `git ls-remote` on the mirror
+returns the tag object and the peeled commit `89fd6b31a27127606a25841ae16ed27ff9344a8d`. The hub
+documentation update is change `0117`.
+
 ## Known gaps
 
-- This change does not push the mirror or create `template-v1.10.3`; the coordinator does that after
-  the merge.
+- The mirror push and tag were completed by the coordinator after the merge (tag object `1ef9808`,
+  mirror commit `89fd6b3`); the release pull request itself did not push the mirror.
 - Existing book repositories keep their current pin and edition (`HUB-DEC-047`).
 - The template version is not stored in a machine-readable field; the test uses the
   `# Book template X.Y.Z` heading of `template/book/README.md`, which is the documentation-currency
