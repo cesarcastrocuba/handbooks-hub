@@ -15,10 +15,12 @@ The Owner reviewed the reading-site sketches and chose sidebar option A, the con
 slide" page transition, the chapter header and the phone bars (`HUB-DEC-050`, quote "1. transición
 con deslizamiento 2. opción a 3. 4 y 5 con los cambios"). This change implements the sidebar and the
 phone bars; changes `0120` (transition) and `0122` (chapter header) implement the other two and
-reference the same decision. Change `0118` (theme reveal, PR 192) merged as `cc70843` while PR 193
-was in CI; `origin/main` was merged and the shared injection list keeps both scripts. Change `0119`
-(search palette, PR 191) was still open. This change keeps its script in a new file and its CSS in a
-delimited section, and reuses Quarto's controls so it does not duplicate them.
+reference the same decision. Change `0118` (theme reveal, PR 192) merged as `cc70843` while PR 193 was in CI; change `0119`
+(search palette, PR 191) merged as `597399f` during the review. `origin/main` was merged and the
+shared injection list keeps all four scripts (`table-scrollers`, `search-palette`,
+`theme-transition`, `reading-nav`). The phone search button now opens the `0119` palette when its
+script is present and falls back to Quarto search otherwise. This change keeps its script in a new
+file and its CSS in a delimited section, and reuses Quarto's controls so it does not duplicate them.
 
 ## Change
 
@@ -44,6 +46,8 @@ Part 2, phone bars at 768 px and below:
 
 - A fixed top bar reuses Quarto's own `.quarto-btn-toggle`, `.quarto-search-button` and
   `.quarto-color-scheme-toggle` (moved, not cloned), with the current page title in an ellipsis span.
+  Search requests the `0119` palette when `handbook-search-palette` is present, by activating
+  Quarto's `#quarto-search` opener that the palette listens for, and falls back to Quarto search.
   The theme control gets a drawn half-circle because Quarto only paints its icon inside its navbar
   and sidebar containers.
 - A 2 px fixed reading-progress line follows the page scroll; the body and the offcanvas sidebar
@@ -59,7 +63,7 @@ Part 2, phone bars at 768 px and below:
 ## Review findings
 
 The oc8 review of `794b75a` requested changes; all were addressed before handoff: `origin/main`
-merged; the fixture uses a real `appendices:` section and the screenshots were retaken; the built
+merged (including `0118` and `0119`); the fixture uses a real `appendices:` section and the screenshots were retaken; the built
 page asserts `id="handbook-reading-nav"`; the moved theme toggle has a switching-fixture test; short
 pages are marked on load; `docs/design.md` keeps the 2026-12-01 date; numeric chapter numbers are
 zero-padded; the hidden bottom bar is `inert`; the next title drops its number; the docs say 90% of
@@ -75,7 +79,7 @@ bar transition; and a direct `/` load marks the index link.
 | `tools/src/handbook_toolkit/design.py` | `READING_METRICS` values for the new styles. |
 | `tools/src/handbook_toolkit/render_resources.py` | Stages `reading-nav.js` in the wheel and build workspace. |
 | `tools/src/handbook_toolkit/build_staging.py` | Injects the script as `handbook-reading-nav` after the body. |
-| `tools/tests/test_reading_site.py` | Eight Playwright tests: marks/counts/real appendices/zero padding/current, read persistence, short page, root URL, blocked storage, phone bars at 320/390/768 with inert, moved theme toggle, desktop unchanged. |
+| `tools/tests/test_reading_site.py` | Nine Playwright tests: marks/counts/real appendices/zero padding/current, read persistence, short page, root URL, blocked storage, phone bars at 320/390/768 with inert, moved theme toggle, phone search opening the `0119` palette, desktop unchanged. |
 | `tools/tests/test_build.py`, `tools/tests/test_render_resources.py` | Accept and assert the new script in the built book and the packaged resources. |
 | `docs/design.md` | New "Book navigation and phone bars" section. |
 | `docs/decisions.md` | `HUB-DEC-050` covering changes `0120`, `0121` and `0122`. |
@@ -97,26 +101,26 @@ All Python commands used a dedicated virtual environment (`python3 -m venv ...`,
 
 | # | Command | Result |
 | --- | --- | --- |
-| 1 | `python -m unittest test_reading_site.SidebarAndPhoneBrowserTests -v` on the final code | `Ran 8 tests in 52.396s`, `OK`. |
-| 2 | `make check PYTHON=<venv>/bin/python` on the merged tree and final code | `Ran 756 tests in 2461.980s`, `OK`; `site-check: 1 page(s), 3 asset(s), all 200`; `VERIFY: 5 check(s), 0 problem(s)`. |
+| 1 | `python -m unittest test_reading_site.SidebarAndPhoneBrowserTests` on the final code | `Ran 9 tests in 36.343s`, `OK`. |
+| 2 | `make check PYTHON=<venv>/bin/python` on the merged tree and final code | `Ran 760 tests in 1995.708s`, `OK`; `site-check: 1 page(s), 3 asset(s), all 200`; `VERIFY: 5 check(s), 0 problem(s)`. |
 | 3 | `make verify-full PYTHON=<venv>/bin/python` | `VERIFY (full): 7 check(s), 0 problem(s)`, exit 0; `documentation links: OK` and `documentation currency: OK`. |
-| 4 | `git merge origin/main` after PR 192 merged | Merged `cc70843`; conflicts in `CHANGELOG.md`, `build_staging.py`, `render_resources.py`, `test_build.py` and `test_render_resources.py`, resolved by keeping both scripts; the injection loop now appends `handbook-reading-nav` and `handbook-theme-transition`. |
-| 5 | `python -m unittest test_reading_site.SidebarAndPhoneBrowserTests test_render_resources test_design_conformance` on the merged tree | `Ran 26 tests in 51.657s`, `OK`. |
+| 4 | `git merge origin/main` after PR 192 (`0118`) and PR 191 (`0119`) merged | Merged `cc70843` and `597399f`; conflicts in `CHANGELOG.md`, `build_staging.py`, `render_resources.py`, `test_build.py` (and `test_render_resources.py` for `0118`), resolved by keeping all four scripts: `table-scrollers`, `search-palette`, `theme-transition`, `reading-nav`. |
+| 5 | `python -m unittest test_search_palette` on the merged tree | `Ran 2 tests in 15.838s`, `OK`; the phone search test alone ran in 54.422 s. |
 
 
 Manual Playwright checks during development, from the same fixture: sections/counts `2`, `0/3`,
 `A–C`; scrolling to the end made `1/3` and `1 / 10` and persisted after reload; 320, 390 and 768 px
 had `scrollWidth == innerWidth`; the bottom bar hid at `scrollY=300`, became `inert`, and returned at
 the top and the end; the offcanvas sidebar opened at `top: 50px` with height `794px` in an 844 px
-viewport; the moved theme button switched the body to `quarto-dark`; the search button opened
-Quarto's search.
+viewport; the moved theme button switched the body to `quarto-dark`; the phone search button
+opened the `0119` palette with its input focused and Escape closed it.
 
 ## Evidence
 
 - Branch `feat/0121-sidebar-phone-bars` from `origin/main` `ea62d46` (template 1.10.3, toolkit
   `0.17.1`, change `0116` merged).
-- Eight browser tests pass on the final code (run 1 above).
-- `make check`: 756 tests, `OK`, `VERIFY: 5 check(s), 0 problem(s)` (run 2 above).
+- Nine browser tests pass on the final code (run 1 above).
+- `make check`: 760 tests, `OK`, `VERIFY: 5 check(s), 0 problem(s)` (run 2 above).
 - `make verify-full`: `VERIFY (full): 7 check(s), 0 problem(s)`, exit 0 (run 3 above).
 - `origin/main` `cc70843` (PR 192, change `0118`) merged; the combined tree keeps both scripts and
   passes the focused tests (runs 4 and 5 above).
@@ -133,10 +137,7 @@ Quarto's search.
 - No full book build: the instruction allows at most one and prefers the CI edition preview. The
   screenshots come from a temporary book fixture rendered with the packaged theme and script, not
   from a released book edition.
-- Changes `0118` and `0119` had not merged when the branch was prepared; `0118` merged as
-  `cc70843` and is absorbed. `0119` was still open and owns `test_reading_site.py`,
-  `build_staging.py`, `render_resources.py` and `reading.css`, so `main` must be merged and the
-  tests re-run before handoff if it lands first. The phone search button calls Quarto's own search
-  control, so it opens the `0119` palette once merged.
+- `0118` (`cc70843`) and `0119` (`597399f`) are absorbed; all four scripts are injected. The phone
+  search button opens the `0119` palette when its script is present and falls back to Quarto search.
 - The sidebar progress and read marks count pages in the sidebar; a page reachable only from the
   page navigation but absent from the sidebar would not be counted.
