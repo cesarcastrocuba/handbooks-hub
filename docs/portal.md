@@ -30,7 +30,9 @@ Every output must be new. Generation validates the catalog, stages only packaged
 private directory, disables execution and atomically exposes a complete result. Generation makes
 no network request. Quarto's optional sitemap modification times are omitted through a parsed XML
 step: staging filesystem times are not content history and change between otherwise identical
-builds. No rendered HTML is edited. Repeat-render tests compare every published file byte for byte.
+builds. After the render, `portal_quarto.apply_site_chrome()` writes the phone bars and the guide
+rail into each page (change `0130`); this transform is deterministic and idempotent, and no published
+file is edited by hand. Repeat-render tests compare every published file byte for byte.
 
 ## Site structure
 

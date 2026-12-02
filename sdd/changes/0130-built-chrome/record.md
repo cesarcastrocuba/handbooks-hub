@@ -84,3 +84,20 @@ bottom bar was missing from the first frame of the transition until it ended; a 
 probe showed `#handbook-phone-nav` did not exist yet when `pagereveal` fired.
 
 `make check` and `make full` were not run locally; the CI `checks` job runs them.
+
+## Review fixes
+
+Codex's review of `5f4f3d3` (Request changes) found:
+
+- **Major 1.** At exactly 768 px the phone controls were active but `.handbook-guide-drawer-only` was `display: none`, because the desktop rule used `min-width: 768px`. That rule now starts at `guide-tablet-min` (769 px), so the phone and desktop ranges no longer overlap.
+- **Major 2.** The closed drawer stayed in the focus order: Tab from the phone theme control went into the off-screen guide list. The same was true on the guide pages before this change. Now the closed drawer is `visibility: hidden` at phone widths, so it is out of the focus order and the accessibility tree. With motion allowed, it is hidden only after it has slid out.
+- **Minor.** `docs/portal.md` now describes the post-render chrome transform instead of "No rendered HTML is edited".
+
+New test `test_portal.QuartoPortalTests.test_phone_drawer_opens_up_to_768_px_and_is_out_of_focus_when_closed` covers the home and a guide at 390 and 768 px. It checks:
+
+- six Tabs from the theme control never enter the closed drawer;
+- the menu opens it at x = 0;
+- a link inside it takes focus;
+- Escape closes it, returns focus to the menu and hides it again.
+
+The test fails on the previous CSS (4 of 4 subtests) and passes with the fix.
