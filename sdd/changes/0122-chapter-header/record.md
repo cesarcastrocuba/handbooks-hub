@@ -66,6 +66,17 @@ section passing a quarter of the viewport as `is-current`, the ones above as `is
 the position label, coalescing work in `requestAnimationFrame`. It adds no animation. Without the
 script the links still navigate; no count or layout depends on it.
 
+## Merge with change 0121
+
+`origin/main` merged change `0121` (book sidebar and phone bars) at `8339ad9` while this pull request
+was open. Both changes inject scripts in `build_staging.py`; the merge keeps one loop that injects
+`handbook-reading-nav`, `handbook-search-palette`, `handbook-chapter-header` and
+`handbook-theme-transition`, and `test_build.py` allows all four ids. The phone bar reads its title
+from `#title-block-header .title`, which this change keeps in place inside the header, so the bar
+shows `3 Architecture Decisions`. The screenshots and the sample build below come from the merged
+tree: at 1280 px the header sits beside the sidebar's marks and progress line, and at 390 px it sits
+below the phone bar and above the fixed Back/Next bar.
+
 ## Tests
 
 - `tools/tests/test_chapter_header.py` runs six unit tests on a fixture page that already carries the
@@ -108,7 +119,8 @@ Quarto 1.11.9).
 | `python -m unittest test_chapter_header` | 7 tests, `OK` (6.2 s), including the Chromium browser test after the review of the track layout |
 | `python -m unittest test_design_conformance test_chapter_header` | 21 tests, `OK` |
 | `python -m unittest test_build.BuildTests.test_builds_verified_seven_file_directory_and_source_comment` | 1 test, `OK` (30.2 s) |
-| `make check` | `Ran 758 tests in 2070.639s`, `OK`; `site-check: 1 page(s), 3 asset(s), all 200`; `VERIFY: 5 check(s), 0 problem(s)` |
+| `make check` (before the `0121` merge) | `Ran 758 tests in 2070.639s`, `OK`; `site-check: 1 page(s), 3 asset(s), all 200`; `VERIFY: 5 check(s), 0 problem(s)` |
+| `python -m unittest test_chapter_header test_reading_site` (merged tree) | 36 tests, `OK` (122.6 s) |
 | `make verify-full` | `VERIFY (full): 7 check(s), 0 problem(s)` |
 | `PYTHONPATH=tools/src python -m handbook_toolkit build-book --repo ../handbook-solutions-architecture --commit c8e594c --output /tmp/opencode/sa-0122 --preview --version 6.0.1-preview --mode chapter` | exit 0, `/tmp/opencode/sa-0122: OK`; 19 chapters and 11 appendices checked, 0 problems |
 
@@ -118,7 +130,9 @@ Captured from the sample Solutions Architecture build (`c8e594c`, this branch's 
 `--mode chapter --preview --version 6.0.1-preview`) of
 `manuscript/chapters/ch03-architecture-decisions.html`, at 1280 and 390 px in light and dark:
 `chapter3-1280-light.png`, `chapter3-1280-dark.png`, `chapter3-390-light.png`,
-`chapter3-390-dark.png`. The page shows `Chapters / Chapter 3 of 19`, `22 min read`, `7 sections`,
+`chapter3-390-dark.png`. They are captured from the build of the merged tree, so the 1280 px views
+show the `0121` sidebar marks and the 390 px views show its phone bar and Back/Next bar. The page
+shows `Chapters / Chapter 3 of 19`, `22 min read`, `7 sections`,
 `1 worked example`, seven track items and four rail items; `scrollWidth` equals the viewport width at
 1280, 390 and 320 px and no page error was logged. The same build gives `Appendices / Appendix B`
 with 15 track items on appendix B, and front matter and the analytic index have no header.
