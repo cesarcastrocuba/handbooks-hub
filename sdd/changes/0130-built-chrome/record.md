@@ -101,3 +101,8 @@ New test `test_portal.QuartoPortalTests.test_phone_drawer_opens_up_to_768_px_and
 - Escape closes it, returns focus to the menu and hides it again.
 
 The test fails on the previous CSS (4 of 4 subtests) and passes with the fix.
+
+The first version of this fix delayed the hide with a literal `0s` duration, which the design
+conformance test rejects (Agy, during the PR 205 review). The delay is now
+`visibility {{motion-normal-ms}} step-end`: the drawer stays visible for the slide-out and is hidden
+at its end, and `test_design_conformance` passes.
