@@ -31,7 +31,9 @@ HTML, correct the book screenshot sentence, state that Firefox now runs the reve
 - `::view-transition-old(root), ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }`.
 
 The root snapshot stays still, so the header, sidebar and margin TOC do not crossfade. Only the named
-content group moves. A `prefers-reduced-motion: reduce` block sets
+content group moves. The book sidebar (`#quarto-sidebar`) and the fixed phone bars (`#handbook-phone-bar`
+and `#handbook-phone-nav`) are layout siblings outside `#quarto-document-content`, so they have no
+`view-transition-name` and stay still; the book test checks both widths after a transition. A `prefers-reduced-motion: reduce` block sets
 `@view-transition { navigation: none; }`, so the navigation is plain. Browsers without
 cross-document View Transitions ignore the rule and navigate normally. The 150/220 ms and `ease`
 values are `page_out_ms`, `page_in_ms` and `page_easing` motion tokens.
@@ -74,7 +76,7 @@ theme is applied instantly, so the next click still works.
 | `tools/src/handbook_toolkit/design/tokens.json`, `schemas/design-tokens.schema.json` | `page_out_ms`, `page_in_ms`, `page_easing`. |
 | `tools/src/handbook_toolkit/design.py` | `page_transition_js()` loader. |
 | `tools/src/handbook_toolkit/render_resources.py`, `build_staging.py`, `portal_quarto.py` | Package and include both scripts. |
-| `tools/tests/test_reading_site.py` | Page/theme browser tests, hash and throwing-API tests, figure and motion assertions. |
+| `tools/tests/test_reading_site.py` | Page/theme browser tests, hash and throwing-API tests, figure and motion assertions, and the sidebar/phone-bar transition assertion. |
 | `tools/tests/test_portal.py` | Portal page-transition and theme tests; local asset assertion. |
 | `tools/tests/test_build.py` | Both script ids in the built book HTML. |
 | `tools/tests/test_render_resources.py`, `.github/workflows/ci.yml` | Wheel coverage for the new script. |
@@ -112,8 +114,10 @@ CI; the local runs used the same Playwright version and all three engines.
   Firefox completes the same navigation without the cross-document transition.
 - The hash test follows `#figure`, which Quarto canonicalizes to `/#figure`; the transition is
   skipped and the page still reaches the hash.
-- The theme tests confirm the class, the content `none` name and the theme switch, including after a
-  page navigation.
+- The sidebar/phone test navigates at 1280 px and 390 px: the content keeps `handbook-content`, the
+  sidebar and both fixed bars report `none`, the old content animation is present, and both bars
+  remain after the navigation. The theme tests confirm the class, the content `none` name and the
+  theme switch, including after a page navigation.
 
 ## Known gaps
 
