@@ -11,6 +11,7 @@ Write set:
 - `tools/scripts/visual_audit.py`;
 - `tools/tests/test_site_chrome.py` (new), `test_reading_site.py`, `test_portal.py`,
   `test_chapter_header.py` and `test_visual_audit.py`;
+- `tools/tests/test_build.py` and `tools/scripts/portal_preview.py` (CI follow-up);
 - `docs/design.md`, `docs/portal.md` and `CHANGELOG.md`;
 - this record.
 
@@ -106,3 +107,8 @@ The first version of this fix delayed the hide with a literal `0s` duration, whi
 conformance test rejects (Agy, during the PR 205 review). The delay is now
 `visibility {{motion-normal-ms}} step-end`: the drawer stays visible for the slide-out and is hidden
 at its end, and `test_design_conformance` passes.
+
+CI on `6a23365` failed in two jobs, and both are fixed:
+
+- `publication-build`: `test_build` still asserted that no page has a `rel="expect"` link, which was the rule from change `0046`. It now requires exactly one link, to `#handbook-phone-nav`, with `blocking="render"` and the motion media guard, on every page with the bottom bar. Pages without the bar still have none. It passes locally in 80 s.
+- `edition-preview (template)`: `portal_preview.py` clicked the phone-bar search button at desktop widths too. The bar is now in the markup at every width and hidden by CSS, so the click timed out. The script now takes the visible button (`:visible`) and falls back to the Quarto search. A local run exits 0.
