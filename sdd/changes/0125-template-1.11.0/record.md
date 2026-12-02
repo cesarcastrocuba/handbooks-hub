@@ -11,7 +11,7 @@ merged. The Owner answered:
 - "Apruebo la etiqueta". This approves the tag `toolkit-v0.18.0` on `76e6cbdefc73d6b521a79d79c3e5836f15bd3a86`. The coordinator pushed it as an annotated tag, object `e6e73e03aabaa9e7aad86aa29e44e0b8c2f5a2b0`.
 - "Template y ediciones nuevas". Template `1.11.0` pins `0.18.0`, and the sample and the Solutions Architecture Handbook each publish a new edition on `0.18.0`.
 
-`HUB-DEC-051` records both answers. The template tag and each book's release tag still need the Owner's approval in the chat.
+`HUB-DEC-051` records both answers. At preparation time the template and book tags still needed approval; the Owner subsequently approved all three on 2026-12-02 ("Apruebo las tres"). Change `0126` records their publication.
 
 ## Template 1.11.0
 
@@ -45,9 +45,16 @@ The standard profile stays `1.1.0`. No workflow changes.
 
 ## Commands and results
 
-Recorded in the pull request; CI runs `make check`, the template install and the three edition previews.
+| Evidence | Result |
+| --- | --- |
+| Implementer local `test_template`, `test_doc_currency`, `test_cli` ([PR 198](https://github.com/cesarcastrocuba/handbooks-hub/pull/198)) | OK; counts and timings were not recorded in the PR body. |
+| Implementer local `verify --full` (PR 198) | 7 checks, 0 problems. |
+| Antigravity independent review: `python -m unittest test_template test_doc_currency test_cli test_portal` | 108 tests in 261.093s, OK, 0 skipped ([review](https://github.com/cesarcastrocuba/handbooks-hub/pull/198#issuecomment-7345780516)). |
+| Antigravity independent review: `handbook-toolkit --root /home/ubuntu/github/hub-rev198 verify --full` | 7 checks, 0 problems. |
+| [PR 198 CI run 46878876150](https://github.com/cesarcastrocuba/handbooks-hub/actions/runs/46878876150), HEAD `9f1263e8d54dcf9d261368b2a416cd4cbb4c26ff` | All eight jobs succeeded, including template install and the three edition previews. |
+| Template export from merge `b96ad3a2f180a65761f454bd1e1aaf81bd5e06e7` and `diff -r` against mirror `df43b4b90fb0b3566ef92ba9499322dc6e2d2ecb` (rechecked in change `0126`) | Identical; exit 0. Tag `template-v1.11.0`, object `81b8b7175fc4aec1f733f293ce088510a230abb5`. |
 
 ## Known gaps
 
-- The template tag and the book release tags are not part of this change.
+- The template tag and book release tags were published after this change; change `0126` records the approval, mirror and release evidence.
 - The `0123` payload-table wording and the scope of the `0121` changelog sentence (Antigravity's Optional findings 1–2 on PR 197) are accepted as they are: each entry is accurate for its change.
