@@ -7,7 +7,8 @@ approved on 2026-12-02 ("apruebo todo").
 Write set:
 
 - `tools/src/handbook_toolkit/reading_site.py`, `design.py` and `portal.py`;
-- `render_data/html/handbook.css`;
+- `render_data/html/handbook.css` and `render_data/portal/portal.css`;
+- `chapter-desktop-after.png`;
 - `tools/scripts/visual_audit.py`;
 - `tools/tests/test_chapter_header.py`;
 - `docs/design.md` and `CHANGELOG.md`;
@@ -60,3 +61,11 @@ capture --strict`.
 first and the rail is under it.
 
 `make check` and `make full` were not run locally; the CI `checks` job runs them.
+
+## Review fixes
+
+Agy's review of PR 205 stopped at its quota, before a verdict. It had already noted three points, all fixed here:
+
+- the write set did not list `portal.css` or `chapter-desktop-after.png`;
+- the portal `.version` was not on tabular figures;
+- a rail without a track (a chapter with no sections) kept its left border, or its top border when stacked, with nothing to separate. `.handbook-chapter-rail:only-child` now drops the border and the padding. `test_chapter_header` checks this at 1280 and 390 px.
