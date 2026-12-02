@@ -229,7 +229,7 @@ jobs:
               assert config["project"]["type"] == "website"
               assert (site / "design.qmd").is_file()
               assert len(list(site.glob("*.qmd"))) == 9
-              assert len(list((site / "handbook-render/fonts").rglob("*.woff2"))) == 7
+              assert len(list((site / "handbook-render/fonts").rglob("*.woff2"))) == 8
           from handbook_toolkit.render_resources import RESOURCE_NAMES, stage_render_resources
           with tempfile.TemporaryDirectory() as directory:
               staged = stage_render_resources(pathlib.Path(directory) / "render")

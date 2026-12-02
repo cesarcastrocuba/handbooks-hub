@@ -8,6 +8,8 @@ Write set:
 
 - `tools/src/handbook_toolkit/design.py` and `render_resources.py`;
 - `render_data/html/handbook.css`, `reading.css`, and `render_data/fonts/inter/Inter-SemiBold.{ttf,woff2}`;
+- `tools/tests/test_portal.py` and `.github/workflows/ci.yml` (packaged web-font count, 7 to 8);
+- `semibold-phone-before-after.png`;
 - `tools/scripts/subset_web_fonts.py` and `tools/scripts/visual_audit.py`;
 - `tools/tests/test_design_conformance.py`;
 - `docs/design.md`, `NOTICE.md` and `CHANGELOG.md`;
@@ -15,7 +17,7 @@ Write set:
 
 ## Context
 
-The design audit raised three findings about code and type:
+The design audit ([change 0127](../0127-visual-audit/record.md)) raised three findings about code and type:
 
 - **F1.** `handbook.css` used 49 numbered placeholders (`{{book-metric-0}}` … `{{book-metric-49}}`)
   111 times. The name did not say what a value was for, so every change invented its own size.
@@ -56,6 +58,11 @@ element and `:where()` instead.
   - every `--z-*` used exists in the scale;
   - no role name ends in a number;
   - Inter 400, 600 and 700 are packaged.
+
+The portal page `design.qmd` is unchanged. `portal_design.py` builds it from `tokens.json` (colours,
+contrast pairs, callouts and type roles), and none of those values changes here. The scale lives in
+`design.py` and is documented in `docs/design.md` "Shared scale"; it reaches the portal page when a
+later change moves a token-backed component onto it.
 
 ## Evidence
 
