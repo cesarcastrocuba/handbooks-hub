@@ -63,8 +63,11 @@ theme is applied instantly, so the next click still works.
   existing native-motion browser test now waits for the scroll reveal to start instead of assuming
   30 ms, which keeps it stable under the longer full-suite load.
 - The page-transition tests inspect `pagereveal`, `document.getAnimations()` for the named content
-  group and the computed `view-transition-name` of the content and header. The theme tests inspect
-  the same-document class and the content's `none` name during the reveal.
+  group and the computed `view-transition-name` of the content, header, sidebar, margin TOC and
+  phone bars. They also compare the header/sidebar/TOC/bar boxes before and after the navigation,
+  assert no `::view-transition-group(root)` animation and sample the cream figure during the book
+  navigation. The theme tests inspect the same-document class and the content's `none` name during
+  the reveal.
 
 ## Files
 
@@ -96,28 +99,32 @@ Run in `/home/ubuntu/github/hub-0120` with `/home/ubuntu/hub0120-venv` (editable
 | --- | --- |
 | Page-transition tests, 5 consecutive runs (portal content test, book content/theme test, hash test) | all `OK` |
 | Theme reveal tests, 3 consecutive runs (portal and book) | all `OK` |
-| `make check` (merged tree) | 755 tests, `OK` (1182.383 s), plus `verify`: 5 checks, 0 problems |
-| `make verify-full` (merged tree) | 7 checks, 0 problems |
+| `make check` (final tree) | 765 tests, `OK` (1231.475 s), plus `verify`: 5 checks, 0 problems |
+| `make verify-full` (final tree) | 7 checks, 0 problems |
 
 No full book build was run. `publication-build` installs Firefox before the portal theme test in
 CI; the local runs used the same Playwright version and all three engines.
 
 ## Evidence
 
-- `book-1280-mid.png` and `book-390-mid.png` are captured about 15 ms into a same-origin `index` to
-  `next` navigation; the navbar is unchanged while old and new content cross-fade and slide.
-- The Chromium test sees `pagereveal` with a view transition, a `handbook-page-out` animation of
-  150 ms on `::view-transition-old(handbook-content)`, and no old/new root snapshots in the
-  animation set. The static stylesheet assertion covers the 220 ms `handbook-page-in` keyframe.
+- `book-1280-mid.png` and `book-390-mid.png` are captured from a real Quarto book fixture with the
+  sidebar, margin TOC and phone bars, during a same-origin `three` to `references` navigation. The
+  capture slows the view-transition playback to keep the frame mid-animation; the sidebar, TOC and
+  fixed bars remain in place while old and new content cross-fade and slide.
+- The Chromium book test sees `pagereveal` with a view transition, a `handbook-page-out` animation
+  of 150 ms on `::view-transition-old(handbook-content)`, no old/new root snapshots and no
+  `::view-transition-group(root)` animation. The static stylesheet assertion covers the 220 ms
+  `handbook-page-in` keyframe and the root group rule. The cream figure sample is on the book page
+  during the navigation, not on a website fixture.
 - The content computed name is `handbook-content`; the navbar/header computed name is `none`.
 - Reduced motion navigates with `pagereveal` reporting no view transition and no animations.
   Firefox completes the same navigation without the cross-document transition.
 - The hash test follows `#figure`, which Quarto canonicalizes to `/#figure`; the transition is
   skipped and the page still reaches the hash.
 - The sidebar/phone test navigates at 1280 px and 390 px: the content keeps `handbook-content`, the
-  sidebar and both fixed bars report `none`, the old content animation is present, and both bars
-  remain after the navigation. The theme tests confirm the class, the content `none` name and the
-  theme switch, including after a page navigation.
+  header, sidebar, margin TOC and both fixed bars report `none`, their boxes are unchanged before
+  and after the navigation, the old content animation is present, and the bars remain. The theme
+  tests confirm the class, the content `none` name and the theme switch after a page navigation.
 
 ## Known gaps
 
@@ -125,7 +132,7 @@ CI; the local runs used the same Playwright version and all three engines.
   it has no cross-document View Transitions, so page navigation is plain. Docs now say this.
 - Quarto's hash canonicalization still performs its normal navigation to `/#hash`; the script
   suppresses only the transition, not the underlying navigation.
-- The book screenshots are a focused Quarto fixture with the packaged theme and scripts, not a
-  released book page, to avoid a full book build.
+- The book screenshots are a real Quarto book fixture with the packaged theme, sidebar, margin TOC
+  and phone bars, not a released book page, to avoid a full book build.
 - The runtime new-content animation is not always visible in `document.getAnimations()` during
   capture; the test asserts the old animation and the CSS keyframe/duration, which is deterministic.
