@@ -128,8 +128,9 @@ from the packaged theme, CSS and script, not a released book.
 
 - `portal-1280-mid.png` shows the circle edge crossing the portal page, with the old cream scheme
   outside and the new dark scheme inside.
-- `book-390-mid.png` shows the same reveal on the reading site at 390 px; the figure inside the
-  revealed area stays on the cream canvas.
+- `book-390-mid.png` shows the same reveal on the reading site at 390 px; in that frame the figure
+  sits outside the circle and stays on the cream canvas. The separate pixel test samples the figure
+  while the reveal is running.
 - The reveal starts from the toggle button's centre because the script reads its
   `getBoundingClientRect()` at click time; the radius reaches the farthest viewport corner.
 - The stored preference is Quarto's `quarto-color-scheme` key; the test reads and reloads it over
