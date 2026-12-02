@@ -1,9 +1,10 @@
 # Change 0122 — Chapter header
 
 Implementer: oc9 (OpenCode). Reviewer and merger: a different agent. Branch
-`feat/0122-chapter-header` from `main` `597399f`, merged with `main` twice (`0121` at `8339ad9`,
-`0120` at `46b30a3`). Reading-site HTML change; no manuscript, PDF, Word or Markdown payload change,
-no profile or template version change, no version bump, tag or release, and no `STATUS.md` edit.
+`feat/0122-chapter-header` from `main` `597399f`, merged with `main` three times (`0121` at
+`8339ad9`, `0120` at `46b30a3`, `0123` at `6818256`). Reading-site HTML change; no manuscript, PDF,
+Word or Markdown payload change, no profile or template version change, no version bump, tag or
+release, and no `STATUS.md` edit.
 
 ## Context
 
@@ -79,8 +80,10 @@ or layout depends on it.
 
 ## Merges and the page transition
 
-`origin/main` merged change `0121` (book sidebar and phone bars) at `8339ad9` and change `0120`
-(content-only page transition) at `46b30a3` while this pull request was open. All three changes
+`origin/main` merged change `0121` (book sidebar and phone bars) at `8339ad9`, change `0120`
+(content-only page transition) at `46b30a3` and change `0123` (portal guide sidebar) at `6818256`
+while this pull request was open. `0123` shares `reading.css` and `reading-nav.js` with the book site;
+it merges cleanly and changes no chapter-header rule, and the browser fixture loads the merged files. All three changes
 inject scripts in `build_staging.py`; the merge keeps one loop that injects `handbook-reading-nav`,
 `handbook-search-palette`, `handbook-chapter-track`, `handbook-theme-transition` and
 `handbook-page-transition`, and `test_build.py` allows all five ids. The phone bar reads its title
@@ -175,9 +178,9 @@ Quarto 1.11.9).
 | Command | Result |
 | --- | --- |
 | `python -m unittest test_chapter_header` | 8 tests, `OK`, including the Chromium browser test with the `0121` bars |
-| `python -m unittest test_chapter_header test_reading_site` | 37 tests, `OK`, on the tree with both merges |
-| `python -m unittest test_design_conformance` | 14 tests, `OK` |
-| `make check` | final results recorded in the pull request; CI runs the same gate |
+| `python -m unittest test_chapter_header test_reading_site` | 37 tests, `OK`, on the tree with all three merges |
+| `python -m unittest test_chapter_header test_reading_site test_design_conformance test_render_resources test_build.BuildTests.test_builds_verified_seven_file_directory_and_source_comment` | 63 tests, `OK` (135.3 s), on the tree with all three merges |
+| `make check` (tree with all three merges) | `Ran 775 tests in 1166.819s`, `OK`; `site-check: 1 page(s), 3 asset(s), all 200`; `VERIFY: 5 check(s), 0 problem(s)` |
 | `make verify-full` | `VERIFY (full): 7 check(s), 0 problem(s)` |
 | `PYTHONPATH=tools/src python -m handbook_toolkit build-book --repo ../handbook-solutions-architecture --commit c8e594cca4636f510e0d96087c28981d2580cdd0 --output /tmp/opencode/sa-0122 --preview --version 6.0.1-preview --mode chapter` | exit 0, `/tmp/opencode/sa-0122: OK`; 30 headers (19 chapters, 11 appendices), 0 on front matter, back matter and references |
 
