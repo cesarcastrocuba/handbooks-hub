@@ -48,7 +48,7 @@ It measures these checks in Chromium (`checks.json`):
 | `A1-chrome-without-js` | The phone bar exists and the Quarto header is hidden before any script runs |
 | `A2-bars-own-transition-layer` | The phone bars have two distinct view-transition names that no other rendered element uses, and a real page-to-page transition becomes ready at both widths |
 | `A3-sidebar-without-js` | The book sidebar groups and counts are in the built markup |
-| `A4-hub-link-on-phone` | Every book page at 390 px has a hub link that is visible and on top, either at once or after the visible menu control opens the navigation |
+| `A4-hub-link-on-phone` | Every book page at 390 px has a hub link that is visible, opaque and on top, either at once or after a real (hit-tested) click on the visible menu control; a covered control counts as unreachable |
 | `A5-same-phone-bar` / `A5-search-on-phone` | One phone bar on all pages: the same controls by role (menu, title, search, theme) in the same order, whatever their labels; with search |
 | `B1-same-title-scale` | The portal home and guide `h1` use one size and weight |
 | `B2-loaded-font-weights` | Every weight used by visible headings and controls is a loaded face |
