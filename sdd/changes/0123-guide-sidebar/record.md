@@ -15,7 +15,9 @@ The Owner asked, in Spanish, whether the sidebar would also work when reading th
 guide pages had no sidebar and no table of contents, only the navbar "Guides" menu. `HUB-DEC-050`
 already records sidebar option A; its row gains one sentence for the guide pages rather than a new
 decision. Change `0121` shipped the book rail and phone bars; this change reuses that script and
-stylesheet instead of copying them.
+stylesheet instead of copying them. Change `0120` (content-only page transition) merged as `46b30a3`
+while PR 196 was in CI; only `portal_quarto.py` conflicted, and the combined injection keeps
+`search-palette`, `theme-transition`, `page-transition` and `reading-nav`.
 
 Scope is the guide pages only: `how-it-works`, `create`, `agents`, `publishing`, `contribute`,
 `stack`, `design` and `faq`. The library home and the catalog pages are unchanged.
@@ -34,6 +36,9 @@ Scope is the guide pages only: `how-it-works`, `create`, `agents`, `publishing`,
   skipped, so only the topic titles appear, not every question. Guide mode adds no read rings,
   storage or progress line. It starts on `DOMContentLoaded`, after Quarto's anchors, and reuses a
   parent section id or a unique id so the Design page never gets a duplicate `#type-scale`.
+- The page transition names only `#quarto-document-content`, so the guide rail and the phone bars
+  stay still while the text area fades and slides; the integration test navigates guide to guide and
+  asserts the rail does not move.
 - The phone top and bottom bars are the `0121` ones: menu, title, palette search and theme in the
   top bar, and Back/`Next: <title>` in the fixed bottom bar following `GUIDE_ORDER`. The guide menu
   opens the rail offcanvas with a backdrop; Escape closes it. The portal navbar is hidden while the
@@ -77,9 +82,10 @@ All Python commands used a dedicated virtual environment (`python3 -m venv ...`,
 | 1 | `python -m unittest test_portal.QuartoPortalTests.test_guide_sidebar_has_groups_current_sections_and_no_book_marks test_portal.QuartoPortalTests.test_guide_phone_bars_follow_the_guide_order -v` | `Ran 2 tests in 23.235s`, `OK` on the final code. |
 | 1b | `python -m unittest test_portal.QuartoPortalTests.test_guide_pages_share_the_home_width_without_overflow test_portal.QuartoPortalTests.test_home_and_every_guide_page_share_the_pinned_library_width test_portal.QuartoPortalTests.test_stack_page_is_mobile_first_and_links_the_docs test_portal.QuartoPortalTests.test_browser_scale_targets_focus_and_uniform_scrollable_tables` | `Ran 4 tests in 46.592s`, `OK`; the pinned-width test now covers the library page and the guide pages are covered by the shared page-width test. |
 | 2 | `python -m unittest test_reading_site.SidebarAndPhoneBrowserTests` after the shared refactor | `Ran 9 tests in 63.477s`, `OK`. |
-| 3 | `make check PYTHON=<venv>/bin/python` | `Ran 762 tests in 1114.103s`, `OK`; `site-check: 1 page(s), 3 asset(s), all 200`; `VERIFY: 5 check(s), 0 problem(s)`. |
+| 3 | `make check PYTHON=<venv>/bin/python` | `Ran 767 tests in 1180.173s`, `OK`; `site-check: 1 page(s), 3 asset(s), all 200`; `VERIFY: 5 check(s), 0 problem(s)`. |
 | 4 | `make verify-full PYTHON=<venv>/bin/python` | `VERIFY (full): 7 check(s), 0 problem(s)`, exit 0; `documentation links: OK` and `documentation currency: OK`. |
-| 5 | `python tools/scripts/portal_preview.py --catalog catalog/catalog.json --output /tmp/opencode/portal-preview-0123` | exit 0; link, llms, edition, search, category, sorting, keyboard and mobile browser checks pass. The page-weight row reports `401417 → 2904207 bytes: FAIL` by design because the deployed default stays legacy until parity; that row does not fail the command. |
+| 5 | `python tools/scripts/portal_preview.py --catalog catalog/catalog.json --output /tmp/opencode/portal-preview-0123c` | exit 0; link, llms, edition, search, category, sorting, keyboard and mobile browser checks pass. The page-weight row reports `401417 → 2917537 bytes: FAIL` by design because the deployed default stays legacy until parity; that row does not fail the command. |
+| 6 | `python -m unittest test_portal.QuartoPortalTests.test_content_only_page_transition_names_the_content test_portal.QuartoPortalTests.test_guide_sidebar_has_groups_current_sections_and_no_book_marks test_portal.QuartoPortalTests.test_guide_phone_bars_follow_the_guide_order -v` after merging `0120` | `Ran 3 tests in 27.833s`, `OK`; the transition names only the content, and the guide rail keeps its x position across a guide-to-guide navigation. |
 
 Manual Playwright checks on the staged portal: group counts `3`, `2`, `3`; current item on every
 guide; agents sections four with the first active and `One relay, three checks.` active after
@@ -98,10 +104,12 @@ withdrawal` on `agents`, Back on the same page; rail opens and Escape closes it.
   column at 1280 and a 700 px column at 992; the home and library keep their pinned 1135 px column.
   Phone rail 280 px wide, `height: calc(100dvh - 50px)`; top bar 48 px, progress line 2 px, bottom
   bar 57 px. The stack journey keeps eight columns at 1280 (no clipped step text).
-- `make check`: 762 tests, `OK`, `VERIFY: 5 check(s), 0 problem(s)` (run 3 above).
+- `make check`: 767 tests, `OK`, `VERIFY: 5 check(s), 0 problem(s)` (run 3 above).
 - `make verify-full`: `VERIFY (full): 7 check(s), 0 problem(s)` (run 4 above).
 - `portal_preview.py`: exit 0, including the guide search at desktop and phone (run 5 above). The
   page-weight row intentionally reports the legacy default as FAIL.
+- Content-only transition: 3 tests, `OK`; the guide rail has `viewTransitionName: none` and does not
+  move between guides, and the phone bar has no transition name (run 6 above).
 
 ## Known gaps
 
