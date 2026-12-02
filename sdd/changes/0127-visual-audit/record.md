@@ -46,10 +46,10 @@ It measures these checks in Chromium (`checks.json`):
 | Check | Finding it guards |
 | --- | --- |
 | `A1-chrome-without-js` | The phone bar exists and the Quarto header is hidden before any script runs |
-| `A2-bars-own-transition-layer` | The phone bars have their own view-transition name, so the content group cannot paint over them |
+| `A2-bars-own-transition-layer` | The phone bars have two distinct view-transition names that no other rendered element uses, and a real page-to-page transition becomes ready at both widths |
 | `A3-sidebar-without-js` | The book sidebar groups and counts are in the built markup |
-| `A4-hub-link-on-phone` | Every book page at 390 px has a reachable link to the hub |
-| `A5-same-phone-bar` / `A5-search-on-phone` | One phone bar on all pages, with search |
+| `A4-hub-link-on-phone` | Every book page at 390 px has a hub link that is visible and on top, either at once or after the visible menu control opens the navigation |
+| `A5-same-phone-bar` / `A5-search-on-phone` | One phone bar on all pages: the same controls by role (menu, title, search, theme) in the same order, whatever their labels; with search |
 | `B1-same-title-scale` | The portal home and guide `h1` use one size and weight |
 | `B2-loaded-font-weights` | Every weight used by visible headings and controls is a loaded face |
 | `C1-rail-title-size` | The chapter rail label is not larger than body text |
@@ -57,7 +57,7 @@ It measures these checks in Chromium (`checks.json`):
 | `C4-no-mono-in-chrome` / `D1-no-mono-in-palette` | The monospace face is used only for code |
 | `D1-palette-mark-padding` / `D1-palette-title-size` | Search highlights do not split words; result titles stay near body size |
 | `E2-sidebar-no-duplicate-title` | The sidebar does not repeat the book title |
-| `G-no-horizontal-scroll-on-phone` | No phone page scrolls sideways |
+| `G-no-horizontal-scroll-on-phone` | No phone page scrolls sideways, in light or dark |
 
 `KNOWN_GAPS` lists the checks that toolkit `0.18.0` fails. With `--strict`, the run fails on any
 other failing check, and on a listed gap that now passes. `compare --before --after` writes
@@ -90,11 +90,14 @@ Measured values that confirm the audit on the sample build:
 - without JavaScript the chapter shows the Quarto header and no phone bar;
 - the phone bars have `view-transition-name: none`.
 
-`transition-phone-before.png` is the 390 px contact sheet. From 300 to 550 ms after the click, the
-Quarto header replaces the phone bar and the bottom bar is missing. The phone bar returns only once
-the new page's script has run.
+`transition-phone-before.png` is the 390 px contact sheet. Its labels are offsets from the first
+compositor frame that differs from the resting page, not from the click, and they move between
+runs with parse time. In this capture the Quarto header replaces the phone bar and the bottom bar is
+missing for several frames (from about 300 to 550 ms; a later capture by the reviewer showed it from
+200 ms). The phone bar returns only once the new page's script has run.
 
-`make check` and `make full` results are in the pull request.
+Local runs: `make check PYTHON=<hub venv>` exited 0 (unit tests and fast validators). `make full`
+was not run locally; the CI `checks` job runs it.
 
 ## Known gaps
 
