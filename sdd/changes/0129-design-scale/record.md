@@ -76,7 +76,7 @@ compared with `visual_audit.py`.
 | PDF fonts (`pdffonts`, sorted) | identical to the baseline |
 | PDF text (`pdftotext`) | byte-identical; 62 pages in both |
 | `visual_audit.py compare` | 27 of 30 screenshots change, all through the real 600 face |
-| Unit tests: `test_design_conformance`, `test_design`, `test_web_lists`, `test_visual_audit` | 51 OK |
+| Unit tests: `test_design_conformance`, `test_design`, `test_web_lists`, `test_visual_audit` | 51 OK before the rebase onto PR 201 `25f2703`; 58 OK after it (the reviewer's run on `afa9b37`) |
 
 In the compare, a 600 heading or label is now lighter than the synthetic bold it replaced. The
 largest change is the phone chapter page (18 %): the chapter title fits on one line and the page

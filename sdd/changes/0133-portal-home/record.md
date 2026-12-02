@@ -12,6 +12,7 @@ Write set:
 - `tools/scripts/visual_audit.py`;
 - `tools/tests/test_stars.py` and `test_portal.py`;
 - `docs/design.md`, `docs/operations-runbook.md`, `docs/book-upgrade.md` and `CHANGELOG.md`;
+- `sdd/changes/0129-design-scale/record.md` (review follow-up);
 - this record.
 
 ## Context
@@ -49,3 +50,12 @@ Write set:
 The book site is unchanged by this step: local builds read no star count.
 
 `make check` and `make full` were not run locally on this branch; the CI `checks` job runs them.
+
+## Follow-up from the PR 203 review
+
+Agy approved PR 203 with two Minor findings, fixed here so that PR 203 keeps its approved head:
+
+- `CHANGELOG.md` now limits the `--z-*` sentence to `handbook.css` and `reading.css`. The portal's
+  `z-index: 0` and `1` in `portal.css` stack a track under its chips inside one component; they are
+  not page layers.
+- The 0129 record gives the unit-test count before (51) and after (58) the rebase onto PR 201.
