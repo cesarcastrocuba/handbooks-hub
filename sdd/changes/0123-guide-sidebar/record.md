@@ -5,7 +5,7 @@ Implementer: OpenCode. Reviewer and merger: a different agent. Branch
 `tools/src/handbook_toolkit/portal_quarto.py`,
 `tools/src/handbook_toolkit/render_data/html/reading-nav.js`,
 `tools/src/handbook_toolkit/render_data/html/reading.css`,
-`tools/src/handbook_toolkit/design.py`, `tools/tests/test_portal.py`, `docs/portal.md`,
+`tools/src/handbook_toolkit/design.py`, `tools/tests/test_portal.py`, `tools/scripts/portal_preview.py`, `docs/portal.md`,
 `docs/design.md`, `docs/decisions.md`, `CHANGELOG.md` and this record.
 
 ## Context
@@ -32,7 +32,8 @@ Scope is the guide pages only: `how-it-works`, `create`, `agents`, `publishing`,
   callout mark and page count per group, the current page tinted with an accent inset bar, and its
   level-2 headings as sub-links with a scroll-spy. FAQ headings inside `.faq-anchor` sections are
   skipped, so only the topic titles appear, not every question. Guide mode adds no read rings,
-  storage or progress line.
+  storage or progress line. It starts on `DOMContentLoaded`, after Quarto's anchors, and reuses a
+  parent section id or a unique id so the Design page never gets a duplicate `#type-scale`.
 - The phone top and bottom bars are the `0121` ones: menu, title, palette search and theme in the
   top bar, and Back/`Next: <title>` in the fixed bottom bar following `GUIDE_ORDER`. The guide menu
   opens the rail offcanvas with a backdrop; Escape closes it. The portal navbar is hidden while the
@@ -54,6 +55,7 @@ Scope is the guide pages only: `how-it-works`, `create`, `agents`, `publishing`,
 | `tools/src/handbook_toolkit/render_data/html/reading.css` | Shared `.handbook-nav` selectors and the guide rail/offcanvas styles. |
 | `tools/src/handbook_toolkit/design.py` | `READING_METRICS` values for the rail. |
 | `tools/tests/test_portal.py` | Sidebar groups/current/sections/scroll-spy, no book marks, absent on the library, FAQ topics, phone bars and guide order. |
+| `tools/scripts/portal_preview.py` | Clicks the visible phone search control (or `#quarto-search` on desktop) so the preview parity step follows the new navigation. |
 | `docs/portal.md`, `docs/design.md` | Describe the guide navigation. |
 | `docs/decisions.md` | One sentence appended to `HUB-DEC-050`. |
 | `CHANGELOG.md` | `[Unreleased]` Added entry. |
@@ -72,11 +74,12 @@ All Python commands used a dedicated virtual environment (`python3 -m venv ...`,
 
 | # | Command | Result |
 | --- | --- | --- |
-| 1 | `python -m unittest test_portal.QuartoPortalTests.test_guide_sidebar_has_groups_current_sections_and_no_book_marks test_portal.QuartoPortalTests.test_guide_phone_bars_follow_the_guide_order -v` | `Ran 2 tests in 29.670s`, `OK` on the final code. |
+| 1 | `python -m unittest test_portal.QuartoPortalTests.test_guide_sidebar_has_groups_current_sections_and_no_book_marks test_portal.QuartoPortalTests.test_guide_phone_bars_follow_the_guide_order -v` | `Ran 2 tests in 23.235s`, `OK` on the final code. |
 | 1b | `python -m unittest test_portal.QuartoPortalTests.test_guide_pages_share_the_home_width_without_overflow test_portal.QuartoPortalTests.test_home_and_every_guide_page_share_the_pinned_library_width test_portal.QuartoPortalTests.test_stack_page_is_mobile_first_and_links_the_docs test_portal.QuartoPortalTests.test_browser_scale_targets_focus_and_uniform_scrollable_tables` | `Ran 4 tests in 46.592s`, `OK`; the pinned-width test now covers the library page and the guide pages are covered by the shared page-width test. |
 | 2 | `python -m unittest test_reading_site.SidebarAndPhoneBrowserTests` after the shared refactor | `Ran 9 tests in 63.477s`, `OK`. |
-| 3 | `make check PYTHON=<venv>/bin/python` | `Ran 762 tests in 1901.779s`, `OK`; `site-check: 1 page(s), 3 asset(s), all 200`; `VERIFY: 5 check(s), 0 problem(s)`. |
+| 3 | `make check PYTHON=<venv>/bin/python` | `Ran 762 tests in 1114.103s`, `OK`; `site-check: 1 page(s), 3 asset(s), all 200`; `VERIFY: 5 check(s), 0 problem(s)`. |
 | 4 | `make verify-full PYTHON=<venv>/bin/python` | `VERIFY (full): 7 check(s), 0 problem(s)`, exit 0; `documentation links: OK` and `documentation currency: OK`. |
+| 5 | `python tools/scripts/portal_preview.py --catalog catalog/catalog.json --output /tmp/opencode/portal-preview-0123` | exit 0; link, llms, edition, search, category, sorting, keyboard and mobile browser checks pass. The page-weight row reports `401417 → 2904207 bytes: FAIL` by design because the deployed default stays legacy until parity; that row does not fail the command. |
 
 Manual Playwright checks on the staged portal: group counts `3`, `2`, `3`; current item on every
 guide; agents sections four with the first active and `One relay, three checks.` active after
@@ -97,6 +100,8 @@ withdrawal` on `agents`, Back on the same page; rail opens and Escape closes it.
   bar 57 px. The stack journey keeps eight columns at 1280 (no clipped step text).
 - `make check`: 762 tests, `OK`, `VERIFY: 5 check(s), 0 problem(s)` (run 3 above).
 - `make verify-full`: `VERIFY (full): 7 check(s), 0 problem(s)` (run 4 above).
+- `portal_preview.py`: exit 0, including the guide search at desktop and phone (run 5 above). The
+  page-weight row intentionally reports the legacy default as FAIL.
 
 ## Known gaps
 
