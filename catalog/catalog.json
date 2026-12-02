@@ -13,18 +13,18 @@
       ],
       "status": "published",
       "latest_release": {
-        "version": "0.6.1",
-        "tag": "v0.6.1",
-        "url": "https://github.com/cesarcastrocuba/handbook-sample-01/releases/tag/v0.6.1",
-        "published_at": "2026-11-30",
-        "manifest_url": "https://github.com/cesarcastrocuba/handbook-sample-01/releases/download/v0.6.1/publication-manifest.json",
-        "checksums_url": "https://github.com/cesarcastrocuba/handbook-sample-01/releases/download/v0.6.1/SHA256SUMS.txt",
+        "version": "0.6.2",
+        "tag": "v0.6.2",
+        "url": "https://github.com/cesarcastrocuba/handbook-sample-01/releases/tag/v0.6.2",
+        "published_at": "2026-12-02",
+        "manifest_url": "https://github.com/cesarcastrocuba/handbook-sample-01/releases/download/v0.6.2/publication-manifest.json",
+        "checksums_url": "https://github.com/cesarcastrocuba/handbook-sample-01/releases/download/v0.6.2/SHA256SUMS.txt",
         "assets": {
-          "pdf": "https://github.com/cesarcastrocuba/handbook-sample-01/releases/download/v0.6.1/book.pdf",
-          "html": "https://github.com/cesarcastrocuba/handbook-sample-01/releases/download/v0.6.1/book-html.zip",
-          "docx": "https://github.com/cesarcastrocuba/handbook-sample-01/releases/download/v0.6.1/book.docx",
-          "markdown": "https://github.com/cesarcastrocuba/handbook-sample-01/releases/download/v0.6.1/book.md",
-          "source": "https://github.com/cesarcastrocuba/handbook-sample-01/releases/download/v0.6.1/book-source.zip"
+          "pdf": "https://github.com/cesarcastrocuba/handbook-sample-01/releases/download/v0.6.2/book.pdf",
+          "html": "https://github.com/cesarcastrocuba/handbook-sample-01/releases/download/v0.6.2/book-html.zip",
+          "docx": "https://github.com/cesarcastrocuba/handbook-sample-01/releases/download/v0.6.2/book.docx",
+          "markdown": "https://github.com/cesarcastrocuba/handbook-sample-01/releases/download/v0.6.2/book.md",
+          "source": "https://github.com/cesarcastrocuba/handbook-sample-01/releases/download/v0.6.2/book-source.zip"
         }
       },
       "authors": [
@@ -42,22 +42,22 @@
       ],
       "status": "published",
       "latest_release": {
-        "version": "6.0.2",
-        "tag": "v6.0.2",
-        "url": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/tag/v6.0.2",
-        "published_at": "2026-11-30",
-        "manifest_url": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.0.2/publication-manifest.json",
-        "checksums_url": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.0.2/SHA256SUMS.txt",
+        "version": "6.0.3",
+        "tag": "v6.0.3",
+        "url": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/tag/v6.0.3",
+        "published_at": "2026-12-02",
+        "manifest_url": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.0.3/publication-manifest.json",
+        "checksums_url": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.0.3/SHA256SUMS.txt",
         "assets": {
-          "pdf": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.0.2/book.pdf",
-          "html": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.0.2/book-html.zip",
-          "docx": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.0.2/book.docx",
-          "markdown": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.0.2/book.md",
-          "source": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.0.2/book-source.zip"
+          "pdf": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.0.3/book.pdf",
+          "html": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.0.3/book-html.zip",
+          "docx": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.0.3/book.docx",
+          "markdown": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.0.3/book.md",
+          "source": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.0.3/book-source.zip"
         },
         "extras": {
-          "archive": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.0.2/book-extras.zip",
-          "checksums_url": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.0.2/EXTRAS-SHA256SUMS.txt"
+          "archive": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.0.3/book-extras.zip",
+          "checksums_url": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.0.3/EXTRAS-SHA256SUMS.txt"
         }
       },
       "authors": [
