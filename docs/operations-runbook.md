@@ -140,6 +140,7 @@ one artifact per book, `edition-preview-template`, `edition-preview-sample` and
 | `edition/` | The seven files `build-book` produces, including `book.pdf`, `book.docx` and `book-html.zip` |
 | `libreoffice/book-docx-as-libreoffice.pdf` | The DOCX as LibreOffice renders it: what a viewer other than Word shows |
 | `screenshots/` | The reading site's top-level pages and its largest page, at 1440 px and 390 px, light and dark |
+| `visual-audit/` | Sample artifact only: the design-contract capture of change `0127`, described below |
 
 The job is not a required check. A failed sample preview means the pull request's toolkit cannot
 build the published sample as it is; say so in the pull request, with the reason.
@@ -155,6 +156,35 @@ python3 tools/scripts/edition_preview.py --repo PATH_TO_BOOK --output /tmp/editi
 
 Without LibreOffice or Playwright the script still builds the editions and records the skipped step
 in `PREVIEW.md`; `--require-tools` turns a missing tool into a failure, as in CI.
+
+**Design-contract capture.** The sample preview also builds the Quarto portal and runs
+`tools/scripts/visual_audit.py capture`. It serves the sample site and the portal from one local
+origin and writes to `visual-audit/`:
+
+- `screenshots/`, with these captures:
+  - the portal home, a portal guide, the book home and two consecutive chapters, at 1440x900 and
+    390x844, light and dark;
+  - the chapter and the guide without JavaScript;
+  - the search palette with a real query;
+  - a contact sheet of a native chapter-to-chapter navigation at both widths;
+- `checks.json`, the measured checks. Each check is named after the finding of the 2026-12-02
+  design audit that it guards, for example `C1-rail-title-size` or `A4-hub-link-on-phone`.
+
+`KNOWN_GAPS` in the script lists the checks that the toolkit fails today. With `--strict`, which CI
+uses, the step fails when another check fails. It also fails when a listed gap now passes, so the
+change that fixes a gap removes its id in the same pull request.
+
+A pull request that changes the reading site or the portal shows its before and after. Capture `main`
+and the branch, then pair them:
+
+```bash
+python3 tools/scripts/visual_audit.py capture --book SITE --portal PORTAL --output /tmp/va-after
+python3 tools/scripts/visual_audit.py compare --before /tmp/va-main --after /tmp/va-after --output /tmp/va-compare
+```
+
+`compare` writes a side-by-side sheet and the changed-pixel ratio for every screenshot that both
+captures share. `SITE` is the unpacked `book-html.zip`. `PORTAL` is the output of
+`python -m handbook_toolkit.portal catalog/catalog.json --output PORTAL --engine quarto`.
 
 **Owner acceptance checklist.** Before tagging a toolkit or template release, or dispatching a book
 release, the Owner downloads the artifact of the pull request that is about to merge
