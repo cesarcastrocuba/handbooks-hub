@@ -319,6 +319,13 @@ jobs:
           fi
           python3 tools/scripts/edition_preview.py "$@" \
             --output "$RUNNER_TEMP/edition-preview" --require-tools >> "$GITHUB_STEP_SUMMARY"
+      - name: Check the shared design contract on the sample and the portal
+        if: matrix.book == 'sample'
+        run: |
+          python -m handbook_toolkit.portal catalog/catalog.json --output "$RUNNER_TEMP/portal-site" --engine quarto
+          python3 tools/scripts/visual_audit.py capture --book "$RUNNER_TEMP/edition-preview/site" \
+            --portal "$RUNNER_TEMP/portal-site" --output "$RUNNER_TEMP/edition-preview/visual-audit" \
+            --strict >> "$GITHUB_STEP_SUMMARY"
       - name: Preview both portal engines and their parity
         if: matrix.book == 'template'
         run: |
