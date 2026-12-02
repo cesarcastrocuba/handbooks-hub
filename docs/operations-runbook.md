@@ -75,6 +75,10 @@ written into the page, so a reader's browser makes no request to `api.github.com
   release.
 - Any failure (offline, rate limit, odd value) shows the link without a number; it never fails a
   build. Local builds and tests set neither variable and stay offline and byte-stable.
+- A count below 10 is not shown: the link reads "★ Star" and its accessible name has no number,
+  because "★ Star · 0" on every page read as an empty room (change `0133`, audit finding B3).
+  `HANDBOOK_STAR_MIN` moves the threshold, for example `0` to show every count; an invalid value
+  keeps 10.
 
 ### Check after a deployment
 
