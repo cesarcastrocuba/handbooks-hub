@@ -237,6 +237,7 @@ jobs:
               assert not missing, f"installed wheel is missing resources: {missing}"
               assert staged["html/table-scrollers.js"].is_file()
               assert staged["html/theme-transition.js"].is_file()
+              assert staged["html/page-transition.js"].is_file()
               print(f"installed wheel staged {len(RESOURCE_NAMES)} resources")
           PY
       - name: Validate an independent book outside the checkout
