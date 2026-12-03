@@ -63,7 +63,7 @@ Operations distinguish between two verification gates:
 ### GitHub star counts
 
 The portal header, each catalog card and each book's reading-site navbar link to the GitHub
-repository with its star count (issue 141, change `0085`). The count is read at build time and
+repository and show its star count (issue 141, change `0085`). The count is read at build time and
 written into the page, so a reader's browser makes no request to `api.github.com`:
 
 - `portal-pages` sets `HANDBOOK_STARS=fetch` with its read-only `GITHUB_TOKEN` and reads the count
@@ -75,10 +75,15 @@ written into the page, so a reader's browser makes no request to `api.github.com
   release.
 - Any failure (offline, rate limit, odd value) shows the link without a number; it never fails a
   build. Local builds and tests set neither variable and stay offline and byte-stable.
-- A count below 10 is not shown: the link reads "★ Star" and its accessible name has no number,
+- A count below 10 is not shown: the link has no number and its accessible name has none either,
   because "★ Star · 0" on every page read as an empty room (change `0133`, audit finding B3).
   `HANDBOOK_STAR_MIN` moves the threshold, for example `0` to show every count; an invalid value
   keeps 10.
+- From change `0136` there is one repository link per surface, because the "★ Star" link and the
+  GitHub link opened the same page (`HUB-DEC-054`). In the navbar it is "Source" with the GitHub
+  icon and, when shown, "★ N"; on a book it is the book's own Source link, and Quarto's separate
+  GitHub icon is removed. On a catalog card it is "GitHub" in the card's link line, since its download row already has a "Source" archive. The accessible
+  name says "Source on GitHub, N stars".
 
 ### Check after a deployment
 

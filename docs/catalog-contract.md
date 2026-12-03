@@ -142,8 +142,8 @@ categories; empty categories are explicitly marked as planned facets.
   `Extras` button plus `Extras checksums` link when `extras` is present.
 - Show the authors under each cover and in the card (`By …`), and the publisher and version on the
   generated cover (`Handbooks Hub · v…`).
-- Filter by category and author, sort by title or release date, and search the text of the cards
-  and their author names in the browser.
+- Filter by category; from six listed books also filter by author, sort by title or release date,
+  and search the text of the cards and their author names in the browser (change `0136`).
 - Static guide sections explain the platform, the author path, publishing and withdrawal.
 - `llms.txt` is written next to `index.html` and lists every book for AI tools.
 - The portal is static HTML generated from the catalog and deployed to Pages.
