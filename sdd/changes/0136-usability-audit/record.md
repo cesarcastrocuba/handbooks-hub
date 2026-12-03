@@ -86,10 +86,28 @@ The audit confirmed the Owner's points and found more:
 - **Phone menu.**
   - Opening moves focus to the current page's link.
   - Escape closes the menu and returns focus to the menu button, in the book and on the portal.
-- **Drawer links.** Handbook Hub, Source and Downloads are plain accent links with a small Bootstrap
-  icon, on the label's row.
-- **Desktop icons.** The navbar's GitHub, theme and search icons use the phone bar's 18 px line
-  icons and its half-moon theme mark.
+- **Drawer links.** Handbook Hub, Source and Downloads are plain accent links with a small
+  Bootstrap icon, in two columns under the label; Source takes the GitHub icon.
+- **Desktop icons.** The navbar's theme and search icons use the phone bar's 18 px line icons and
+  its half-moon theme mark. The text links take the drawer's icons (`navbar_icons`).
+- **One repository link** (`HUB-DEC-054`). The navbar's "Source" link carries the build-time star
+  count ("★ N" from 10 stars) and replaces both the "★ Star" link and Quarto's "Source Code" GitHub
+  icon. On the portal, "Source" points to the hub repository. Catalog cards merge "Source and
+  issues" and "Star" the same way.
+- **Library home.** `title-block-style: none` and a hero section: headline, lede, two actions,
+  three facts from the catalog (`hero_facts`), and up to three catalog covers (`shelf`, decorative,
+  `aria-hidden`). Three paths with 24 px line icons replace the illustrated doors. Guide cards
+  have no thumbnails. Cards get a "Read handbook" button, a "Download" row and one link line
+  (GitHub, Release, Manifest, Checksums). The cover kicker no longer breaks "ARCHITECTURE" (the
+  12 px tag size of this change had pushed it past the cover width); phone-size cards hide it.
+- **Library tools.** Author, search and sort render from `TOOLS_MIN_BOOKS` (6) listed books;
+  `filter.js` works without them.
+- **Sidebar marks.** Unread pages show no ring; read pages show a 14 px green check. Section counts
+  are right-aligned in a 3ch column.
+- **Chapter card.** The track and rail use `minmax(0, 1fr) minmax(250px, 1fr)`.
+- **One header tone.** The desktop navbar takes the phone bar's surface tone instead of the canvas.
+- **One tool order.** The phone bar shows theme, then search, as the desktop navbar does; search
+  sits at the right edge on both.
 - **Search palette.**
   - Input and result titles use the body size.
   - The magnifier is an SVG icon.
