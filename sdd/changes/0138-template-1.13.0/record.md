@@ -24,6 +24,9 @@ editions, and the catalog and portal ("Sí 1,2,3").
   (run 46995364830, sample PR 37, `7b11bdf`) and `v6.0.4` (run 46995387712, book PR 47, `ef754c7`),
   both listed by catalog PR 210 (`fa50edd`).
 
+- PR 214 review, Minor finding: the GitHub repositories row in `STATUS.md` named `template-v1.11.0` as
+  the mirror tag; it now names `template-v1.12.0` at `924fb4e`.
+
 ## Known gaps
 
 - The tag `template-v1.13.0` and the mirror export follow the merge (approved by `HUB-DEC-055`).
