@@ -657,7 +657,7 @@ platform. Current state is in [`STATUS.md`](../STATUS.md).
 | Shared versioned toolkit under `tools/` | `tools/`, `handbook-toolkit` `0.21.0` | Validators, build and portal implemented |
 | Schemas | `tools/src/handbook_toolkit/schemas/*.json` | Book, profile, catalog, manifest and design tokens |
 | Common profiles | `profiles/standard/profile.yaml` | Approved `1.1.0` |
-| Template | `template/book/` | Template `1.13.0` |
+| Template | `template/book/` | Template `1.14.0` |
 | Documentation | `docs/` | Complete and audited (change `0110`) |
 | Agent-neutral editorial instructions | `AGENTS.md`, `docs/editorial-contract.md` | Complete; adapters are optional projections |
 | Books install pinned toolkit versions | `docs/architecture.md`, `book.schema.json`, `HUB-DEC-002` | Enforced by validator |
