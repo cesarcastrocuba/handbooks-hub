@@ -82,7 +82,7 @@ written into the page, so a reader's browser makes no request to `api.github.com
 - From change `0136` there is one repository link per surface, because the "★ Star" link and the
   GitHub link opened the same page (`HUB-DEC-054`). In the navbar it is "Source" with the GitHub
   icon and, when shown, "★ N"; on a book it is the book's own Source link, and Quarto's separate
-  GitHub icon is removed. On a catalog card it is "GitHub" in the card's link line, since its download row already has a "Source" archive. The accessible
+  GitHub icon is removed. On a catalog card it is "GitHub", beside the "Read handbook" button, since its download row already has a "Source" archive. The accessible
   name says "Source on GitHub, N stars".
 
 ### Check after a deployment
