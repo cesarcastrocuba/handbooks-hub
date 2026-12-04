@@ -142,7 +142,7 @@ book repository (independent)
 | Editorial profile | `profile.yaml` | Profile `1.1.0` | Toolkit, reviewers, books |
 | Catalog | `catalog/catalog.json` | Schema `1.2` | Portal, reviewers |
 | Publication manifest | `publication-manifest.json` | Schema `1.1` (`1.0` still verifies) | Toolkit, catalog, auditors |
-| Toolkit CLI | `handbook-toolkit` | Semver `0.22.0` | Books, CI, portal |
+| Toolkit CLI | `handbook-toolkit` | Semver `0.22.1` | Books, CI, portal |
 
 A book pins the toolkit and profile versions it was written and verified against. The toolkit never
 silently upgrades a book's profile.
@@ -654,7 +654,7 @@ platform. Current state is in [`STATUS.md`](../STATUS.md).
 | --- | --- | --- |
 | Independent book repositories own canonical sources | `docs/architecture.md`, `HUB-DEC-001`, template | Implemented: sample and Solutions Architecture repositories |
 | Hub owns static portal | `docs/catalog-contract.md`, `catalog/`, `tools/` | Implemented: Quarto portal (`HUB-DEC-041`) |
-| Shared versioned toolkit under `tools/` | `tools/`, `handbook-toolkit` `0.22.0` | Validators, build and portal implemented |
+| Shared versioned toolkit under `tools/` | `tools/`, `handbook-toolkit` `0.22.1` | Validators, build and portal implemented |
 | Schemas | `tools/src/handbook_toolkit/schemas/*.json` | Book, profile, catalog, manifest and design tokens |
 | Common profiles | `profiles/standard/profile.yaml` | Approved `1.1.0` |
 | Template | `template/book/` | Template `1.15.0` |
