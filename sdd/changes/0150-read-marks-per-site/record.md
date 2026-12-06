@@ -38,3 +38,18 @@ lost.
 ## Known gaps
 
 - Books, the template and DocForge get the fix when they pin the toolkit release that carries it.
+
+## Review (independent agent, Gemini via Antigravity)
+
+No Critical or Major findings. Fixed in this pull request:
+
+- Minor 1: marks merged from a folder key were held in memory only; they are now written to the
+  site key once (`loadRead` calls `saveRead` when the old key added a page). Test
+  `test_marks_saved_under_a_folder_key_move_to_the_site_key`.
+- Optional 1: each key is parsed in its own guard (`readKey`), so a damaged entry hides nothing else.
+
+Recorded, not changed: a host that serves a sub-path without the trailing-slash redirect resolves
+the offset to its parent (GitHub Pages redirects; Minor 2). The browser fixture serves at `/`, so a
+sub-path is not exercised by a test (Minor 3, in part).
+
+After the fixes: `SidebarAndPhoneBrowserTests` 13 tests OK.
