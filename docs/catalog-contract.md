@@ -5,7 +5,7 @@ their approved releases; it does not mirror manuscript content.
 
 Machine-readable contract: [`catalog/catalog.json`](../catalog/catalog.json) and
 [`catalog.schema.json`](../tools/src/handbook_toolkit/schemas/catalog.schema.json). Current state:
-two approved books; see [`STATUS.md`](../STATUS.md).
+four approved books; see [`STATUS.md`](../STATUS.md).
 
 ## Entry model
 
