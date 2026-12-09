@@ -218,6 +218,26 @@ release, the Owner downloads the artifact of the pull request that is about to m
 A defect found here is fixed in the same pull request or the next one. Visual corrections are
 grouped into one release per round instead of one release per correction.
 
+### Toolkit release
+
+The `toolkit-release` workflow creates the tag `toolkit-vX.Y.Z` and its GitHub release, so the
+tag no longer needs a local `git push`. Dispatch it from `main` only after the Owner has approved
+the tag (a `HUB-DEC` entry) and the release pull request has merged:
+
+```bash
+gh workflow run toolkit-release.yml --ref main -f version=0.23.0 \
+  -f sha=7bbb285c507274f32ec2dbfaca16f191687f571e -f dry_run=false
+```
+
+It refuses to run when the commit is not on `main`, when `tools/pyproject.toml` or
+`handbook_toolkit.__version__` at that commit name another version, when `CHANGELOG.md` has no
+section for the version, or when the tag already exists; a tag is never moved. The release notes
+are that changelog section. Leave `dry_run` at its default (`true`) to run the checks alone.
+
+The template tag `template-vX.Y.Z` lives in `cesarcastrocuba/handbooks-template` and is not
+created by this workflow: the workflow token can write only to the hub (see
+[Template distribution](template-distribution.md)).
+
 ---
 
 ## 2. Procedure: Toolkit and profile upgrade in a book
