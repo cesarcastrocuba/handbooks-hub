@@ -104,6 +104,7 @@ The toolkit enforces these deterministically:
 | Categories are unique controlled lowercase slugs | Stable portal grouping |
 | `authors` lists one to ten unique, trimmed names (schema 1.2) | The card, the cover and the Author filter show the book's real authors |
 | `reading_url` is explicit HTTPS | Reading sites may use custom domains and cannot be inferred from release URLs |
+| Optional `github_edition` is a `https://github.com/` URL, the book's `read` branch README (change `0161`) | The card links the Markdown edition GitHub renders; a book without one shows no link |
 | Each `assets` URL is the canonical file of its role under the same release as `manifest_url` | No link to another release, host or file |
 | Online verification: each `assets` URL is an artifact of the release manifest with the same role | The link downloads verified bytes |
 | Each `extras` URL is the release's own `book-extras.zip` or `EXTRAS-SHA256SUMS.txt` | Extras belong to the same immutable release |
