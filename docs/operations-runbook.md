@@ -234,8 +234,8 @@ It refuses to run when the commit is not on `main`, when `tools/pyproject.toml` 
 section for the version, or when the tag already exists; a tag is never moved. The release notes
 are that changelog section. Leave `dry_run` at its default (`true`) to run the checks alone.
 
-The template tag `template-vX.Y.Z` lives in `cesarcastrocuba/handbooks-template` and is not
-created by this workflow: the workflow token can write only to the hub (see
+The template tag `template-vX.Y.Z` lives in `cesarcastrocuba/handbooks-template`, which the hub
+token cannot write to. The mirror's own `template-release` workflow creates it (see
 [Template distribution](template-distribution.md)).
 
 ---
