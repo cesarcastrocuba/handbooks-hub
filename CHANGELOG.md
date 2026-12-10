@@ -7,6 +7,9 @@ semantic versioning once the toolkit is published.
 
 ### Changed
 
+- Change `0165` (`HUB-DEC-066`): the sample handbook (`handbook-authoring-and-publishing`)
+  leaves the catalog; it is HandbookForge's example. The library lists the three architecture
+  handbooks.
 - Change `0164` (`HUB-DEC-066`): the hub is the library only. It installs HandbookForge `0.25.0`
   from `requirements.txt`; `tools/`, `profiles/` and `template/` and the `toolkit-release` and
   `clean-clone` workflows moved to <https://github.com/cesarcastrocuba/handbookforge>. Toolkit

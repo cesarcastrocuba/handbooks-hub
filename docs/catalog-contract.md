@@ -5,7 +5,7 @@ their approved releases; it does not mirror manuscript content.
 
 Machine-readable contract: [`catalog/catalog.json`](../catalog/catalog.json) and
 [`catalog.schema.json`](https://github.com/cesarcastrocuba/handbookforge/blob/main/src/handbook_toolkit/schemas/catalog.schema.json), shipped by the pinned HandbookForge release. Current state:
-four approved books; see [`STATUS.md`](../STATUS.md).
+three approved books, the architecture handbooks (`HUB-DEC-066`); see [`STATUS.md`](../STATUS.md).
 
 ## Entry model
 

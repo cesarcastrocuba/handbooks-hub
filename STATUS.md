@@ -59,9 +59,10 @@ branches (`HUB-DEC-026`).
 
 **HandbookForge split (`HUB-DEC-066`, change `0163`).** Done in the hub by change `0164`: the hub pins
 HandbookForge `0.25.0`, keeps `scripts/update_catalog.py` and its own tests, and no longer carries
-`tools/`, `profiles/` or `template/`; the moved documents are short notes. Next: template `1.17.0` and
-the four books pin HandbookForge, and the sample handbook leaves the catalog (it is HandbookForge's
-example).
+`tools/`, `profiles/` or `template/`; the moved documents are short notes. Template `1.17.0`
+(`template-v1.17.0`) and the four books pin HandbookForge, and the sample handbook, released at
+`v0.7.0` as HandbookForge's example, leaves the catalog by change `0165`; the library lists the three
+architecture handbooks. Its published editions stay downloadable from its releases.
 
 Phase 6 (`HUB-DEC-043`, `HUB-DEC-044`) is complete. Stages 0 to 3 are done: the inventory (change `0048`), the
 book repository (book PR 1), the import of all 33 manuscript files and 121 figures of `v3.0.0` with a
