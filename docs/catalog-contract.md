@@ -4,7 +4,7 @@ The catalog is the only data source for the hub portal. It is deliberately small
 their approved releases; it does not mirror manuscript content.
 
 Machine-readable contract: [`catalog/catalog.json`](../catalog/catalog.json) and
-[`catalog.schema.json`](https://github.com/cesarcastrocuba/handbookforge/blob/main/src/handbook_toolkit/schemas/catalog.schema.json), shipped by the pinned HandbookForge release. Current state:
+[`catalog.schema.json`](https://github.com/cesarcastrocuba/handbookforge/blob/main/src/handbookforge/schemas/catalog.schema.json), shipped by the pinned HandbookForge release. Current state:
 three approved books, the architecture handbooks (`HUB-DEC-066`); see [`STATUS.md`](../STATUS.md).
 
 ## Entry model
@@ -119,12 +119,23 @@ artifact that is not attached to the release.
 1. The book owner approves a release and the book publishes the artifact set.
 2. The book release is verified: tag, manifest, checksums and artifact hashes.
 3. A hub change updates `catalog/catalog.json` and the change record.
-4. `handbook-toolkit validate-catalog` and `handbook-toolkit verify --full` pass.
+4. `handbookforge validate-catalog` and `handbookforge verify --full` pass.
 5. An independent reviewer verifies the links and the release evidence.
 6. The owner merges; the portal rebuilds from the catalog.
 
 The catalog is append-mostly. Removing an entry is reserved for withdrawal (for example a licensing
 or integrity defect) and must be recorded with the reason and the replacement version.
+
+## Cross-book reference registry
+
+[`catalog/xref-books.yaml`](../catalog/xref-books.yaml) maps the short key a book uses in a
+cross-book reference, such as `{SA:5.1}`, to a book (`HF-DEC-003`). A listed book names its catalog
+slug, and `handbookforge xref lock` reads the section index from that entry's latest release source
+bundle. A book that is not listed yet names its repository, a ref and its reading site instead. A
+key is never reused or renamed once a book cites it, and every catalog entry that other books may
+cite has exactly one key (`tests/test_xref_registry.py`). The format and the commands are described
+in HandbookForge's
+[cross-book references guide](https://github.com/cesarcastrocuba/handbookforge/blob/main/docs/cross-book-references.md).
 
 ## Categories
 

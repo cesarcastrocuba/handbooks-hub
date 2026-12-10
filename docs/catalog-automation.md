@@ -46,7 +46,7 @@ Add `-f dry_run=false` to push a branch. The inputs are:
    `1.0` catalog to `1.1` when it adds them. When the release carries both `book-extras.zip` and
    `EXTRAS-SHA256SUMS.txt`, it records the optional `latest_release.extras` pair; a release without
    extras leaves the field out. A `1.2` catalog keeps its authors and stays `1.2`.
-3. `python -m handbook_toolkit.catalog_verification catalog/catalog.json` checks the published bytes
+3. `python -m handbookforge.catalog_verification catalog/catalog.json` checks the published bytes
    of every listed release **once, against the combined catalog**, and `make full` runs the
    repository checks. Both run on a dry run and on a no-op too. Verifying the batch together is the
    point of this workflow: when two books are redeployed at once, a one-book run would compare the

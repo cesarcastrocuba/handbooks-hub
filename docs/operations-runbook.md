@@ -50,10 +50,10 @@ Operations distinguish between two verification gates:
    - **Limitation**: Offline checks validate only syntax, local files, and schema structures. They
      do **not** verify whether external URLs, release tags, download assets, or live Pages sites
      actually exist or match cryptographic hashes.
-2. **Online release verification (`handbook-toolkit.catalog_verification`)**:
+2. **Online release verification (`handbookforge.catalog_verification`)**:
    - Executed before portal deployment:
      ```bash
-     python3 -m handbook_toolkit.catalog_verification catalog/catalog.json
+     python3 -m handbookforge.catalog_verification catalog/catalog.json
      ```
    - Connects over HTTPS (port 443) using pinned public IP addresses.
    - Reads release metadata from the GitHub API. When `GITHUB_TOKEN` is set, the request to
@@ -99,8 +99,8 @@ answered 200 on every page while four stylesheets answered 404, because the host
 hidden paths (change `0042`). After every Pages deployment the site is checked from the outside:
 
 ```bash
-python3 -m handbook_toolkit.site_check https://cesarcastrocuba.github.io/handbooks-hub/ --page design.html --page create.html
-python3 -m handbook_toolkit.site_check https://cesarcastrocuba.github.io/handbook-sample-01/
+python3 -m handbookforge.site_check https://cesarcastrocuba.github.io/handbooks-hub/ --page design.html --page create.html
+python3 -m handbookforge.site_check https://cesarcastrocuba.github.io/handbook-sample-01/
 ```
 
 It requests every stylesheet, script and image the pages load from their own origin and fails with
@@ -200,7 +200,7 @@ python3 tools/scripts/visual_audit.py compare --before /tmp/va-main --after /tmp
 
 `compare` writes a side-by-side sheet and the changed-pixel ratio for every screenshot that both
 captures share. `SITE` is the unpacked `book-html.zip`. `PORTAL` is the output of
-`python -m handbook_toolkit.portal catalog/catalog.json --output PORTAL --engine quarto`.
+`python -m handbookforge.portal catalog/catalog.json --output PORTAL --engine quarto`.
 
 **Owner acceptance checklist.** Before tagging a toolkit or template release, or dispatching a book
 release, the Owner downloads the artifact of the pull request that is about to merge
@@ -237,7 +237,7 @@ gh workflow run toolkit-release.yml --ref main -f version=0.23.0 \
 ```
 
 It refuses to run when the commit is not on `main`, when `tools/pyproject.toml` or
-`handbook_toolkit.__version__` at that commit name another version, when `CHANGELOG.md` has no
+`handbookforge.__version__` at that commit name another version, when `CHANGELOG.md` has no
 section for the version, or when the tag already exists; a tag is never moved. The release notes
 are that changelog section. Leave `dry_run` at its default (`true`) to run the checks alone.
 
@@ -249,7 +249,7 @@ token cannot write to. The mirror's own `template-release` workflow creates it (
 
 ## 2. Procedure: Toolkit and profile upgrade in a book
 
-Books pin exact versions of `handbook-toolkit` and editorial profiles. Upgrades are deliberate,
+Books pin exact versions of `handbookforge` and editorial profiles. Upgrades are deliberate,
 reviewed changes; nothing upgrades automatically.
 
 ### Order of operations
@@ -299,7 +299,7 @@ reviewed changes; nothing upgrades automatically.
    ```bash
    source .venv/bin/activate
    python3 -m pip install --upgrade -r requirements.txt
-   handbook-toolkit version
+   handbookforge version
    ```
 
 6. **Execute local verification and artifact build [Implementer]**:
@@ -310,7 +310,7 @@ reviewed changes; nothing upgrades automatically.
    *(Note: `make full` builds artifacts only in books whose Makefile runs the build, such as those
    using `template/book/Makefile`, which writes to `$(OUTPUT)`. `build-book` refuses to overwrite
    existing output, so remove the configured output directory before building again. A book whose
-   `make full` runs no build, such as `handbook-sample-01`, must run `handbook-toolkit build-book`
+   `make full` runs no build, such as `handbook-sample-01`, must run `handbookforge build-book`
    directly before step 7; its publication workflow does the same.)*
 
 7. **Inspect rendered outputs [Implementer]**:
@@ -406,7 +406,7 @@ Reverting a catalog entry to a previous release requires extreme caution due to 
    ```bash
    make check
    make full
-   python3 -m handbook_toolkit.catalog_verification catalog/catalog.json
+   python3 -m handbookforge.catalog_verification catalog/catalog.json
    ```
 
 4. **Review and merge [Reviewer & Owner]**:
@@ -426,7 +426,7 @@ Reverting a catalog entry to a previous release requires extreme caution due to 
 3. **Update hub catalog [Implementer]**:
    In the hub repository, submit a PR updating `catalog/catalog.json` directly to the new version tag.
 4. **Verify online [Implementer & Reviewer]**:
-   Confirm `handbook-toolkit.catalog_verification` succeeds against the new release.
+   Confirm `handbookforge.catalog_verification` succeeds against the new release.
 5. **Merge [Owner]**:
    Owner merges the PR to update the portal.
 
@@ -459,7 +459,7 @@ whole batch together avoids that false failure.
 
 If the workflow cannot be used, the manual fallback is the same procedure on a branch: run
 `scripts/update_catalog.py apply` once per book, then run
-`python -m handbook_toolkit.catalog_verification catalog/catalog.json` **once** on the combined
+`python -m handbookforge.catalog_verification catalog/catalog.json` **once** on the combined
 catalog, then `make full`, and open the pull request. See
 [`catalog-automation.md`](catalog-automation.md) for the rules and the recovery steps.
 
@@ -528,7 +528,7 @@ Use during planned remediation when a verified clean replacement is available:
    Owner approves the remediation plan and the replacement release version.
 
 2. **Publish clean release [Implementer & Owner]**:
-   In the book repository, merge fixes to `main`, run the publication build (`handbook-toolkit build-book` or CI publication workflow), verify all 7 assets with `handbook_toolkit.publication.verify_publication` (automatically verified by `build-book`), and publish release `vX.Y.Z` with live Pages deployment.
+   In the book repository, merge fixes to `main`, run the publication build (`handbookforge build-book` or CI publication workflow), verify all 7 assets with `handbookforge.publication.verify_publication` (automatically verified by `build-book`), and publish release `vX.Y.Z` with live Pages deployment.
 
 3. **Update catalog entry [Implementer]**:
    In the hub repository, create branch `feat/catalog-<version>`:
@@ -537,7 +537,7 @@ Use during planned remediation when a verified clean replacement is available:
      ```bash
      make check
      make full
-     python3 -m handbook_toolkit.catalog_verification catalog/catalog.json
+     python3 -m handbookforge.catalog_verification catalog/catalog.json
      ```
 
 4. **Independent review and merge [Reviewer & Owner]**:
@@ -580,7 +580,7 @@ Use during planned remediation when a verified clean replacement is available:
 ### Incident 5.2: Bad checksum or corrupted release asset
 
 - **Detection**: Reader report or integrity audit showing `sha256sum -c SHA256SUMS.txt` failure or
-  `handbook-toolkit.publication` integrity error.
+  `handbookforge.publication` integrity error.
 - **Diagnosis [Implementer]**:
   Download all assets to an isolated temporary directory:
   ```bash
@@ -602,7 +602,7 @@ Use during planned remediation when a verified clean replacement is available:
      - Build in a clean virtual environment using pinned tools.
      - Verify generated files using the publication verification entry point:
        ```bash
-       python3 -c "from pathlib import Path; from handbook_toolkit.publication import verify_publication; res = verify_publication(Path('<build-dir>')); print(res); exit(0 if res.ok else 1)"
+       python3 -c "from pathlib import Path; from handbookforge.publication import verify_publication; res = verify_publication(Path('<build-dir>')); print(res); exit(0 if res.ok else 1)"
        ```
      - Tag a new patch release (e.g., `vX.Y.(Z+1)`).
   4. **Publish and update catalog [Implementer, Reviewer, Owner]**:

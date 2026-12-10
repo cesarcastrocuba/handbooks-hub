@@ -1,0 +1,15 @@
+# Book registry for cross-book references (HF-DEC-003, hub change 0166).
+#
+# A book cites another book's section as {KEY:N.M}; `handbookforge xref lock` resolves KEY here.
+# A key is 1-8 capital letters or digits and is never reused or renamed once a book cites it.
+# A listed book names its catalog slug: its latest approved release is used. A book that is not
+# in the catalog yet names its repository, a ref and its reading site; when it is listed, its
+# entry becomes a slug. Register each new book once, in the pull request that starts it.
+schema_version: "1.0"
+books:
+  SA:
+    slug: solutions-architecture-handbook
+  SW:
+    slug: software-architecture-handbook
+  EA:
+    slug: enterprise-architecture-handbook

@@ -7,12 +7,14 @@ only in [`docs/decisions.md`](docs/decisions.md); the plan lives in
 > **Since 2026-12-10 the hub is the library only** (`HUB-DEC-066`, changes `0163` and `0164`). The
 > toolkit, the standard profile and the template are developed and released in
 > [HandbookForge](https://github.com/cesarcastrocuba/handbookforge) (`v0.24.0` is the first release
-> there); the hub installs HandbookForge `0.25.0` from `requirements.txt`, and the portal's old guide
+> there); the hub installs HandbookForge `0.26.0` (the `handbookforge` package, change `0166`) from
+> `requirements.txt` and keeps the cross-book reference registry `catalog/xref-books.yaml`
+> (`HF-DEC-003`), and the portal's old guide
 > URLs redirect to the [HandbookForge site](https://cesarcastrocuba.github.io/handbookforge/). The
 > toolkit and template rows below are the history up to toolkit `0.23.1` and template `1.16.0`; their
 > current status is in HandbookForge's `STATUS.md`.
 
-**Updated:** 2026-12-10 (change `0164`)
+**Updated:** 2026-12-10 (change `0166`)
 **Phase:** Phases 1 to 5 complete. Every work package of change `0027` (WP0 to WP5) is merged: the
 Word-index release is published (tags `toolkit-v0.10.3` and `template-v1.5.1`, and sample
 `v0.5.1`). The preview-alignment round is published: toolkit 0.11.0 (tag `toolkit-v0.11.0`, PR 77,

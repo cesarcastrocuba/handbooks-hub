@@ -29,6 +29,7 @@ in [`docs/decisions.md`](docs/decisions.md).
 | Path | Purpose |
 | --- | --- |
 | `catalog/catalog.json` | Approved release of each listed book |
+| `catalog/xref-books.yaml` | Short keys (`SA`, `SW`, `EA`) that books use in cross-book references, such as `{SA:5.1}` |
 | `requirements.txt` | The pinned HandbookForge release that verifies the catalog and builds the portal |
 | `scripts/update_catalog.py` | The catalog-update planner and applier |
 | `tests/` | Tests of the catalog script, the issue forms and the portal workflow |
@@ -57,7 +58,7 @@ make full     # plus documentation links
 Building the portal locally also needs Quarto `1.11.9`:
 
 ```bash
-python3 -m handbook_toolkit.portal catalog/catalog.json --output _site --engine quarto
+python3 -m handbookforge.portal catalog/catalog.json --output _site --engine quarto
 ```
 
 ## Typical workflows
