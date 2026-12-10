@@ -4,7 +4,7 @@
 only in [`docs/decisions.md`](docs/decisions.md); the plan lives in
 [`docs/implementation-plan.md`](docs/implementation-plan.md).
 
-**Updated:** 2026-12-09
+**Updated:** 2026-12-10
 **Phase:** Phases 1 to 5 complete. Every work package of change `0027` (WP0 to WP5) is merged: the
 Word-index release is published (tags `toolkit-v0.10.3` and `template-v1.5.1`, and sample
 `v0.5.1`). The preview-alignment round is published: toolkit 0.11.0 (tag `toolkit-v0.11.0`, PR 77,
@@ -48,6 +48,11 @@ branches (`HUB-DEC-026`).
 | Migration of existing handbook | Approved as a new repository, not an in-place migration (`HUB-DEC-043`, supersedes the deferral of `HUB-DEC-012`) |
 
 ## Next actions
+
+**HandbookForge split (`HUB-DEC-066`, change `0163`).** The toolkit, the standard profile, the template
+source and the tool documentation move to a new public repository `handbookforge` with its own site; the
+hub stays as the library at its URL. Next: the Owner creates the empty repository, then the import,
+`v0.24.0`, the HandbookForge site and the repins, each in its own pull request (plan in change `0163`).
 
 Phase 6 (`HUB-DEC-043`, `HUB-DEC-044`) is complete. Stages 0 to 3 are done: the inventory (change `0048`), the
 book repository (book PR 1), the import of all 33 manuscript files and 121 figures of `v3.0.0` with a
@@ -121,5 +126,7 @@ Open follow-ups, none blocking:
 
 ## Blockers and open owner decisions
 
+- Owner action for `HUB-DEC-066`: create the empty public repository `cesarcastrocuba/handbookforge`,
+  add it to the Claude GitHub App, set Pages to GitHub Actions and protect `main` as in the hub.
 - Every tag of the new book needs the Owner's approval, and every DOCX change the Owner's desktop
   Word check.
