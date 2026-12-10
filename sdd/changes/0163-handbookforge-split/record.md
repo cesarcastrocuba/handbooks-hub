@@ -41,6 +41,16 @@ Owner choices D1–D7 (all as recommended):
 6. D6 — First release `v0.24.0`, continuing the numbering, with no behaviour change.
 7. D7 — Books change only their pin on `main`; each next edition picks it up. No patch editions
    for the move.
+8. Added by the Owner on 2026-12-10: the sample handbook becomes HandbookForge's example and
+   manual on the HandbookForge site and leaves the library catalog (manual withdrawal pull request,
+   in step 6, together with the hub repin). The library lists the architecture handbooks only. The
+   sample's manuscript is adjusted for the split in a new edition; its tag needs the Owner's
+   approval.
+
+Documentation and sites follow each step in the same pull request (`HUB-DEC-049`): the eight guide
+pages move to the HandbookForge site and their hub URLs redirect; tool documentation moves and
+leaves "Moved to HandbookForge" stubs; README, `AGENTS.md` and `STATUS.md` are rewritten in both
+repositories; the books' README and `AUTHOR_QUICKSTART.md` point to HandbookForge.
 
 ## Plan
 
