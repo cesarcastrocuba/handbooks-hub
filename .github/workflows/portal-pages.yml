@@ -12,14 +12,8 @@ on:
       - main
     paths:
       - "catalog/**"
-      # Every portal source that changes a rendered page or its assets (change 0101).
-      - "tools/src/handbook_toolkit/render_data/portal/**"
-      - "tools/src/handbook_toolkit/render_data/html/**"
-      - "tools/src/handbook_toolkit/render_data/fonts/**"
-      - "tools/src/handbook_toolkit/design/**"
-      - "tools/src/handbook_toolkit/design.py"
-      - "tools/src/handbook_toolkit/portal*.py"
-      - "tools/scripts/generate_portal_og_image.py"
+      # The pinned HandbookForge release builds the portal; a new pin redeploys it.
+      - "requirements.txt"
       - ".github/workflows/portal-pages.yml"
   # Daily rebuild so the GitHub star counts baked into the pages stay current (issue 141).
   schedule:
@@ -56,7 +50,7 @@ jobs:
           sudo apt-get install -y --no-install-recommends poppler-utils qpdf libreoffice-writer
       - name: Verify the qpdf version
         run: test "$(qpdf --version | head -1 | cut -d' ' -f3 | cut -d. -f1)" -ge 11
-      - name: Install and verify the toolkit
+      - name: Install the pinned HandbookForge release and verify the hub
         run: |
           python -m pip install -r requirements-dev.txt
           make full
@@ -105,8 +99,12 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
       - name: Check that the deployed site serves every asset its pages load
         env:
           PAGE_URL: ${{ needs.deploy.outputs.page_url }}
-          PYTHONPATH: tools/src
-        run: python3 -m handbook_toolkit.site_check "$PAGE_URL" --page design.html --page create.html
+        run: |
+          python -m pip install -r requirements.txt
+          python3 -m handbook_toolkit.site_check "$PAGE_URL"

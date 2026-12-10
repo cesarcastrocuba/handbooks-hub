@@ -57,7 +57,7 @@ jobs:
       - name: Validate every request and resolve the source repositories
         id: request
         run: |
-          python3 tools/scripts/update_catalog.py plan --catalog catalog/catalog.json \
+          python3 scripts/update_catalog.py plan --catalog catalog/catalog.json \
             --releases "$RELEASES" > "$RUNNER_TEMP/plan.tsv"
           summary=""
           while IFS=$'\t' read -r slug tag _; do
@@ -82,7 +82,7 @@ jobs:
         id: update
         run: |
           while IFS=$'\t' read -r slug tag source_repo; do
-            result="$(python3 tools/scripts/update_catalog.py apply --catalog catalog/catalog.json \
+            result="$(python3 scripts/update_catalog.py apply --catalog catalog/catalog.json \
               --slug "$slug" --tag "$tag" --source-repo "$source_repo" \
               --release-json "$RUNNER_TEMP/release-$slug.json")"
             echo "$result" | tee -a "$GITHUB_STEP_SUMMARY"

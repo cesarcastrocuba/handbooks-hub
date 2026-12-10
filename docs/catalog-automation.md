@@ -40,7 +40,7 @@ Add `-f dry_run=false` to push a branch. The inputs are:
    every pair in one batch, resolves each book's source repository from its current catalog entry,
    and fetches the release object for each tag. A malformed pair, an unlisted slug, a duplicate
    slug or an unstable tag fails the run before anything is applied.
-2. `tools/scripts/update_catalog.py` applies the rules below once per pair, in the given order, and
+2. `scripts/update_catalog.py` applies the rules below once per pair, in the given order, and
    rewrites only each book's `latest_release`. For each canonical edition file attached to the
    release it also records a direct download link under `latest_release.assets`, and it upgrades a
    `1.0` catalog to `1.1` when it adds them. When the release carries both `book-extras.zip` and
