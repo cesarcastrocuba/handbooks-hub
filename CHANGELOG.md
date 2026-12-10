@@ -5,6 +5,14 @@ semantic versioning once the toolkit is published.
 
 ## [Unreleased]
 
+### Changed
+
+- Change `0164` (`HUB-DEC-066`): the hub is the library only. It installs HandbookForge `0.25.0`
+  from `requirements.txt`; `tools/`, `profiles/` and `template/` and the `toolkit-release` and
+  `clean-clone` workflows moved to <https://github.com/cesarcastrocuba/handbookforge>. Toolkit
+  releases after `0.23.1` are recorded in HandbookForge's changelog. The portal's guide URLs
+  redirect to the HandbookForge site.
+
 ## [0.23.1] - 2026-12-09
 
 Toolkit release prepared by change `0162` (`HUB-DEC-065`).

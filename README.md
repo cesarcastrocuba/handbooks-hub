@@ -1,54 +1,43 @@
 # Handbook Hub
 
-A reusable, agent-neutral platform for publishing independent technical handbooks. The hub owns the
-shared contracts, the versioned Python toolkit, the standard editorial profile, the book template,
-the catalog of approved releases and the static portal. Each book repository owns its canonical
-manuscript and publishes its own reading site and release downloads.
+The library of open technical handbooks. The hub keeps the catalog of approved releases, deploys
+the portal at <https://cesarcastrocuba.github.io/handbooks-hub/> and receives listing and withdrawal
+requests. Each book repository owns its canonical manuscript and publishes its own reading site and
+release downloads.
 
-Current versions: toolkit `0.23.1` (change `0162`; tag `toolkit-v0.23.1` follows the merge) and template `1.16.0`
-(release prepared; `1.15.1` tagged `template-v1.15.1`). Current status is in [`STATUS.md`](STATUS.md); decisions are in
-[`docs/decisions.md`](docs/decisions.md).
+The books are built with [HandbookForge](https://github.com/cesarcastrocuba/handbookforge), the
+toolkit, standard profile and template that were developed here until 2026-12-10
+(`HUB-DEC-066`, change `0163`). Its guides for authors are on the
+[HandbookForge site](https://cesarcastrocuba.github.io/handbookforge/); the portal's old guide URLs
+redirect there.
 
-## Why it exists
-
-Several handbooks share one way of writing, building, checking and publishing. Keeping that machinery
-in each book would let the books drift apart. The hub keeps it in one tested, versioned package that
-every book pins exactly, so a book upgrades on purpose and a release can always be rebuilt from its
-commit. Readers find the books through one portal; authors start from one template.
+Current state: the portal is built by the HandbookForge release pinned in
+[`requirements.txt`](requirements.txt). Current status is in [`STATUS.md`](STATUS.md); decisions are
+in [`docs/decisions.md`](docs/decisions.md).
 
 ## What it does
 
-- **Validates** book descriptors, reading orders, manuscripts, editorial profiles, the catalog and the
-  hub's own documentation (`handbook-toolkit verify`, `validate-*`).
-- **Builds** a book commit into seven verified files: HTML reading site, PDF, Word, Markdown, source
-  archive, manifest and SHA-256 checksums (`handbook-toolkit build-book`).
-- **Generates** cross-reference links, glossary pointers, an analytic Index, Document Control, cover
-  pages, search and social metadata, when a book opts in.
-- **Publishes** through the book's own release workflow from the template: GitHub Release assets and
-  a GitHub Pages reading site, then checks the deployed site.
-- **Lists** approved releases in `catalog/catalog.json`, verifies their published bytes and deploys the
-  portal.
-
-## Technology stack
-
-| Layer | Technology |
-| --- | --- |
-| Toolkit | Python 3.11 or later, setuptools, `jsonschema`, `PyYAML`; `unittest` for tests |
-| Rendering | Quarto (HTML, Typst/PDF, DOCX) with packaged Lua filters, Typst templates, CSS, JavaScript and fonts |
-| Post-processing | qpdf (PDF compaction), Poppler `pdfinfo`, LibreOffice Writer (Word page numbers), OOXML handled in Python |
-| Delivery | GitHub Actions, GitHub Releases, GitHub Pages |
+- **Lists** approved releases in `catalog/catalog.json` and verifies their published bytes before
+  each deployment (`catalog_verification`).
+- **Deploys** the library portal with `llms.txt`, search and social metadata (`portal-pages`).
+- **Moves** a listed book to a new release through `catalog-update`, which proposes a reviewed
+  catalog change.
+- **Receives** listing and withdrawal requests through the issue forms.
 
 ## Repository structure
 
 | Path | Purpose |
 | --- | --- |
-| `tools/` | The `handbook-toolkit` package, its maintainer scripts and its tests |
-| `template/book/` | The book template, exported to the `handbooks-template` mirror |
-| `profiles/standard/` | The standard editorial profile |
 | `catalog/catalog.json` | Approved release of each listed book |
-| `docs/` | Guides, contracts, architecture and decisions ([index below](#documentation)) |
-| `sdd/` | Change records (specification-driven delivery) |
-| `.github/workflows/` | `ci`, `clean-clone`, `catalog-update`, `portal-pages` and `toolkit-release` |
+| `requirements.txt` | The pinned HandbookForge release that verifies the catalog and builds the portal |
+| `scripts/update_catalog.py` | The catalog-update planner and applier |
+| `tests/` | Tests of the catalog script, the issue forms and the portal workflow |
+| `docs/` | Catalog contract and automation, portal, operations runbook and decisions |
+| `sdd/` | Change records (specification-driven delivery), including the history of the toolkit up to 0.23.1 |
+| `.github/workflows/` | `ci`, `catalog-update` and `portal-pages` |
+
+Earlier toolkit tags (`toolkit-v*`) and the history of `tools/`, `profiles/` and `template/` stay in
+this repository, so pins of older book editions keep installing.
 
 ## Quick start
 
@@ -61,69 +50,46 @@ python3 -m venv .venv
 source .venv/bin/activate
 python3 -m pip install --upgrade pip
 python3 -m pip install -r requirements-dev.txt
-make check    # unit tests and fast validators
-make full     # plus documentation links and documentation currency
+make check    # hub tests and fast validators
+make full     # plus documentation links
 ```
 
-The checks need no renderer. Building a book needs Quarto, Poppler `pdfinfo` and qpdf 11 or later;
-see [`docs/setup.md`](docs/setup.md) for platforms, the no-`make` path and troubleshooting.
+Building the portal locally also needs Quarto `1.11.9`:
+
+```bash
+python3 -m handbook_toolkit.portal catalog/catalog.json --output _site --engine quarto
+```
 
 ## Typical workflows
 
 | You want to | Start with |
 | --- | --- |
-| Read a published handbook | The portal or a book's reading site; no installation |
-| Write a new book | [`docs/author-guide.md`](docs/author-guide.md) and the `handbooks-template` mirror |
-| Build a book locally | [`docs/publication-build.md`](docs/publication-build.md) |
-| Upgrade a book's toolkit or profile | [`docs/book-upgrade.md`](docs/book-upgrade.md) |
-| Change the toolkit or a contract | [`docs/onboarding.md`](docs/onboarding.md), then [`CONTRIBUTING.md`](CONTRIBUTING.md) |
-| Release, roll back or withdraw | [`docs/operations-runbook.md`](docs/operations-runbook.md) |
-| Move a listed book to a new release | [`docs/catalog-automation.md`](docs/catalog-automation.md) |
+| Read a published handbook | The [library](https://cesarcastrocuba.github.io/handbooks-hub/) or a book's reading site |
+| Write a new book | The [HandbookForge site](https://cesarcastrocuba.github.io/handbookforge/) and the `handbooks-template` mirror |
+| List a book or move it to a new release | [`docs/catalog-contract.md`](docs/catalog-contract.md), [`docs/catalog-automation.md`](docs/catalog-automation.md) |
+| Withdraw a listing | [`docs/operations-runbook.md`](docs/operations-runbook.md) |
+| Move the hub to a new HandbookForge release | A pull request that changes the pin in `requirements.txt` and passes `make full` |
 
 ## Documentation
 
-Start here:
-[codebase guide](docs/codebase-guide.md) ·
-[onboarding](docs/onboarding.md) ·
-[architecture](docs/architecture.md) ·
-[glossary](docs/glossary.md)
-
-Contracts: [publication](docs/publication-contract.md) ·
-[catalog](docs/catalog-contract.md) ·
-[editorial](docs/editorial-contract.md) ·
-[design](docs/design.md) ·
-[agent adapters](docs/adapter-contract.md)
-
-Guides: [setup](docs/setup.md) ·
-[author guide](docs/author-guide.md) ·
-[publication build](docs/publication-build.md) ·
-[book upgrade](docs/book-upgrade.md) ·
-[template distribution](docs/template-distribution.md) ·
-[profile distribution](docs/profile-distribution.md) ·
-[shared rendering](docs/shared-rendering.md) ·
-[portal](docs/portal.md) ·
+[catalog contract](docs/catalog-contract.md) ·
 [catalog automation](docs/catalog-automation.md) ·
-[operations runbook](docs/operations-runbook.md)
-
-Verification: [reference validation](docs/reference-validation.md) ·
-[artifact inspection](docs/artifact-inspection.md) ·
-[publication integrity](docs/publication-integrity.md) ·
-[clean-clone matrix](docs/clean-clone.md)
-
-History and governance: [decisions](docs/decisions.md) ·
+[portal](docs/portal.md) ·
+[operations runbook](docs/operations-runbook.md) ·
+[decisions](docs/decisions.md) ·
 [assumptions](docs/assumptions.md) ·
-[implementation plan](docs/implementation-plan.md) ·
 [change records](sdd/README.md) ·
 [status](STATUS.md) ·
 [changelog](CHANGELOG.md)
 
+Toolkit, profile, template and contracts: [HandbookForge documentation](https://github.com/cesarcastrocuba/handbookforge/tree/main/docs).
+The hub's earlier copies of those documents are short "moved" notes.
+
 ## Known limitations
 
-- Native Windows is not tested; Linux and macOS are (`clean-clone`).
 - `catalog-update` cannot open its pull request: it pushes a `catalog/batch-<run-id>` branch and the
   Owner opens and merges the pull request. The first listing of a book is always a manual pull
   request.
-- The Markdown edition (`book.md`) is one file and shows figures as their captions only.
 
 ## Licensing
 

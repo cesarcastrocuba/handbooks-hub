@@ -6,6 +6,13 @@ agents operating on the handbooks platform.
 All procedures follow the role-based governance defined in [`AGENTS.md`](../AGENTS.md) and
 [`decisions.md`](decisions.md).
 
+> **Since 2026-12-10 (`HUB-DEC-066`)** the toolkit, the standard profile and the template are
+> developed and released in [HandbookForge](https://github.com/cesarcastrocuba/handbookforge)
+> ([releasing](https://github.com/cesarcastrocuba/handbookforge/blob/main/docs/releasing.md)). The
+> hub installs the release pinned in `requirements.txt`. The catalog, portal and withdrawal
+> procedures below still apply here; the toolkit, template and edition-preview procedures are run
+> from a HandbookForge checkout (`tools/` paths below are its repository root).
+
 ## 1. Principles and governance
 
 ### Roles and responsibilities
@@ -46,7 +53,7 @@ Operations distinguish between two verification gates:
 2. **Online release verification (`handbook-toolkit.catalog_verification`)**:
    - Executed before portal deployment:
      ```bash
-     PYTHONPATH=tools/src python3 -m handbook_toolkit.catalog_verification catalog/catalog.json
+     python3 -m handbook_toolkit.catalog_verification catalog/catalog.json
      ```
    - Connects over HTTPS (port 443) using pinned public IP addresses.
    - Reads release metadata from the GitHub API. When `GITHUB_TOKEN` is set, the request to
@@ -92,8 +99,8 @@ answered 200 on every page while four stylesheets answered 404, because the host
 hidden paths (change `0042`). After every Pages deployment the site is checked from the outside:
 
 ```bash
-PYTHONPATH=tools/src python3 -m handbook_toolkit.site_check https://cesarcastrocuba.github.io/handbooks-hub/ --page design.html --page create.html
-PYTHONPATH=tools/src python3 -m handbook_toolkit.site_check https://cesarcastrocuba.github.io/handbook-sample-01/
+python3 -m handbook_toolkit.site_check https://cesarcastrocuba.github.io/handbooks-hub/ --page design.html --page create.html
+python3 -m handbook_toolkit.site_check https://cesarcastrocuba.github.io/handbook-sample-01/
 ```
 
 It requests every stylesheet, script and image the pages load from their own origin and fails with
@@ -399,7 +406,7 @@ Reverting a catalog entry to a previous release requires extreme caution due to 
    ```bash
    make check
    make full
-   PYTHONPATH=tools/src python3 -m handbook_toolkit.catalog_verification catalog/catalog.json
+   python3 -m handbook_toolkit.catalog_verification catalog/catalog.json
    ```
 
 4. **Review and merge [Reviewer & Owner]**:
@@ -451,7 +458,7 @@ whole batch together avoids that false failure.
    request. The catalog push triggers `portal-pages` (`HUB-DEC-024`).
 
 If the workflow cannot be used, the manual fallback is the same procedure on a branch: run
-`tools/scripts/update_catalog.py apply` once per book, then run
+`scripts/update_catalog.py apply` once per book, then run
 `python -m handbook_toolkit.catalog_verification catalog/catalog.json` **once** on the combined
 catalog, then `make full`, and open the pull request. See
 [`catalog-automation.md`](catalog-automation.md) for the rules and the recovery steps.
@@ -530,7 +537,7 @@ Use during planned remediation when a verified clean replacement is available:
      ```bash
      make check
      make full
-     PYTHONPATH=tools/src python3 -m handbook_toolkit.catalog_verification catalog/catalog.json
+     python3 -m handbook_toolkit.catalog_verification catalog/catalog.json
      ```
 
 4. **Independent review and merge [Reviewer & Owner]**:

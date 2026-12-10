@@ -63,17 +63,16 @@ The online catalog gate remains separate and mandatory before deployment:
 
 ```sh
 python3 -m handbook_toolkit.catalog_verification catalog/catalog.json
-python3 -m unittest discover -s tools/tests -p test_portal.py -v
 ```
 
 That gate verifies stable releases, tag/source identity, manifests, checksums, download URLs and
 published asset/site bytes. HTTPS, public-IP, redirect and size protections are unchanged. The
 workflow still passes its read-only `GITHUB_TOKEN` to authenticate GitHub API reads.
 
-For browser evidence install `tools/scripts/requirements-edition-preview.txt` and Chromium, then run:
+For browser evidence, from a HandbookForge checkout, install `scripts/requirements-edition-preview.txt` and Chromium, then run:
 
 ```sh
-python3 tools/scripts/portal_preview.py --catalog catalog/catalog.json --output /tmp/portal-preview
+python3 scripts/portal_preview.py --catalog PATH_TO_HUB/catalog/catalog.json --output /tmp/portal-preview
 ```
 
 It builds both engines, checks legacy links and `llms.txt`, exercises search/filter/sort with clearly

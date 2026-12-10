@@ -4,7 +4,15 @@
 only in [`docs/decisions.md`](docs/decisions.md); the plan lives in
 [`docs/implementation-plan.md`](docs/implementation-plan.md).
 
-**Updated:** 2026-12-10
+> **Since 2026-12-10 the hub is the library only** (`HUB-DEC-066`, changes `0163` and `0164`). The
+> toolkit, the standard profile and the template are developed and released in
+> [HandbookForge](https://github.com/cesarcastrocuba/handbookforge) (`v0.24.0` is the first release
+> there); the hub installs HandbookForge `0.25.0` from `requirements.txt`, and the portal's old guide
+> URLs redirect to the [HandbookForge site](https://cesarcastrocuba.github.io/handbookforge/). The
+> toolkit and template rows below are the history up to toolkit `0.23.1` and template `1.16.0`; their
+> current status is in HandbookForge's `STATUS.md`.
+
+**Updated:** 2026-12-10 (change `0164`)
 **Phase:** Phases 1 to 5 complete. Every work package of change `0027` (WP0 to WP5) is merged: the
 Word-index release is published (tags `toolkit-v0.10.3` and `template-v1.5.1`, and sample
 `v0.5.1`). The preview-alignment round is published: toolkit 0.11.0 (tag `toolkit-v0.11.0`, PR 77,
@@ -49,10 +57,11 @@ branches (`HUB-DEC-026`).
 
 ## Next actions
 
-**HandbookForge split (`HUB-DEC-066`, change `0163`).** The toolkit, the standard profile, the template
-source and the tool documentation move to a new public repository `handbookforge` with its own site; the
-hub stays as the library at its URL. Next: the Owner creates the empty repository, then the import,
-`v0.24.0`, the HandbookForge site and the repins, each in its own pull request (plan in change `0163`).
+**HandbookForge split (`HUB-DEC-066`, change `0163`).** Done in the hub by change `0164`: the hub pins
+HandbookForge `0.25.0`, keeps `scripts/update_catalog.py` and its own tests, and no longer carries
+`tools/`, `profiles/` or `template/`; the moved documents are short notes. Next: template `1.17.0` and
+the four books pin HandbookForge, and the sample handbook leaves the catalog (it is HandbookForge's
+example).
 
 Phase 6 (`HUB-DEC-043`, `HUB-DEC-044`) is complete. Stages 0 to 3 are done: the inventory (change `0048`), the
 book repository (book PR 1), the import of all 33 manuscript files and 121 figures of `v3.0.0` with a
@@ -126,7 +135,7 @@ Open follow-ups, none blocking:
 
 ## Blockers and open owner decisions
 
-- Owner action for `HUB-DEC-066`: create the empty public repository `cesarcastrocuba/handbookforge`,
-  add it to the Claude GitHub App, set Pages to GitHub Actions and protect `main` as in the hub.
+- Owner action for `HUB-DEC-066`: protect HandbookForge's `main` as in the hub (the repository exists
+  and its Pages source is GitHub Actions since 2026-12-10).
 - Every tag of the new book needs the Owner's approval, and every DOCX change the Owner's desktop
   Word check.

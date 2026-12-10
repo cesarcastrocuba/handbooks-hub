@@ -4,8 +4,9 @@ Read [`AGENTS.md`](AGENTS.md) first. It applies to people and AI agents alike.
 
 ## Local setup
 
-See [`docs/setup.md`](docs/setup.md) for supported platforms, prerequisites, troubleshooting and the
-independent-book toolkit install.
+The hub is the library: the catalog, the portal deployment and the listing requests. To work on the
+toolkit, the profile or the template, use [HandbookForge](https://github.com/cesarcastrocuba/handbookforge)
+and its [setup guide](https://github.com/cesarcastrocuba/handbookforge/blob/main/docs/setup.md).
 
 ```bash
 git clone https://github.com/cesarcastrocuba/handbooks-hub.git
@@ -16,10 +17,9 @@ python3 -m pip install --upgrade pip
 python3 -m pip install -r requirements-dev.txt
 ```
 
-The checks need Python and the packages in `requirements-dev.txt`: the toolkit with `jsonschema` and
-`PyYAML`, plus `fonttools` and `brotli` for the font tests. Rendering runs through
-`handbook-toolkit build-book` and needs Quarto `1.11.9` and Poppler `pdfinfo`; the checks above do not
-run it.
+The checks need Python and `requirements-dev.txt`, which installs the HandbookForge release pinned in
+`requirements.txt`. Building the portal locally (`python3 -m handbook_toolkit.portal
+catalog/catalog.json --output _site --engine quarto`) also needs Quarto `1.11.9`.
 
 ## Checks
 
@@ -55,21 +55,17 @@ run, say so in the change record; do not claim it passed.
 
 ## Changing shared contracts
 
-Changes to `tools/src/handbook_toolkit/schemas/`, `profiles/`, the toolkit CLI or `catalog/` affect every book. Treat them as
-versioned API changes:
-
-1. Record a proposal and update the plan or change record.
-2. Keep backward compatibility or state the migration explicitly.
-3. Update tests and fixtures for both accepted and rejected input.
-4. Bump the toolkit and profile versions according to the compatibility rules in
-   [`docs/implementation-plan.md`](docs/implementation-plan.md).
-5. Obtain owner approval for profile or licensing changes.
+The toolkit, its schemas, the standard profile and the template live in
+[HandbookForge](https://github.com/cesarcastrocuba/handbookforge) since 2026-12-10
+(`HUB-DEC-066`); propose changes to them there. Here, `catalog/` and the HandbookForge pin in
+`requirements.txt` affect every listed book: a catalog change follows the listing rules, and a new
+pin is a reviewed pull request that names the HandbookForge release and runs `make full`.
 
 ## Adding a book
 
-Books are independent public repositories created from `template/book/`. The generated mirror
+Books are independent public repositories created from the HandbookForge template (`template/book/` there). The generated mirror
 `cesarcastrocuba/handbooks-template` provides **Use this template**, and
-[`docs/author-guide.md`](docs/author-guide.md) describes the whole path from creation to listing. The
+the [author guide](https://github.com/cesarcastrocuba/handbookforge/blob/main/docs/author-guide.md) describes the whole path from creation to listing. The
 template copy is owned by the book: it pins an exact `handbook-toolkit` version, keeps its tests with
 its content, and runs its own `make check` and release workflows.
 

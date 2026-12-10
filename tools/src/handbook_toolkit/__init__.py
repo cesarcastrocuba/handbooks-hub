@@ -1,7 +1,0 @@
-"""The hub's shared, agent-neutral handbook toolkit."""
-
-from __future__ import annotations
-
-__version__ = "0.23.1"
-
-__all__ = ["__version__"]

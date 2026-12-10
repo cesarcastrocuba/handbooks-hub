@@ -6,9 +6,10 @@ These rules apply to every contributor, human or AI, whatever tool or model is u
 
 ## Mission
 
-Maintain an agent-neutral platform for independent handbooks. The hub owns shared contracts, the
-versioned toolkit, the standard profile, the template, the catalog and the static portal. Books own
-their canonical manuscript and their own content checks.
+Maintain the library of independent handbooks. The hub owns the catalog of approved releases, the
+deployed portal and the listing requests. The toolkit, the shared contracts, the standard profile
+and the template live in HandbookForge (`HUB-DEC-066`); the hub installs one pinned HandbookForge
+release (`requirements.txt`). Books own their canonical manuscript and their own content checks.
 
 ## Roles
 
@@ -35,8 +36,10 @@ silently rewrite the change under review.
 ## Source-of-truth rules
 
 - Book repositories own their canonical Quarto sources. The hub never copies manuscript content.
-- The hub toolkit is installed at a pinned version. Books must not import a parent checkout or copy
-  shared scripts.
+- The toolkit is installed at a pinned HandbookForge commit. The hub and the books must not import a
+  parent checkout or copy shared scripts.
+- The hub's history and its `toolkit-v*` tags are never rewritten or deleted: earlier book pins
+  install from them.
 - Generated artifacts (HTML, PDF, DOCX, source bundles, manifests, checksums) are built from an
   approved commit, verified and published; they are not edited or committed as source.
 - The catalog lists approved releases only. A catalog entry must point to an immutable release.
@@ -67,9 +70,9 @@ make check    # unit tests and fast validators
 make full     # fast checks plus full repository validators
 ```
 
-`make full` checks what this repository owns. Book artifact builds run in the `publication-build` CI
-job and the portal builds in the `portal-pages` workflow; `make full` does not replace a book's own
-artifact gate.
+`make full` checks what this repository owns. The portal builds in the `portal-pages` workflow (and
+as a preview in `ci`); book artifact builds run in each book and in HandbookForge. `make full` does
+not replace a book's own artifact gate.
 
 ## Agent adapters
 

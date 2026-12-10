@@ -4,7 +4,7 @@ The catalog is the only data source for the hub portal. It is deliberately small
 their approved releases; it does not mirror manuscript content.
 
 Machine-readable contract: [`catalog/catalog.json`](../catalog/catalog.json) and
-[`catalog.schema.json`](../tools/src/handbook_toolkit/schemas/catalog.schema.json). Current state:
+[`catalog.schema.json`](https://github.com/cesarcastrocuba/handbookforge/blob/main/src/handbook_toolkit/schemas/catalog.schema.json), shipped by the pinned HandbookForge release. Current state:
 four approved books; see [`STATUS.md`](../STATUS.md).
 
 ## Entry model
