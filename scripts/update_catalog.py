@@ -25,14 +25,14 @@ import tempfile
 from typing import Any
 from urllib.parse import urlsplit
 
-from handbook_toolkit.catalog import (
+from handbookforge.catalog import (
     ASSET_FILES,
     EXTRAS_ARCHIVE,
     EXTRAS_CHECKSUMS,
     validate_catalog,
 )
-from handbook_toolkit.publication import CHECKSUMS, MANIFEST
-from handbook_toolkit.validation import load_packaged_schema
+from handbookforge.publication import CHECKSUMS, MANIFEST
+from handbookforge.validation import load_packaged_schema
 
 TAG_PATTERN = re.compile(r"v(0|[1-9][0-9]{0,8})\.(0|[1-9][0-9]{0,8})\.(0|[1-9][0-9]{0,8})")
 RELEASE_SEPARATOR = re.compile(r"[,\s]+")

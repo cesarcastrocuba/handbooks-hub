@@ -92,5 +92,5 @@ body:
           required: true
         - label: A third-party rights review was completed before importing external material.
           required: true
-        - label: The release was built by the pinned handbook-toolkit and carries every verified file.
+        - label: The release was built by the pinned HandbookForge toolkit and carries every verified file.
           required: true

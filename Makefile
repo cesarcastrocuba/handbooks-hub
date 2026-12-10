@@ -1,6 +1,6 @@
 PYTHON ?= python3
 # The toolkit is the HandbookForge release pinned in requirements.txt.
-TOOLKIT = $(PYTHON) -m handbook_toolkit
+TOOLKIT = $(PYTHON) -m handbookforge
 
 .PHONY: check full test verify verify-full clean
 

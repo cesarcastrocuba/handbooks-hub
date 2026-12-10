@@ -124,7 +124,7 @@ class PortalPagesWorkflowTests(unittest.TestCase):
         self.assertEqual(check["env"]["PAGE_URL"], "${{ needs.deploy.outputs.page_url }}")
         self.assertNotIn("${{", check["run"])
         self.assertIn("python -m pip install -r requirements.txt", check["run"])
-        self.assertIn('python3 -m handbook_toolkit.site_check "$PAGE_URL"', check["run"])
+        self.assertIn('python3 -m handbookforge.site_check "$PAGE_URL"', check["run"])
 
     def test_actions_are_pinned_and_no_new_action_is_added(self) -> None:
         names = set()

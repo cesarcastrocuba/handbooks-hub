@@ -62,8 +62,8 @@ jobs:
           # Read the star counts of the hub and of each listed book once, at build time.
           HANDBOOK_STARS: fetch
         run: |
-          python -m handbook_toolkit.catalog_verification catalog/catalog.json
-          python -m handbook_toolkit.portal catalog/catalog.json --output _site --engine quarto
+          python -m handbookforge.catalog_verification catalog/catalog.json
+          python -m handbookforge.portal catalog/catalog.json --output _site --engine quarto
       - name: Configure Pages
         if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'schedule' || inputs.deploy)
         uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
@@ -107,4 +107,4 @@ jobs:
           PAGE_URL: ${{ needs.deploy.outputs.page_url }}
         run: |
           python -m pip install -r requirements.txt
-          python3 -m handbook_toolkit.site_check "$PAGE_URL"
+          python3 -m handbookforge.site_check "$PAGE_URL"

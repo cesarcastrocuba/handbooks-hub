@@ -18,7 +18,7 @@ python3 -m pip install -r requirements-dev.txt
 ```
 
 The checks need Python and `requirements-dev.txt`, which installs the HandbookForge release pinned in
-`requirements.txt`. Building the portal locally (`python3 -m handbook_toolkit.portal
+`requirements.txt`. Building the portal locally (`python3 -m handbookforge.portal
 catalog/catalog.json --output _site --engine quarto`) also needs Quarto `1.11.9`.
 
 ## Checks
@@ -66,7 +66,7 @@ pin is a reviewed pull request that names the HandbookForge release and runs `ma
 Books are independent public repositories created from the HandbookForge template (`template/book/` there). The generated mirror
 `cesarcastrocuba/handbooks-template` provides **Use this template**, and
 the [author guide](https://github.com/cesarcastrocuba/handbookforge/blob/main/docs/author-guide.md) describes the whole path from creation to listing. The
-template copy is owned by the book: it pins an exact `handbook-toolkit` version, keeps its tests with
+template copy is owned by the book: it pins an exact `handbookforge` version, keeps its tests with
 its content, and runs its own `make check` and release workflows.
 
 A book is listed only after an approved release. The first listing and every withdrawal are manual

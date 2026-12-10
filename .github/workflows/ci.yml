@@ -30,9 +30,9 @@ jobs:
         run: |
           python - <<'PY'
           import pathlib
-          import handbook_toolkit
-          path = pathlib.Path(handbook_toolkit.__file__).resolve()
-          print(handbook_toolkit.__version__, path)
+          import handbookforge
+          path = pathlib.Path(handbookforge.__file__).resolve()
+          print(handbookforge.__version__, path)
           assert "site-packages" in str(path), path
           PY
       - name: Fast checks
@@ -56,7 +56,7 @@ jobs:
         run: python -m pip install -r requirements.txt
       - name: Build the library exactly as portal-pages does, without deploying
         run: |
-          python -m handbook_toolkit.portal catalog/catalog.json --output _site --engine quarto
+          python -m handbookforge.portal catalog/catalog.json --output _site --engine quarto
           test -f _site/index.html
           test -f _site/llms.txt
           # The old guide URLs answer with a redirect to the HandbookForge site.
