@@ -7,6 +7,11 @@ semantic versioning once the toolkit is published.
 
 ### Changed
 
+- The SDLC baseline is blocking: `hygiene.yml` and `code.yml` run with `enforce: true`.
+  `catalog-update` now pushes `chore/catalog-batch-<run-id>` (the conventions check requires
+  `<type>/<topic>` branch names) and keeps its checkout credentials explicitly for that push;
+  `.editorconfig-checker.json` turns off the indentation-width check (aligned continuations in
+  Python and Markdown lists) and skips the historical change records under `sdd/changes/`.
 - Change `0167`: the catalog moves to schema `1.3` and lists the architecture handbooks as the series
   "Architecture trilogy" (Enterprise, Solutions, Software); the hub installs HandbookForge `0.27.0`.
 - Change `0166` (`HF-DEC-003`): `catalog/xref-books.yaml` registers the keys `SA`, `SW` and `EA` for

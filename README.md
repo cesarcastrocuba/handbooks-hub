@@ -88,7 +88,7 @@ The hub's earlier copies of those documents are short "moved" notes.
 
 ## Known limitations
 
-- `catalog-update` cannot open its pull request: it pushes a `catalog/batch-<run-id>` branch and the
+- `catalog-update` cannot open its pull request: it pushes a `chore/catalog-batch-<run-id>` branch and the
   Owner opens and merges the pull request. The first listing of a book is always a manual pull
   request.
 

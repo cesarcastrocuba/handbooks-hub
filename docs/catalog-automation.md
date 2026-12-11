@@ -56,7 +56,7 @@ Add `-f dry_run=false` to push a branch. The inputs are:
    and fails when the catalog `authors` differ from the book's `author`.
 4. **`publish` job (`contents: write`, `actions: write`).** Runs only when this is not a dry run and
    the catalog changed. It runs no repository code. It pushes one branch
-   `catalog/batch-<run-id>` with a single commit that lists every pair, triggers `ci.yml` on it and
+   `chore/catalog-batch-<run-id>` with a single commit that lists every pair, triggers `ci.yml` on it and
    writes a compare URL to the job summary.
 
 A push made with `GITHUB_TOKEN` starts no workflow, and GitHub Actions is not permitted to create
@@ -111,7 +111,7 @@ to deploy, or from any ref with `deploy: false` to build only.
 - **Branch already exists.** The run fails rather than overwriting it. Finish or delete the branch
   first, then dispatch again.
 - **The `ci.yml` dispatch failed after the push.** Run
-  `gh workflow run ci.yml --repo OWNER/handbooks-hub --ref catalog/batch-<run-id>`.
+  `gh workflow run ci.yml --repo OWNER/handbooks-hub --ref chore/catalog-batch-<run-id>`.
 - **Online verification failed with HTTP 403.** The workflow authenticates its GitHub API reads with
   its read-only `GITHUB_TOKEN`; a local run without one shares the anonymous rate limit. Re-run later
   or export a read-only `GITHUB_TOKEN` in the local environment; do not bypass the check.
