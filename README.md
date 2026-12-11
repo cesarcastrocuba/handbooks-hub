@@ -43,7 +43,7 @@ this repository, so pins of older book editions keep installing.
 
 ## Quick start
 
-Tested on Ubuntu 24.04 with Python 3.12.
+Tested on Ubuntu 24.04 with Python 3.14, the version the shared stack sets (`CF-DEC-009`; see the stack block in [`CONTRIBUTING.md`](CONTRIBUTING.md)).
 
 ```bash
 git clone https://github.com/cesarcastrocuba/handbooks-hub.git

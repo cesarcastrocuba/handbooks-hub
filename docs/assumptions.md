@@ -30,7 +30,7 @@ The reference repository was inspected read-only. No file in it was created, mod
 | ID | Assumption | Impact if wrong | How to validate |
 | --- | --- | --- | --- |
 | A-01 | The owner wants a hub plus independent book repositories, not a monorepo. | The whole repository boundary and toolkit pinning would change. | Gate 1 owner approval. |
-| A-02 | Python 3.11+ is an acceptable floor for book repositories. | Some books may need an older runtime; we would lower the floor or publish a compatibility layer. | Test in the template and sample book on the target runner. |
+| A-02 | Python 3.11+ is an acceptable floor for book repositories. Superseded on 2026-12-11: the shared stack sets Python 3.14 as floor and CI version (CoreForge `CF-DEC-009`). | Some books may need an older runtime; we would lower the floor or publish a compatibility layer. | Test in the template and sample book on the target runner. |
 | A-03 | Quarto `1.11.9` remains the primary toolchain, with Pandoc `3.10` and Graphviz. | A version change affects build scripts, artifact checks and reproducibility. | Revalidate in Phase 2; record the resolved versions in the manifest. |
 | A-04 | GitHub Pages for reading and GitHub Releases for downloads are acceptable. | Publication and catalog contracts would need a different host. | Owner decision at Gate 4. |
 | A-05 | The sample book is named "Handbook Authoring and Publishing". | Titles, ids and slugs need changes. | Owner approval of the brief in Phase 3. |
