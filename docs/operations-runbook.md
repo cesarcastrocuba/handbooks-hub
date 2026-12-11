@@ -452,7 +452,7 @@ whole batch together avoids that false failure.
    combined catalog.
 3. **Push the branch [Implementer]**:
    Repeat the dispatch with `-f dry_run=false`. The workflow pushes one branch
-   `catalog/batch-<run-id>` with a single commit that lists every pair and triggers `ci.yml` on it.
+   `chore/catalog-batch-<run-id>` (a `<type>/<topic>` name, so the hygiene conventions check passes) with a single commit that lists every pair and triggers `ci.yml` on it.
 4. **Review and merge [Reviewer & Owner]**:
    A different reviewer verifies the links and release evidence, then the Owner merges the pull
    request. The catalog push triggers `portal-pages` (`HUB-DEC-024`).

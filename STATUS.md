@@ -16,6 +16,11 @@ only in [`docs/decisions.md`](docs/decisions.md); the plan lives in
 > toolkit and template rows below are the history up to toolkit `0.23.1` and template `1.16.0`; their
 > current status is in HandbookForge's `STATUS.md`.
 
+> **SDLC baseline (CoreForge `CF-DEC-004`).** The `hygiene` and `code` workflows call the pinned
+> CoreForge reusable workflows in blocking mode (`enforce: true`), and the `main` ruleset requires
+> their jobs next to `checks` and `portal-preview`. `catalog-update` pushes
+> `chore/catalog-batch-<run-id>` so its branch passes the naming convention.
+
 **Updated:** 2026-12-11 (change `0168`)
 **Phase:** Phases 1 to 5 complete. Every work package of change `0027` (WP0 to WP5) is merged: the
 Word-index release is published (tags `toolkit-v0.10.3` and `template-v1.5.1`, and sample

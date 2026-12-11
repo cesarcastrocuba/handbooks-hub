@@ -466,7 +466,7 @@ class WorkflowHardeningTests(unittest.TestCase):
     def test_the_only_push_targets_the_catalog_branch(self) -> None:
         pushes = [line.strip() for step in self.steps() for line in step.get("run", "").splitlines() if "git push" in line]
         self.assertEqual(pushes, ['git push origin "HEAD:refs/heads/$BRANCH"'])
-        self.assertTrue(self.workflow["jobs"]["publish"]["env"]["BRANCH"].startswith("catalog/"))
+        self.assertTrue(self.workflow["jobs"]["publish"]["env"]["BRANCH"].startswith("chore/catalog-batch-"))
 
 
 if __name__ == "__main__":
