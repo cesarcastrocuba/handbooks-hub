@@ -7,6 +7,10 @@ semantic versioning once the toolkit is published.
 
 ### Changed
 
+- Change `0167`: the catalog moves to schema `1.3` and lists the architecture handbooks as the series
+  "Architecture trilogy" (Enterprise, Solutions, Software); the hub installs HandbookForge `0.27.0`.
+- Change `0166` (`HF-DEC-003`): `catalog/xref-books.yaml` registers the keys `SA`, `SW` and `EA` for
+  cross-book references; the hub installs HandbookForge `0.26.0` as `handbookforge`.
 - Change `0165` (`HUB-DEC-066`): the sample handbook (`handbook-authoring-and-publishing`)
   leaves the catalog; it is HandbookForge's example. The library lists the three architecture
   handbooks.
