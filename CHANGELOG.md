@@ -7,6 +7,10 @@ semantic versioning once the toolkit is published.
 
 ### Changed
 
+- Shared stack (CoreForge `CF-DEC-008`, `CF-DEC-009`): Python 3.14, CoreForge 0.12.1 and the
+  forge releases of CoreForge's registry; `CONTRIBUTING.md` carries the generated stack block
+  (`coreforge stack-docs --write`) that the hygiene check verifies; Dependabot leaves forge pins
+  to the alignment pull requests.
 - `hygiene.yml` and `code.yml` pin CoreForge `0.11.0`: the workflow lint job checks the technical stack (`CF-DEC-007`), and `code.yml` adds the "Minimum Python" job (compile on Python 3.11).
 
 - Change `0168` (`HF-DEC-006`): the library publishes each book's card and chapter summaries under
