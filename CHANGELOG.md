@@ -7,6 +7,8 @@ semantic versioning once the toolkit is published.
 
 ### Changed
 
+- `hygiene.yml` and `code.yml` pin CoreForge `0.11.0`: the workflow lint job checks the technical stack (`CF-DEC-007`), and `code.yml` adds the "Minimum Python" job (compile on Python 3.11).
+
 - Change `0168` (`HF-DEC-006`): the library publishes each book's card and chapter summaries under
   `context/<slug>/`, built from its latest release's source at deployment and listed in `llms.txt`;
   the hub installs HandbookForge `0.28.0`.
