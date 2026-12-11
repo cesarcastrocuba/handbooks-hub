@@ -105,6 +105,9 @@ class PortalPagesWorkflowTests(unittest.TestCase):
         build = next(step for step in self.steps() if step.get("name") == "Build the approved-release catalog")
         self.assertEqual(build["env"]["GITHUB_TOKEN"], "${{ github.token }}")
         self.assertIn("--output _site --engine quarto", build["run"])
+        # Book cards and chapter summaries come from the release sources (HF-DEC-006, change 0168).
+        self.assertIn("handbookforge context library --site _site --catalog catalog/catalog.json "
+                      "--registry catalog/xref-books.yaml", build["run"])
         self.assertNotIn("_quarto_candidate", build["run"])
         self.assertNotRegex(build["run"], r"--output _site\s*\n")
         upload = next(step for step in self.steps() if step.get("uses", "").startswith("actions/upload-pages-artifact@"))

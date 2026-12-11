@@ -7,6 +7,10 @@ semantic versioning once the toolkit is published.
 
 ### Changed
 
+- Change `0168` (`HF-DEC-006`): the library publishes each book's card and chapter summaries under
+  `context/<slug>/`, built from its latest release's source at deployment and listed in `llms.txt`;
+  the hub installs HandbookForge `0.28.0`.
+
 - The SDLC baseline is blocking: `hygiene.yml` and `code.yml` run with `enforce: true`.
   `catalog-update` now pushes `chore/catalog-batch-<run-id>` (the conventions check requires
   `<type>/<topic>` branch names) and keeps its checkout credentials explicitly for that push;

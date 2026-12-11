@@ -19,7 +19,8 @@ in [`docs/decisions.md`](docs/decisions.md).
 
 - **Lists** approved releases in `catalog/catalog.json` and verifies their published bytes before
   each deployment (`catalog_verification`).
-- **Deploys** the library portal with `llms.txt`, search and social metadata (`portal-pages`).
+- **Deploys** the library portal with `llms.txt`, search and social metadata (`portal-pages`), and
+  each book's card and chapter summaries under `context/` (change `0168`).
 - **Moves** a listed book to a new release through `catalog-update`, which proposes a reviewed
   catalog change.
 - **Receives** listing and withdrawal requests through the issue forms.

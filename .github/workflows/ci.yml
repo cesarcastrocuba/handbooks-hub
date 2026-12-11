@@ -59,6 +59,9 @@ jobs:
           python -m handbookforge.portal catalog/catalog.json --output _site --engine quarto
           test -f _site/index.html
           test -f _site/llms.txt
+          python -m handbookforge context library --site _site --catalog catalog/catalog.json --registry catalog/xref-books.yaml
+          for card in _site/context/*/book-card.md; do test -s "$card"; done
+          grep -q '## Context' _site/llms.txt
           # The old guide URLs answer with a redirect to the HandbookForge site.
           for page in how-it-works create agents publishing contribute stack faq design; do
             grep -q "url=https://cesarcastrocuba.github.io/handbookforge/$page.html" "_site/$page.html"
