@@ -5,13 +5,14 @@ their approved releases; it does not mirror manuscript content.
 
 Machine-readable contract: [`catalog/catalog.json`](../catalog/catalog.json) and
 [`catalog.schema.json`](https://github.com/cesarcastrocuba/handbookforge/blob/main/src/handbookforge/schemas/catalog.schema.json), shipped by the pinned HandbookForge release. Current state:
-three approved books, the architecture handbooks (`HUB-DEC-066`); see [`STATUS.md`](../STATUS.md).
+three approved books, the architecture handbooks, listed as the series "Architecture trilogy" (change
+`0167`, `HUB-DEC-066`); see [`STATUS.md`](../STATUS.md).
 
 ## Entry model
 
 ```json
 {
-  "schema_version": "1.2",
+  "schema_version": "1.3",
   "books": [
     {
       "id": "handbook-authoring-and-publishing",
@@ -48,6 +49,18 @@ catalog entry. Schema `1.1` documents without `authors` remain valid; `1.2` requ
 
 ```json
 "authors": ["Franz César Castro Cuba", "Second Author"]
+```
+
+### Series (schema 1.3)
+
+A book may name the series it belongs to (HandbookForge `HF-DEC-005`). The portal shows a series'
+books together, in position order, and each card says the series and the book's place, such as
+"Architecture trilogy · Book 2 of 3". Every book of a series uses the same `id` and `title`, and each
+position is used once. Schema `1.2` documents stay valid; a series requires `1.3`, which still
+requires `authors`.
+
+```json
+"series": {"id": "architecture", "title": "Architecture trilogy", "position": 2}
 ```
 
 ### Direct download links (schema 1.1)
@@ -103,6 +116,7 @@ The toolkit enforces these deterministically:
 | `published_at` is an ISO date (`YYYY-MM-DD`) | Deterministic rendering |
 | Categories are unique controlled lowercase slugs | Stable portal grouping |
 | `authors` lists one to ten unique, trimmed names (schema 1.2) | The card, the cover and the Author filter show the book's real authors |
+| A `series` has one title and unique positions (schema 1.3) | The library shows a series together and in order |
 | `reading_url` is explicit HTTPS | Reading sites may use custom domains and cannot be inferred from release URLs |
 | Optional `github_edition` is a `https://github.com/` URL, the book's `read` branch README (change `0161`) | The card links the Markdown edition GitHub renders; a book without one shows no link |
 | Each `assets` URL is the canonical file of its role under the same release as `manifest_url` | No link to another release, host or file |
