@@ -7,6 +7,10 @@ semantic versioning once the toolkit is published.
 
 ### Changed
 
+- Change `0168` (`HF-DEC-006`): the library publishes each book's card and chapter summaries under
+  `context/<slug>/`, built from its latest release's source at deployment and listed in `llms.txt`;
+  the hub installs HandbookForge `0.28.0`.
+
 - Change `0167`: the catalog moves to schema `1.3` and lists the architecture handbooks as the series
   "Architecture trilogy" (Enterprise, Solutions, Software); the hub installs HandbookForge `0.27.0`.
 - Change `0166` (`HF-DEC-003`): `catalog/xref-books.yaml` registers the keys `SA`, `SW` and `EA` for

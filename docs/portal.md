@@ -45,6 +45,7 @@ file is edited by hand. Repeat-render tests compare every published file byte fo
 | Library controls | Shared packaged inline filter, without a hosted script/library: case/accent-insensitive multiword search, category intersection and title/latest sorting |
 | Theme and motion | The book's exact generated Sass, CSS and self-hosted fonts; native CSS motion respects reduced motion. Same-origin page changes fade and slide the content area only (150 ms out, 220 ms in), while the header, sidebar and TOC stay still; in-page hash links, downloads and external links are excluded. The theme toggle reveals the new scheme in a 450 ms circle from the button when View Transitions are available, and switches instantly with reduced motion or no View Transitions |
 | `llms.txt` | Same bytes and structure as the current generator; Markdown-edition link when declared, reading-site link otherwise |
+| Book context | After the portal build, `handbookforge context library` writes `context/<slug>/book-card.md`, `chapter-summaries.md` and `chapter-summaries.json` for every catalog book, extracted from its latest release's `book-source.zip`, and adds a **Context** section to `llms.txt` (change `0168`, `HF-DEC-006`). The library page and its cards do not change: these are text files for writing and review, mostly read by agents |
 
 The catalog does not carry each book's licence. Cards link readers to the handbook's declaration;
 the generator does not assume the platform's content licence applies to every book. Empty catalogs
