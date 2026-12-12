@@ -105,6 +105,8 @@ class PortalPagesWorkflowTests(unittest.TestCase):
         build = next(step for step in self.steps() if step.get("name") == "Build the approved-release catalog")
         self.assertEqual(build["env"]["GITHUB_TOKEN"], "${{ github.token }}")
         self.assertIn("--output _site --engine quarto", build["run"])
+        # Cards link each book's worked-case sites from the registry (HF-DEC-007, change 0169).
+        self.assertIn("--engine quarto --registry catalog/xref-books.yaml", build["run"])
         # Book cards and chapter summaries come from the release sources (HF-DEC-006, change 0168).
         self.assertIn("handbookforge context library --site _site --catalog catalog/catalog.json "
                       "--registry catalog/xref-books.yaml", build["run"])

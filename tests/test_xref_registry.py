@@ -39,6 +39,22 @@ class XrefRegistryTests(unittest.TestCase):
         self.assertEqual(len(slugs), len(set(slugs)))
         self.assertEqual(set(slugs), {book["slug"] for book in catalog["books"]})
 
+    def test_companions_belong_to_listed_books_and_point_to_case_sites(self) -> None:
+        """Each book's worked-case sites (change 0169, HF-DEC-007)."""
+        import yaml
+
+        from handbookforge import companions
+
+        document = yaml.safe_load(REGISTRY.read_text(encoding="utf-8"))
+        sites = companions.load_companions(document, str(REGISTRY))
+        self.assertEqual(set(sites), {"SA", "SW", "EA"})
+        for key, entries in sites.items():
+            for site in entries:
+                with self.subTest(key=key, site=site["title"]):
+                    self.assertTrue(site["repository"].startswith("https://github.com/cesarcastrocuba/docforge-"))
+                    self.assertTrue(site["site"].endswith("/"))
+                    self.assertIn("/releases/latest/download/cases-index.json", companions.index_location(site))
+
 
 if __name__ == "__main__":
     unittest.main()

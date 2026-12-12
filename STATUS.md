@@ -7,7 +7,8 @@ only in [`docs/decisions.md`](docs/decisions.md); the plan lives in
 > **Since 2026-12-10 the hub is the library only** (`HUB-DEC-066`, changes `0163` and `0164`). The
 > toolkit, the standard profile and the template are developed and released in
 > [HandbookForge](https://github.com/cesarcastrocuba/handbookforge) (`v0.24.0` is the first release
-> there); the hub installs HandbookForge `0.28.0` (change `0168`: each book's card and chapter
+> there); the hub installs HandbookForge `0.31.0` (change `0169`: the registry names each book's
+> worked-case site and the cards link it, `HF-DEC-007`; `0.28.0`, change `0168`, added each book's card and chapter
 > summaries under `context/`; `0.27.0`, change `0167`, added series; `0.26.0` renamed the package to
 > `handbookforge`, change `0166`) from `requirements.txt`, lists the architecture handbooks as a series
 > (catalog schema `1.3`) and keeps the cross-book reference registry `catalog/xref-books.yaml`

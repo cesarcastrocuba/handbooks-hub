@@ -5,6 +5,10 @@
 # A listed book names its catalog slug: its latest approved release is used. A book that is not
 # in the catalog yet names its repository, a ref and its reading site; when it is listed, its
 # entry becomes a slug. Register each new book once, in the pull request that starts it.
+#
+# `companions` names each book's worked-case sites built with DocForge (HF-DEC-007, hub change
+# 0169). `xref lock` reads each site's latest release asset cases-index.json and the book's build
+# links every worked example to its case; the portal's card links the site.
 schema_version: "1.0"
 books:
   SA:
@@ -13,3 +17,16 @@ books:
     slug: software-architecture-handbook
   EA:
     slug: enterprise-architecture-handbook
+companions:
+  SA:
+    - title: DocForge solutions architecture examples
+      site: https://cesarcastrocuba.github.io/docforge-solutions-architecture/
+      repository: https://github.com/cesarcastrocuba/docforge-solutions-architecture
+  SW:
+    - title: DocForge software architecture examples
+      site: https://cesarcastrocuba.github.io/docforge-software-architecture/
+      repository: https://github.com/cesarcastrocuba/docforge-software-architecture
+  EA:
+    - title: DocForge enterprise architecture examples
+      site: https://cesarcastrocuba.github.io/docforge-enterprise-architecture/
+      repository: https://github.com/cesarcastrocuba/docforge-enterprise-architecture

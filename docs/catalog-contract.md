@@ -151,6 +151,13 @@ cite has exactly one key (`tests/test_xref_registry.py`). The format and the com
 in HandbookForge's
 [cross-book references guide](https://github.com/cesarcastrocuba/handbookforge/blob/main/docs/cross-book-references.md).
 
+The registry's `companions` name each book's worked-case sites built with DocForge (`HF-DEC-007`,
+change `0169`): a title, the site and its repository. Each site's release publishes
+`cases-index.json`; a book's `xref lock` reads the latest one, and its next edition links every worked
+example to its case. The portal reads the same entries and gives the book's card a **Worked cases**
+link, so the library shows the cases without a new edition of the book. Every companion belongs to a
+registered book and points to an `https://` site and repository (`tests/test_xref_registry.py`).
+
 ## Categories
 
 Categories are portal facets, not a taxonomy of every topic. Start with a small controlled set and

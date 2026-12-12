@@ -5,6 +5,12 @@ semantic versioning once the toolkit is published.
 
 ## [Unreleased]
 
+### Added
+
+- Change 0169: `catalog/xref-books.yaml` names each architecture handbook's worked-case site
+  (`companions`, HandbookForge `HF-DEC-007`); the library cards link them ("Worked cases"), and each
+  book's next edition links its worked examples to their cases through `xref lock`.
+
 ### Changed
 
 - HandbookForge 0.30.0 (`971f562`: `handbookforge diagrams`, DiagramForge 0.2.0); the portal build and
