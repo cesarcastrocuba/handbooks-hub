@@ -40,7 +40,7 @@ class XrefRegistryTests(unittest.TestCase):
         self.assertEqual(set(slugs), {book["slug"] for book in catalog["books"]})
 
     def test_companions_belong_to_listed_books_and_point_to_case_sites(self) -> None:
-        """Each book's worked-case sites (change 0169, HF-DEC-007)."""
+        """Each book's worked-case sites (changes 0169 and 0170, HF-DEC-007), from CoreForge's registry."""
         import yaml
 
         from handbookforge import companions
