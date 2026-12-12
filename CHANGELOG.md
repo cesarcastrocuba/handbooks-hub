@@ -13,6 +13,7 @@ semantic versioning once the toolkit is published.
 
 ### Changed
 
+- Pins CoreForge v0.14.0 (`52c4c12`) and DesignForge v0.6.0 (`47f8503`) where used; the CONTRIBUTING stack table is regenerated.
 - HandbookForge 0.30.0 (`971f562`: `handbookforge diagrams`, DiagramForge 0.2.0); the portal build and
   the checks run on it; the generated stack block in `CONTRIBUTING.md` follows.
 - Shared stack: CoreForge 0.13.1 (`8b214ad`, registry with DiagramForge 0.2.0) where pinned; the
