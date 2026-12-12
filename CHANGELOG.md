@@ -7,6 +7,8 @@ semantic versioning once the toolkit is published.
 
 ### Changed
 
+- HandbookForge 0.30.0 (`971f562`: `handbookforge diagrams`, DiagramForge 0.2.0); the portal build and
+  the checks run on it; the generated stack block in `CONTRIBUTING.md` follows.
 - Shared stack: CoreForge 0.13.1 (`8b214ad`, registry with DiagramForge 0.2.0) where pinned; the
   generated stack block in `CONTRIBUTING.md` follows.
 - Shared stack: CoreForge 0.13.0 and DesignForge 0.5.0 (no CoreForge commit of its own,
