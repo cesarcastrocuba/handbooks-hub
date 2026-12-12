@@ -99,8 +99,8 @@ answered 200 on every page while four stylesheets answered 404, because the host
 hidden paths (change `0042`). After every Pages deployment the site is checked from the outside:
 
 ```bash
-python3 -m handbookforge.site_check https://cesarcastrocuba.github.io/handbooks-hub/ --page design.html --page create.html
-python3 -m handbookforge.site_check https://cesarcastrocuba.github.io/handbook-sample-01/
+python3 -m coreforge site-check https://cesarcastrocuba.github.io/handbooks-hub/ --page design.html --page create.html
+python3 -m coreforge site-check https://cesarcastrocuba.github.io/handbook-sample-01/
 ```
 
 It requests every stylesheet, script and image the pages load from their own origin and fails with
