@@ -63,7 +63,7 @@ jobs:
           HANDBOOK_STARS: fetch
         run: |
           python -m handbookforge.catalog_verification catalog/catalog.json
-          python -m handbookforge.portal catalog/catalog.json --output _site --engine quarto
+          python -m handbookforge.portal catalog/catalog.json --output _site --engine quarto --registry catalog/xref-books.yaml
           # Book cards and chapter summaries from each release's source, listed in llms.txt (HF-DEC-006).
           python -m handbookforge context library --site _site --catalog catalog/catalog.json --registry catalog/xref-books.yaml
       - name: Configure Pages
