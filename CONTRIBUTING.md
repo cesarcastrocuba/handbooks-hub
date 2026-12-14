@@ -95,6 +95,10 @@ The `code` workflow, the code tier of the same baseline, runs Ruff (rules `E4,E7
 known-vulnerability audit of the installed packages (pip-audit) and a license check
 (`coreforge licenses`). It is blocking too.
 
+It also runs "Architecture" (`coreforge arch-check`, the platform's testing strategy,
+forge-platform `PLAT-DEC-007`): the scripts import only the forges CoreForge's registry lists in
+this repository's `uses` (HandbookForge). It reports only until the rollout makes it blocking.
+
 ## Technical stack
 
 The versions below are the ones this repository uses. CoreForge's registry
@@ -110,6 +114,6 @@ or this table drift.
 | Python in CI | 3.14 |
 | Quarto | 1.11.9 |
 | Runner | ubuntu-24.04 |
-| CoreForge | v0.16.0 |
+| CoreForge | v0.17.0 |
 | HandbookForge | v0.34.0 |
 <!-- coreforge:stack:end -->
