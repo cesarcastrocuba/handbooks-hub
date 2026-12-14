@@ -13,6 +13,8 @@ semantic versioning once the toolkit is published.
 
 ### Changed
 
+- Pins CoreForge v0.17.0 (`5e2e9eb`); the code tier runs "Architecture" (`coreforge arch-check`,
+  forge-platform `PLAT-DEC-007`), report-only; CONTRIBUTING describes it.
 - Change 0170: HandbookForge v0.33.0 (`86db879`), CoreForge v0.15.0; `catalog/xref-books.yaml` drops `companions` (HandbookForge reads them from CoreForge's registry); `portal-pages` checks the deployed portal with `python3 -m coreforge site-check`.
 - Pins CoreForge v0.14.0 (`52c4c12`) and DesignForge v0.6.0 (`47f8503`) where used; the CONTRIBUTING stack table is regenerated.
 - HandbookForge 0.30.0 (`971f562`: `handbookforge diagrams`, DiagramForge 0.2.0); the portal build and
