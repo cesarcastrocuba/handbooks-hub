@@ -5,6 +5,12 @@ semantic versioning once the toolkit is published.
 
 ## [Unreleased]
 
+### Changed
+
+- CoreForge v0.18.0 and the documentation checks (`PLAT-DEC-008`): the hygiene "Documentation"
+  job (report-only for a week), `doc-currency.toml`, generated versions, links and test blocks in
+  `CONTRIBUTING.md` and a Documentation line in the pull request template.
+
 ### Added
 
 - Change 0169: `catalog/xref-books.yaml` names each architecture handbook's worked-case site
