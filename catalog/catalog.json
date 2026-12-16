@@ -232,6 +232,20 @@
       }
     },
     {
+      "slug": "docforge-secure-software-delivery",
+      "title": "Secure software delivery cases",
+      "companion_of": "secure-software-delivery-handbook",
+      "site_url": "https://cesarcastrocuba.github.io/docforge-secure-software-delivery/",
+      "repository": "https://github.com/cesarcastrocuba/docforge-secure-software-delivery",
+      "status": "published",
+      "latest_release": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "url": "https://github.com/cesarcastrocuba/docforge-secure-software-delivery/releases/tag/v1.0.0",
+        "published_at": "2026-12-16"
+      }
+    },
+    {
       "slug": "docforge-security-architecture",
       "title": "Security architecture cases",
       "companion_of": "security-architecture-handbook",
@@ -239,9 +253,9 @@
       "repository": "https://github.com/cesarcastrocuba/docforge-security-architecture",
       "status": "published",
       "latest_release": {
-        "version": "1.0.2",
-        "tag": "v1.0.2",
-        "url": "https://github.com/cesarcastrocuba/docforge-security-architecture/releases/tag/v1.0.2",
+        "version": "1.0.3",
+        "tag": "v1.0.3",
+        "url": "https://github.com/cesarcastrocuba/docforge-security-architecture/releases/tag/v1.0.3",
         "published_at": "2026-12-16"
       }
     },
