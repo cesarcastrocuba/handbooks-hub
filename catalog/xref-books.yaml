@@ -18,3 +18,9 @@ books:
     slug: software-architecture-handbook
   EA:
     slug: enterprise-architecture-handbook
+  SEC:
+    slug: security-architecture-handbook
+  SSD:
+    slug: secure-software-delivery-handbook
+  DIR:
+    slug: detection-response-handbook

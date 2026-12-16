@@ -2,6 +2,41 @@
   "schema_version": "1.3",
   "books": [
     {
+      "id": "detection-response-handbook",
+      "slug": "detection-response-handbook",
+      "title": "Detection and Incident Response Handbook",
+      "summary": "A vendor-neutral guide to detection and incident response: security operations, detection engineering, hunting, forensics, recovery, crisis and notification.",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-detection-response/",
+      "github_edition": "https://github.com/cesarcastrocuba/handbook-detection-response/blob/read/README.md",
+      "categories": [
+        "security"
+      ],
+      "status": "published",
+      "latest_release": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "url": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/tag/v1.0.0",
+        "published_at": "2026-12-16",
+        "manifest_url": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.0.0/publication-manifest.json",
+        "checksums_url": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.0.0/SHA256SUMS.txt",
+        "assets": {
+          "pdf": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.0.0/book.pdf",
+          "html": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.0.0/book-html.zip",
+          "docx": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.0.0/book.docx",
+          "markdown": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.0.0/book.md",
+          "source": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.0.0/book-source.zip"
+        }
+      },
+      "authors": [
+        "Franz César Castro Cuba"
+      ],
+      "series": {
+        "id": "security",
+        "title": "Security trilogy",
+        "position": 3
+      }
+    },
+    {
       "id": "enterprise-architecture-handbook",
       "slug": "enterprise-architecture-handbook",
       "title": "Enterprise Architecture Handbook",
@@ -33,6 +68,76 @@
       "series": {
         "id": "architecture",
         "title": "Architecture trilogy",
+        "position": 1
+      }
+    },
+    {
+      "id": "secure-software-delivery-handbook",
+      "slug": "secure-software-delivery-handbook",
+      "title": "Secure Software Delivery Handbook",
+      "summary": "A vendor-neutral guide to building and shipping secure software: secure development, the software supply chain, CI/CD, vulnerability management and disclosure.",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-secure-software-delivery/",
+      "github_edition": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/blob/read/README.md",
+      "categories": [
+        "security"
+      ],
+      "status": "published",
+      "latest_release": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "url": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/tag/v1.0.0",
+        "published_at": "2026-12-16",
+        "manifest_url": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.0.0/publication-manifest.json",
+        "checksums_url": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.0.0/SHA256SUMS.txt",
+        "assets": {
+          "pdf": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.0.0/book.pdf",
+          "html": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.0.0/book-html.zip",
+          "docx": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.0.0/book.docx",
+          "markdown": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.0.0/book.md",
+          "source": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.0.0/book-source.zip"
+        }
+      },
+      "authors": [
+        "Franz César Castro Cuba"
+      ],
+      "series": {
+        "id": "security",
+        "title": "Security trilogy",
+        "position": 2
+      }
+    },
+    {
+      "id": "security-architecture-handbook",
+      "slug": "security-architecture-handbook",
+      "title": "Security Architecture Handbook",
+      "summary": "A vendor-neutral guide to security architecture across an organization: risk, identity and zero trust, cloud, data, cryptography, AI and resilience.",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-security-architecture/",
+      "github_edition": "https://github.com/cesarcastrocuba/handbook-security-architecture/blob/read/README.md",
+      "categories": [
+        "security"
+      ],
+      "status": "published",
+      "latest_release": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "url": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/tag/v1.0.0",
+        "published_at": "2026-12-16",
+        "manifest_url": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.0.0/publication-manifest.json",
+        "checksums_url": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.0.0/SHA256SUMS.txt",
+        "assets": {
+          "pdf": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.0.0/book.pdf",
+          "html": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.0.0/book-html.zip",
+          "docx": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.0.0/book.docx",
+          "markdown": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.0.0/book.md",
+          "source": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.0.0/book-source.zip"
+        }
+      },
+      "authors": [
+        "Franz César Castro Cuba"
+      ],
+      "series": {
+        "id": "security",
+        "title": "Security trilogy",
         "position": 1
       }
     },
