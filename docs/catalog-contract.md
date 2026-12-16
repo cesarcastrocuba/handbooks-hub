@@ -7,13 +7,14 @@ Machine-readable contract: [`catalog/catalog.json`](../catalog/catalog.json) and
 [`catalog.schema.json`](https://github.com/cesarcastrocuba/handbookforge/blob/main/src/handbookforge/schemas/catalog.schema.json), shipped by the pinned HandbookForge release. Current state:
 six approved books in two series: the architecture handbooks as "Architecture trilogy" (change
 `0167`, `HUB-DEC-066`) and the security handbooks as "Security trilogy" (change `0174`,
-`HUB-DEC-067`); see [`STATUS.md`](../STATUS.md).
+`HUB-DEC-067`), and four published case sites (change `0175`, `HUB-DEC-068`); see
+[`STATUS.md`](../STATUS.md).
 
 ## Entry model
 
 ```json
 {
-  "schema_version": "1.3",
+  "schema_version": "1.4",
   "books": [
     {
       "id": "handbook-authoring-and-publishing",
@@ -50,6 +51,25 @@ catalog entry. Schema `1.1` documents without `authors` remain valid; `1.2` requ
 
 ```json
 "authors": ["Franz César Castro Cuba", "Second Author"]
+```
+
+### Case sites (schema 1.4)
+
+The catalog also lists the published DocForge case sites (HandbookForge `HF-DEC-009`, hub
+`HUB-DEC-068`), so it is the one source of what is published. Each entry names the book it
+accompanies (`companion_of`, a listed book's slug), its reading site (`site_url`, ending in `/`),
+its repository and its latest immutable release; entries are sorted by slug. `catalog-update`
+moves a listed case site with `slug=tag` like a book. `xref lock` and the portal's "Worked cases"
+links read companions from here.
+
+```json
+"case_sites": [{"slug": "docforge-software-architecture", "title": "Software architecture cases",
+  "companion_of": "software-architecture-handbook",
+  "site_url": "https://cesarcastrocuba.github.io/docforge-software-architecture/",
+  "repository": "https://github.com/cesarcastrocuba/docforge-software-architecture",
+  "status": "published",
+  "latest_release": {"version": "1.0.6", "tag": "v1.0.6", "published_at": "2026-12-16",
+    "url": "https://github.com/cesarcastrocuba/docforge-software-architecture/releases/tag/v1.0.6"}}]
 ```
 
 ### Series (schema 1.3)

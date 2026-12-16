@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.3",
+  "schema_version": "1.4",
   "books": [
     {
       "id": "detection-response-handbook",
@@ -213,6 +213,64 @@
         "id": "architecture",
         "title": "Architecture trilogy",
         "position": 2
+      }
+    }
+  ],
+  "case_sites": [
+    {
+      "slug": "docforge-enterprise-architecture",
+      "title": "Enterprise architecture cases",
+      "companion_of": "enterprise-architecture-handbook",
+      "site_url": "https://cesarcastrocuba.github.io/docforge-enterprise-architecture/",
+      "repository": "https://github.com/cesarcastrocuba/docforge-enterprise-architecture",
+      "status": "published",
+      "latest_release": {
+        "version": "1.0.6",
+        "tag": "v1.0.6",
+        "url": "https://github.com/cesarcastrocuba/docforge-enterprise-architecture/releases/tag/v1.0.6",
+        "published_at": "2026-12-16"
+      }
+    },
+    {
+      "slug": "docforge-security-architecture",
+      "title": "Security architecture cases",
+      "companion_of": "security-architecture-handbook",
+      "site_url": "https://cesarcastrocuba.github.io/docforge-security-architecture/",
+      "repository": "https://github.com/cesarcastrocuba/docforge-security-architecture",
+      "status": "published",
+      "latest_release": {
+        "version": "1.0.2",
+        "tag": "v1.0.2",
+        "url": "https://github.com/cesarcastrocuba/docforge-security-architecture/releases/tag/v1.0.2",
+        "published_at": "2026-12-16"
+      }
+    },
+    {
+      "slug": "docforge-software-architecture",
+      "title": "Software architecture cases",
+      "companion_of": "software-architecture-handbook",
+      "site_url": "https://cesarcastrocuba.github.io/docforge-software-architecture/",
+      "repository": "https://github.com/cesarcastrocuba/docforge-software-architecture",
+      "status": "published",
+      "latest_release": {
+        "version": "1.0.6",
+        "tag": "v1.0.6",
+        "url": "https://github.com/cesarcastrocuba/docforge-software-architecture/releases/tag/v1.0.6",
+        "published_at": "2026-12-16"
+      }
+    },
+    {
+      "slug": "docforge-solutions-architecture",
+      "title": "Solutions architecture cases",
+      "companion_of": "solutions-architecture-handbook",
+      "site_url": "https://cesarcastrocuba.github.io/docforge-solutions-architecture/",
+      "repository": "https://github.com/cesarcastrocuba/docforge-solutions-architecture",
+      "status": "published",
+      "latest_release": {
+        "version": "1.3.6",
+        "tag": "v1.3.6",
+        "url": "https://github.com/cesarcastrocuba/docforge-solutions-architecture/releases/tag/v1.3.6",
+        "published_at": "2026-12-16"
       }
     }
   ]

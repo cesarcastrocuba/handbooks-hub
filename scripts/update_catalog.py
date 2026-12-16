@@ -125,10 +125,15 @@ def _check_catalog(document: dict[str, Any], label: str) -> None:
 
 
 def _find_book(document: dict[str, Any], slug: str) -> dict[str, Any]:
-    for book in document["books"]:
+    """The listed book or case site (catalog schema 1.4, HF-DEC-009) with this slug."""
+    for book in [*document["books"], *document.get("case_sites", [])]:
         if book["slug"] == slug:
             return book
     raise CatalogUpdateError(f"unknown book {slug!r}: adding a book to the catalog is a human change")
+
+
+def _is_case_site(document: dict[str, Any], slug: str) -> bool:
+    return any(site["slug"] == slug for site in document.get("case_sites", []))
 
 
 def source_repo_of(book: dict[str, Any]) -> str:
@@ -280,7 +285,12 @@ def plan_update(
         raise CatalogUpdateError(f"book {slug!r} is released from {catalog_repo}, not {source_repo}: moving it is a human change")
 
     current = book["latest_release"]
-    entry = release_entry(source_repo, tag, published_at, roles, extras)
+    if _is_case_site(updated, slug):
+        # A case site's release has no book assets: the catalog keeps its tag, page and date.
+        entry = {key: value for key, value in release_entry(source_repo, tag, published_at).items()
+                 if key in {"version", "tag", "url", "published_at"}}
+    else:
+        entry = release_entry(source_repo, tag, published_at, roles, extras)
     current_version = parse_tag(current["tag"])
     if version < current_version:
         raise CatalogUpdateError(f"version downgrade rejected: {slug} lists {current['tag']}, requested {tag}")
@@ -335,11 +345,11 @@ def _plan_command(args: argparse.Namespace) -> None:
 def _apply_command(args: argparse.Namespace) -> None:
     release = _read_json(args.release_json)
     published_at = published_date(release, args.tag)
-    roles = release_roles(release, args.source_repo, args.tag)
-    extras = release_extras(release, args.source_repo, args.tag)
-    plan = plan_update(
-        _read_json(args.catalog), args.slug, args.source_repo, args.tag, published_at, roles, extras
-    )
+    document = _read_json(args.catalog)
+    case_site = _is_case_site(document, args.slug)
+    roles = () if case_site else release_roles(release, args.source_repo, args.tag)
+    extras = False if case_site else release_extras(release, args.source_repo, args.tag)
+    plan = plan_update(document, args.slug, args.source_repo, args.tag, published_at, roles, extras)
     if plan.changed:
         args.catalog.write_text(serialize(plan.document), encoding="utf-8", newline="\n")
     print(plan.message)

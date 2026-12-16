@@ -44,6 +44,31 @@ def second_book() -> dict:
     return book
 
 
+def case_site() -> dict:
+    return {"slug": "example-cases", "title": "Example cases", "companion_of": SLUG,
+            "site_url": "https://example.github.io/example-cases/",
+            "repository": "https://github.com/example/example-cases", "status": "published",
+            "latest_release": {"version": "1.0.0", "tag": "v1.0.0",
+                               "url": "https://github.com/example/example-cases/releases/tag/v1.0.0",
+                               "published_at": "2026-12-12"}}
+
+
+class CaseSiteUpdateTests(unittest.TestCase):
+    """A case site (catalog schema 1.4, HF-DEC-009) moves to a newer release like a book."""
+
+    def test_a_case_site_lists_its_new_release_without_book_assets(self) -> None:
+        document = support.catalog_document()
+        document["schema_version"] = "1.4"
+        document["case_sites"] = [case_site()]
+        plan = plan_update(document, "example-cases", "example/example-cases", "v1.0.1", "2026-12-16")
+        self.assertTrue(plan.changed)
+        self.assertEqual(plan.document["case_sites"][0]["latest_release"], {
+            "version": "1.0.1", "tag": "v1.0.1",
+            "url": "https://github.com/example/example-cases/releases/tag/v1.0.1", "published_at": "2026-12-16"})
+        self.assertEqual(plan.document["books"], document["books"])
+        self.assertEqual(parse_releases("example-cases=v1.0.1", document)[0].slug, "example-cases")
+
+
 class PlanUpdateTests(unittest.TestCase):
     def setUp(self) -> None:
         self.document = support.catalog_document()

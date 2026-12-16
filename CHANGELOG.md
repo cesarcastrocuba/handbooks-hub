@@ -7,6 +7,7 @@ semantic versioning once the toolkit is published.
 
 ### Changed
 
+- Change 0175 (`HUB-DEC-068`): the catalog moves to schema `1.4` and lists the published DocForge case sites (`case_sites`: solutions, software, enterprise and security architecture cases, each with the book it accompanies and its latest release), so the hub catalog is the one source of what is published, books and case sites alike. `catalog-update` moves a listed case site to a new release (`slug=tag`) like a book. Pins HandbookForge v0.37.0 (`d8274d4`, `HF-DEC-009`), whose `xref lock` and portal read case-site companions from the catalog; `catalog/xref-books.yaml` says so.
 - Pins HandbookForge v0.36.0 (`bb6df58`, DesignForge 0.9.1; change `0173`): the library portal opens with the shared full-width hero of the platform and product sites, with door cards for the main paths and shared site cards for the guides. Catalog and URLs unchanged. Removes a local `.coverage` file committed by mistake.
 - Pins HandbookForge v0.35.0 (`43e9173`, on CoreForge 0.19.0, whose package ships `coreforge.site.HeadTag` again; change `0172`). Fresh installs of 0.34.0 could fail at import.
 - Pins CoreForge v0.19.0 (`c4ab4f0`: security tests, blocking architecture and coverage checks, `PLAT-DEC-007`) where used; the generated blocks are refreshed. The code tier measures coverage of `scripts/` (floor 95 %).
