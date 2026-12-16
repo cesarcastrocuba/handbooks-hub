@@ -218,6 +218,20 @@
   ],
   "case_sites": [
     {
+      "slug": "docforge-detection-response",
+      "title": "Detection and incident response cases",
+      "companion_of": "detection-response-handbook",
+      "site_url": "https://cesarcastrocuba.github.io/docforge-detection-response/",
+      "repository": "https://github.com/cesarcastrocuba/docforge-detection-response",
+      "status": "published",
+      "latest_release": {
+        "version": "1.0.1",
+        "tag": "v1.0.1",
+        "url": "https://github.com/cesarcastrocuba/docforge-detection-response/releases/tag/v1.0.1",
+        "published_at": "2026-12-16"
+      }
+    },
+    {
       "slug": "docforge-enterprise-architecture",
       "title": "Enterprise architecture cases",
       "companion_of": "enterprise-architecture-handbook",
