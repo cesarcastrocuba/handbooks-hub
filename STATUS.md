@@ -7,7 +7,7 @@ only in [`docs/decisions.md`](docs/decisions.md); the plan lives in
 > **Since 2026-12-10 the hub is the library only** (`HUB-DEC-066`, changes `0163` and `0164`). The
 > toolkit, the standard profile and the template are developed and released in
 > [HandbookForge](https://github.com/cesarcastrocuba/handbookforge) (`v0.24.0` is the first release
-> there); the hub installs HandbookForge `0.35.0` (change `0172`; change `0171`: `0.34.0`; change `0169`: the registry names each book's
+> there); the hub installs HandbookForge `0.36.0` (change `0173`, the shared site look; change `0172`: `0.35.0`; change `0171`: `0.34.0`; change `0169`: the registry names each book's
 > worked-case site and the cards link it, `HF-DEC-007`; `0.28.0`, change `0168`, added each book's card and chapter
 > summaries under `context/`; `0.27.0`, change `0167`, added series; `0.26.0` renamed the package to
 > `handbookforge`, change `0166`) from `requirements.txt`, lists the architecture handbooks as a series
@@ -50,14 +50,14 @@ branches (`HUB-DEC-026`).
 
 | Item | State |
 | --- | --- |
-| `main` | Protected by pull request and CI, also for administrators (`HUB-DEC-018`), and requires up-to-date branches (`strict=true`, `HUB-DEC-026`); the latest change is `0172` (HandbookForge `0.35.0`, CoreForge `0.19.0`) |
+| `main` | Protected by pull request and CI, also for administrators (`HUB-DEC-018`), and requires up-to-date branches (`strict=true`, `HUB-DEC-026`); the latest change is `0173` (HandbookForge `0.36.0`, CoreForge `0.19.0`) |
 | GitHub repositories | [hub](https://github.com/cesarcastrocuba/handbooks-hub), public. The toolkit, profile and template live in [HandbookForge](https://github.com/cesarcastrocuba/handbookforge) and its generated [template mirror](https://github.com/cesarcastrocuba/handbooks-template) (tag `template-v1.26.2`, HandbookForge `0.35.0`); every repository of the platform is listed in CoreForge's registry (`sdlc/repos.json`) |
 | Reference handbook | Private and never modified (`HUB-DEC-043`). Its final release, tag `v3.0.0` at `13d295bfb266c6fb03b8d244666ebbf0e056e6cd` (published 2026-11-15), is the frozen content source of the new book: 3 front-matter files, 18 chapters, appendices A to J, 2 back-matter files and 121 Graphviz figures |
 | Book repositories | Solutions Architecture ([`handbook-solutions-architecture`](https://github.com/cesarcastrocuba/handbook-solutions-architecture), `v6.1.3`), Software Architecture ([`handbook-software-architecture`](https://github.com/cesarcastrocuba/handbook-software-architecture), `v1.0.3`) and Enterprise Architecture ([`handbook-enterprise-architecture`](https://github.com/cesarcastrocuba/handbook-enterprise-architecture), `v1.0.4`), all on HandbookForge `0.35.0` on `main`; the three security books are in preparation, not listed. History of the Solutions Architecture import: change records `0043` onwards and the book's `PROJECT_STATUS.md` |
 | Sample repository | `handbook-sample-01` is HandbookForge's example (its Examples page) and left this catalog (`HUB-DEC-066`); its status lives in that repository |
-| Toolkit | Installed, not developed here: HandbookForge `0.35.0` pinned in [`requirements.txt`](requirements.txt) (change `0172`). Toolkit `0.23.1` (tag `toolkit-v0.23.1`) was the last release from this repository; the `toolkit-v*` tags stay for earlier book pins |
+| Toolkit | Installed, not developed here: HandbookForge `0.36.0` pinned in [`requirements.txt`](requirements.txt) (change `0173`). Toolkit `0.23.1` (tag `toolkit-v0.23.1`) was the last release from this repository; the `toolkit-v*` tags stay for earlier book pins |
 | Template | Developed and released in HandbookForge (`template-v1.26.2`, pinning HandbookForge `0.35.0` and CoreForge `0.19.0`); `template-v1.16.0` was the last template prepared here |
-| CI | `ci` (fast checks, portal preview), `catalog-update` and `portal-pages` on HandbookForge `0.35.0` and CoreForge `0.19.0`; the CoreForge hygiene and code tiers block merges. Run evidence is in each pull request |
+| CI | `ci` (fast checks, portal preview), `catalog-update` and `portal-pages` on HandbookForge `0.36.0` and CoreForge `0.19.0`; the CoreForge hygiene and code tiers block merges. Run evidence is in each pull request |
 | Standard profile | `1.0.0`, **Approved** 2026-11-06; `0.2.0` remains resolvable |
 | Licensing | CC BY-SA 4.0 content, MIT code. Bundled third-party render resources reviewed and replaced where in doubt (`HUB-DEC-020`). The web fonts are renamed OFL subsets, published with their `OFL.txt` notices. The published sample names Franz César Castro Cuba and includes a third-party notices page (`HUB-DEC-023`) |
 | Catalog | `schema_version` `1.3` (series), 3 approved releases: `enterprise-architecture-handbook` `v1.0.4`, `solutions-architecture-handbook` `v6.1.3` and `software-architecture-handbook` `v1.0.3`, the "Architecture trilogy" series (books 1 to 3); each card links the book's worked-case site from CoreForge's registry (change `0169`) |
