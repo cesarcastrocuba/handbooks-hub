@@ -103,6 +103,9 @@ The toolkit's catalog validator runs on the catalog before and after each pair.
 ## Portal deployment
 
 A merge to `main` that touches `catalog/**` triggers `portal-pages` and deploys the generated site.
+Before that, every pull request runs the same catalog verification and library build in the
+required `portal-preview` job of `ci.yml`, without deploying, so a change that would break the
+deployment fails before the merge (change 0178, CoreForge `CF-DEC-015`).
 Manual dispatch remains the fallback and the rollback path: dispatch from `main` with `deploy: true`
 to deploy, or from any ref with `deploy: false` to build only.
 
