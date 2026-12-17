@@ -252,7 +252,7 @@ def _without_links(release: dict[str, Any]) -> dict[str, Any]:
     return {
         key: value
         for key, value in release.items()
-        if key not in {"assets", "extras"}
+        if key not in {"assets", "extras", "browse_url"}
     }
 
 
@@ -291,6 +291,10 @@ def plan_update(
                  if key in {"version", "tag", "url", "published_at"}}
     else:
         entry = release_entry(source_repo, tag, published_at, roles, extras)
+        # Editions built with HandbookForge 0.38.0 or later ship an EPUB and a browse/ page (the
+        # first pages of the PDF) on their reading site; the EPUB asset marks such an edition.
+        if "epub" in roles and book.get("reading_url"):
+            entry["browse_url"] = str(book["reading_url"]).rstrip("/") + "/browse/"
     current_version = parse_tag(current["tag"])
     if version < current_version:
         raise CatalogUpdateError(f"version downgrade rejected: {slug} lists {current['tag']}, requested {tag}")
