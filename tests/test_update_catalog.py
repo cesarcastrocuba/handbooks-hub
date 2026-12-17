@@ -119,6 +119,15 @@ class PlanUpdateTests(unittest.TestCase):
         self.assertNotIn("assets", release)
         self.assertEqual(plan.document["schema_version"], "1.0")
 
+    def test_an_edition_with_an_epub_gets_its_browse_page(self) -> None:
+        plan = plan_update(self.document, SLUG, REPO, "v1.1.0", "2026-12-15", ("pdf", "epub"))
+        book = plan.document["books"][0]
+        self.assertEqual(book["latest_release"]["browse_url"], book["reading_url"].rstrip("/") + "/browse/")
+
+    def test_an_edition_without_an_epub_has_no_browse_page(self) -> None:
+        plan = plan_update(self.document, SLUG, REPO, "v1.1.0", "2026-12-15", ("pdf",))
+        self.assertNotIn("browse_url", plan.document["books"][0]["latest_release"])
+
     def test_new_release_without_extras_omits_the_field(self) -> None:
         plan = plan_update(self.document, SLUG, REPO, "v1.1.0", "2026-12-15", ("pdf",))
         self.assertNotIn("extras", plan.document["books"][0]["latest_release"])
