@@ -1,2 +1,2 @@
-# The library installs one pinned HandbookForge release (HUB-DEC-066): HandbookForge v0.39.0 (a1177a5).
-handbookforge @ git+https://github.com/cesarcastrocuba/handbookforge.git@a1177a5bbdf93b020596a73df005917c7c2abf6f
+# The library installs one pinned HandbookForge release (HUB-DEC-066): HandbookForge v0.40.0 (dc82c22).
+handbookforge @ git+https://github.com/cesarcastrocuba/handbookforge.git@dc82c22ba94a490cbe18c4fceb0499752ab8a940
