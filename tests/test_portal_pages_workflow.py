@@ -43,13 +43,21 @@ class PortalPagesWorkflowTests(unittest.TestCase):
         self.assertEqual(push["paths"], [
             "catalog/**",
             "requirements.txt",
+            "docsite/**",
+            "docs/**",
+            "README.md",
+            "CONTRIBUTING.md",
+            "STATUS.md",
+            "CHANGELOG.md",
+            "SECURITY.md",
             ".github/workflows/portal-pages.yml",
         ])
 
-    def test_a_daily_rebuild_refreshes_the_star_counts(self) -> None:
-        self.assertEqual(self.triggers["schedule"], [{"cron": "23 4 * * *"}])
+    def test_a_rebuild_every_six_hours_refreshes_the_project_pages(self) -> None:
+        # Every forge site rebuilds on merge and every six hours (HUB-DEC-069).
+        self.assertEqual(self.triggers["schedule"], [{"cron": "23 */6 * * *"}])
         build = next(step for step in self.steps() if step.get("name") == "Build the approved-release catalog")
-        self.assertEqual(build["env"]["HANDBOOK_STARS"], "fetch")
+        self.assertNotIn("HANDBOOK_STARS", build["env"])
         self.assertEqual(build["env"]["GITHUB_TOKEN"], "${{ github.token }}")
         self.assertEqual(self.workflow["jobs"]["build"]["permissions"], {"contents": "read", "pages": "read"})
 
@@ -104,16 +112,18 @@ class PortalPagesWorkflowTests(unittest.TestCase):
         self.assertEqual(setup["uses"], f"quarto-dev/quarto-actions/setup@{pinned.group(1)}")
         build = next(step for step in self.steps() if step.get("name") == "Build the approved-release catalog")
         self.assertEqual(build["env"]["GITHUB_TOKEN"], "${{ github.token }}")
-        self.assertIn("--output _site --engine quarto", build["run"])
-        # Cards link each book's worked-case sites from the registry (HF-DEC-007, change 0169).
-        self.assertIn("--engine quarto --registry catalog/xref-books.yaml", build["run"])
+        # The catalog is verified online before the site is built (HUB-DEC-008).
+        lines = build["run"].splitlines()
+        self.assertEqual(lines[0], "python -m handbookforge.catalog_verification catalog/catalog.json")
+        # The site on the common template of the forge sites (HUB-DEC-069).
+        for command in ("python -m docsite fetch-project", "python -m docsite build",
+                        "python -m docsite check", "quarto render _docsite"):
+            self.assertIn(command, lines)
+        self.assertNotIn("handbookforge.portal", build["run"])
         # Book cards and chapter summaries come from the release sources (HF-DEC-006, change 0168).
-        self.assertIn("handbookforge context library --site _site --catalog catalog/catalog.json "
-                      "--registry catalog/xref-books.yaml", build["run"])
-        self.assertNotIn("_quarto_candidate", build["run"])
-        self.assertNotRegex(build["run"], r"--output _site\s*\n")
+        self.assertIn("python -m docsite context", lines)
         upload = next(step for step in self.steps() if step.get("uses", "").startswith("actions/upload-pages-artifact@"))
-        self.assertEqual(upload["with"]["path"], "_site")
+        self.assertEqual(upload["with"]["path"], "_docsite/_site")
 
     def test_the_deployed_site_is_checked_from_the_outside(self) -> None:
         deploy = self.workflow["jobs"]["deploy"]

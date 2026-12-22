@@ -24,9 +24,9 @@ jobs:
       enforce: true
       install: python -m pip install -r requirements-dev.txt
       # Installs on the stack's minimum Python (3.14) and runs this; see CoreForge sdlc/README.md.
-      minimum-python-command: python -m compileall -q scripts
+      minimum-python-command: python -m compileall -q scripts docsite
       ruff-select: E4,E7,E9,F
-      ruff-paths: scripts tests
+      ruff-paths: scripts tests docsite
       mypy-paths: ""
       # PLAT-DEC-007: the tests with coverage of scripts/, held to the registry's floor (95 %).
       test-command: python -m pip install --quiet pytest==9.2.0 && python -m pytest -q tests

@@ -7,7 +7,7 @@ only in [`docs/decisions.md`](docs/decisions.md); the plan lives in
 > **Since 2026-12-10 the hub is the library only** (`HUB-DEC-066`, changes `0163` and `0164`). The
 > toolkit, the standard profile and the template are developed and released in
 > [HandbookForge](https://github.com/cesarcastrocuba/handbookforge) (`v0.24.0` is the first release
-> there); the hub installs HandbookForge `0.42.0` (change `0181`: posters and section previews; change `0180`: `0.41.0`, phone menu on the right, CoreForge `0.23.0` workflows; change `0179`: `0.40.0`, the common top bar, trilogies in one row, 404 page; change `0177`: `0.39.0`, no browse page; change `0176`: `0.38.0`, study products and the EPUB edition; change `0175`: `0.37.0`, catalog schema `1.4` with the published case sites; change `0173`: `0.36.0`, the shared site look; change `0172`: `0.35.0`; change `0171`: `0.34.0`; change `0169`: the registry names each book's
+> there); the hub installs HandbookForge `0.44.0` (change `0182`: the library site on the template, `HUB-DEC-069`; change `0181`: `0.42.0`, posters and section previews; change `0180`: `0.41.0`, phone menu on the right, CoreForge `0.23.0` workflows; change `0179`: `0.40.0`, the common top bar, trilogies in one row, 404 page; change `0177`: `0.39.0`, no browse page; change `0176`: `0.38.0`, study products and the EPUB edition; change `0175`: `0.37.0`, catalog schema `1.4` with the published case sites; change `0173`: `0.36.0`, the shared site look; change `0172`: `0.35.0`; change `0171`: `0.34.0`; change `0169`: the registry names each book's
 > worked-case site and the cards link it, `HF-DEC-007`; `0.28.0`, change `0168`, added each book's card and chapter
 > summaries under `context/`; `0.27.0`, change `0167`, added series; `0.26.0` renamed the package to
 > `handbookforge`, change `0166`) from `requirements.txt`, lists the architecture handbooks as a series
@@ -16,6 +16,10 @@ only in [`docs/decisions.md`](docs/decisions.md); the plan lives in
 > URLs redirect to the [HandbookForge site](https://cesarcastrocuba.github.io/handbookforge/). The
 > toolkit and template rows below are the history up to toolkit `0.23.1` and template `1.16.0`; their
 > current status is in HandbookForge's `STATUS.md`.
+
+> **Library site (2026-12-22, change `0182`, `HUB-DEC-069`).** The site is built by `docsite/` on the
+> common template of the forge sites, with HandbookForge `0.44.0` (CoreForge `0.25.1`, DesignForge
+> `0.16.2`): Library, Get started, Guides, Reference and Project, rebuilt on merge and every six hours.
 
 > **SDLC baseline (CoreForge `CF-DEC-004`).** The `hygiene` and `code` workflows call the pinned
 > CoreForge reusable workflows in blocking mode (`enforce: true`), and the `main` ruleset requires
