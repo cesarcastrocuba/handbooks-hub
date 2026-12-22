@@ -4,7 +4,7 @@ Read [`AGENTS.md`](AGENTS.md) first. It applies to people and AI agents alike.
 
 ## Local setup
 
-The hub is the library: the catalog, the portal deployment and the listing requests. To work on the
+The hub is the library: the catalog, the library site and the listing requests. To work on the
 toolkit, the profile or the template, use [HandbookForge](https://github.com/cesarcastrocuba/handbookforge)
 and its [setup guide](https://github.com/cesarcastrocuba/handbookforge/blob/main/docs/setup.md).
 
@@ -18,8 +18,8 @@ python3 -m pip install -r requirements-dev.txt
 ```
 
 The checks need Python and `requirements-dev.txt`, which installs the HandbookForge release pinned in
-`requirements.txt`. Building the portal locally (`python3 -m handbookforge.portal
-catalog/catalog.json --output _site --engine quarto`) also needs Quarto `1.11.9`.
+`requirements.txt`. Building the library site locally (`python3 -m docsite build`, then `quarto render _docsite`) also
+needs Quarto `1.11.9`.
 
 ## Checks
 
@@ -115,7 +115,7 @@ or this table drift.
 | Quarto | 1.11.9 |
 | Runner | ubuntu-24.04 |
 | CoreForge | v0.24.0 |
-| HandbookForge | v0.42.0 |
+| HandbookForge | v0.44.0 |
 <!-- coreforge:stack:end -->
 
 ## Versions, links and tests
@@ -129,7 +129,7 @@ the Documentation check fails when they drift (`PLAT-DEC-008`).
 | Product | Version |
 | --- | --- |
 | CoreForge | v0.24.0 |
-| HandbookForge | v0.42.0 |
+| HandbookForge | v0.44.0 |
 <!-- coreforge:versions:end -->
 
 <!-- coreforge:links:begin -->

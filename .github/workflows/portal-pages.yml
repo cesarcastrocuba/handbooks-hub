@@ -1,5 +1,9 @@
 name: portal-pages
 
+# Builds the library site on the common template of the forge sites (HUB-DEC-069: Quarto, CoreForge's
+# coreforge.quartosite, coreforge.projectsite and coreforge.sitebuild and DesignForge's
+# designforge.quartosite, installed with the pinned HandbookForge release) from the catalog, after the
+# online verification of every listed release, and deploys it to Pages.
 on:
   workflow_dispatch:
     inputs:
@@ -12,12 +16,20 @@ on:
       - main
     paths:
       - "catalog/**"
-      # The pinned HandbookForge release builds the portal; a new pin redeploys it.
+      # The pinned HandbookForge release installs the template; a new pin redeploys it.
       - "requirements.txt"
+      - "docsite/**"
+      - "docs/**"
+      - "README.md"
+      - "CONTRIBUTING.md"
+      - "STATUS.md"
+      - "CHANGELOG.md"
+      - "SECURITY.md"
       - ".github/workflows/portal-pages.yml"
-  # Daily rebuild so the GitHub star counts baked into the pages stay current (issue 141).
+  # Every six hours, so the Project pages (status, releases, roadmap) stay current, as on every
+  # forge site.
   schedule:
-    - cron: "23 4 * * *"
+    - cron: "23 */6 * * *"
 
 permissions:
   contents: read
@@ -56,23 +68,24 @@ jobs:
           make full
       - name: Build the approved-release catalog
         env:
-          # Authenticates the read-only GitHub API calls of the release verification, which
-          # otherwise share the anonymous rate limit of the runner's address.
+          # Authenticates the read-only GitHub API calls of the release verification and of the
+          # Project facts, which otherwise share the anonymous rate limit of the runner's address.
           GITHUB_TOKEN: ${{ github.token }}
-          # Read the star counts of the hub and of each listed book once, at build time.
-          HANDBOOK_STARS: fetch
         run: |
           python -m handbookforge.catalog_verification catalog/catalog.json
-          python -m handbookforge.portal catalog/catalog.json --output _site --engine quarto --registry catalog/xref-books.yaml
+          python -m docsite fetch-project
+          python -m docsite build
+          python -m docsite check
+          quarto render _docsite
           # Book cards and chapter summaries from each release's source, listed in llms.txt (HF-DEC-006).
-          python -m handbookforge context library --site _site --catalog catalog/catalog.json --registry catalog/xref-books.yaml
+          python -m docsite context
       - name: Configure Pages
         if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'schedule' || inputs.deploy)
         uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
       - name: Upload the exact generated site
         uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
-          path: _site
+          path: _docsite/_site
   deploy:
     if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'schedule' || inputs.deploy)
     needs: build

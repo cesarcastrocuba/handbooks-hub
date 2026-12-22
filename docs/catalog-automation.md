@@ -100,9 +100,10 @@ The toolkit's catalog validator runs on the catalog before and after each pair.
 3. The owner merges. A push to `main` that changes `catalog/**` triggers `portal-pages` and deploys
    automatically (`HUB-DEC-024`).
 
-## Portal deployment
+## Site deployment
 
-A merge to `main` that touches `catalog/**` triggers `portal-pages` and deploys the generated site.
+A merge to `main` that touches `catalog/**` (or the site's sources) triggers `portal-pages` and
+deploys the [library site](portal.md).
 Before that, every pull request runs the same catalog verification and library build in the
 required `portal-preview` job of `ci.yml`, without deploying, so a change that would break the
 deployment fails before the merge (change 0178, CoreForge `CF-DEC-015`).

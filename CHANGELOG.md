@@ -7,6 +7,15 @@ semantic versioning once the toolkit is published.
 
 ### Changed
 
+- Change 0182 (`HUB-DEC-069`): the library site on the common template of the forge sites, built by
+  `docsite/` (`python -m docsite fetch-project|build|check|context`, then `quarto render _docsite`):
+  Library (all handbooks, a page per series and per book with every edition, the manifest, the
+  checksums and the worked cases), Get started, Guides (catalog automation and the operations
+  runbook, one page per procedure), Reference (catalog contract and fields, the site, the pinned
+  toolkit, dependencies) and Project. The old guide pages redirect to the HandbookForge site,
+  `design.html` to DesignForge. `portal-pages` rebuilds on changes to the site's sources and every
+  six hours and no longer reads star counts. Pins HandbookForge v0.44.0 (CoreForge `0.25.1`,
+  DesignForge `0.16.2`).
 - Change 0175 (`HUB-DEC-068`): the catalog moves to schema `1.4` and lists the published DocForge case sites (`case_sites`: solutions, software, enterprise and security architecture cases, each with the book it accompanies and its latest release), so the hub catalog is the one source of what is published, books and case sites alike. `catalog-update` moves a listed case site to a new release (`slug=tag`) like a book. Pins HandbookForge v0.37.0 (`d8274d4`, `HF-DEC-009`), whose `xref lock` and portal read case-site companions from the catalog; `catalog/xref-books.yaml` says so.
 - Pins HandbookForge v0.36.0 (`bb6df58`, DesignForge 0.9.1; change `0173`): the library portal opens with the shared full-width hero of the platform and product sites, with door cards for the main paths and shared site cards for the guides. Catalog and URLs unchanged. Removes a local `.coverage` file committed by mistake.
 - Pins HandbookForge v0.35.0 (`43e9173`, on CoreForge 0.19.0, whose package ships `coreforge.site.HeadTag` again; change `0172`). Fresh installs of 0.34.0 could fail at import.

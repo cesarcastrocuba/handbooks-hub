@@ -65,21 +65,27 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         run: python -m handbookforge.catalog_verification catalog/catalog.json
       - name: Build the library exactly as portal-pages does, without deploying
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: |
-          python -m handbookforge.portal catalog/catalog.json --output _site --engine quarto --registry catalog/xref-books.yaml
-          test -f _site/index.html
-          test -f _site/llms.txt
-          python -m handbookforge context library --site _site --catalog catalog/catalog.json --registry catalog/xref-books.yaml
-          for card in _site/context/*/book-card.md; do test -s "$card"; done
-          grep -q '## Context' _site/llms.txt
-          # The old guide URLs answer with a redirect to the HandbookForge site.
-          for page in how-it-works create agents publishing contribute stack faq design; do
-            grep -q "url=https://cesarcastrocuba.github.io/handbookforge/$page.html" "_site/$page.html"
+          python -m docsite fetch-project
+          python -m docsite build
+          python -m docsite check
+          quarto render _docsite
+          test -f _docsite/_site/index.html
+          test -f _docsite/_site/llms.txt
+          python -m docsite context
+          for card in _docsite/_site/context/*/book-card.md; do test -s "$card"; done
+          grep -q '## Context' _docsite/_site/llms.txt
+          # The old guide URLs answer with a redirect to their page on the HandbookForge site.
+          for page in how-it-works create agents publishing contribute stack faq; do
+            grep -q "https://cesarcastrocuba.github.io/handbookforge/" "_docsite/_site/$page.html"
           done
+          grep -q "https://cesarcastrocuba.github.io/designforge/look/index.html" _docsite/_site/design.html
       - name: Upload the portal preview
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: portal-preview
-          path: _site
+          path: _docsite/_site
           if-no-files-found: error
           retention-days: 14

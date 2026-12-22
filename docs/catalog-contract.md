@@ -1,6 +1,6 @@
 # Catalog contract
 
-The catalog is the only data source for the hub portal. It is deliberately small: it lists books and
+The catalog is the only data source for the library site. It is deliberately small: it lists books and
 their approved releases; it does not mirror manuscript content.
 
 Machine-readable contract: [`catalog/catalog.json`](../catalog/catalog.json) and
@@ -43,8 +43,8 @@ The example is illustrative and is not listed in the catalog.
 ### Authors (schema 1.2)
 
 `authors` is a required array of one to ten unique, non-empty, trimmed author names; a name cannot
-contain `|`, which the portal uses as its filter separator. The catalog
-shows them on each card and cover and offers an Author filter, so they must be the names the book
+contain `|`. The library site
+shows them on each book's page, so they must be the names the book
 states: `catalog_verification` reads `publishing/metadata.yaml` from the release's
 `book-source.zip` and fails when its `author` (a string or a list of strings) differs from the
 catalog entry. Schema `1.1` documents without `authors` remain valid; `1.2` requires the field.
@@ -59,8 +59,8 @@ The catalog also lists the published DocForge case sites (HandbookForge `HF-DEC-
 `HUB-DEC-068`), so it is the one source of what is published. Each entry names the book it
 accompanies (`companion_of`, a listed book's slug), its reading site (`site_url`, ending in `/`),
 its repository and its latest immutable release; entries are sorted by slug. `catalog-update`
-moves a listed case site with `slug=tag` like a book. `xref lock` and the portal's "Worked cases"
-links read companions from here.
+moves a listed case site with `slug=tag` like a book. `xref lock` and the library site's worked cases
+read companions from here.
 
 ```json
 "case_sites": [{"slug": "docforge-software-architecture", "title": "Software architecture cases",
@@ -74,9 +74,9 @@ links read companions from here.
 
 ### Series (schema 1.3)
 
-A book may name the series it belongs to (HandbookForge `HF-DEC-005`). The portal shows a series'
-books together, in position order, and each card says the series and the book's place, such as
-"Architecture trilogy · Book 2 of 3". Every book of a series uses the same `id` and `title`, and each
+A book may name the series it belongs to (HandbookForge `HF-DEC-005`). The library site shows a series'
+books together, in position order, on one shelf and on the series' own page, and each card says the
+book's place, such as "Book 2". Every book of a series uses the same `id` and `title`, and each
 position is used once. Schema `1.2` documents stay valid; a series requires `1.3`, which still
 requires `authors`.
 
@@ -100,8 +100,8 @@ of that edition. It requires `schema_version` `"1.1"`; a `1.0` catalog without `
 ```
 
 Roles are `pdf`, `html`, `docx`, `markdown` and `source`. A release lists only the editions it
-has: a release built before the Markdown edition existed has no `markdown` link. The portal shows
-one button per listed role and `llms.txt` links the Markdown edition when it is listed.
+has: a release built before the Markdown edition existed has no `markdown` link. The book's page shows
+one link per listed role and `llms.txt` links the Markdown edition when it is listed.
 
 ### Optional extras (backward-compatible)
 
@@ -135,11 +135,11 @@ The toolkit enforces these deterministically:
 | `tag` is exactly `v` + `version` | One naming rule across books |
 | Release, manifest and checksums URLs are HTTPS and share the same tag | No mutable or mixed-release links |
 | `published_at` is an ISO date (`YYYY-MM-DD`) | Deterministic rendering |
-| Categories are unique controlled lowercase slugs | Stable portal grouping |
-| `authors` lists one to ten unique, trimmed names (schema 1.2) | The card, the cover and the Author filter show the book's real authors |
+| Categories are unique controlled lowercase slugs | Stable grouping |
+| `authors` lists one to ten unique, trimmed names (schema 1.2) | The book's page shows its real authors |
 | A `series` has one title and unique positions (schema 1.3) | The library shows a series together and in order |
 | `reading_url` is explicit HTTPS | Reading sites may use custom domains and cannot be inferred from release URLs |
-| Optional `github_edition` is a `https://github.com/` URL, the book's `read` branch README (change `0161`) | The card links the Markdown edition GitHub renders; a book without one shows no link |
+| Optional `github_edition` is a `https://github.com/` URL, the book's `read` branch README (change `0161`) | The book's page links the Markdown edition GitHub renders; a book without one shows no link |
 | Each `assets` URL is the canonical file of its role under the same release as `manifest_url` | No link to another release, host or file |
 | Online verification: each `assets` URL is an artifact of the release manifest with the same role | The link downloads verified bytes |
 | Each `extras` URL is the release's own `book-extras.zip` or `EXTRAS-SHA256SUMS.txt` | Extras belong to the same immutable release |
@@ -156,7 +156,7 @@ artifact that is not attached to the release.
 3. A hub change updates `catalog/catalog.json` and the change record.
 4. `handbookforge validate-catalog` and `handbookforge verify --full` pass.
 5. An independent reviewer verifies the links and the release evidence.
-6. The owner merges; the portal rebuilds from the catalog.
+6. The owner merges; the library site rebuilds from the catalog.
 
 The catalog is append-mostly. Removing an entry is reserved for withdrawal (for example a licensing
 or integrity defect) and must be recorded with the reason and the replacement version.
@@ -178,36 +178,31 @@ HandbookForge reads the registry shipped with its pinned CoreForge, matching the
 The book registry lists them only to override that (`companions`: a title, the site and its
 repository). Each site's release publishes
 `cases-index.json`; a book's `xref lock` reads the latest one, and its next edition links every worked
-example to its case. The portal reads the same entries and gives the book's card a **Worked cases**
-link, so the library shows the cases without a new edition of the book. Every companion belongs to a
+example to its case. The library site reads the same entries and lists the cases on the book's page and on Worked
+cases, so the library shows them without a new edition of the book. Every companion belongs to a
 registered book and points to an `https://` site and repository (`tests/test_xref_registry.py`).
 
 ## Categories
 
-Categories are portal facets, not a taxonomy of every topic. Start with a small controlled set and
+Categories describe a book, not a taxonomy of every topic. Start with a small controlled set and
 extend it only when a book cannot be described by the existing values:
 
 `architecture`, `authoring`, `cloud`, `data`, `engineering`, `governance`, `publishing`, `security`.
 
-The catalog schema enforces this vocabulary. The portal exposes filters only for populated
-categories; empty categories are explicitly marked as planned facets.
+The catalog schema enforces this vocabulary. The library site shows a book's categories on its page.
 
-## Portal behavior
+## Site behavior
 
-- One card per book: a generated cover, title, summary, categories, latest version, links to the
-  reading site and release downloads, one button per edition listed under `assets`, and an
-  `Extras` button plus `Extras checksums` link when `extras` is present.
-- Show the authors under each cover and in the card (`By …`), and the publisher and version on the
-  generated cover (`Handbooks Hub · v…`).
-- Filter by category; from six listed books also filter by author, sort by title or release date,
-  and search the text of the cards and their author names in the browser (change `0136`).
-- Static guide sections explain the platform, the author path, publishing and withdrawal.
-- `llms.txt` is written next to `index.html` and lists every book for AI tools.
-- The portal is static HTML generated from the catalog and deployed to Pages.
-- The portal never proxies or hosts book downloads; it links to immutable release assets.
-- Broken or missing release assets fail the portal build, not the reader's browser.
-- The deployment workflow runs online release/tag/hash/reading-site verification before generating
-  the static portal. Offline HTML generation alone does not establish those external facts.
+- The [library site](portal.md) is static HTML generated from the catalog and deployed to Pages.
+- The home shows one shelf per series; every book has its own page with its reading site, one link
+  per edition listed under `assets`, the manifest, the checksums, the `extras` pair when present and
+  its worked-case sites.
+- Show the authors on the book's page.
+- `llms.txt` lists every book for AI tools, with its Markdown edition when declared and its reading
+  site otherwise.
+- The site never proxies or hosts book downloads; it links to immutable release assets.
+- The deployment workflow runs online release, tag, hash and reading-site verification before it
+  builds the site. Offline generation alone does not establish those external facts.
 
 ## Non-goals
 

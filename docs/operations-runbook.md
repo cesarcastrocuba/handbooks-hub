@@ -69,14 +69,10 @@ Operations distinguish between two verification gates:
 
 ### GitHub star counts
 
-The portal header, each catalog card and each book's reading-site navbar link to the GitHub
-repository and show its star count (issue 141, change `0085`). The count is read at build time and
+Each book's reading-site navbar links to the GitHub repository and shows its star count (issue
+141, change `0085`); the library site shows none since change `0182` (`HUB-DEC-069`). The count is read at build time and
 written into the page, so a reader's browser makes no request to `api.github.com`:
 
-- `portal-pages` sets `HANDBOOK_STARS=fetch` with its read-only `GITHUB_TOKEN` and reads the count
-  of the hub and of each listed book. The reads run in a bounded pool of eight, one request per
-  distinct repository, with a 5 s timeout, so a large catalog does not wait for one repository at a
-  time. It also runs daily (`schedule`) so the counts stay current between catalog changes.
 - A book's release workflow reads its own count with `gh api` before the build and passes it as
   `HANDBOOK_STAR_COUNTS`; the build step never holds a token. The count refreshes with each
   release.
@@ -121,11 +117,10 @@ the Robots Exclusion Protocol (RFC 9309), crawlers read `robots.txt` **only from
 (`https://cesarcastrocuba.github.io/robots.txt`) and ignore subpath `robots.txt` files, so a
 `Sitemap:` line inside a project subpath cannot register a sitemap on its own.
 
-The portal publishes the same kinds of metadata for its own pages: a distinct description, Open
-Graph and Twitter Card tags with a 1200 × 630 social card, `WebSite`, `ItemList` and
-`BreadcrumbList` JSON-LD, a sitemap whose `lastmod` is each page's last commit, and a `robots.txt`
-that names it. The `portal-pages` workflow checks out full history so those dates exist. The
-procedure below covers the hub portal property as well as the two book sites (change `0101`).
+The library site publishes a description per page, Open Graph and Twitter Card tags with a
+1200 × 630 social card, a sitemap and a `robots.txt` (the common template of the forge sites,
+`HUB-DEC-069`; it carries no JSON-LD). The `portal-pages` workflow checks out full history so those dates exist. The
+procedure below covers the library site's property as well as the two book sites (change `0101`).
 
 **Owner registration procedure (Google Search Console):**
 
