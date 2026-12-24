@@ -346,6 +346,20 @@
       }
     },
     {
+      "slug": "docforge-enterprise-ai-governance",
+      "title": "Enterprise AI governance cases",
+      "companion_of": "enterprise-ai-governance-handbook",
+      "site_url": "https://cesarcastrocuba.github.io/docforge-enterprise-ai-governance/",
+      "repository": "https://github.com/cesarcastrocuba/docforge-enterprise-ai-governance",
+      "status": "published",
+      "latest_release": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "url": "https://github.com/cesarcastrocuba/docforge-enterprise-ai-governance/releases/tag/v1.0.0",
+        "published_at": "2026-12-24"
+      }
+    },
+    {
       "slug": "docforge-enterprise-architecture",
       "title": "Enterprise architecture cases",
       "companion_of": "enterprise-architecture-handbook",
