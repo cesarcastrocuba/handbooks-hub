@@ -7,8 +7,8 @@ Machine-readable contract: [`catalog/catalog.json`](../catalog/catalog.json) and
 [`catalog.schema.json`](https://github.com/cesarcastrocuba/handbookforge/blob/main/src/handbookforge/schemas/catalog.schema.json), shipped by the pinned HandbookForge release. Current state:
 nine approved books in three series: the architecture handbooks as "Architecture trilogy" (change
 `0167`, `HUB-DEC-066`), the security handbooks as "Security trilogy" (change `0174`, `HUB-DEC-067`)
-and the AI handbooks as "AI trilogy" (change `0183`, `HUB-DEC-070`), and six published case sites
-(change `0175`, `HUB-DEC-068`); see [`STATUS.md`](../STATUS.md).
+and the AI handbooks as "AI trilogy" (change `0183`, `HUB-DEC-070`), and seven published case sites
+(changes `0175` and `0184`, `HUB-DEC-068`); see [`STATUS.md`](../STATUS.md).
 
 ## Entry model
 
