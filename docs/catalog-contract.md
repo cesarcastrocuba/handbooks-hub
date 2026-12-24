@@ -5,10 +5,10 @@ their approved releases; it does not mirror manuscript content.
 
 Machine-readable contract: [`catalog/catalog.json`](../catalog/catalog.json) and
 [`catalog.schema.json`](https://github.com/cesarcastrocuba/handbookforge/blob/main/src/handbookforge/schemas/catalog.schema.json), shipped by the pinned HandbookForge release. Current state:
-six approved books in two series: the architecture handbooks as "Architecture trilogy" (change
-`0167`, `HUB-DEC-066`) and the security handbooks as "Security trilogy" (change `0174`,
-`HUB-DEC-067`), and four published case sites (change `0175`, `HUB-DEC-068`); see
-[`STATUS.md`](../STATUS.md).
+nine approved books in three series: the architecture handbooks as "Architecture trilogy" (change
+`0167`, `HUB-DEC-066`), the security handbooks as "Security trilogy" (change `0174`, `HUB-DEC-067`)
+and the AI handbooks as "AI trilogy" (change `0183`, `HUB-DEC-070`), and six published case sites
+(change `0175`, `HUB-DEC-068`); see [`STATUS.md`](../STATUS.md).
 
 ## Entry model
 

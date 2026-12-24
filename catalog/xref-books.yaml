@@ -25,3 +25,9 @@ books:
     slug: secure-software-delivery-handbook
   DIR:
     slug: detection-response-handbook
+  AIG:
+    slug: enterprise-ai-governance-handbook
+  AIS:
+    slug: ai-systems-architecture-handbook
+  AIE:
+    slug: ai-software-engineering-handbook
