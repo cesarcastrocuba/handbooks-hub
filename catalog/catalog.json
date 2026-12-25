@@ -332,6 +332,34 @@
   ],
   "case_sites": [
     {
+      "slug": "docforge-ai-software-engineering",
+      "title": "AI software engineering cases",
+      "companion_of": "ai-software-engineering-handbook",
+      "site_url": "https://cesarcastrocuba.github.io/docforge-ai-software-engineering/",
+      "repository": "https://github.com/cesarcastrocuba/docforge-ai-software-engineering",
+      "status": "published",
+      "latest_release": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "url": "https://github.com/cesarcastrocuba/docforge-ai-software-engineering/releases/tag/v1.0.0",
+        "published_at": "2026-12-25"
+      }
+    },
+    {
+      "slug": "docforge-ai-systems-architecture",
+      "title": "AI systems architecture cases",
+      "companion_of": "ai-systems-architecture-handbook",
+      "site_url": "https://cesarcastrocuba.github.io/docforge-ai-systems-architecture/",
+      "repository": "https://github.com/cesarcastrocuba/docforge-ai-systems-architecture",
+      "status": "published",
+      "latest_release": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "url": "https://github.com/cesarcastrocuba/docforge-ai-systems-architecture/releases/tag/v1.0.0",
+        "published_at": "2026-12-25"
+      }
+    },
+    {
       "slug": "docforge-detection-response",
       "title": "Detection and incident response cases",
       "companion_of": "detection-response-handbook",
