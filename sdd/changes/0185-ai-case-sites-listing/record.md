@@ -7,7 +7,8 @@ both sites and list them). Implementer: Claude (project thread). Reviewer: see t
 
 - `catalog/catalog.json`: the first listing of the case sites `docforge-ai-systems-architecture`
   (companion of `ai-systems-architecture-handbook`) and `docforge-ai-software-engineering` (companion
-  of `ai-software-engineering-handbook`), both at `v1.0.0`. Manual entries, because `catalog-update`
+  of `ai-software-engineering-handbook`), both at `v1.1.0`
+  (`v1.0.0` was released the same day; `v1.1.0` adds the related cases in the library). Manual entries, because `catalog-update`
   only moves listed sites (`HUB-DEC-029`).
 - `docs/catalog-contract.md` and `STATUS.md`: nine published case sites, one per listed book.
 

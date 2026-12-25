@@ -339,9 +339,9 @@
       "repository": "https://github.com/cesarcastrocuba/docforge-ai-software-engineering",
       "status": "published",
       "latest_release": {
-        "version": "1.0.0",
-        "tag": "v1.0.0",
-        "url": "https://github.com/cesarcastrocuba/docforge-ai-software-engineering/releases/tag/v1.0.0",
+        "version": "1.1.0",
+        "tag": "v1.1.0",
+        "url": "https://github.com/cesarcastrocuba/docforge-ai-software-engineering/releases/tag/v1.1.0",
         "published_at": "2026-12-25"
       }
     },
@@ -353,9 +353,9 @@
       "repository": "https://github.com/cesarcastrocuba/docforge-ai-systems-architecture",
       "status": "published",
       "latest_release": {
-        "version": "1.0.0",
-        "tag": "v1.0.0",
-        "url": "https://github.com/cesarcastrocuba/docforge-ai-systems-architecture/releases/tag/v1.0.0",
+        "version": "1.1.0",
+        "tag": "v1.1.0",
+        "url": "https://github.com/cesarcastrocuba/docforge-ai-systems-architecture/releases/tag/v1.1.0",
         "published_at": "2026-12-25"
       }
     },
