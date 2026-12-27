@@ -74,6 +74,114 @@
       }
     },
     {
+      "id": "data-architecture-handbook",
+      "slug": "data-architecture-handbook",
+      "title": "Data Architecture Handbook",
+      "summary": "A vendor-neutral guide to data stores and platforms: database families, storage, lakes and lakehouses, streaming, keys, recovery and retrieval.",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-data-architecture/",
+      "github_edition": "https://github.com/cesarcastrocuba/handbook-data-architecture/blob/read/README.md",
+      "categories": [
+        "architecture"
+      ],
+      "status": "published",
+      "latest_release": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "url": "https://github.com/cesarcastrocuba/handbook-data-architecture/releases/tag/v1.0.0",
+        "published_at": "2026-12-27",
+        "manifest_url": "https://github.com/cesarcastrocuba/handbook-data-architecture/releases/download/v1.0.0/publication-manifest.json",
+        "checksums_url": "https://github.com/cesarcastrocuba/handbook-data-architecture/releases/download/v1.0.0/SHA256SUMS.txt",
+        "assets": {
+          "pdf": "https://github.com/cesarcastrocuba/handbook-data-architecture/releases/download/v1.0.0/book.pdf",
+          "html": "https://github.com/cesarcastrocuba/handbook-data-architecture/releases/download/v1.0.0/book-html.zip",
+          "docx": "https://github.com/cesarcastrocuba/handbook-data-architecture/releases/download/v1.0.0/book.docx",
+          "epub": "https://github.com/cesarcastrocuba/handbook-data-architecture/releases/download/v1.0.0/book.epub",
+          "markdown": "https://github.com/cesarcastrocuba/handbook-data-architecture/releases/download/v1.0.0/book.md",
+          "source": "https://github.com/cesarcastrocuba/handbook-data-architecture/releases/download/v1.0.0/book-source.zip"
+        }
+      },
+      "authors": [
+        "Franz César Castro Cuba"
+      ],
+      "series": {
+        "id": "data",
+        "title": "Data trilogy",
+        "position": 2
+      }
+    },
+    {
+      "id": "data-engineering-handbook",
+      "slug": "data-engineering-handbook",
+      "title": "Data Engineering Handbook",
+      "summary": "A vendor-neutral guide to building data systems in code: formats, pipelines, Spark, streaming, tests, contracts, privacy, recovery drills and RAG ingestion.",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-data-engineering/",
+      "github_edition": "https://github.com/cesarcastrocuba/handbook-data-engineering/blob/read/README.md",
+      "categories": [
+        "engineering"
+      ],
+      "status": "published",
+      "latest_release": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "url": "https://github.com/cesarcastrocuba/handbook-data-engineering/releases/tag/v1.0.0",
+        "published_at": "2026-12-27",
+        "manifest_url": "https://github.com/cesarcastrocuba/handbook-data-engineering/releases/download/v1.0.0/publication-manifest.json",
+        "checksums_url": "https://github.com/cesarcastrocuba/handbook-data-engineering/releases/download/v1.0.0/SHA256SUMS.txt",
+        "assets": {
+          "pdf": "https://github.com/cesarcastrocuba/handbook-data-engineering/releases/download/v1.0.0/book.pdf",
+          "html": "https://github.com/cesarcastrocuba/handbook-data-engineering/releases/download/v1.0.0/book-html.zip",
+          "docx": "https://github.com/cesarcastrocuba/handbook-data-engineering/releases/download/v1.0.0/book.docx",
+          "epub": "https://github.com/cesarcastrocuba/handbook-data-engineering/releases/download/v1.0.0/book.epub",
+          "markdown": "https://github.com/cesarcastrocuba/handbook-data-engineering/releases/download/v1.0.0/book.md",
+          "source": "https://github.com/cesarcastrocuba/handbook-data-engineering/releases/download/v1.0.0/book-source.zip"
+        }
+      },
+      "authors": [
+        "Franz César Castro Cuba"
+      ],
+      "series": {
+        "id": "data",
+        "title": "Data trilogy",
+        "position": 3
+      }
+    },
+    {
+      "id": "data-governance-handbook",
+      "slug": "data-governance-handbook",
+      "title": "Data Governance Handbook",
+      "summary": "A vendor-neutral guide to governing data: ownership, policy, classification, privacy, retention, recovery, storage, AI data and regulation.",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-data-governance/",
+      "github_edition": "https://github.com/cesarcastrocuba/handbook-data-governance/blob/read/README.md",
+      "categories": [
+        "governance"
+      ],
+      "status": "published",
+      "latest_release": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "url": "https://github.com/cesarcastrocuba/handbook-data-governance/releases/tag/v1.0.0",
+        "published_at": "2026-12-27",
+        "manifest_url": "https://github.com/cesarcastrocuba/handbook-data-governance/releases/download/v1.0.0/publication-manifest.json",
+        "checksums_url": "https://github.com/cesarcastrocuba/handbook-data-governance/releases/download/v1.0.0/SHA256SUMS.txt",
+        "assets": {
+          "pdf": "https://github.com/cesarcastrocuba/handbook-data-governance/releases/download/v1.0.0/book.pdf",
+          "html": "https://github.com/cesarcastrocuba/handbook-data-governance/releases/download/v1.0.0/book-html.zip",
+          "docx": "https://github.com/cesarcastrocuba/handbook-data-governance/releases/download/v1.0.0/book.docx",
+          "epub": "https://github.com/cesarcastrocuba/handbook-data-governance/releases/download/v1.0.0/book.epub",
+          "markdown": "https://github.com/cesarcastrocuba/handbook-data-governance/releases/download/v1.0.0/book.md",
+          "source": "https://github.com/cesarcastrocuba/handbook-data-governance/releases/download/v1.0.0/book-source.zip"
+        }
+      },
+      "authors": [
+        "Franz César Castro Cuba"
+      ],
+      "series": {
+        "id": "data",
+        "title": "Data trilogy",
+        "position": 1
+      }
+    },
+    {
       "id": "detection-response-handbook",
       "slug": "detection-response-handbook",
       "title": "Detection and Incident Response Handbook",
@@ -157,19 +265,19 @@
       ],
       "status": "published",
       "latest_release": {
-        "version": "1.10.0",
-        "tag": "v1.10.0",
-        "url": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/tag/v1.10.0",
-        "published_at": "2026-12-26",
-        "manifest_url": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/publication-manifest.json",
-        "checksums_url": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/SHA256SUMS.txt",
+        "version": "1.10.1",
+        "tag": "v1.10.1",
+        "url": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/tag/v1.10.1",
+        "published_at": "2026-12-27",
+        "manifest_url": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.1/publication-manifest.json",
+        "checksums_url": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.1/SHA256SUMS.txt",
         "assets": {
-          "pdf": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/book.pdf",
-          "html": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/book-html.zip",
-          "docx": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/book.docx",
-          "epub": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/book.epub",
-          "markdown": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/book.md",
-          "source": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/book-source.zip"
+          "pdf": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.1/book.pdf",
+          "html": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.1/book-html.zip",
+          "docx": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.1/book.docx",
+          "epub": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.1/book.epub",
+          "markdown": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.1/book.md",
+          "source": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.1/book-source.zip"
         }
       },
       "authors": [
@@ -265,19 +373,19 @@
       ],
       "status": "published",
       "latest_release": {
-        "version": "1.10.0",
-        "tag": "v1.10.0",
-        "url": "https://github.com/cesarcastrocuba/handbook-software-architecture/releases/tag/v1.10.0",
-        "published_at": "2026-12-26",
-        "manifest_url": "https://github.com/cesarcastrocuba/handbook-software-architecture/releases/download/v1.10.0/publication-manifest.json",
-        "checksums_url": "https://github.com/cesarcastrocuba/handbook-software-architecture/releases/download/v1.10.0/SHA256SUMS.txt",
+        "version": "1.10.1",
+        "tag": "v1.10.1",
+        "url": "https://github.com/cesarcastrocuba/handbook-software-architecture/releases/tag/v1.10.1",
+        "published_at": "2026-12-27",
+        "manifest_url": "https://github.com/cesarcastrocuba/handbook-software-architecture/releases/download/v1.10.1/publication-manifest.json",
+        "checksums_url": "https://github.com/cesarcastrocuba/handbook-software-architecture/releases/download/v1.10.1/SHA256SUMS.txt",
         "assets": {
-          "pdf": "https://github.com/cesarcastrocuba/handbook-software-architecture/releases/download/v1.10.0/book.pdf",
-          "html": "https://github.com/cesarcastrocuba/handbook-software-architecture/releases/download/v1.10.0/book-html.zip",
-          "docx": "https://github.com/cesarcastrocuba/handbook-software-architecture/releases/download/v1.10.0/book.docx",
-          "epub": "https://github.com/cesarcastrocuba/handbook-software-architecture/releases/download/v1.10.0/book.epub",
-          "markdown": "https://github.com/cesarcastrocuba/handbook-software-architecture/releases/download/v1.10.0/book.md",
-          "source": "https://github.com/cesarcastrocuba/handbook-software-architecture/releases/download/v1.10.0/book-source.zip"
+          "pdf": "https://github.com/cesarcastrocuba/handbook-software-architecture/releases/download/v1.10.1/book.pdf",
+          "html": "https://github.com/cesarcastrocuba/handbook-software-architecture/releases/download/v1.10.1/book-html.zip",
+          "docx": "https://github.com/cesarcastrocuba/handbook-software-architecture/releases/download/v1.10.1/book.docx",
+          "epub": "https://github.com/cesarcastrocuba/handbook-software-architecture/releases/download/v1.10.1/book.epub",
+          "markdown": "https://github.com/cesarcastrocuba/handbook-software-architecture/releases/download/v1.10.1/book.md",
+          "source": "https://github.com/cesarcastrocuba/handbook-software-architecture/releases/download/v1.10.1/book-source.zip"
         }
       },
       "authors": [
@@ -301,23 +409,23 @@
       ],
       "status": "published",
       "latest_release": {
-        "version": "6.13.0",
-        "tag": "v6.13.0",
-        "url": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/tag/v6.13.0",
-        "published_at": "2026-12-26",
-        "manifest_url": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.13.0/publication-manifest.json",
-        "checksums_url": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.13.0/SHA256SUMS.txt",
+        "version": "6.13.1",
+        "tag": "v6.13.1",
+        "url": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/tag/v6.13.1",
+        "published_at": "2026-12-27",
+        "manifest_url": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.13.1/publication-manifest.json",
+        "checksums_url": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.13.1/SHA256SUMS.txt",
         "assets": {
-          "pdf": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.13.0/book.pdf",
-          "html": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.13.0/book-html.zip",
-          "docx": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.13.0/book.docx",
-          "epub": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.13.0/book.epub",
-          "markdown": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.13.0/book.md",
-          "source": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.13.0/book-source.zip"
+          "pdf": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.13.1/book.pdf",
+          "html": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.13.1/book-html.zip",
+          "docx": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.13.1/book.docx",
+          "epub": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.13.1/book.epub",
+          "markdown": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.13.1/book.md",
+          "source": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.13.1/book-source.zip"
         },
         "extras": {
-          "archive": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.13.0/book-extras.zip",
-          "checksums_url": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.13.0/EXTRAS-SHA256SUMS.txt"
+          "archive": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.13.1/book-extras.zip",
+          "checksums_url": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.13.1/EXTRAS-SHA256SUMS.txt"
         }
       },
       "authors": [
@@ -357,6 +465,48 @@
         "tag": "v1.1.2",
         "url": "https://github.com/cesarcastrocuba/docforge-ai-systems-architecture/releases/tag/v1.1.2",
         "published_at": "2026-12-26"
+      }
+    },
+    {
+      "slug": "docforge-data-architecture",
+      "title": "Data architecture cases",
+      "companion_of": "data-architecture-handbook",
+      "site_url": "https://cesarcastrocuba.github.io/docforge-data-architecture/",
+      "repository": "https://github.com/cesarcastrocuba/docforge-data-architecture",
+      "status": "published",
+      "latest_release": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "url": "https://github.com/cesarcastrocuba/docforge-data-architecture/releases/tag/v1.0.0",
+        "published_at": "2026-12-27"
+      }
+    },
+    {
+      "slug": "docforge-data-engineering",
+      "title": "Data engineering cases",
+      "companion_of": "data-engineering-handbook",
+      "site_url": "https://cesarcastrocuba.github.io/docforge-data-engineering/",
+      "repository": "https://github.com/cesarcastrocuba/docforge-data-engineering",
+      "status": "published",
+      "latest_release": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "url": "https://github.com/cesarcastrocuba/docforge-data-engineering/releases/tag/v1.0.0",
+        "published_at": "2026-12-27"
+      }
+    },
+    {
+      "slug": "docforge-data-governance",
+      "title": "Data governance cases",
+      "companion_of": "data-governance-handbook",
+      "site_url": "https://cesarcastrocuba.github.io/docforge-data-governance/",
+      "repository": "https://github.com/cesarcastrocuba/docforge-data-governance",
+      "status": "published",
+      "latest_release": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "url": "https://github.com/cesarcastrocuba/docforge-data-governance/releases/tag/v1.0.0",
+        "published_at": "2026-12-27"
       }
     },
     {
