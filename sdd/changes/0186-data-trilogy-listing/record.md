@@ -37,3 +37,5 @@ Branch `feat/data-trilogy-listing` from `main`.
 ## Toolkit pin
 
 `portal-preview` failed on three architecture books whose releases now carry MediaForge videos (`HF-DEC-021`). HandbookForge `0.52.2` (PR 98, Owner "Arregla", 2026-12-27 16:34Z) makes the release check accept those files; `requirements.txt` and `CONTRIBUTING.md` now pin `v0.52.2` (`07a291f`). `make full`: 4 checks, 0 problems.
+
+The same batch moves the three architecture books to the editions their live sites now serve (with the MediaForge videos): Enterprise Architecture `v1.10.1`, Software Architecture `v1.10.1`, Solutions Architecture `v6.13.1` (`scripts/update_catalog.py apply`). `make full`: 4 checks, 0 problems.
