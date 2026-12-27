@@ -33,3 +33,7 @@ Branch `feat/data-trilogy-listing` from `main`.
   sites 8.5 (DG), 8.35 (DA), 8.6 (DE). Fixes made after the last round were not re-graded. The Owner
   chose to publish version 1 and improve in later editions.
 - `catalog_verification` against the live sites runs in CI and in the portal workflow.
+
+## Toolkit pin
+
+`portal-preview` failed on three architecture books whose releases now carry MediaForge videos (`HF-DEC-021`). HandbookForge `0.52.2` (PR 98, Owner "Arregla", 2026-12-27 16:34Z) makes the release check accept those files; `requirements.txt` and `CONTRIBUTING.md` now pin `v0.52.2` (`07a291f`). `make full`: 4 checks, 0 problems.
