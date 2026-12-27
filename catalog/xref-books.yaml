@@ -31,3 +31,9 @@ books:
     slug: ai-systems-architecture-handbook
   AIE:
     slug: ai-software-engineering-handbook
+  DG:
+    slug: data-governance-handbook
+  DA:
+    slug: data-architecture-handbook
+  DE:
+    slug: data-engineering-handbook
