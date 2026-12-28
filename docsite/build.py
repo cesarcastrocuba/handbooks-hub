@@ -1174,7 +1174,9 @@ def fetch_books(
 ) -> dict[str, Any]:
     """Each listed book's numbers and shared-record citations, read from its release source,
     for the Explore pages (hub change 0189)."""
-    return explore.fetch_books(out, load_catalog(catalog_path), REGISTRY, refs)
+    return explore.fetch_books(
+        out, load_catalog(catalog_path), REGISTRY, refs, library_folder=LIBRARY
+    )
 
 
 def fetch_project(out: Path = OUT) -> dict[str, Any]:

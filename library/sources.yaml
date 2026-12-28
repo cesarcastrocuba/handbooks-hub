@@ -271,6 +271,7 @@ sources:
     year: 2024
     title: Opinion 28/2024 on Certain Data Protection Aspects Related to the Processing of Personal Data
       in the Context of AI Models
+    url: https://www.edpb.europa.eu/our-work-tools/our-documents/opinion-board-art-64/opinion-282024-certain-data-protection-aspects_en
   eitel-porter-2025-governing-machine-how:
     kind: web
     citation: 'Eitel-Porter, R., Dongha, P. and Vogel, M. *Governing the Machine: How to Navigate the
@@ -303,6 +304,7 @@ sources:
     year: 2025
     title: Securing Artificial Intelligence (SAI); Baseline Cyber Security Requirements for AI Models
       and Systems
+    url: https://www.etsi.org/deliver/etsi_en/304200_304299/304223/02.01.01_60/en_304223v020101p.pdf
   eu-directive-2019-790:
     kind: law
     citation: Directive (EU) 2019/790. *Directive on Copyright and Related Rights in the Digital Single
@@ -394,12 +396,14 @@ sources:
       (EU) 2024/1689 (AI Act)
     aliases:
     - guidelines on the definition
+    url: https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-ai-system-definition-facilitate-first-ai-acts-rules-application
   european-commission-2025-guidelines-scope-obligations:
     kind: guideline
     citation: European Commission. *Guidelines on the Scope of the Obligations for General-Purpose AI
       Models*. July 2025.
     year: 2025
     title: Guidelines on the Scope of the Obligations for General-Purpose AI Models
+    url: https://digital-strategy.ec.europa.eu/en/policies/guidelines-gpai-providers
   european-commission-2026-ai-literacy-questions:
     kind: web
     citation: 'European Commission. *AI Literacy: Questions and Answers*. Consulted December 2026.'
@@ -637,6 +641,7 @@ sources:
     title: Information technology — Artificial intelligence — Artificial intelligence concepts and terminology
     aliases:
     - ISO/IEC 22989
+    url: https://www.iso.org/standard/74296.html
   iso-iec-23894:
     kind: standard
     citation: ISO/IEC 23894:2023. *Information Technology — Artificial Intelligence — Guidance on Risk
@@ -740,6 +745,7 @@ sources:
       Systems
     aliases:
     - ISO/IEC 42006
+    url: https://www.iso.org/standard/42006
   iso-iec-5259-series:
     kind: standard
     citation: ISO/IEC 5259 series. *Artificial intelligence — Data quality for analytics and machine learning
@@ -779,6 +785,7 @@ sources:
       and Regression Machine Learning Tasks
     aliases:
     - ISO/IEC TS 12791
+    url: https://www.iso.org/standard/84110.html
   jones-2020-oauth-2-0:
     kind: web
     citation: Jones, M., Nadalin, A., Campbell, B., Bradley, J. and Mortimore, C. *OAuth 2.0 Token Exchange*.
@@ -984,6 +991,7 @@ sources:
     kind: framework
     citation: Object Management Group. *Business Process Model and Notation (BPMN)*.
     title: Business Process Model and Notation (BPMN)
+    url: https://www.omg.org/spec/BPMN/
   object-management-group-decision-model-notation:
     kind: framework
     citation: Object Management Group. *Decision Model and Notation (DMN)*.

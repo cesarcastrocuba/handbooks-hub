@@ -120,6 +120,13 @@ class ExploreTests(unittest.TestCase):
         moved = {**RECORDS, "sources": {**RECORDS["sources"], "iso-x": {**RECORDS["sources"]["iso-x"], "url": "https://iso"}}}
         self.assertNotIn("iso-x", [c["key"] for c in explore.changes(BOOK, moved)])
 
+    def test_term_names_and_related_terms(self) -> None:
+        self.assertTrue(explore._term_pattern("Acceptance (of risk)").search("the acceptance was recorded"))
+        self.assertFalse(explore._term_pattern("RAG").search("a rag doll"))
+        records = {**RECORDS, "terms": {**RECORDS["terms"],
+                                        "registry": {"term": "Agent registry", "definition": "The list of every agent."}}}
+        self.assertEqual(explore.related_terms("agent", records), ["registry"])
+
 
 if __name__ == "__main__":
     unittest.main()

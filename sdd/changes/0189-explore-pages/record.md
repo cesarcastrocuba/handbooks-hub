@@ -27,9 +27,13 @@ Branch `feat/explore-pages` from `feat/shared-library` (change 0188).
 - A term or standard page opens Explore in the left menu, marks its list and shows itself under it;
   its breadcrumb is Home / Explore / list / entry (`explore.apply_detail_chrome`, after the
   template's chrome).
-- `library/sources.yaml`: the official address of 19 standards and laws (EU acts by their ELI
-  address on EUR-Lex; ISO pages and the NIST AI RMF and WCAG 2.2 pages checked on 2026-12-28). A
+- `library/sources.yaml`: the official address of 27 standards, laws and guidelines (EU acts by
+  their ELI address on EUR-Lex; ISO, ETSI, EDPB, Commission, OMG, NIST and W3C pages checked on 2026-12-28). A
   change to `url`, `reviewed` or `accessed` leaves no section to review.
+- A term page lists the sections whose prose names the term (chapters and appendices, generated lists
+  left out), the worked cases that develop one of those sections (from `cases-index.json`), the
+  sources the book cites where it defines the term, and related terms (named in its definition, or
+  naming it in theirs). A block with nothing true to show is left out.
 - Videos and audio are counted from the `media.lock.json` of the listed release, wherever its files
   are kept (the security books' 1.13.1 lists files attached to 1.13.0; 1.13.0 had no lock).
 

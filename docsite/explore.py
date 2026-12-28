@@ -158,7 +158,42 @@ def _place(file: str, section: str, sections: dict[str, dict[str, str]], reading
     return {"number": number, "title": section, "url": reading_url + page}
 
 
-def read_book(root: Path, book: dict[str, Any], key: str, cases: int) -> dict[str, Any]:
+def _term_pattern(name: str) -> re.Pattern[str]:
+    """A term's name as it stands in prose: without a parenthesis, an acronym in its own case."""
+    base = re.sub(r"\s*\(.*?\)\s*", " ", name).strip()
+    flags = 0 if base.isupper() else re.IGNORECASE
+    return re.compile(r"(?<![\w-])" + re.escape(base) + r"(?:s|es)?(?![\w-])", flags)
+
+
+def term_uses(root: Path, terms: dict[str, dict[str, Any]], sections: dict[str, dict[str, str]],
+              reading_url: str) -> dict[str, list[dict[str, str]]]:
+    """Every numbered section of the chapters and appendices whose prose names a term."""
+    patterns = {key: _term_pattern(str(record["term"])) for key, record in terms.items()}
+    found: dict[str, list[dict[str, str]]] = {}
+    manuscript = root / "manuscript"
+    for path in sorted((manuscript / "chapters").glob("*.qmd")) + sorted((manuscript / "appendices").glob("*.qmd")):
+        text = REGION.sub("", path.read_text(encoding="utf-8"))
+        current = ""
+        seen: set[tuple[str, str]] = set()
+        for line in _visible(text):
+            heading = re.match(r"^(#{1,4}) (.+?)(?:\s+\{[^}]*\})?\s*$", line)
+            if heading:
+                current = heading[2].strip()
+                continue
+            if not current or line.lstrip().startswith(("!", ":::", "<")):
+                continue
+            plain = re.sub(r"\[([^\]]*)\]\([^)]*\)|\[([^\]]*)\]\{[^}]*\}", lambda m: m[1] or m[2] or "", line)
+            for key, pattern in patterns.items():
+                if (key, current) not in seen and pattern.search(plain):
+                    seen.add((key, current))
+                    entry = _place(path.relative_to(root).as_posix(), current, sections, reading_url)
+                    if entry["number"]:
+                        found.setdefault(key, []).append(entry)
+    return found
+
+
+def read_book(root: Path, book: dict[str, Any], key: str, cases: list[dict[str, Any]],
+              terms: dict[str, dict[str, Any]] | None = None) -> dict[str, Any]:
     """What the Explore pages need from one book's source."""
     from handbookforge import library
 
@@ -170,7 +205,8 @@ def read_book(root: Path, book: dict[str, Any], key: str, cases: int) -> dict[st
         "key": key,
         "title": book["title"],
         "reading_url": reading_url,
-        "numbers": book_numbers(root, cases),
+        "numbers": book_numbers(root, len(cases)),
+        "cases": cases,
         "library": config is not None,
     }
     if config is None:
@@ -196,25 +232,31 @@ def read_book(root: Path, book: dict[str, Any], key: str, cases: int) -> dict[st
         cites=cites,
         used={kind: sorted(keys) for kind, keys in used.items()},
         defined=defined,
+        uses=term_uses(root, {k: v for k, v in (terms or {}).items() if k in used["terms"]},
+                       sections, reading_url),
         sections={n: s for n, s in sections.items() if n.count(".") <= 2},
         lock=library.read_lock(root),
     )
     return data
 
 
-def _cases(site: dict[str, Any]) -> int:
+def _cases(site: dict[str, Any]) -> list[dict[str, Any]]:
+    """The cases of a case site, each with the book sections it develops."""
     from handbookforge.crossbook import _fetch
 
     release = site.get("latest_release") or {}
     url = f"{site['repository']}/releases/download/{release.get('tag', '')}/cases-index.json"
     try:
-        return len(json.loads(_fetch(url).decode("utf-8")).get("cases") or [])
-    except Exception:  # noqa: BLE001 - an older case site without the index counts as unknown
-        return 0
+        found = json.loads(_fetch(url).decode("utf-8")).get("cases") or []
+    except Exception:  # noqa: BLE001 - an older case site without the index has no cases listed
+        return []
+    return [{"title": c.get("title", ""), "url": c.get("url", ""),
+             "sections": list((c.get("source") or {}).get("sections") or [])} for c in found]
 
 
 def fetch_books(out: Path, catalog: dict[str, Any], registry: Path,
-                refs: dict[str, str] | None = None, log: Callable[[str], None] = print) -> dict[str, Any]:
+                refs: dict[str, str] | None = None, log: Callable[[str], None] = print,
+                library_folder: Path | None = None) -> dict[str, Any]:
     """Read every catalog book's release source and write ``out/explore-books.json``.
 
     ``refs`` maps a book's slug to a Git ref read instead of its release (a preview of an edition
@@ -223,13 +265,14 @@ def fetch_books(out: Path, catalog: dict[str, Any], registry: Path,
     from handbookforge.crossbook import _fetch, describe_book
 
     refs = refs or {}
+    terms = load_records(library_folder)["terms"] if library_folder else {}
     keys = {str(entry.get("slug")): str(key) for key, entry in
             (yaml.safe_load(registry.read_text(encoding="utf-8")).get("books") or {}).items()
             if isinstance(entry, dict) and entry.get("slug")}
-    cases: dict[str, int] = {}
+    cases: dict[str, list[dict[str, Any]]] = {}
     for site in catalog.get("case_sites") or []:
         if site.get("status", "published") == "published":
-            cases[site["companion_of"]] = cases.get(site["companion_of"], 0) + _cases(site)
+            cases.setdefault(site["companion_of"], []).extend(_cases(site))
     books: list[dict[str, Any]] = []
     for book in catalog.get("books") or []:
         slug = book["slug"]
@@ -243,7 +286,7 @@ def fetch_books(out: Path, catalog: dict[str, Any], registry: Path,
             edition = str(release.get("version", ""))
         with tempfile.TemporaryDirectory() as scratch:
             root = _extract(_fetch(source), Path(scratch))
-            data = read_book(root, book, keys.get(slug, ""), cases.get(slug, 0))
+            data = read_book(root, book, keys.get(slug, ""), cases.get(slug, []), terms)
         data.update(edition=edition, published=str(release.get("published_at", "")))
         books.append(data)
         log(f"explore: {slug} {edition}")
@@ -442,6 +485,24 @@ def _defining(record: dict[str, Any], books: list[dict[str, Any]], records: dict
     return ""
 
 
+def _within(number: str, roots: list[str]) -> bool:
+    return any(number == r or number.startswith(r + ".") for r in roots)
+
+
+def related_terms(key: str, records: dict[str, Any]) -> list[str]:
+    """Terms this definition names, and terms whose definition names this one."""
+    terms = records["terms"]
+    mine = str(terms[key]["definition"])
+    own = _term_pattern(str(terms[key]["term"]))
+    found = []
+    for other, record in sorted(terms.items(), key=lambda item: str(item[1]["term"]).casefold()):
+        if other == key:
+            continue
+        if _term_pattern(str(record["term"])).search(mine) or own.search(str(record["definition"])):
+            found.append(other)
+    return found
+
+
 def term_page(key: str, record: dict[str, Any], records: dict[str, Any], books: list[dict[str, Any]]) -> Page:
     here = "explore/" + _term_page(key)
     lines: list[str] = []
@@ -456,10 +517,41 @@ def term_page(key: str, record: dict[str, Any], records: dict[str, Any], books: 
             + ", ".join(f"[{e['number']}]({e['url']})" if e["url"] else e["number"] for e in entries) + "\n"
             for b, entries in defined
         ]
+    used = [(b, (b.get("uses") or {}).get(key, [])) for b in books if (b.get("uses") or {}).get(key)]
     cited = _citing(books, "terms", key)
-    if cited:
-        lines.append("\n## Where the books use it {#cited}\n\n")
-        lines += [f"- {_book_link(b, here)}: {_sections_list(b, entries)}\n" for b, entries in cited]
+    if used or cited:
+        total = sum(len(e) for _, e in used) or sum(len(e) for _, e in cited)
+        lines.append(f"\n## Where the books use it {{#used}}\n\n{total} section{'s' if total != 1 else ''} name it.\n\n")
+        for b, entries in used or cited:
+            lines.append(f"- {_book_link(b, here)}: {_sections_list(b, entries, 24)}\n")
+    cases = []
+    for b, entries in used:
+        numbers = [e["number"] for e in entries]
+        for case in b.get("cases") or []:
+            if any(_within(n, case["sections"]) for n in numbers) and case["url"] not in {c[1] for c in cases}:
+                cases.append((case["title"], case["url"], ", ".join(case["sections"])))
+    if cases:
+        lines.append("\n## Worked cases {#cases}\n\nCases that develop a section where the term is used.\n\n")
+        lines += [f"- [{_md(t)}]({u}) (develops {s})\n" for t, u, s in cases]
+    external = []
+    for b, entries in defined:
+        roots = [e["number"] for e in entries]
+        for source, places in ((b.get("cites") or {}).get("sources") or {}).items():
+            if any(_within(p["number"], roots) for p in places) and source not in external:
+                external.append(source)
+    if external:
+        lines.append("\n## Sources cited where it is defined {#sources}\n\n")
+        for source in external:
+            rec = records["sources"].get(source) or {}
+            if rec.get("kind") in STANDARD_KINDS:
+                lines.append(f"- [{_md(_name(rec))}](../{_source_page(source)})"
+                             + (f" ([official page]({rec['url']}))" if rec.get("url") else "") + "\n")
+            else:
+                lines.append(f"- {_md(rec.get('citation', source))}" + (f" [Link]({rec['url']})" if rec.get("url") else "") + "\n")
+    related = related_terms(key, records)
+    if related:
+        lines.append("\n## Related terms {#related}\n\n" + ", ".join(
+            f"[{_md(records['terms'][r]['term'])}]({r}.qmd)" for r in related) + "\n")
     lines.append("\n[All terms](../dictionary.qmd)\n")
     return (str(record["term"]), _md(record["definition"])[:160], "".join(lines), "library/terms.yaml")
 
