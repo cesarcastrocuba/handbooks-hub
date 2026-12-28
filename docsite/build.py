@@ -1108,6 +1108,14 @@ def build_site(
     for path, (title, description, body, source) in explore.pages(
         records, read, REPO
     ).items():
+        if path.startswith("explore/dictionary/"):
+            # A term opens on its definition; where the page comes from goes to its foot.
+            body += (
+                '\n```{=html}\n<p class="site-generated-note">Read from <a href="'
+                f'{REPOSITORY}/blob/main/{source}"><code>{escape(source)}</code></a> when the site '
+                "is built.</p>\n```\n"
+            )
+            source = ""
         pages[path] = generated_page(title, description, body, source)
     pages["library/cases.qmd"] = cases_page(catalog)
     pages["reference/catalog-fields.qmd"] = catalog_fields_page()

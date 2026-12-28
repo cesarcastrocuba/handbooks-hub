@@ -495,7 +495,7 @@ def _defining(record: dict[str, Any], books: list[dict[str, Any]], records: dict
             if book.get("key") == key:
                 section = (book.get("sections") or {}).get(number)
                 if section:
-                    return f"{_short(book)}, [{_md(section['title'])}]({section['url']})"
+                    return f"{_short(book)}, section [{_md(section['title'])}]({section['url']})"
                 return f"{_short(book)}, section {number}"
         return f"{key} {number}"
     if source in records["sources"]:
@@ -523,18 +523,21 @@ def related_terms(key: str, records: dict[str, Any]) -> list[str]:
 
 def term_page(key: str, record: dict[str, Any], records: dict[str, Any], books: list[dict[str, Any]]) -> Page:
     here = "explore/" + _term_page(key)
-    lines: list[str] = []
+    lines: list[str] = [f"## Definition {{#definition}}\n\n> {_md(record['definition'])}\n\n"]
     defining = _defining(record, books, records)
     if defining:
-        lines.append(f"Definition from {defining}.\n")
+        lines.append(f"Source: {defining}.\n")
     defined = [(b, b["defined"][key]) for b in books if key in (b.get("defined") or {})]
-    if defined:
-        lines.append("\n## In the glossaries {#glossaries}\n\n")
-        lines += [
-            f"- {_book_link(b, here)}: defined in "
-            + ", ".join(f"[{e['number']}]({e['url']})" if e["url"] else e["number"] for e in entries) + "\n"
-            for b, entries in defined
-        ]
+    source = str(record.get("source") or "")
+    first = source.split(":")[2] if source.startswith("book:") and source.count(":") >= 2 else ""
+    also = []
+    for b, entries in defined:
+        rest = [e for e in entries if not (b.get("key") and source.startswith(f"book:{b['key']}:") and e["number"] == first)]
+        if rest:
+            links = ", ".join(f"[{e['number']}]({e['url']} \"{_md(e['title'])}\")" if e["url"] else e["number"] for e in rest)
+            also.append(f"{_short(b)}, {'section' if len(rest) == 1 else 'sections'} {links}")
+    if also:
+        lines.append("\nAlso defined in " + "; ".join(also) + ".\n")
     used = [(b, (b.get("uses") or {}).get(key, [])) for b in books if (b.get("uses") or {}).get(key)]
     cited = _citing(books, "terms", key)
     if used or cited:
@@ -572,7 +575,9 @@ def term_page(key: str, record: dict[str, Any], records: dict[str, Any], books: 
         lines.append("\n## Related terms {#related}\n\n" + ", ".join(
             f"[{_md(records['terms'][r]['term'])}]({r}.qmd)" for r in related) + "\n")
     lines.append("\n[All terms](../dictionary.qmd)\n")
-    return (str(record["term"]), _md(record["definition"])[:160], "".join(lines), "library/terms.yaml")
+    # The hero names what the page is; the definition is said once, in its block.
+    return (str(record["term"]), "A term of the library's dictionary: its definition, where it comes from and where the handbooks use it.",
+            "".join(lines), "library/terms.yaml")
 
 
 def standards_page(records: dict[str, Any], books: list[dict[str, Any]]) -> Page:
