@@ -1,0 +1,5 @@
+schema_version: "1.0"
+# One record per product named in a dated "Market examples" table (HF-DEC-022).
+# Fields: name, url (required); licence, status (active | archived | discontinued),
+# reviewed (YYYY-MM-DD), notes. A book cites one as [Name]{product=key}.
+products: {}
