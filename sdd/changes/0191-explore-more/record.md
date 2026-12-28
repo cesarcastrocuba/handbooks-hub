@@ -30,7 +30,9 @@ of the site's sections follows change 0190.
 
 ## Known gaps
 
-- Videos and audio count what the catalog lists: the security books are listed at 1.13.0, which has
+- Videos and audio count what the catalog lists. With the catalog of hub main (SEC, SSD and DIR at
+  1.13.1, PR 323) the page shows 142 videos and 142 audio episodes in six books (checked locally).
+  On this branch the security books are still listed at 1.13.0, which has
   no `media.lock.json`; their 1.13.1 media appear once the catalog lists 1.13.1 (72 more each).
 - Tables without a caption (about two thirds of the 3,800 counted) are not listed.
 - Patterns with the same name in several books are joined by name only (27 today).

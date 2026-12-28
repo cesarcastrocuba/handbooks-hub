@@ -89,7 +89,7 @@ class ExploreMoreTests(unittest.TestCase):
         self.assertIn('loading="lazy"', pages["explore/figures.qmd"][2])
         self.assertIn("Two columns", pages["explore/tables.qmd"][2])
         self.assertIn("| 1.2.0 | 1.3.0 |", pages["explore/media.qmd"][2])
-        self.assertIn("[2 cases](https://example.github.io/cases/)", pages["explore/map.qmd"][2])
+        self.assertIn("[2](https://example.github.io/cases/) | Not yet |", pages["explore/map.qmd"][2])
         self.assertIn("## Model gateway", pages["explore/tools.qmd"][2])
         self.assertIn("not recommendations", pages["explore/tools.qmd"][1])
 
