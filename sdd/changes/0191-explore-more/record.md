@@ -9,7 +9,7 @@ release source in `python -m docsite fetch-books` and writes six pages under Exp
 | --- | --- | --- |
 | Tools | `library/products.yaml` and the books' `{product=}` spans | 22 products, Enterprise AI Governance |
 | Patterns and decisions | the catalogue appendices (tables headed Pattern, Anti-pattern or Decision; last column Section/See) | all 12 books: 489 patterns, 942 anti-patterns, 1,285 decisions |
-| Figures and tables | figures `![Figure N — caption](path){#fig-…}`, image shown from the book's reading site | all 12 books: 1,610 figures |
+| Figures and tables | figures (an image line whose caption starts "Figure N —" and whose label starts `fig-`), image shown from the book's reading site | all 12 books: 1,610 figures |
 | Tables | captioned tables (`: caption` after a table) | all 12 books: 1,243 captioned tables |
 | Videos and audio | `media.lock.json` (English), edition taken from the release tag of each file | the books whose listed edition has media: 70 videos and 70 audio episodes today (SA, SW, EA) |
 | Library map | catalog series and each book's numbers, case site and shared-records status | all 12 books |
