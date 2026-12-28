@@ -346,9 +346,14 @@ EXPLORE: list[Page] = [
     ("explore/dictionary.qmd", "Dictionary", "alphabet"),
     ("explore/standards.qmd", "Standards and laws", "bank"),
     ("explore/references.qmd", "References", "bookmarks"),
+    ("explore/tools.qmd", "Tools", "tools"),
+    ("explore/patterns.qmd", "Patterns and decisions", "diagram-3"),
+    ("explore/figures.qmd", "Figures and tables", "images"),
+    ("explore/media.qmd", "Videos and audio", "play-btn"),
+    ("explore/map.qmd", "Library map", "map"),
     ("explore/review-status.qmd", "Review status", "clipboard-check"),
 ]
-EXPLORE_PAGES = (*(p for p, _, _ in EXPLORE), "project/review-work.qmd")
+EXPLORE_PAGES = (*(p for p, _, _ in EXPLORE), "explore/tables.qmd", "project/review-work.qmd")
 LIBRARY = REPO / "library"
 
 

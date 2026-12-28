@@ -216,6 +216,9 @@ def read_book(root: Path, book: dict[str, Any], key: str, cases: list[dict[str, 
         "cases": cases,
         "library": config is not None,
     }
+    from docsite import explore_more
+
+    data.update(explore_more.book_items(root, sections, reading_url))
     if config is None:
         return data
     cites: dict[str, dict[str, list[dict[str, str]]]] = {kind: {} for kind in library.KINDS}
@@ -277,9 +280,11 @@ def fetch_books(out: Path, catalog: dict[str, Any], registry: Path,
             (yaml.safe_load(registry.read_text(encoding="utf-8")).get("books") or {}).items()
             if isinstance(entry, dict) and entry.get("slug")}
     cases: dict[str, list[dict[str, Any]]] = {}
+    case_sites: dict[str, str] = {}
     for site in catalog.get("case_sites") or []:
         if site.get("status", "published") == "published":
             cases.setdefault(site["companion_of"], []).extend(_cases(site))
+            case_sites.setdefault(site["companion_of"], str(site.get("site_url") or ""))
     books: list[dict[str, Any]] = []
     for book in catalog.get("books") or []:
         slug = book["slug"]
@@ -294,7 +299,8 @@ def fetch_books(out: Path, catalog: dict[str, Any], registry: Path,
         with tempfile.TemporaryDirectory() as scratch:
             root = _extract(_fetch(source), Path(scratch))
             data = read_book(root, book, keys.get(slug, ""), cases.get(slug, []), terms)
-        data.update(edition=edition, published=str(release.get("published_at", "")))
+        data.update(edition=edition, published=str(release.get("published_at", "")),
+                    series=book.get("series") or {}, case_site=case_sites.get(slug, ""))
         books.append(data)
         log(f"explore: {slug} {edition}")
     document = {"schema_version": SCHEMA, "books": books}
@@ -430,6 +436,11 @@ def index_page(records: dict[str, Any], books: list[dict[str, Any]]) -> Page:
         ("dictionary.qmd", "Dictionary", f"{len(terms)} terms with their definition and the sections that use them."),
         ("standards.qmd", "Standards and laws", f"{len(standards)} standards, frameworks and laws, each with the sections that cite it."),
         ("references.qmd", "References", f"{len(sources)} works the handbooks cite, in one bibliography."),
+        ("tools.qmd", "Tools", "Products named in the books' dated market tables, as examples."),
+        ("patterns.qmd", "Patterns and decisions", "The books' catalogues of patterns, anti-patterns and decisions, joined."),
+        ("figures.qmd", "Figures and tables", "A gallery of every figure and a list of every table."),
+        ("media.qmd", "Videos and audio", "Chapter videos and podcast episodes, with the edition they were made from."),
+        ("map.qmd", "Library map", "The series, their books, worked cases and numbers."),
         ("review-status.qmd", "Review status", "How current each book is against the shared records, and its numbers."),
     ]
     body = (
@@ -895,6 +906,9 @@ def pages(records: dict[str, Any], books: list[dict[str, Any]], repo: Path) -> d
         "explore/review-status.qmd": review_page(records, books, repo),
         "project/review-work.qmd": work_page(records, books),
     }
+    from docsite import explore_more
+
+    out.update(explore_more.pages(records, books))
     for key, record in records["terms"].items():
         out["explore/" + _term_page(key)] = term_page(key, record, records, books)
     for key, record in records["sources"].items():
@@ -955,7 +969,8 @@ def detail_chrome(html: str, kind: str, name: str) -> str:
     return html
 
 
-LISTS = ("dictionary", "standards", "references", "review-status")
+LISTS = ("dictionary", "standards", "references", "review-status", "tools", "patterns", "figures", "tables",
+         "media", "map")
 
 
 def list_chrome(html: str) -> str:
