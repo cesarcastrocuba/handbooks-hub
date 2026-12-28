@@ -614,6 +614,8 @@ sources:
     edition: '2022'
     year: 2022
     title: Information technology — Artificial intelligence — Artificial intelligence concepts and terminology
+    aliases:
+    - ISO/IEC 22989
   iso-iec-23894:
     kind: standard
     citation: ISO/IEC 23894:2023. *Information Technology — Artificial Intelligence — Guidance on Risk
@@ -669,6 +671,8 @@ sources:
     edition: '2024'
     year: 2024
     title: Information Technology — Governance of IT for the Organization
+    aliases:
+    - ISO/IEC 38500
   iso-iec-38507:
     kind: standard
     citation: ISO/IEC 38507:2022. *Information technology — Governance of IT — Governance implications
@@ -708,6 +712,8 @@ sources:
     year: 2025
     title: Requirements for Bodies Providing Audit and Certification of Artificial Intelligence Management
       Systems
+    aliases:
+    - ISO/IEC 42006
   iso-iec-5259-series:
     kind: standard
     citation: ISO/IEC 5259 series. *Artificial intelligence — Data quality for analytics and machine learning
@@ -734,6 +740,8 @@ sources:
     year: 2020
     title: Information technology — Artificial intelligence — Overview of trustworthiness in artificial
       intelligence
+    aliases:
+    - ISO/IEC TR 24028
   iso-iec-ts-12791:
     kind: standard
     citation: ISO/IEC TS 12791:2024. *Information Technology — Artificial Intelligence — Treatment of
@@ -743,6 +751,8 @@ sources:
     year: 2024
     title: Information Technology — Artificial Intelligence — Treatment of Unwanted Bias in Classification
       and Regression Machine Learning Tasks
+    aliases:
+    - ISO/IEC TS 12791
   jones-2020-oauth-2-0:
     kind: web
     citation: Jones, M., Nadalin, A., Campbell, B., Bradley, J. and Mortimore, C. *OAuth 2.0 Token Exchange*.
@@ -889,6 +899,7 @@ sources:
     title: Artificial Intelligence Risk Management Framework (AI RMF 1.0)
     label: NIST AI RMF
     aliases:
+    - NIST AI RMF 1.0
     - NIST's AI Risk Management Framework
     - AI RMF 1.0
   nist-2024-artificial-intelligence-risk:
