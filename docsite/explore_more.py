@@ -416,11 +416,11 @@ def map_page(books: list[dict[str, Any]]) -> Page:
              "How the handbooks fit together: each series descends from the enterprise to the code, and "
              "every book has its worked cases, its numbers and its place in the shared records. "
              f"All {len(books)} handbooks of the catalog are shown. *Catalogue* counts the patterns, anti-patterns "
-             "and decisions of the book's appendices. Each number opens its list, narrowed to the book; *Shared* says whether the book already cites the "
-             "library's shared records (the others join at their next edition).\n"]
+             "and decisions of the book's appendices. Each number opens its list, narrowed to the book; *Systematized* says whether the book already cites the "
+             "library's shared records (terms, standards, sources, products) instead of keeping its own copies; the others join at their next edition.\n"]
     for title in sorted(series, key=lambda t: order[t]):
         parts.append(f"\n## {explore._md(title)}\n\n::: {{.explore-map}}\n\n| Handbook | Edition | Chapters | Figures | Tables | Videos | "
-                     "Catalogue | Cases | Shared |\n| :--- | :--- | ---: | ---: | ---: | ---: | ---: | :--- | :--- |\n")
+                     "Catalogue | Cases | Systematized |\n| :--- | :--- | ---: | ---: | ---: | ---: | ---: | :--- | :--- |\n")
         for book in series[title]:
             n = book.get("numbers") or {}
             def to(value: Any, page: str) -> str:
