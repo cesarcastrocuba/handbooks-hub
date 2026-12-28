@@ -338,8 +338,26 @@ def _book_link(book: dict[str, Any], here: str) -> str:
 def _sections_list(book: dict[str, Any], entries: list[dict[str, str]], limit: int = 0) -> str:
     shown = entries[:limit] if limit else entries
     links = ", ".join(f"[{e['number'] or e['title']}]({e['url']} \"{_md(e['title'])}\")" for e in shown)
-    more = f" and {len(entries) - len(shown)} more" if len(entries) > len(shown) else ""
+    more = (f" and {len(entries) - len(shown)} more (open the full list below)"
+            if len(entries) > len(shown) else "")
     return links + more
+
+
+def _all_sections(entries: list[dict[str, str]], limit: int) -> str:
+    """Every section of a long list, grouped by chapter, in a block the reader opens."""
+    if len(entries) <= limit:
+        return ""
+    groups: dict[str, list[dict[str, str]]] = {}
+    for entry in entries:
+        head = (entry["number"] or "").split(".")[0]
+        groups.setdefault(head, []).append(entry)
+    lines = [f"\n<details class=\"explore-all\"><summary>All {len(entries)} sections, by chapter</summary>\n\n"]
+    for head, items in groups.items():
+        name = f"Appendix {head}" if head.isalpha() else f"Chapter {head}"
+        links = ", ".join(f"[{e['number']}]({e['url']} \"{_md(e['title'])}\")" for e in items)
+        lines.append(f"- {name}: {links}\n")
+    lines.append("\n</details>\n")
+    return "".join(lines)
 
 
 def _intro_note(text: str) -> str:
@@ -524,6 +542,7 @@ def term_page(key: str, record: dict[str, Any], records: dict[str, Any], books: 
         lines.append(f"\n## Where the books use it {{#used}}\n\n{total} section{'s' if total != 1 else ''} name it.\n\n")
         for b, entries in used or cited:
             lines.append(f"- {_book_link(b, here)}: {_sections_list(b, entries, 24)}\n")
+            lines.append(_all_sections(entries, 24))
     cases = []
     for b, entries in used:
         numbers = [e["number"] for e in entries]
