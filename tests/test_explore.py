@@ -30,7 +30,7 @@ BOOK = {
     "slug": "x-handbook", "key": "X", "title": "X Handbook", "reading_url": URL, "edition": "1.0.0",
     "published": "2026-12-28", "library": True,
     "numbers": {"chapters": 2, "appendices": 1, "sections": 5, "figures": 3, "tables": 4, "words": 900,
-                "cases": 6, "videos": 0, "video_minutes": 0},
+                "cases": 6, "videos": 2, "audio": 2, "video_minutes": 3},
     "cites": {"sources": {"iso-x": [SECTION]}, "terms": {}, "products": {}},
     "used": {"sources": ["iso-x", "web-y"], "terms": ["agent"], "products": []},
     "defined": {"agent": [SECTION]},
@@ -73,6 +73,7 @@ class ExploreTests(unittest.TestCase):
         self.assertEqual(explore.totals([BOOK, OTHER])["figures"], 6)
         self.assertIn("2 handbooks, 4 chapters", explore.home_line([BOOK, OTHER]))
         self.assertIn("| Figures | 3 |", explore.book_numbers_section(BOOK))
+        self.assertIn("4 chapter videos and 4 podcast episodes", explore.home_line([BOOK, OTHER]))
 
     def test_numbers_are_counted_from_the_manuscript(self) -> None:
         with tempfile.TemporaryDirectory() as scratch:
@@ -88,6 +89,13 @@ class ExploreTests(unittest.TestCase):
         self.assertEqual((numbers["chapters"], numbers["sections"], numbers["figures"], numbers["tables"]),
                          (1, 1, 1, 1))
         self.assertEqual(numbers["cases"], 2)
+
+    def test_the_deployed_site_reads_releases_only(self) -> None:
+        # A Git ref (--ref) is for a local preview; a workflow never shows a branch as an edition.
+        for name in ("portal-pages.yml", "ci.yml"):
+            text = (support.REPO_ROOT / ".github/workflows" / name).read_text(encoding="utf-8")
+            self.assertIn("python -m docsite fetch-books\n", text)
+            self.assertNotIn("--ref", text)
 
 
 if __name__ == "__main__":

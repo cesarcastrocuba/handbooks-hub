@@ -109,12 +109,13 @@ def book_numbers(root: Path, cases: int) -> dict[str, int]:
             if i and TABLE_RULE.match(line) and lines[i - 1].lstrip().startswith("|"):
                 tables += 1
             words += len(re.findall(r"[A-Za-z0-9][\w'’-]*", line))
-    videos = seconds = 0
+    videos = audio = seconds = 0
     lock = root / "media.lock.json"
     if lock.is_file():
         listed = [v for v in json.loads(lock.read_text(encoding="utf-8")).get("videos") or []
                   if v.get("language", "en") == "en"]
-        videos = len(listed)
+        videos = sum(1 for v in listed if (v.get("files") or {}).get("mp4"))
+        audio = sum(1 for v in listed if (v.get("files") or {}).get("mp3"))
         seconds = int(sum(float(v.get("seconds") or 0) for v in listed))
     return {
         "chapters": len(chapters),
@@ -125,6 +126,7 @@ def book_numbers(root: Path, cases: int) -> dict[str, int]:
         "words": words,
         "cases": cases,
         "videos": videos,
+        "audio": audio,
         "video_minutes": round(seconds / 60),
     }
 
@@ -231,7 +233,8 @@ def fetch_books(out: Path, catalog: dict[str, Any], registry: Path,
         release = book.get("latest_release") or {}
         if slug in refs:
             owner_repo = urllib.parse.urlparse(_repository(book["reading_url"])).path.strip("/")
-            source, edition = f"https://codeload.github.com/{owner_repo}/zip/{refs[slug]}", refs[slug]
+            source = f"https://codeload.github.com/{owner_repo}/zip/{refs[slug]}"
+            edition = "next edition (preview)"
         else:
             source = describe_book(keys.get(slug, slug), {"slug": slug}, catalog)["source"]
             edition = str(release.get("version", ""))
@@ -348,11 +351,12 @@ NUMBER_COLUMNS = (
     ("tables", "Tables"),
     ("cases", "Worked cases"),
     ("videos", "Videos"),
+    ("audio", "Audio"),
 )
 
 
 def totals(books: list[dict[str, Any]]) -> dict[str, int]:
-    keys = [k for k, _ in NUMBER_COLUMNS] + ["words", "appendices", "video_minutes"]
+    keys = list(dict.fromkeys([k for k, _ in NUMBER_COLUMNS] + ["words", "appendices", "video_minutes"]))
     return {k: sum(int((b.get("numbers") or {}).get(k, 0)) for b in books) for k in keys}
 
 
@@ -373,7 +377,7 @@ def numbers_table(books: list[dict[str, Any]], here: str) -> str:
              + f" | **{total['words']:,}** |\n")
     note = ("\nSections are the numbered headings of chapters and appendices; tables count every table "
             "in them except the generated lists. Worked cases are the cases of the book's case sites; "
-            "videos are the chapter videos of its latest release.\n")
+            "videos and audio are the chapter videos and podcast episodes its latest release lists, wherever their files are kept.\n")
     return head + rows + note
 
 
@@ -390,10 +394,12 @@ def book_numbers_section(book: dict[str, Any] | None) -> str:
         ("Words", f"about {n.get('words', 0):,}"),
         ("Worked cases", f"{n.get('cases', 0)}"),
         ("Chapter videos", f"{n.get('videos', 0)} ({n.get('video_minutes', 0)} min)" if n.get("videos") else "none yet"),
+        ("Podcast episodes", f"{n.get('audio', 0)}" if n.get("audio") else "none yet"),
     ]
     table = "| | |\n| --- | --- |\n" + "".join(f"| {k} | {v} |\n" for k, v in rows)
-    return (f"\n## In numbers {{#in-numbers}}\n\nCounted from the source of release "
-            f"{book.get('edition', '')}.\n\n{table}\n[Review status](../explore/review-status.qmd) shows how "
+    edition = str(book.get("edition", ""))
+    origin = f"release {edition}" if edition[:1].isdigit() else "the next edition, as a preview"
+    return (f"\n## In numbers {{#in-numbers}}\n\nCounted from the source of {origin}.\n\n{table}\n[Review status](../explore/review-status.qmd) shows how "
             "current the book is against the library's shared records.\n")
 
 
@@ -451,7 +457,7 @@ def term_page(key: str, record: dict[str, Any], records: dict[str, Any], books: 
     if cited:
         lines.append("\n## Where the books use it {#cited}\n\n")
         lines += [f"- {_book_link(b, here)}: {_sections_list(b, entries)}\n" for b, entries in cited]
-    lines.append(f"\n[All terms](../dictionary.qmd)\n")
+    lines.append("\n[All terms](../dictionary.qmd)\n")
     return (str(record["term"]), _md(record["definition"])[:160], "".join(lines), "library/terms.yaml")
 
 
@@ -656,6 +662,6 @@ def home_line(books: list[dict[str, Any]]) -> str:
         return ""
     t = totals(books)
     return (f"\n{len(books)} handbooks, {t['chapters']:,} chapters, {t['sections']:,} numbered sections, "
-            f"{t['figures']:,} figures, {t['tables']:,} tables, {t['cases']} worked cases and "
-            f"{t['videos']} chapter videos: [the library in numbers](explore/index.qmd#numbers).\n")
+            f"{t['figures']:,} figures, {t['tables']:,} tables, {t['cases']} worked cases, "
+            f"{t['videos']} chapter videos and {t['audio']} podcast episodes: [the library in numbers](explore/index.qmd#numbers).\n")
 
