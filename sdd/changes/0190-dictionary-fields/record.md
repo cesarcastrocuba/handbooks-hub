@@ -40,3 +40,10 @@ The dictionary page adds a folded list per area; an area with no terms is left o
 - "In context" (a sentence from a section that uses the term) is not generated: the book data read
   by the site holds section places, not their text.
 - Standards and laws do not carry areas yet.
+
+## Menu order
+
+The site's sections now follow the order of the other forge sites: Get started, Library, Explore,
+Guides, Reference, Project (then Forges and Source). The top bar, the left menu and the phone menu
+take it from `sections()`; each section's colour follows its position, as on the other sites.
+`docs/portal.md` lists the sections in the same order.

@@ -905,7 +905,7 @@ def sections(catalog: dict[str, Any]) -> list[qs.Section]:
             ),
         ),
     )
-    return [library, explore_section, get_started, guides, reference, project]
+    return [get_started, library, explore_section, guides, reference, project]
 
 
 def footer() -> str:
