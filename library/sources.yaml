@@ -293,6 +293,8 @@ sources:
     edition: '2026'
     year: 2026
     title: Artificial Intelligence — Quality Management System for EU AI Act Regulatory Purposes
+    aliases:
+    - EN 18286
   etsi-en-304-223:
     kind: standard
     citation: ETSI EN 304 223 V2.1.1. *Securing Artificial Intelligence (SAI); Baseline Cyber Security
@@ -330,6 +332,8 @@ sources:
     citation: Regulation (EU) 2016/679 (General Data Protection Regulation). 2016.
     label: Regulation (EU) 2016/679
     year: 2016
+    aliases:
+    - GDPR
   eu-regulation-2022-2554:
     kind: law
     citation: Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA).
@@ -618,6 +622,8 @@ sources:
     edition: '2023'
     year: 2023
     title: Information Technology — Artificial Intelligence — Guidance on Risk Management
+    aliases:
+    - ISO/IEC 23894
   iso-iec-27001:
     kind: standard
     citation: ISO/IEC 27001:2022. *Information Security, Cybersecurity and Privacy Protection — Information
@@ -672,6 +678,8 @@ sources:
     year: 2022
     title: Information technology — Governance of IT — Governance implications of the use of artificial
       intelligence by organizations
+    aliases:
+    - ISO/IEC 38507
   iso-iec-42001:
     kind: standard
     citation: ISO/IEC 42001:2023. *Information Technology — Artificial Intelligence — Management System*.
@@ -679,6 +687,8 @@ sources:
     edition: '2023'
     year: 2023
     title: Information Technology — Artificial Intelligence — Management System
+    aliases:
+    - ISO/IEC 42001
   iso-iec-42005:
     kind: standard
     citation: ISO/IEC 42005:2025. *Information Technology — Artificial Intelligence — AI System Impact
@@ -687,6 +697,8 @@ sources:
     edition: '2025'
     year: 2025
     title: Information Technology — Artificial Intelligence — AI System Impact Assessment
+    aliases:
+    - ISO/IEC 42005
   iso-iec-42006:
     kind: standard
     citation: ISO/IEC 42006:2025. *Requirements for Bodies Providing Audit and Certification of Artificial
@@ -711,6 +723,8 @@ sources:
     edition: '2023'
     year: 2023
     title: Information technology — Artificial intelligence — AI system life cycle processes
+    aliases:
+    - ISO/IEC 5338
   iso-iec-tr-24028:
     kind: standard
     citation: ISO/IEC TR 24028:2020. *Information technology — Artificial intelligence — Overview of trustworthiness
@@ -879,6 +893,7 @@ sources:
     - AI RMF 1.0
   nist-2024-artificial-intelligence-risk:
     kind: report
+    label: NIST AI 600-1
     citation: 'National Institute of Standards and Technology. *Artificial Intelligence Risk Management
       Framework: Generative Artificial Intelligence Profile*. NIST AI 600-1, 2024.'
     year: 2024
@@ -1135,6 +1150,10 @@ sources:
     citation: The Open Group. *TOGAF Series Guide to Business Capability Planning*. The TOGAF Standard,
       10th Edition.
     title: TOGAF Series Guide to Business Capability Planning
+  the-open-group-togaf-value-streams:
+    kind: web
+    citation: 'The Open Group. *TOGAF Series Guide: Value Streams*. The TOGAF Standard, 10th Edition.'
+    title: 'TOGAF Series Guide: Value Streams'
   tiia-2024-artificial-intelligence-auditing:
     kind: framework
     citation: The Institute of Internal Auditors. *Artificial Intelligence Auditing Framework*. Updated
@@ -1168,6 +1187,7 @@ sources:
       Use of Artificial Intelligence
   vassilev-2025-adversarial-machine-learning:
     kind: report
+    label: NIST AI 100-2
     citation: 'Vassilev, A. et al. *Adversarial Machine Learning: A Taxonomy and Terminology of Attacks
       and Mitigations*. NIST AI 100-2 E2025, 2025.'
     year: 2025
