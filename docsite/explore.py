@@ -505,7 +505,18 @@ def book_numbers_section(book: dict[str, Any] | None) -> str:
             "current the book is against the library's shared records.\n")
 
 
-def dictionary_page(records: dict[str, Any]) -> Page:
+def coverage(books: list[dict[str, Any]]) -> str:
+    """Which handbooks the shared records come from so far, read from the books' data."""
+    joined = [_short(b) for b in books if b.get("library")]
+    if not joined:
+        return "No handbook uses the shared records yet."
+    names = joined[0] if len(joined) == 1 else ", ".join(joined[:-1]) + " and " + joined[-1]
+    rest = len(books) - len(joined)
+    return (f"So far the records come from {names}" + (f"; the other {rest} handbooks join at their next edition." if rest else ".")
+            )
+
+
+def dictionary_page(records: dict[str, Any], books: list[dict[str, Any]] = ()) -> Page:
     names = list(records["terms"].items())
     for key, record in records["terms"].items():
         for other in [record.get("full_name"), record.get("abbreviation"), *(record.get("synonyms") or [])]:
@@ -519,7 +530,7 @@ def dictionary_page(records: dict[str, Any]) -> Page:
     jump = " · ".join(f"[{letter}](#letter-{letter.lower() if letter != '#' else 'other'})" for letter in letters)
     parts = [
         f"{len(records['terms'])} terms, each defined once in the library and linked to the section that "
-        "defines it and every section that uses it. Definitions are in English.\n\n",
+        "defines it and every section that uses it. Definitions are in English. " + coverage(list(books)) + "\n\n",
         f"{jump}\n",
         _by_area(records),
     ]
@@ -531,7 +542,7 @@ def dictionary_page(records: dict[str, Any]) -> Page:
                 parts.append(f"- {_md(r['term'])}: see [{_md(r['alias_of'])}]({_term_page(k)})\n")
             else:
                 parts.append(f"- [{_md(r['term'])}]({_term_page(k)}): {_md(r['definition'])}\n")
-    return ("Dictionary", "Every term of the handbooks, defined once, with the sections that define and use it.",
+    return ("Dictionary", "The terms of the handbooks, each defined once, with the sections that define and use it.",
             "".join(parts), "library/terms.yaml")
 
 
@@ -716,11 +727,11 @@ def standards_page(records: dict[str, Any], books: list[dict[str, Any]]) -> Page
         f"{len(entries)} entries: {summary}. Each is written once, with its edition and status; every "
         "section that cites it is listed on its page, so a new edition or a change in the law shows at "
         "once where the books need a look. The books describe each one in their own words; no text "
-        "of a standard is reproduced.\n\n"
+        "of a standard is reproduced. " + coverage(books) + "\n\n"
         "| Standard or law | Kind | Edition | Status | Sections citing it | Books |\n"
         "| :--- | :--- | :--- | :--- | ---: | ---: |\n" + "".join(rows)
     )
-    return ("Standards and laws", "Every standard, framework and law the handbooks cite, with its edition, status and citing sections.",
+    return ("Standards and laws", "The standards, frameworks and laws the handbooks cite, with its edition, status and citing sections.",
             body, "library/sources.yaml")
 
 
@@ -777,9 +788,9 @@ def references_page(records: dict[str, Any], books: list[dict[str, Any]]) -> Pag
         "for(const r of document.querySelectorAll('tr[data-kind]'))r.hidden=!!s.value&&r.dataset.kind!==s.value})})()</script>"
     )
     body = (
-        f"One bibliography for the whole library: {len(entries)} works, each written once and cited by "
-        "key, so a corrected reference is corrected in every book at its next edition. Choose a type "
-        "to narrow the list.\n\n```{=html}\n" + table + "\n```\n"
+        f"One bibliography for the library: {len(entries)} works, each written once and cited by "
+        "key, so a corrected reference is corrected in every book at its next edition. " + coverage(books)
+        + " Choose a type to narrow the list.\n\n```{=html}\n" + table + "\n```\n"
     )
     return ("References", "The shared bibliography of the handbooks, filterable by type.", body, "library/sources.yaml")
 
@@ -878,7 +889,7 @@ def pages(records: dict[str, Any], books: list[dict[str, Any]], repo: Path) -> d
     """Every Explore page by its site path."""
     out: dict[str, Page] = {
         "explore/index.qmd": index_page(records, books),
-        "explore/dictionary.qmd": dictionary_page(records),
+        "explore/dictionary.qmd": dictionary_page(records, books),
         "explore/standards.qmd": standards_page(records, books),
         "explore/references.qmd": references_page(records, books),
         "explore/review-status.qmd": review_page(records, books, repo),
@@ -938,14 +949,35 @@ def detail_chrome(html: str, kind: str, name: str) -> str:
         end = html.find("</li>", at)
         current = (f'<ul class="list-unstyled sidebar-section depth2 explore-current"><li class="sidebar-item">'
                    f'<div class="sidebar-item-container"><a href="{name}.html" class="sidebar-item-text '
-                   f'sidebar-link active" aria-current="page"><span class="menu-text">{text}</span></a>'
+                   f'sidebar-link handbook-nav-practice active" aria-current="page"><span class="menu-text">{text}</span></a>'
                    f'</div></li></ul>\n')
         html = html[:end] + current + html[end:]
     return html
 
 
+LISTS = ("dictionary", "standards", "references", "review-status")
+
+
+def list_chrome(html: str) -> str:
+    """A list page of Explore: the breadcrumb passes through Explore, like its entries."""
+    match = _CRUMBS.search(html)
+    if not match or 'href="index.html">Explore</a>' in match.group(0):
+        return html
+    crumbs = match.group(0).replace('<a href="../index.html">Home</a>',
+                                    '<a href="../index.html">Home</a><a href="index.html">Explore</a>', 1)
+    return html[:match.start()] + crumbs + html[match.end():]
+
+
 def apply_detail_chrome(site: Path) -> int:
     count = 0
+    for name in LISTS:
+        page = site / "explore" / f"{name}.html"
+        if page.is_file():
+            text = page.read_text(encoding="utf-8")
+            new = list_chrome(text)
+            if new != text:
+                page.write_text(new, encoding="utf-8")
+                count += 1
     for kind in DETAIL:
         for page in sorted((site / "explore" / kind).glob("*.html")):
             text = page.read_text(encoding="utf-8")

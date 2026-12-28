@@ -22,11 +22,15 @@ The dictionary page adds a folded list per area; an area with no terms is left o
 
 ## Evidence
 
-- `python -m pytest -q tests`: 91 passed, 80 subtests passed.
+- `python -m pytest -q tests`: 93 passed, 80 subtests passed.
 - `ruff check --select E4,E7,E9,F scripts tests docsite`: clean.
 - `python -m docsite build` then `python -m docsite check`: 0 problems.
 - Book examples were checked word for word against the Enterprise AI Governance manuscript (markup removed).
 - Screenshots: term page "Agent" (desktop and phone), dictionary by area.
+- The Dictionary, Standards and laws and References pages say which handbooks the records come from so
+  far (read from the books' data); their breadcrumb is Home / Explore / list, like the entries; the
+  entry added under its list in the left menu is not counted by the read counter (Explore shows 0/5 on
+  both pages, checked in a browser).
 
 ## Known gaps
 
