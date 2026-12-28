@@ -1,7 +1,7 @@
 # Change 0188 — Shared library records: sources, terms and products
 
 Status: **Approved** (Owner, 2026-12-28: phase 1 of the proposal
-<https://claude.ai/artifact/37EjaaSY7monXh7yo4zMfT>, "Si publica y comienza fase 1"). Decision
+<https://claude.ai/artifact/37EjaaSY7monXh7yo4zMfT>, "publish and start phase 1" in its own words). Decision
 HandbookForge `HF-DEC-022`.
 Implementer: Claude (project thread). Reviewer: see the pull request.
 Branch `feat/shared-library` from `main`.
