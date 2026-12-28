@@ -1,0 +1,19 @@
+# Subject areas of the library. A term (later also a standard or law) carries one or more areas by
+# what it means, not by the book or chapter that defines it. Keep the list short; add an area only
+# when a series needs it. Storage is not an area: storage terms go under data, plus
+# cloud-infrastructure when they are about disks, volumes or arrays.
+areas:
+  architecture:
+    title: Architecture
+  security:
+    title: Security
+  ai:
+    title: AI
+  data:
+    title: Data
+  networking:
+    title: Networking
+  cloud-infrastructure:
+    title: Cloud and infrastructure
+  governance-compliance:
+    title: Governance and compliance

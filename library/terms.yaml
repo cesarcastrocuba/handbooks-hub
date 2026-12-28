@@ -4,603 +4,1284 @@ terms:
     term: A2A
     definition: Agent2Agent Protocol
     source: book:AIG:19.4.3
+    areas:
+    - architecture
+    - ai
+    full_name: Agent2Agent Protocol
   acceptance-of-risk:
     term: Acceptance (of risk)
     definition: A recorded decision by an authorized person to carry a residual risk, with conditions
       and an end date.
     source: book:AIG:13.5.3
+    areas:
+    - governance-compliance
   adoption:
     term: Adoption
     definition: Regular use of an AI function in the work for which it was intended, with a better result
       than before.
     source: book:AIG:8.5.4
+    areas:
+    - ai
+    example:
+      text: Low use is treated as a question to the product and not as a fault of the users.
+      source: book:AIG:8.5.4
+    note: 'Not access or occasional use: adoption is regular use with a better result.'
+    reviewed: 2026-12-28
   affected-person:
     term: Affected person
     definition: Anybody on whom an AI system has an effect, whether that person uses it, knows about it
       or not.
     source: book:AIG:13.3.2
+    areas:
+    - ai
+    - governance-compliance
+    example:
+      text: Indirectly affected people, such as colleagues who take over additional cases.
+      source: book:AIG:13.3.2
+    note: An affected person need not be a user, and is not a role in the value chain of the AI Act.
+    not_confused_with:
+    - deployer
+    reviewed: 2026-12-28
   agent:
     term: Agent
     definition: An AI system that chooses its own steps towards a goal and causes effects through tools.
     source: book:AIG:1.2.4
+    areas:
+    - ai
+    example:
+      text: An agent may call a forecasting model and then draft a message.
+      source: book:AIG:1.2.3
+    note: 'Not every chat assistant is an agent: an agent chooses its steps and causes effects through
+      tools.'
+    not_confused_with:
+    - grounded-assistant
+    broader:
+    - ai-system
+    reviewed: 2026-12-28
   agent-registry:
     term: Agent registry
     definition: The list of all agents with their owner, identity, mandate, tools and effects, connected
       with access rights.
     source: book:AIG:19.2.1
+    areas:
+    - security
+    - ai
+    - governance-compliance
   ai-act:
     term: AI Act
     definition: Regulation (EU) 2024/1689, the European law on artificial intelligence, as amended in
       2026.
     source: book:AIG:11.1
+    areas:
+    - ai
+    - governance-compliance
+    example:
+      text: Regulation (EU) 2026/1744, known as the Digital Omnibus on AI, amended it in July 2026.
+      source: book:AIG:11.1
+    note: The AI Act regulates AI systems by risk; data protection stays with the GDPR.
+    not_confused_with:
+    - gdpr-acronym
+    reviewed: 2026-12-28
   ai-debt:
     term: AI debt
     definition: Future effort caused by shortcuts in AI solutions, such as missing test cases or prompts
       adapted to an old model.
     source: book:AIG:20.4.2
+    areas:
+    - ai
+    - governance-compliance
   ai-governance-board:
     term: AI governance board
     definition: The body that takes the few AI decisions which must be made jointly for the whole enterprise.
     source: book:AIG:9.2.2
+    areas:
+    - ai
+    - governance-compliance
   ai-hub:
     term: AI hub
     definition: A small central team that provides scarce abilities to the domains and does not own their
       uses.
     source: book:AIG:3.5.2
+    areas:
+    - architecture
+    - ai
   ai-literacy:
     term: AI literacy
     definition: The ability of people to use, question and limit AI in their own tasks.
     source: book:AIG:8.2
+    areas:
+    - ai
+    - governance-compliance
   ai-management-system:
     term: AI management system
     definition: The policies, objectives, processes and reviews with which an organization directs its
       AI, for example according to ISO/IEC 42001.
     source: book:AIG:10.1
+    areas:
+    - ai
+    - governance-compliance
   ai-portfolio:
     term: AI portfolio
     definition: The set of all AI uses, managed together according to value, risk, cost and dependencies.
     source: book:AIG:6.2
+    areas:
+    - ai
+    - governance-compliance
   ai-rmf-acronym:
     term: AI RMF
     definition: Artificial Intelligence Risk Management Framework (NIST)
     source: book:AIG:13.2.1
+    areas:
+    - ai
+    - governance-compliance
+    full_name: Artificial Intelligence Risk Management Framework
   ai-system:
     term: AI system
     definition: A machine-based system that infers from its input how to generate outputs such as predictions,
       content, recommendations or decisions.
     source: book:AIG:1.2.1
+    areas:
+    - ai
+    example:
+      text: A rule that people wrote by hand, such as free delivery above a fixed amount, is not inference.
+      source: book:AIG:1.2.1
+    note: 'The example shows what is not an AI system: the key word of the definition is infers.'
+    not_confused_with:
+    - model
+    - use
+    reviewed: 2026-12-28
   ambition:
     term: Ambition
     definition: 'How far AI should change a capability: assist, redesign or reinvent.'
     source: book:AIG:2.2.1
+    areas:
+    - ai
+    example:
+      text: A company may stay in the first one for most capabilities and choose the third for a single
+        one.
+      source: book:AIG:2.2.1
+    note: Ambition is how far AI should change a capability, not a maturity level to climb.
+    not_confused_with:
+    - maturity-level
+    reviewed: 2026-12-28
   annex-a:
     term: Annex A
     definition: The list of 38 reference controls in ISO/IEC 42001, arranged in nine groups.
     source: book:AIG:10.3.1
+    areas:
+    - ai
+    - governance-compliance
+    example:
+      text: Nine groups, numbered A.2 to A.10.
+      source: book:AIG:10.3.1
+    note: Annex A of ISO/IEC 42001, not Annex III of the AI Act.
+    not_confused_with:
+    - annex-iii
+    broader:
+    - ai-management-system
+    reviewed: 2026-12-28
   annex-iii:
     term: Annex III
     definition: The list of areas in the AI Act in which a use can be high-risk, such as employment or
       credit.
     source: book:AIG:11.1.3
+    areas:
+    - ai
+    - governance-compliance
+    example:
+      text: Annex III names areas such as employment, education, essential services, critical infrastructure
+        and biometrics.
+      source: book:AIG:11.1.3
+    note: Annex III of the AI Act, not Annex A of ISO/IEC 42001.
+    not_confused_with:
+    - annex-a
+    broader:
+    - high-risk
+    reviewed: 2026-12-28
   applicability-matrix:
     term: Applicability matrix
     definition: A table of rules that leads from facts about a use to duties, dates and controls.
     source: book:AIG:11.6
+    areas:
+    - governance-compliance
   approval:
     term: Approval
     definition: The consent of a person before a system acts; useful only if refusal is possible and time
       is available.
     source: book:AIG:19.3.3
+    areas:
+    - ai
+    - governance-compliance
+    example:
+      text: A refusal rate of zero with three seconds per case is a sign that nobody is examining.
+      source: book:AIG:19.3.3
+    note: 'Not human oversight as a whole: an approval is one decision before one action.'
+    not_confused_with:
+    - human-oversight
+    broader:
+    - human-oversight
+    reviewed: 2026-12-28
   assurance-case:
     term: Assurance case
     definition: A structured argument, supported by evidence, that a use is acceptable for a defined purpose
       and environment.
     source: book:AIG:21.1
+    areas:
+    - governance-compliance
   authority-level:
     term: Authority level
     definition: One of five levels, from *informs* to *acts alone*, that state how far a system may go
       in a type of decision.
     source: book:AIG:7.2.2
+    areas:
+    - ai
+    - governance-compliance
   automated-decision:
     term: Automated decision
     definition: A decision without meaningful human involvement that has legal or similarly significant
       effects on a person.
     source: book:AIG:11.3.3
+    areas:
+    - ai
   baseline:
     term: Baseline
     definition: The measured state before an AI use is introduced, against which its effect is judged.
     source: book:AIG:4.1.3
+    areas:
+    - architecture
+    example:
+      text: At least four typical weeks of measurement before release, with seasonal effects noted.
+      source: book:AIG:4.1.3
+    note: 'Not a target: the baseline is what was measured before the change.'
+    reviewed: 2026-12-28
   benefits-owner:
     term: Benefits owner
     definition: The person who answers for turning a calculated benefit into a real one.
     source: book:AIG:4.4.5
+    areas:
+    - governance-compliance
   bizbok-acronym:
     term: BIZBOK
     definition: Business Architecture Body of Knowledge
     source: book:AIG:7.8
+    areas:
+    - architecture
+    full_name: Business Architecture Body of Knowledge
   break-even-point:
     term: Break-even point
     definition: The rate of successful outcomes at which a use covers its cost.
     source: book:AIG:4.3.2
+    areas:
+    - governance-compliance
   central-assumption:
     term: Central assumption
     definition: The sentence on which an approval rests, and which must therefore be measured from the
       first day.
     source: book:AIG:13.5.5
+    areas:
+    - governance-compliance
   certification:
     term: Certification
     definition: Confirmation by an accredited body that a management system meets a standard within a
       stated scope.
     source: book:AIG:10.1.4
+    areas:
+    - governance-compliance
+    example:
+      text: The scope, which is the most important line and the one that people read least.
+      source: book:AIG:10.1.4
+    note: Certification covers a management system within its scope, not the conformity of each AI system
+      under the AI Act.
+    not_confused_with:
+    - conformity-assessment
+    reviewed: 2026-12-28
   cets-acronym:
     term: CETS
     definition: Council of Europe Treaty Series
     source: book:AIG:11.5.4
+    areas:
+    - governance-compliance
+    full_name: Council of Europe Treaty Series
   closing-question:
     term: Closing question
     definition: A yes-or-no question that can end the assessment of a proposal at once.
     source: book:AIG:5.3.2
+    areas:
+    - governance-compliance
   cobit-acronym:
     term: COBIT
     definition: Governance framework of ISACA for information and technology
     source: book:AIG:9.8
+    areas:
+    - governance-compliance
   concentration:
     term: Concentration
     definition: Dependence of many uses on the same supplier, model, platform, region or person.
     source: book:AIG:6.2.2
+    areas:
+    - cloud-infrastructure
+    - governance-compliance
+    example:
+      text: Concentration is often reasonable, since a shared platform is concentration by design.
+      source: book:AIG:6.2.2
+    note: Concentration is to be known and decided, not always reduced.
+    reviewed: 2026-12-28
   conformity-assessment:
     term: Conformity assessment
     definition: The procedure that shows whether a high-risk system meets the requirements of the AI Act
       before it is placed on the market or put into service, also for the provider's own use.
     source: book:AIG:21.2
+    areas:
+    - governance-compliance
   control:
     term: Control
     definition: A safeguard with a testable sentence, a performer and evidence.
     source: book:AIG:14.1.2
+    areas:
+    - governance-compliance
+    example:
+      text: A principle such as fairness becomes a requirement, the requirement a control with a test,
+        and the control produces evidence that a named person checks.
+      source: dictionary
+    note: 'Not a principle or a policy: a control is testable and has a performer and evidence.'
+    not_confused_with:
+    - guardrail
+    reviewed: 2026-12-28
   control-layer-for-agents:
     term: Control layer for agents
     definition: The common registry, rules and view for agents on products of different providers.
     source: book:AIG:19.5.6
+    areas:
+    - architecture
+    - security
+    - ai
   control-profile:
     term: Control profile
     definition: The set of controls that applies automatically to a risk tier.
     source: book:AIG:12.4.4
+    areas:
+    - governance-compliance
   cost-of-delay:
     term: Cost of delay
     definition: The value that is lost for each month in which a use is not available.
     source: book:AIG:6.1.2
+    areas:
+    - governance-compliance
   cost-per-successful-outcome:
     term: Cost per successful outcome
     definition: Total cost divided by the number of results that achieved the purpose, with failed attempts
       included in the cost.
     source: book:AIG:4.2.2
+    areas:
+    - ai
+    - cloud-infrastructure
   counterpart-measure:
     term: Counterpart measure
     definition: A second measure that would become worse if somebody only optimized the first one.
     source: book:AIG:22.5.1
+    areas:
+    - governance-compliance
   data-contract:
     term: Data contract
     definition: An agreement between a data producer and its consumers on meaning, quality, freshness
       and changes.
     source: book:AIG:17.2.2
+    areas:
+    - data
   data-product:
     term: Data product
     definition: A maintained set of data with an owner, a description and a promise to its users.
     source: book:AIG:17.2.1
+    areas:
+    - data
   decision-list:
     term: Decision list
     definition: A list of recurring decisions with one decider, the roles to be heard, a maximum time
       and the evidence.
     source: book:AIG:9.2.1
+    areas:
+    - governance-compliance
   decision-point:
     term: Decision point
     definition: 'One of four moments in the life of a use: fund, release, re-evaluate and retire.'
     source: book:AIG:1.5.2
+    areas:
+    - architecture
+    - ai
   deployer:
     term: Deployer
     definition: The role under the AI Act of an organization that uses an AI system under its authority.
     source: book:AIG:11.2.1
+    areas:
+    - ai
+    - governance-compliance
+    example:
+      text: A retailer that uses a supplier's screening tool for its own vacancies is its deployer.
+      source: dictionary
+    note: The deployer uses a system under its authority; the provider places it on the market or puts
+      it into service under its own name.
+    not_confused_with:
+    - provider
+    reviewed: 2026-12-28
   digital-sovereignty:
     term: Digital sovereignty
     definition: The ability to decide independently on data, systems and suppliers, even under legal or
       political pressure.
     source: book:AIG:18.4.3
+    areas:
+    - cloud-infrastructure
+    - governance-compliance
   dmn-acronym:
     term: DMN
     definition: Decision Model and Notation
     source: book:AIG:5.8
+    areas:
+    - architecture
+    full_name: Decision Model and Notation
   dora-acronym:
     term: DORA
     definition: DevOps Research and Assessment; also the Digital Operational Resilience Act of the European
       Union
     source: book:AIG:3.1.5
+    areas:
+    - security
+    - governance-compliance
   dpia-acronym:
     term: DPIA
     definition: Data protection impact assessment
     source: book:AIG:13.4.1
+    areas:
+    - data
+    - governance-compliance
+    full_name: Data protection impact assessment
   drift:
     term: Drift
     definition: A gradual change in data, behaviour or context that makes an earlier evaluation less valid.
     source: book:AIG:13.1.4
+    areas:
+    - ai
+    - data
   edpb-acronym:
     term: EDPB
     definition: European Data Protection Board
     source: book:AIG:11.3
+    areas:
+    - data
+    - governance-compliance
+    full_name: European Data Protection Board
   effective-challenge:
     term: Effective challenge
     definition: Critical examination by people with the competence, independence and standing to change
       a result.
     source: book:AIG:9.3.2
+    areas:
+    - governance-compliance
   embedded-ai:
     term: Embedded AI
     definition: AI functions inside a purchased product, often activated by an update.
     source: book:AIG:1.3.3
+    areas:
+    - architecture
+    - ai
   evaluation:
     term: Evaluation
     definition: Systematic testing of outputs against defined expectations, before release and in operation.
     source: book:AIG:16.3.1
+    areas:
+    - ai
+    example:
+      text: Automatic runs with each change of prompt, model or source.
+      source: book:AIG:16.3.1
+    note: Evaluation tests outputs against expectations; it is not the impact assessment, which examines
+      effects on people.
+    not_confused_with:
+    - impact-assessment
+    - evaluation-service
+    reviewed: 2026-12-28
   evaluation-service:
     term: Evaluation service
     definition: A shared platform service with tools, methods and storage for testing AI uses.
     source: book:AIG:16.3.1
+    areas:
+    - ai
+    example:
+      text: Help with the first test set, since this is where most teams get stuck.
+      source: book:AIG:16.3.1
+    note: The service provides the means; each evaluation is done by the team that owns the use.
+    not_confused_with:
+    - evaluation
+    reviewed: 2026-12-28
   exception:
     term: Exception
     definition: A limited, documented permission to deviate from a standard, with a compensating measure
       and an end date.
     source: book:AIG:20.4.1
+    areas:
+    - governance-compliance
+    example:
+      text: Maximum duration of six months, with one extension.
+      source: book:AIG:20.4.1
+    note: Not possible for legal duties or for red lines; a request that shows the standard to be wrong
+      leads to its change.
+    not_confused_with:
+    - red-line
+    reviewed: 2026-12-28
   exit-plan:
     term: Exit plan
     definition: A description of how a use can leave its provider, in an orderly way or in an emergency.
     source: book:AIG:18.4.4
+    areas:
+    - cloud-infrastructure
+    - governance-compliance
   extension-catalogue:
     term: Extension catalogue
     definition: The list of examined skills, plugins, connectors and tool servers that may be installed.
     source: book:AIG:19.4.7
+    areas:
+    - architecture
+    - ai
   fallback:
     term: Fallback
     definition: The way in which work continues when an AI system is wrong, limited or absent.
     source: book:AIG:7.5.3
+    areas:
+    - ai
+    example:
+      text: Service by people with a shorter list of functions.
+      source: book:AIG:7.5.3
+    note: A fallback keeps the work going; an off switch stops the AI system.
+    not_confused_with:
+    - off-switch
+    - warm-alternative
+    reviewed: 2026-12-28
   fast-path:
     term: Fast path
     definition: An automatic route to approval for minimal uses, with a declaration, checks and later
       samples.
     source: book:AIG:14.5.4
+    areas:
+    - architecture
   finops:
     term: FinOps
     definition: The practice of making technology cost visible, assigning it and steering it together
       with those who cause it.
     source: book:AIG:4.5
+    areas:
+    - cloud-infrastructure
   fitness-for-use:
     term: Fitness for use
     definition: The quality of data in relation to one purpose, and not in general.
     source: book:AIG:17.5.1
+    areas:
+    - data
   foundation-increment:
     term: Foundation increment
     definition: A limited improvement of a shared ability, delivered together with the first use that
       needs it.
     source: book:AIG:3.4.3
+    areas:
+    - architecture
+    - ai
   foundation-model:
     term: Foundation model
     definition: A model trained on broad data that can be adapted to many tasks; the AI Act speaks of
       general-purpose AI models.
     source: book:AIG:1.2.2
+    areas:
+    - ai
   frontier-safety-policy:
     term: Frontier safety policy
     definition: A developer's published rules for judging dangerous capabilities of its largest models
       and for stopping or limiting them.
     source: book:AIG:18.2.3
+    areas:
+    - ai
+    - governance-compliance
   fundamental-rights-impact-assessment-fria:
     term: Fundamental rights impact assessment (FRIA)
     definition: An assessment that Article 27 of the AI Act requires from certain deployers of high-risk
       systems.
     source: book:AIG:13.4.2
+    areas:
+    - ai
+    - governance-compliance
+    abbreviation: FRIA
   gateway:
     term: Gateway
     definition: The shared service through which uses reach models, with identity, limits, protection,
       records and fallback.
     source: book:AIG:16.2.1
+    areas:
+    - architecture
+    - ai
+    - cloud-infrastructure
+    example:
+      text: The gateway knows the use that is calling and therefore its tier, its data class and its budget.
+      source: book:AIG:16.2.1
+    note: The gateway does not know whether an answer is correct for the business.
+    not_confused_with:
+    - guardrail
+    reviewed: 2026-12-28
   gdpr-acronym:
     term: GDPR
     definition: General Data Protection Regulation
     source: book:AIG:11.3
+    areas:
+    - data
+    - governance-compliance
+    full_name: General Data Protection Regulation
   general-purpose-technology:
     term: General-purpose technology
     definition: A technology that spreads widely, keeps improving and depends on complementary changes
       for its benefits.
     source: book:AIG:1.3.1
+    areas:
+    - ai
   generative-ai:
     term: Generative AI
     definition: AI that produces new content such as text, images, code or speech.
     source: book:AIG:1.2.3
+    areas:
+    - ai
+    example:
+      text: Generative systems produce new content.
+      source: book:AIG:1.2.3
+    note: Generative AI produces content; predictive AI estimates a value or a class.
+    not_confused_with:
+    - predictive-ai
+    broader:
+    - ai-system
+    reviewed: 2026-12-28
   golden-path:
     term: Golden path
     definition: A supported, complete route from idea to operation in which the standards are already
       fulfilled.
     source: book:AIG:20.3.1
+    areas:
+    - architecture
   gpai-acronym:
     term: GPAI
     definition: General-purpose artificial intelligence
     source: book:AIG:11.1.5
+    areas:
+    - ai
+    full_name: General-purpose artificial intelligence
   grounded-assistant:
     term: Grounded assistant
     definition: An assistant whose answers are based on approved sources and show them.
     source: book:AIG:15.1.4
+    areas:
+    - architecture
+    - ai
   guardrail:
     term: Guardrail
     definition: A limit within which teams may decide freely; technically, a check that enforces such
       a limit.
     source: book:AIG:2.5.2
+    areas:
+    - security
+    - ai
+    - governance-compliance
+    example:
+      text: Guardrails on data, autonomy, spending, transparency and suppliers.
+      source: book:AIG:2.5.2
+    note: A guardrail leaves room to decide inside it; a red line excludes a use altogether.
+    not_confused_with:
+    - red-line
+    - control
+    reviewed: 2026-12-28
   hand-over:
     term: Hand-over
     definition: The transfer of a case from AI to a person, with the facts and the open question.
     source: book:AIG:7.3.3
+    areas:
+    - ai
+    example:
+      text: The original conversation beside the summary, since a summary can be wrong.
+      source: book:AIG:7.3.3
+    note: 'Not a fallback: in a hand-over the system works, and a case goes to a person.'
+    not_confused_with:
+    - fallback
+    reviewed: 2026-12-28
   high-risk:
     term: High-risk
     definition: The legal class of AI systems with extensive duties under the AI Act; in this book also
       the highest permitted enterprise tier.
     source: book:AIG:11.1.3
+    areas:
+    - ai
+    - governance-compliance
+    example:
+      text: Recruitment, selection, promotion, allocation of tasks based on personal behaviour and evaluation
+        of performance belong to the area of employment.
+      source: book:AIG:11.1.3
+    note: The legal class of the AI Act is not the same as the enterprise's own risk tier.
+    not_confused_with:
+    - risk-tier
+    reviewed: 2026-12-28
   horizon-scanning:
     term: Horizon scanning
     definition: Regular observation of technology, regulation and research, with a filter and a link to
       decisions.
     source: book:AIG:23.1
+    areas:
+    - governance-compliance
   human-oversight:
     term: Human oversight
     definition: Supervision by a person who can recognize an error and act, under five conditions.
     source: book:AIG:14.4
+    areas:
+    - ai
+    - governance-compliance
   iia-acronym:
     term: IIA
     definition: Institute of Internal Auditors
     source: book:AIG:9.3.1
+    areas:
+    - governance-compliance
+    full_name: Institute of Internal Auditors
   imda-acronym:
     term: IMDA
     definition: Infocomm Media Development Authority, Singapore
     source: book:AIG:19.4.5
+    areas:
+    - ai
+    - governance-compliance
+    full_name: Infocomm Media Development Authority
   impact-assessment:
     term: Impact assessment
     definition: An examination of the effects of an AI system on individuals, groups and society.
     source: book:AIG:13.3
+    areas:
+    - ai
+    - governance-compliance
+    example:
+      text: It asks what the system means for individuals, groups and society, both good and bad, whether
+        or not the enterprise is damaged.
+      source: book:AIG:13.3
+    note: 'Not the risk assessment of the enterprise: the point of view is that of the people concerned.'
+    not_confused_with:
+    - evaluation
+    reviewed: 2026-12-28
   incident-ai:
     term: Incident (AI)
     definition: An event in which an AI system caused or nearly caused harm, or acted outside its limits.
     source: book:AIG:21.5.2
+    areas:
+    - security
+    - ai
+    - governance-compliance
+    example:
+      text: Exceeding of a mandate by an agent.
+      source: book:AIG:21.5.2
+    note: An AI incident need not be an IT fault, and near misses count as well.
+    not_confused_with:
+    - near-miss
+    reviewed: 2026-12-28
   intended-purpose:
     term: Intended purpose
     definition: The use for which a system is meant according to its provider; it determines the legal
       class.
     source: book:AIG:1.2.5
+    areas:
+    - ai
+    - governance-compliance
   inventory:
     term: Inventory
     definition: The register of all AI uses with the facts needed for decisions.
     source: book:AIG:12.1
+    areas:
+    - ai
+    - governance-compliance
+    example:
+      text: An inventory with 80 fields is empty in 60 of them.
+      source: book:AIG:12.1
+    note: The inventory lists uses; the agent registry lists agents and is connected to access rights.
+    not_confused_with:
+    - agent-registry
+    reviewed: 2026-12-28
   knowledge-owner:
     term: Knowledge owner
     definition: The person in the business who answers for the content and validity of a knowledge source.
     source: book:AIG:17.3.2
+    areas:
+    - data
   mandate-of-an-agent:
     term: Mandate (of an agent)
     definition: A one-page decision on what an agent may do, for whom, within which limits and until when.
     source: book:AIG:19.3.1
+    areas:
+    - ai
+    - governance-compliance
+    example:
+      text: 'Limits: value, quantity, number per hour, group of customers, time of day.'
+      source: book:AIG:19.3.1
+    note: The mandate is a business decision; the technical access rights are derived from it.
+    not_confused_with:
+    - purchase-mandate
+    reviewed: 2026-12-28
   marking:
     term: Marking
     definition: Machine-readable or visible information that content was generated or changed by AI.
     source: book:AIG:14.3.2
+    areas:
+    - ai
+    - governance-compliance
+    example:
+      text: Keep the marking when images are processed.
+      source: book:AIG:14.3.2
+    note: Marking makes generated content recognizable; it does not say whether the content is true.
+    reviewed: 2026-12-28
   maturity-level:
     term: Maturity level
     definition: A state of a capability that an assessor can confirm or reject by looking at evidence.
     source: book:AIG:3.2.1
+    areas:
+    - governance-compliance
   model:
     term: Model
     definition: The trained component that turns inputs into outputs; one part of an AI system.
     source: book:AIG:1.2.2
+    areas:
+    - ai
+    example:
+      text: Specific models, trained for one task on the organization's own data, such as a forecast for
+        replenishment.
+      source: book:AIG:1.2.2
+    note: A model is one part of an AI system; whoever provides the model answers for the model, whoever
+      builds it into a system answers for the system.
+    not_confused_with:
+    - ai-system
+    broader:
+    - ai-system
+    reviewed: 2026-12-28
   model-card:
     term: Model card
     definition: A short document on the purpose, results and limits of a model.
     source: book:AIG:14.3.4
+    areas:
+    - ai
   model-catalogue:
     term: Model catalogue
     definition: The list of approved models with versions, data classes, conditions and recommendations.
     source: book:AIG:16.2.2
+    areas:
+    - architecture
+    - ai
   model-context-protocol-mcp:
     term: Model Context Protocol (MCP)
     definition: An open protocol that connects AI applications with tools and data sources.
     source: book:AIG:19.4.2
+    areas:
+    - architecture
+    - ai
+    abbreviation: MCP
   near-miss:
     term: Near miss
     definition: An event that could have caused harm and did not, reported for the sake of learning.
     source: book:AIG:22.3.3
+    areas:
+    - security
+    - ai
+    - governance-compliance
   nist-acronym:
     term: NIST
     definition: National Institute of Standards and Technology, United States
     source: book:AIG:13.2.1
+    areas:
+    - governance-compliance
+    full_name: National Institute of Standards and Technology
   notified-body:
     term: Notified body
     definition: An independent organization designated by a Member State to assess the conformity of certain
       systems.
     source: book:AIG:21.2.2
+    areas:
+    - governance-compliance
   oecd-acronym:
     term: OECD
     definition: Organisation for Economic Co-operation and Development
     source: book:AIG:14.1.1
+    areas:
+    - governance-compliance
+    full_name: Organisation for Economic Co-operation and Development
   off-switch:
     term: Off switch
     definition: The tested ability of named roles to stop a system or an agent immediately.
     source: book:AIG:9.1.5
+    areas:
+    - security
+    - ai
   owasp-acronym:
     term: OWASP
     definition: Open Worldwide Application Security Project
     source: book:AIG:19.4.5
+    areas:
+    - security
+    full_name: Open Worldwide Application Security Project
   pattern:
     term: Pattern
     definition: A combination of building blocks for a recurring kind of use.
     source: book:AIG:15.1.4
+    areas:
+    - architecture
+    example:
+      text: A grounded assistant that answers employees' questions from the approved policies.
+      source: dictionary
+    note: A pattern is one combination for a kind of use; the reference architecture is the whole picture.
+    not_confused_with:
+    - reference-architecture
+    broader:
+    - reference-architecture
+    reviewed: 2026-12-28
   permitted-act:
     term: Permitted act
     definition: 'What may be done with a source: read, search, summarize or quote.'
     source: book:AIG:17.6
+    areas:
+    - ai
+    - data
   planted-error:
     term: Planted error
     definition: A known mistake that is inserted into supervised work in order to measure whether it is
       found.
     source: book:AIG:14.4.5
+    areas:
+    - ai
+    - governance-compliance
   portability:
     term: Portability
     definition: The ability to move a use to another model with reasonable effort and known quality.
     source: book:AIG:16.4.2
+    areas:
+    - architecture
+    - cloud-infrastructure
   post-market-monitoring:
     term: Post-market monitoring
     definition: The duty of providers of high-risk systems to collect and analyse experience from operation.
     source: book:AIG:21.5.1
+    areas:
+    - ai
+    - governance-compliance
   predictive-ai:
     term: Predictive AI
     definition: AI that estimates a value or a class, such as a demand forecast.
     source: book:AIG:1.2.3
+    areas:
+    - ai
   principal:
     term: Principal
     definition: The person or unit on whose behalf an agent acts.
     source: book:AIG:19.1.3
+    areas:
+    - security
+    - ai
   productivity-j-curve:
     term: Productivity J-curve
     definition: The observation that a new general-purpose technology first costs productivity, because
       complements must be built.
     source: book:AIG:1.3.2
+    areas:
+    - ai
   prohibited-practice:
     term: Prohibited practice
     definition: A use of AI that Article 5 of the AI Act forbids.
     source: book:AIG:11.1.2
+    areas:
+    - ai
+    - governance-compliance
   prompt:
     term: Prompt
     definition: The instruction and context given to a generative model.
     source: book:AIG:15.1.2
+    areas:
+    - ai
+    example:
+      text: A customer service assistant receives its instructions, the approved policy passages and the
+        customer's question in one prompt.
+      source: dictionary
+    note: The prompt is what the model receives; retrieval supplies part of its context.
+    not_confused_with:
+    - retrieval
+    reviewed: 2026-12-28
   provider:
     term: Provider
     definition: The role under the AI Act of an organization that develops an AI system, or has it developed,
       and places it on the market or puts it into service under its own name, also for its own use.
     source: book:AIG:11.2.1
+    areas:
+    - ai
+    - governance-compliance
+    example:
+      text: A retailer that builds a recruitment assistant and puts it into service under its own name
+        is its provider, even if it uses it only internally.
+      source: dictionary
+    note: A provider develops a system or has it developed under its own name; a deployer uses it under
+      its authority.
+    not_confused_with:
+    - deployer
+    reviewed: 2026-12-28
   purchase-mandate:
     term: Purchase mandate
     definition: A signed record of the limits within which an agent may buy for a person.
     source: book:AIG:19.4.6
+    areas:
+    - ai
+    - governance-compliance
   qms-acronym:
     term: QMS
     definition: Quality management system
     source: book:AIG:10.4
+    areas:
+    - governance-compliance
+    full_name: Quality management system
   rag-acronym:
     term: RAG
     definition: 'Retrieval-augmented generation: a model answers with passages that a search has supplied'
     source: book:AIG:15.1.2
+    areas:
+    - architecture
+    - ai
+    - data
+    full_name: Retrieval-augmented generation
   re-evaluation:
     term: Re-evaluation
     definition: A renewed decision on whether a use is still acceptable and worth its cost.
     source: book:AIG:1.5.4
+    areas:
+    - ai
+    - governance-compliance
   red-line:
     term: Red line
     definition: A use that the enterprise will not pursue, whatever its value.
     source: book:AIG:2.5.2
+    areas:
+    - governance-compliance
+    example:
+      text: Red lines from law, such as the prohibited practices of the EU AI Act, and red lines by choice.
+      source: book:AIG:2.5.2
+    note: A red line is never crossed; a guardrail is a limit inside which teams decide freely.
+    not_confused_with:
+    - guardrail
+    - prohibited-practice
+    reviewed: 2026-12-28
   reference-architecture:
     term: Reference architecture
     definition: A reusable description of building blocks, responsibilities and connections for a class
       of solutions.
     source: book:AIG:15.1.1
+    areas:
+    - architecture
+    example:
+      text: A description of each block with purpose, owner and available products.
+      source: book:AIG:15.1.1
+    note: A template for a class of systems, not the design of one system.
+    not_confused_with:
+    - pattern
+    - transition-architecture
+    reviewed: 2026-12-28
   regulatory-sandbox:
     term: Regulatory sandbox
     definition: An environment in which an authority supervises the test of an AI system before it reaches
       the market.
     source: book:AIG:11.1.6
+    areas:
+    - ai
+    - governance-compliance
   renewal-calendar:
     term: Renewal calendar
     definition: A common view of model versions, product changes, contracts, laws and peak seasons.
     source: book:AIG:23.3.1
+    areas:
+    - governance-compliance
   residual-risk:
     term: Residual risk
     definition: The risk that remains after all measures.
     source: book:AIG:13.5
+    areas:
+    - governance-compliance
   retrieval:
     term: Retrieval
     definition: The search for relevant passages in approved sources, which are given to a model as context.
     source: book:AIG:15.1.2
+    areas:
+    - ai
+    - data
+    example:
+      text: A customer service assistant searches the approved returns policy and gives the passages it
+        finds to the model.
+      source: dictionary
+    note: Retrieval supplies context; the model still writes the answer.
+    not_confused_with:
+    - prompt
+    reviewed: 2026-12-28
   risk-appetite:
     term: Risk appetite
     definition: The amount and type of risk that the governing body will accept in pursuit of its goals.
     source: book:AIG:2.2.3
+    areas:
+    - governance-compliance
+    example:
+      text: No AI system decides alone on hiring, dismissal or access to credit.
+      source: book:AIG:2.2.3
+    note: Risk appetite is set by the governing body; residual risk is what remains for one use after
+      its controls.
+    not_confused_with:
+    - residual-risk
+    reviewed: 2026-12-28
   risk-statement:
     term: Risk statement
     definition: A description of a risk as a chain of cause, behaviour, effect and affected person.
     source: book:AIG:13.1.5
+    areas:
+    - governance-compliance
   risk-tier:
     term: Risk tier
     definition: The enterprise's own class for a use, which determines controls, release and re-evaluation.
     source: book:AIG:12.4
+    areas:
+    - ai
+    - governance-compliance
+    example:
+      text: A system that can bankrupt the enterprise may be legally harmless.
+      source: book:AIG:12.4
+    note: The enterprise's own class, beside the legal class of the AI Act.
+    not_confused_with:
+    - high-risk
+    reviewed: 2026-12-28
   seam:
     term: Seam
     definition: A hand-off where a decision of one level must be applied at another, or a fact must be
       reported back.
     source: book:AIG:1.4.4
+    areas:
+    - architecture
   shadow-ai:
     term: Shadow AI
     definition: AI tools that employees use for work without approval.
     source: book:AIG:12.2
+    areas:
+    - security
+    - ai
+    - governance-compliance
   stage-gate:
     term: Stage gate
     definition: A moment at which a use continues, changes or stops, based on agreed evidence.
     source: book:AIG:6.3.1
+    areas:
+    - governance-compliance
   statement-of-applicability:
     term: Statement of applicability
     definition: The document that lists the chosen controls of a management system and justifies each
       inclusion and exclusion.
     source: book:AIG:10.3.2
+    areas:
+    - governance-compliance
   stop-criterion:
     term: Stop criterion
     definition: A result, agreed before a test, at which the work ends.
     source: book:AIG:5.5.3
+    areas:
+    - governance-compliance
   three-lines-model:
     term: Three lines model
     definition: The distinction between managing risk, supporting and challenging it, and assuring independently.
     source: book:AIG:9.3.1
+    areas:
+    - governance-compliance
   togaf-acronym:
     term: TOGAF
     definition: The Open Group Architecture Framework
     source: book:AIG:15.1.1
+    areas:
+    - architecture
+    full_name: The Open Group Architecture Framework
   token:
     term: Token
     definition: The unit in which language models process and bill text.
     source: book:AIG:4.5
+    areas:
+    - ai
+    - cloud-infrastructure
   transition-architecture:
     term: Transition architecture
     definition: A stable state on the way to a target that brings benefit by itself.
     source: book:AIG:23.2.3
+    areas:
+    - architecture
   triage:
     term: Triage
     definition: The quick decision on what happens next with a proposal or a use.
     source: book:AIG:5.3
+    areas:
+    - governance-compliance
   trigger:
     term: Trigger
     definition: An observable event that reopens a decision and belongs to a role.
     source: book:AIG:2.4.4
+    areas:
+    - governance-compliance
+    example:
+      text: 'For waiting: the trigger, the person who watches it, the date of the next look and the cost
+        of delay.'
+      source: book:AIG:2.4.4
+    note: A trigger reopens a decision; a stop criterion ends an experiment.
+    not_confused_with:
+    - stop-criterion
+    reviewed: 2026-12-28
   trust-zone:
     term: Trust zone
     definition: A class of content or components according to how far their origin can be trusted.
     source: book:AIG:15.4.2
+    areas:
+    - architecture
+    - security
   use:
     term: Use
     definition: An AI system with a purpose, a context and a business owner; the unit of governance in
       this book.
     source: book:AIG:1.2.5
+    areas:
+    - ai
+    example:
+      text: 'For each use: the purpose in one sentence, the accountable owner, the users, the people affected
+        and the decision influenced.'
+      source: book:AIG:1.2.5
+    note: 'Not the AI system itself: one system can serve several uses, each governed on its own.'
+    not_confused_with:
+    - ai-system
+    - intended-purpose
+    reviewed: 2026-12-28
   value-hypothesis:
     term: Value hypothesis
     definition: 'A testable statement about the effect of a use: measure, group, amount and date.'
     source: book:AIG:4.1.1
+    areas:
+    - ai
+    - governance-compliance
   value-stream:
     term: Value stream
     definition: The sequence of stages through which an organization creates a result for a customer or
       stakeholder.
     source: book:AIG:5.1.1
+    areas:
+    - architecture
+    example:
+      text: A mark for each step at which someone reads, compares, estimates or writes.
+      source: book:AIG:5.1.1
+    note: A value stream follows a result for a customer; a process may be only one part of it.
+    reviewed: 2026-12-28
   warm-alternative:
     term: Warm alternative
     definition: A second model that carries a small share of real traffic, so that a switch is possible
       at any time.
     source: book:AIG:16.4.3
+    areas:
+    - cloud-infrastructure
   zone-for-building-without-code:
     term: Zone (for building without code)
     definition: A part of a platform with its own circle of builders, connectors, data and entry conditions.
     source: book:AIG:19.2.6
+    areas:
+    - architecture
+    - ai
