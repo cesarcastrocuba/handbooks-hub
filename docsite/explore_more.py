@@ -180,7 +180,7 @@ def tools_page(records: dict[str, Any], books: list[dict[str, Any]]) -> Page:
             cited = "; ".join(f"{explore._short(b)} " + ", ".join(f"[{p['number']}]({p['url']})" for p in places)
                               for b, places in explore._citing(books, "products", key))
             parts.append(f"| [{explore._md(record['name'])}]({record['url']}) | {explore._md(record.get('licence', ''))} | "
-                         f"{explore._md(record.get('status', 'active'))} | {explore._md(record.get('reviewed', ''))} | {cited} |\n")
+                         f"{explore._md(record.get('status', 'active'))} | {explore._md(record.get('reviewed', '')).replace('-', chr(0x2011))} | {cited} |\n")
     if not groups:
         parts.append("No product records yet.\n")
     return ("Tools", "Products named in the handbooks' dated market tables: examples, not recommendations.",
@@ -304,13 +304,15 @@ def media_page(books: list[dict[str, Any]]) -> Page:
 
 
 def map_page(books: list[dict[str, Any]]) -> Page:
+    from docsite.build import SERIES_ORDER  # the shelves' order, kept in one place
+
     series: dict[str, list[dict[str, Any]]] = {}
     order: dict[str, int] = {}
-    for book in books:
+    for book in sorted(books, key=lambda b: int((b.get("series") or {}).get("position") or 99)):
         info = book.get("series") or {}
         title = str(info.get("title") or "Other handbooks")
         series.setdefault(title, []).append(book)
-        order[title] = int(info.get("position") or 99)
+        order[title] = SERIES_ORDER.get(str(info.get("id", "")), 99)
     parts = ["How the handbooks fit together: each series descends from the enterprise to the code, and "
              "every book has its worked cases, its numbers and its place in the shared records. "
              f"All {len(books)} handbooks of the catalog are shown.\n"]
