@@ -257,7 +257,7 @@ GALLERY_STYLE = (
     ".explore-figure figcaption{font-size:.85rem;margin-top:.4rem;line-height:1.35}"
     ".explore-frame{position:relative}.explore-zoom{position:absolute;right:.5rem;bottom:.5rem;color:#0b3d3f;"
     "border:1px solid rgba(127,127,127,.4);border-radius:6px;background:rgba(255,255,255,.9);padding:.15rem .45rem;line-height:1}"
-    ".explore-dialog{max-width:96vw;max-height:94vh;border:0;border-radius:10px;padding:1rem}"
+    ".explore-dialog{max-width:96vw;max-height:94vh;border:0;border-radius:10px;padding:1rem;background:var(--bs-body-bg);color:var(--bs-body-color)}"
     ".explore-dialog img{max-width:92vw;max-height:80vh;display:block;margin:auto}.explore-dialog p{white-space:pre-line;margin:.75rem 0 0}"
     ".explore-dialog::backdrop{background:rgba(0,0,0,.6)}.explore-close{float:right;border:0;background:none;font-size:1.2rem}"
     ".explore-where{display:block;opacity:.75}.explore-filter{display:inline-block;width:auto;margin:0 .5rem .75rem 0}</style>"
@@ -338,7 +338,7 @@ EPISODE_STYLE = (
     ".explore-episode-body{padding:.6rem .75rem .75rem;font-size:.9rem;line-height:1.35}"
     ".explore-episode-meta{display:flex;gap:.75rem;margin-top:.4rem;align-items:center;font-size:.85rem}"
     ".explore-episode-meta button{border:1px solid rgba(127,127,127,.4);border-radius:999px;background:none;padding:.1rem .6rem}"
-    ".explore-dialog{max-width:96vw;border:0;border-radius:10px;padding:1rem}.explore-dialog video{max-width:90vw;max-height:78vh;display:block}"
+    ".explore-dialog{max-width:96vw;border:0;border-radius:10px;padding:1rem;background:var(--bs-body-bg);color:var(--bs-body-color)}.explore-dialog video{max-width:90vw;max-height:78vh;display:block}"
     ".explore-dialog audio{width:min(36rem,86vw);display:block;margin-top:.5rem}.explore-dialog::backdrop{background:rgba(0,0,0,.6)}"
     ".explore-close{float:right;border:0;background:none;font-size:1.2rem}</style>"
 )
