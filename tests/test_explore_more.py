@@ -15,7 +15,7 @@ sys.path.insert(0, str(support.REPO_ROOT))
 from docsite import explore_more  # noqa: E402
 
 URL = "https://example.github.io/handbook-x/"
-SECTIONS = {"2.6": {"url": URL + "ch02.html#sec_2_6", "title": "2.6 Strategy"},
+SECTIONS = {"2": {"url": URL + "ch02.html#sec_2", "title": "2. Strategy"}, "2.6": {"url": URL + "ch02.html#sec_2_6", "title": "2.6 Strategy"},
             "4.3.2": {"url": URL + "ch04.html#sec_4_3_2", "title": "4.3.2 Break-even"}}
 CATALOGUE = """# Appendix E
 
@@ -75,7 +75,8 @@ class ExploreMoreTests(unittest.TestCase):
         self.assertEqual((figure["number"], figure["caption"]), ("2.1", "One page of strategy"))
         self.assertEqual(figure["image"], URL + "assets/diagrams/rendered/ch02.png")
         self.assertEqual(figure["place"]["number"], "2.6")
-        self.assertEqual(sorted(t["caption"] for t in self.items["tables"]), ["Patterns", "Two columns"])
+        self.assertEqual(sorted(t["caption"] for t in self.items["tables"]), ["", "Patterns", "Two columns"])
+        self.assertIn(["Anti-pattern", "What goes wrong", "Section"], [t["columns"] for t in self.items["tables"]])
         self.assertEqual(len(self.items["media"]["items"]), 1)
         self.assertEqual(self.items["media"]["items"][0]["made_from"], "1.2.0")
 
@@ -90,6 +91,12 @@ class ExploreMoreTests(unittest.TestCase):
         self.assertIn("Two columns", pages["explore/tables.qmd"][2])
         self.assertIn("| 1.2.0 | 1.3.0 |", pages["explore/media.qmd"][2])
         self.assertIn("[2](https://example.github.io/cases/) | Not yet |", pages["explore/map.qmd"][2])
+        self.assertIn("[1](tables.qmd#book=X)", pages["explore/map.qmd"][2])
+        self.assertIn("[1](chapters.qmd#book-x)", pages["explore/map.qmd"][2])
+        self.assertIn("- [2. Strategy](" + URL + "ch02.html#sec_2)", pages["explore/chapters.qmd"][2])
+        self.assertIn("explore-zoom", pages["explore/figures.qmd"][2])
+        self.assertIn('data-kind="audio"', pages["explore/media.qmd"][2])
+        self.assertIn("Columns: Anti-pattern · What goes wrong · Section", pages["explore/tables.qmd"][2])
         self.assertIn("## Model gateway", pages["explore/tools.qmd"][2])
         self.assertIn("not recommendations", pages["explore/tools.qmd"][1])
 

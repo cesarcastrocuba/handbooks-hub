@@ -353,7 +353,7 @@ EXPLORE: list[Page] = [
     ("explore/map.qmd", "Library map", "map"),
     ("explore/review-status.qmd", "Review status", "clipboard-check"),
 ]
-EXPLORE_PAGES = (*(p for p, _, _ in EXPLORE), "explore/tables.qmd", "project/review-work.qmd")
+EXPLORE_PAGES = (*(p for p, _, _ in EXPLORE), "explore/tables.qmd", "explore/chapters.qmd", "project/review-work.qmd")
 LIBRARY = REPO / "library"
 
 

@@ -441,6 +441,7 @@ def index_page(records: dict[str, Any], books: list[dict[str, Any]]) -> Page:
         ("figures.qmd", "Figures and tables", "A gallery of every figure and a list of every table."),
         ("media.qmd", "Videos and audio", "Chapter videos and podcast episodes, with the edition they were made from."),
         ("map.qmd", "Library map", "The series, their books, worked cases and numbers."),
+        ("chapters.qmd", "Chapters", "Every chapter and appendix of the handbooks, linked to the reading site."),
         ("review-status.qmd", "Review status", "How current each book is against the shared records, and its numbers."),
     ]
     body = (
@@ -896,6 +897,50 @@ def work_page(records: dict[str, Any], books: list[dict[str, Any]]) -> Page:
             "".join(parts), "library/")
 
 
+ABOUT: dict[str, tuple[str, str]] = {
+    "explore/index.qmd": ("The doors to everything the handbooks share: terms, standards, references, tools, "
+                          "catalogues, figures, media and the map, with the library in numbers.",
+                          "the library's records and every book's released source"),
+    "explore/dictionary.qmd": ("Every term of the handbooks, defined once, with its source and the sections that use it.",
+                               "`library/terms.yaml` and the books' glossaries and prose"),
+    "explore/standards.qmd": ("The standards, frameworks, laws and guidelines the handbooks cite, with edition, status "
+                              "and citing sections.", "`library/sources.yaml` and the books' citations"),
+    "explore/references.qmd": ("One bibliography for the library, filterable by type.", "`library/sources.yaml`"),
+    "explore/review-status.qmd": ("How current each book is against the shared records: what changed since its "
+                                  "edition and where to look.", "each book's library lock and the shared records"),
+    "explore/tools.qmd": ("The products the books name in dated market tables: examples, never recommendations.",
+                          "`library/products.yaml` and the books' product citations"),
+    "explore/patterns.qmd": ("Reusable knowledge from the books' catalogues: patterns, anti-patterns and recurring "
+                             "decisions, each linked to the section that explains it.", "the books' catalogue appendices"),
+    "explore/figures.qmd": ("Every numbered figure of the handbooks, linked to its section; enlarge one with the "
+                            "button in its corner.", "the books' manuscripts, with images from each reading site"),
+    "explore/tables.qmd": ("Every table of the handbooks, by caption or columns, linked to its section.",
+                           "the books' manuscripts"),
+    "explore/media.qmd": ("The chapter videos and podcast episodes, playable here, with the edition each was made from.",
+                          "each book's media lock (`media.lock.json`)"),
+    "explore/map.qmd": ("How the series and books fit together; each number opens its list for that book.",
+                        "the catalog and every book's released source"),
+    "explore/chapters.qmd": ("Every chapter and appendix of the handbooks, linked to the reading site.",
+                             "each book's section index"),
+}
+"""What each Explore page is and where its data comes from: the same block opens every page."""
+
+
+def about(path: str) -> str:
+    if path.startswith("explore/dictionary/"):
+        what, source = ("One entry of the dictionary: definition, source, example, related terms and where the "
+                        "books use it.", "`library/terms.yaml` and the books' text")
+    elif path.startswith("explore/standards/"):
+        what, source = ("One standard, framework, law or guideline: its edition, status, official page and the "
+                        "sections that cite it.", "`library/sources.yaml` and the books' citations")
+    elif path in ABOUT:
+        what, source = ABOUT[path]
+    else:
+        return ""
+    return (f'::: {{.callout-note appearance="simple" icon="false" title="About this page"}}\n'
+            f"{what} Read from {source} each time the site is built.\n:::\n\n")
+
+
 def pages(records: dict[str, Any], books: list[dict[str, Any]], repo: Path) -> dict[str, Page]:
     """Every Explore page by its site path."""
     out: dict[str, Page] = {
@@ -914,7 +959,7 @@ def pages(records: dict[str, Any], books: list[dict[str, Any]], repo: Path) -> d
     for key, record in records["sources"].items():
         if record.get("kind") in STANDARD_KINDS:
             out["explore/" + _source_page(key)] = source_page(key, record, books)
-    return out
+    return {path: (title, description, about(path) + body, source) for path, (title, description, body, source) in out.items()}
 
 
 def home_line(books: list[dict[str, Any]]) -> str:
@@ -970,7 +1015,7 @@ def detail_chrome(html: str, kind: str, name: str) -> str:
 
 
 LISTS = ("dictionary", "standards", "references", "review-status", "tools", "patterns", "figures", "tables",
-         "media", "map")
+         "media", "map", "chapters")
 
 
 def list_chrome(html: str) -> str:

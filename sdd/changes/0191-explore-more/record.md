@@ -39,3 +39,17 @@ of the site's sections follows change 0190.
 - Product records exist only for Enterprise AI Governance; the other books' market tables join at
   their next edition.
 - The patterns page is large (about 1.4 MB of HTML); split by book later if it proves slow.
+
+## Owner feedback (2026-12-28 23:39Z and 23:44Z)
+
+- Each figure has an enlarge button in its corner (a dialog with the figure and its caption);
+  figures keep their transparent background, as in the books.
+- Patterns and decisions explains what a pattern, an anti-pattern and a decision are.
+- Every Explore page, list or entry, opens with the same "About this page" block: what it is and
+  where its data is read from (`explore.ABOUT`, `explore.about`).
+- New Chapters page: every chapter and appendix of the 12 books, from each book's section index.
+- The Library map's numbers open their list narrowed to the book (`figures.html#book=…`; the lists
+  read the book from the address).
+- Tables lists every table the book's numbers count (3,803), a table without a caption by its
+  columns, so the map's count and the list agree.
+- Videos and audio shows one card per episode with its poster; video and audio play in a dialog.
