@@ -310,23 +310,27 @@ sources:
     label: Directive (EU) 2019/790
     year: 2019
     title: Directive on Copyright and Related Rights in the Digital Single Market
+    url: https://eur-lex.europa.eu/eli/dir/2019/790/oj
   eu-directive-2019-882:
     kind: law
     citation: Directive (EU) 2019/882 on the accessibility requirements for products and services (European
       Accessibility Act).
     label: Directive (EU) 2019/882
     year: 2019
+    url: https://eur-lex.europa.eu/eli/dir/2019/882/oj
   eu-directive-2022-2555:
     kind: law
     citation: Directive (EU) 2022/2555 on measures for a high common level of cybersecurity across the
       Union (NIS2).
     label: Directive (EU) 2022/2555
     year: 2022
+    url: https://eur-lex.europa.eu/eli/dir/2022/2555/oj
   eu-directive-2024-2853:
     kind: law
     citation: Directive (EU) 2024/2853 on liability for defective products. 2024.
     label: Directive (EU) 2024/2853
     year: 2024
+    url: https://eur-lex.europa.eu/eli/dir/2024/2853/oj
   eu-regulation-2016-679:
     kind: law
     citation: Regulation (EU) 2016/679 (General Data Protection Regulation). 2016.
@@ -334,17 +338,20 @@ sources:
     year: 2016
     aliases:
     - GDPR
+    url: https://eur-lex.europa.eu/eli/reg/2016/679/oj
   eu-regulation-2022-2554:
     kind: law
     citation: Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA).
     label: Regulation (EU) 2022/2554
     year: 2022
+    url: https://eur-lex.europa.eu/eli/reg/2022/2554/oj
   eu-regulation-2023-2854:
     kind: law
     citation: Regulation (EU) 2023/2854. *Data Act*. 2023.
     label: Regulation (EU) 2023/2854
     year: 2023
     title: Data Act
+    url: https://eur-lex.europa.eu/eli/reg/2023/2854/oj
   eu-regulation-2024-1689:
     kind: law
     citation: Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial
@@ -356,6 +363,7 @@ sources:
     - Artificial Intelligence Act
     - Regulation (EU) 2024/1689
     status: current
+    url: https://eur-lex.europa.eu/eli/reg/2024/1689/oj
   eu-regulation-2026-1744:
     kind: law
     citation: Regulation (EU) 2026/1744 of 8 July 2026 amending Regulations (EU) 2024/1689, (EU) 2018/1139
@@ -371,6 +379,7 @@ sources:
       elements (Cyber Resilience Act).
     label: Regulation (EU) 2024/2847
     year: 2024
+    url: https://eur-lex.europa.eu/eli/reg/2024/2847/oj
   european-commission-2025-general-purpose-ai:
     kind: guideline
     citation: European Commission. *The General-Purpose AI Code of Practice*. July 2025.
@@ -432,6 +441,7 @@ sources:
     year: 2002
     title: Directive 2002/14/EC Establishing a General Framework for Informing and Consulting Employees
       in the European Community
+    url: https://eur-lex.europa.eu/eli/dir/2002/14/oj
   federal-reserve-2026-revised-guidance-model:
     kind: framework
     citation: Federal Reserve, OCC and FDIC. *Revised Guidance on Model Risk Management* (SR 26-2). April
@@ -601,6 +611,7 @@ sources:
     edition: '2019'
     year: 2019
     title: Security and Resilience — Business Continuity Management Systems — Requirements
+    url: https://www.iso.org/standard/22301
   iso-22361:
     kind: standard
     citation: ISO 22361:2022. *Security and Resilience — Crisis Management — Guidelines*.
@@ -615,6 +626,7 @@ sources:
     edition: '2018'
     year: 2018
     title: Risk Management — Guidelines
+    url: https://www.iso.org/standard/31000
   iso-iec-22989:
     kind: standard
     citation: ISO/IEC 22989:2022. *Information technology — Artificial intelligence — Artificial intelligence
@@ -646,6 +658,7 @@ sources:
       Systems — Requirements
     aliases:
     - ISO/IEC 27001
+    url: https://www.iso.org/standard/27001
   iso-iec-27002:
     kind: standard
     citation: ISO/IEC 27002:2022. *Information Security, Cybersecurity and Privacy Protection — Information
@@ -654,6 +667,7 @@ sources:
     edition: '2022'
     year: 2022
     title: Information Security, Cybersecurity and Privacy Protection — Information Security Controls
+    url: https://www.iso.org/standard/75652.html
   iso-iec-27005:
     kind: standard
     citation: ISO/IEC 27005:2022. *Guidance on Managing Information Security Risks*.
@@ -661,6 +675,7 @@ sources:
     edition: '2022'
     year: 2022
     title: Guidance on Managing Information Security Risks
+    url: https://www.iso.org/standard/80585.html
   iso-iec-27036-series:
     kind: standard
     citation: ISO/IEC 27036 series. *Cybersecurity — Supplier Relationships*.
@@ -702,6 +717,7 @@ sources:
     title: Information Technology — Artificial Intelligence — Management System
     aliases:
     - ISO/IEC 42001
+    url: https://www.iso.org/standard/42001
   iso-iec-42005:
     kind: standard
     citation: ISO/IEC 42005:2025. *Information Technology — Artificial Intelligence — AI System Impact
@@ -712,6 +728,7 @@ sources:
     title: Information Technology — Artificial Intelligence — AI System Impact Assessment
     aliases:
     - ISO/IEC 42005
+    url: https://www.iso.org/standard/42005
   iso-iec-42006:
     kind: standard
     citation: ISO/IEC 42006:2025. *Requirements for Bodies Providing Audit and Certification of Artificial
@@ -911,6 +928,7 @@ sources:
     - NIST AI RMF 1.0
     - NIST's AI Risk Management Framework
     - AI RMF 1.0
+    url: https://www.nist.gov/itl/ai-risk-management-framework
   nist-2024-artificial-intelligence-risk:
     kind: report
     label: NIST AI 600-1
@@ -1223,6 +1241,7 @@ sources:
     citation: W3C. *Web Content Accessibility Guidelines (WCAG) 2.2*. 2023.
     year: 2023
     title: Web Content Accessibility Guidelines (WCAG) 2.2
+    url: https://www.w3.org/TR/WCAG22/
   wardley-wardley-maps:
     kind: web
     citation: Wardley, S. *Wardley Maps*. Published online under a Creative Commons licence.

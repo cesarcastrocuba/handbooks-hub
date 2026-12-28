@@ -36,7 +36,7 @@ BOOK = {
     "defined": {"agent": [SECTION]},
     "sections": {"1.2": {"url": SECTION["url"], "title": "1.2 Agents"}},
     "lock": {"commit": "0" * 40, "sources": {"iso-x": RECORDS["sources"]["iso-x"],
-                                           "web-y": {**RECORDS["sources"]["web-y"], "url": "https://old"}}},
+                                           "web-y": {**RECORDS["sources"]["web-y"], "citation": "Y. *Old title*. 2025."}}},
 }
 OTHER = {**{k: BOOK[k] for k in ("numbers", "reading_url", "edition", "published")},
          "slug": "z-handbook", "key": "Z", "title": "Z Handbook", "library": False}
@@ -66,7 +66,7 @@ class ExploreTests(unittest.TestCase):
     def test_a_changed_record_is_a_section_to_review(self) -> None:
         self.assertEqual([c["key"] for c in explore.changes(BOOK, RECORDS)], ["web-y"])
         self.assertIn("1 to review", self.pages["explore/review-status.qmd"][2])
-        self.assertIn("| url |", self.pages["project/review-work.qmd"][2])
+        self.assertIn("| citation |", self.pages["project/review-work.qmd"][2])
         self.assertIn("join at their next edition", self.pages["explore/review-status.qmd"][2])
 
     def test_numbers_and_totals(self) -> None:
@@ -96,6 +96,29 @@ class ExploreTests(unittest.TestCase):
             text = (support.REPO_ROOT / ".github/workflows" / name).read_text(encoding="utf-8")
             self.assertIn("python -m docsite fetch-books\n", text)
             self.assertNotIn("--ref", text)
+
+    def test_a_detail_page_opens_its_place_in_the_menu(self) -> None:
+        page = (
+            '<nav class="site-crumbs" aria-label="Breadcrumb"><a href="../../index.html">Home</a>'
+            '<span aria-current="page">ISO X</span></nav>'
+            '<button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" '
+            'data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" aria-controls="quarto-sidebar-section-7" '
+            'aria-expanded="false">\n <span class="handbook-nav-mark" aria-hidden="true"></span>'
+            '<span class="menu-text" id="quarto-sidebar-section-7-label">Explore</span></button>'
+            '<ul id="quarto-sidebar-section-7" aria-labelledby="x" class="collapse list-unstyled sidebar-section depth1 ">'
+            '<li class="sidebar-item"><a href="../../explore/standards.html" class="sidebar-item-text sidebar-link">'
+            'Standards and laws</a></li></ul>'
+        )
+        html = explore.detail_chrome(page, "standards", "iso-x")
+        self.assertIn('<a href="../index.html">Explore</a><a href="../standards.html">Standards and laws</a>', html)
+        self.assertIn('aria-expanded="true"', html)
+        self.assertIn("depth1 show", html)
+        self.assertIn('href="iso-x.html" class="sidebar-item-text sidebar-link active" aria-current="page"', html)
+        self.assertEqual(explore.detail_chrome(html, "standards", "iso-x"), html)
+
+    def test_a_new_address_leaves_nothing_to_review(self) -> None:
+        moved = {**RECORDS, "sources": {**RECORDS["sources"], "iso-x": {**RECORDS["sources"]["iso-x"], "url": "https://iso"}}}
+        self.assertNotIn("iso-x", [c["key"] for c in explore.changes(BOOK, moved)])
 
 
 if __name__ == "__main__":

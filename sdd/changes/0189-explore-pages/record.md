@@ -24,12 +24,18 @@ Branch `feat/explore-pages` from `feat/shared-library` (change 0188).
 - `tests/test_xref_registry.py`: HandbookForge 0.53.0 brings CoreForge v0.25.3, whose registry lists
   the AI and data case sites too; the test now checks that every companion belongs to a registered
   book instead of naming three.
+- A term or standard page opens Explore in the left menu, marks its list and shows itself under it;
+  its breadcrumb is Home / Explore / list / entry (`explore.apply_detail_chrome`, after the
+  template's chrome).
+- `library/sources.yaml`: the official address of 19 standards and laws (EU acts by their ELI
+  address on EUR-Lex; ISO pages and the NIST AI RMF and WCAG 2.2 pages checked on 2026-12-28). A
+  change to `url`, `reviewed` or `accessed` leaves no section to review.
 - Videos and audio are counted from the `media.lock.json` of the listed release, wherever its files
   are kept (the security books' 1.13.1 lists files attached to 1.13.0; 1.13.0 had no lock).
 
 ## Evidence
 
-- `python -m pytest tests`: 85 passed. `ruff check --select E4,E7,E9,F scripts tests docsite`: clean.
+- `python -m pytest tests`: 87 passed. `ruff check --select E4,E7,E9,F scripts tests docsite`: clean.
 - `python -m docsite fetch-books --ref enterprise-ai-governance-handbook=main`, `build`, `check`
   (0 problems) and `quarto render _docsite` (Quarto 1.11.9): 261 pages; screenshots in the pull request.
 

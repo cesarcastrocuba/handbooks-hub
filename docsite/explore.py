@@ -48,6 +48,9 @@ NUMBER = re.compile(r"^(\d+(?:\.\d+)*|[A-Z](?:\.\d+)*)\.?\s")
 TABLE_RULE = re.compile(r"^\|?\s*:?-{3,}:?\s*(\|\s*:?-{3,}:?\s*)*\|?\s*$")
 REGION = re.compile(r"^<!-- library:.*?^<!-- /library -->$", re.MULTILINE | re.DOTALL)
 
+QUIET = frozenset({"url", "reviewed", "accessed"})
+"""Fields a book's text does not show: a change to them leaves no section to review."""
+
 Page = tuple[str, str, str, str]
 """title, description, body, the file the page is read from."""
 
@@ -556,7 +559,8 @@ def changes(book: dict[str, Any], records: dict[str, Any]) -> list[dict[str, Any
     for kind in ("sources", "terms", "products"):
         for key, old in sorted((lock.get(kind) or {}).items()):
             new = records[kind].get(key)
-            fields = ["removed"] if new is None else sorted(f for f in set(old) | set(new) if old.get(f) != new.get(f))
+            fields = ["removed"] if new is None else sorted(
+                f for f in set(old) | set(new) if f not in QUIET and old.get(f) != new.get(f))
             if fields:
                 found.append({"kind": kind, "key": key, "fields": fields,
                               "places": (book.get("cites") or {}).get(kind, {}).get(key, [])})
@@ -665,3 +669,56 @@ def home_line(books: list[dict[str, Any]]) -> str:
             f"{t['figures']:,} figures, {t['tables']:,} tables, {t['cases']} worked cases, "
             f"{t['videos']} chapter videos and {t['audio']} podcast episodes: [the library in numbers](explore/index.qmd#numbers).\n")
 
+
+
+# --------------------------------------------------------------------------- chrome of detail pages
+
+DETAIL = {"standards": ("standards.html", "Standards and laws"), "dictionary": ("dictionary.html", "Dictionary")}
+_CRUMBS = re.compile(r'<nav class="site-crumbs" aria-label="Breadcrumb">.*?</nav>', re.S)
+_SECTION = re.compile(
+    r'(<button type="button" class="[^"]*?)( collapsed)?(" data-bs-toggle="collapse" '
+    r'data-bs-target="#(quarto-sidebar-section-\d+)"[^>]*?aria-expanded=")false(">\s*'
+    r'<span class="handbook-nav-mark"[^>]*></span><span class="menu-text"[^>]*>Explore</span>)')
+
+
+def detail_chrome(html: str, kind: str, name: str) -> str:
+    """A term or standard page: the breadcrumb passes through Explore and its list, and the left
+    menu opens Explore with the list marked and this entry under it. Idempotent."""
+    if "explore-current" in html:
+        return html
+    parent, label = DETAIL[kind]
+    title = re.search(r'<span aria-current="page">(.*?)</span>', html, re.S)
+    text = title.group(1) if title else escape(name)
+    crumbs = (f'<nav class="site-crumbs" aria-label="Breadcrumb"><a href="../../index.html">Home</a>'
+              f'<a href="../index.html">Explore</a><a href="../{parent}">{label}</a>'
+              f'<span aria-current="page">{text}</span></nav>')
+    html = _CRUMBS.sub(lambda _: crumbs, html, count=1)
+    section = _SECTION.search(html)
+    if section:
+        html = html[:section.start()] + section.group(1) + section.group(3) + "true" + section.group(5) + html[section.end():]
+        ident = section.group(4)
+        html = re.sub(rf'(<ul id="{ident}"[^>]*class="collapse list-unstyled sidebar-section depth1) ?"',
+                      r'\1 show"', html, count=1)
+    link = f'<a href="../../explore/{parent}" class="sidebar-item-text sidebar-link">'
+    at = html.find(link)
+    if at >= 0:
+        html = html[:at] + link.replace("sidebar-link", "sidebar-link active") + html[at + len(link):]
+        end = html.find("</li>", at)
+        current = (f'<ul class="list-unstyled sidebar-section depth2 explore-current"><li class="sidebar-item">'
+                   f'<div class="sidebar-item-container"><a href="{name}.html" class="sidebar-item-text '
+                   f'sidebar-link active" aria-current="page"><span class="menu-text">{text}</span></a>'
+                   f'</div></li></ul>\n')
+        html = html[:end] + current + html[end:]
+    return html
+
+
+def apply_detail_chrome(site: Path) -> int:
+    count = 0
+    for kind in DETAIL:
+        for page in sorted((site / "explore" / kind).glob("*.html")):
+            text = page.read_text(encoding="utf-8")
+            new = detail_chrome(text, kind, page.stem)
+            if new != text:
+                page.write_text(new, encoding="utf-8")
+                count += 1
+    return count

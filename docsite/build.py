@@ -1001,7 +1001,9 @@ def _has_hero(html: str) -> bool:
 def apply_chrome(site: Path) -> int:
     from designforge.quartosite import apply_chrome as chrome
 
-    return int(chrome(Path(site), hero=_has_hero))
+    pages = int(chrome(Path(site), hero=_has_hero))
+    explore.apply_detail_chrome(Path(site))
+    return pages
 
 
 def llms(catalog: dict[str, Any], context: frozenset[str] = frozenset()) -> str:
