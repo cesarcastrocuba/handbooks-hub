@@ -14,6 +14,7 @@ With the hub's requirements installed and Quarto `1.11.9`:
 
 ```bash
 python -m docsite fetch-project   # Project facts from GitHub (optional; pages say when missing)
+python -m docsite fetch-books     # each book's numbers and citations, from its release source
 python -m docsite build           # writes the Quarto project into _docsite
 python -m docsite check           # every relative link resolves
 quarto render _docsite            # renders _docsite/_site and adds the chrome
@@ -27,8 +28,9 @@ quarto render _docsite            # renders _docsite/_site and adds the chrome
 | Library | All handbooks, one page per series, one page per book (reading site, every edition, manifest, checksums, worked cases) and the worked-case sites | `catalog/catalog.json` |
 | Get started | Overview, what the hub is, how a book is listed, request a listing, read and verify a download, questions and answers | `README.md`, `docs/get-started/` |
 | Guides | Catalog automation and the operations runbook, one page per procedure | `docs/catalog-automation.md`, `docs/operations-runbook.md` |
+| Explore | Dictionary (a page per term), Standards and laws (a page per entry), References (filterable by type), Review status and the library in numbers; each book's page adds its numbers, the home page the totals (change `0189`, `HF-DEC-022`) | `library/*.yaml` and each book's release source (`python -m docsite fetch-books`) |
 | Reference | Catalog contract, catalog fields (from the schema of the pinned toolkit), this page, the pinned toolkit, dependencies and versions | `docs/`, `requirements.txt` |
-| Project | Status, roadmap, releases, changelog, decisions, contributing, security, licences | the repository and GitHub, gathered at each build |
+| Project | Status, roadmap, releases, changelog, decisions, contributing, security, licences, and the sections to review after a shared record changed | the repository and GitHub, gathered at each build |
 
 The phone bar, the left drawer, search, light and dark themes, page tools and `llms.txt` come
 from the template. After the render, `handbookforge context library` writes each book's card and
