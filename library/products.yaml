@@ -898,6 +898,8 @@ products:
     category: security-service-edge-and-sase-platforms
     licence: proprietary service
     status: active
+    aliases:
+    - Zscaler
   aws-interconnect-multicloud:
     name: AWS Interconnect – multicloud
     url: https://aws.amazon.com/interconnect/multicloud/
@@ -3403,4 +3405,268 @@ products:
     url: https://github.com/zellij-org/zellij
     category: terminals-for-agents
     licence: MIT
+    status: active
+  google-cloud-identity:
+    name: Google Cloud Identity
+    url: https://cloud.google.com/identity
+    category: workforce-identity-providers
+    licence: proprietary service
+    status: active
+  jumpcloud:
+    name: JumpCloud
+    url: https://jumpcloud.com/
+    category: workforce-identity-providers
+    licence: proprietary service
+    status: active
+  microsoft-entra-id:
+    name: Microsoft Entra ID
+    url: https://www.microsoft.com/en-us/security/business/identity-access/microsoft-entra-id
+    category: workforce-identity-providers
+    licence: proprietary service
+    status: active
+  okta-workforce-identity:
+    name: Okta Workforce Identity
+    url: https://www.okta.com/workforce-identity/
+    category: workforce-identity-providers
+    licence: proprietary service
+    status: active
+  ping-identity:
+    name: Ping Identity
+    url: https://www.pingidentity.com/
+    category: workforce-identity-providers
+    licence: proprietary
+    status: active
+  keycloak:
+    name: Keycloak
+    url: https://www.keycloak.org/
+    category: workforce-identity-providers
+    licence: Apache-2.0
+    status: active
+  amazon-cognito:
+    name: Amazon Cognito
+    url: https://aws.amazon.com/cognito/
+    category: customer-identity
+    licence: proprietary service
+    status: active
+  auth0:
+    name: Auth0
+    url: https://auth0.com/
+    category: customer-identity
+    licence: proprietary service
+    status: active
+  microsoft-entra-external-id:
+    name: Microsoft Entra External ID
+    url: https://www.microsoft.com/en-us/security/business/identity-access/microsoft-entra-external-id
+    category: customer-identity
+    licence: proprietary service
+    status: active
+  ory:
+    name: Ory
+    url: https://www.ory.sh/
+    category: customer-identity
+    licence: Apache-2.0; hosted service commercial
+    status: active
+  beyondtrust:
+    name: BeyondTrust
+    url: https://www.beyondtrust.com/
+    category: privileged-access
+    licence: proprietary
+    status: active
+  cyberark:
+    name: CyberArk
+    url: https://www.cyberark.com/
+    category: privileged-access
+    licence: proprietary
+    status: active
+  delinea:
+    name: Delinea
+    url: https://delinea.com/
+    category: privileged-access
+    licence: proprietary
+    status: active
+  omada:
+    name: Omada
+    url: https://omadaidentity.com/
+    category: identity-governance
+    licence: proprietary
+    status: active
+  sailpoint:
+    name: SailPoint
+    url: https://www.sailpoint.com/
+    category: identity-governance
+    licence: proprietary
+    status: active
+  saviynt:
+    name: Saviynt
+    url: https://saviynt.com/
+    category: identity-governance
+    licence: proprietary service
+    status: active
+  evolveum-midpoint:
+    name: Evolveum midPoint
+    url: https://evolveum.com/midpoint/
+    category: identity-governance
+    licence: EUPL-1.2
+    status: active
+  check-point-quantum:
+    name: Check Point Quantum
+    url: https://www.checkpoint.com/quantum/
+    category: network-firewalls
+    licence: proprietary
+    status: active
+  cisco-secure-firewall:
+    name: Cisco Secure Firewall
+    url: https://www.cisco.com/site/us/en/products/security/firewalls/index.html
+    category: network-firewalls
+    licence: proprietary
+    status: active
+  fortinet-fortigate:
+    name: Fortinet FortiGate
+    url: https://www.fortinet.com/products/next-generation-firewall
+    category: network-firewalls
+    licence: proprietary
+    status: active
+  juniper-srx:
+    name: Juniper SRX
+    url: https://www.juniper.net/us/en/products/security/srx-series.html
+    category: network-firewalls
+    licence: proprietary
+    status: active
+  palo-alto-networks-ngfw:
+    name: Palo Alto Networks next-generation firewalls
+    url: https://www.paloaltonetworks.com/network-security/next-generation-firewall
+    category: network-firewalls
+    licence: proprietary
+    status: active
+    aliases:
+    - Palo Alto Networks
+  aws-network-firewall:
+    name: AWS Network Firewall
+    url: https://aws.amazon.com/network-firewall/
+    category: network-firewalls
+    licence: proprietary service
+    status: active
+  azure-firewall:
+    name: Azure Firewall
+    url: https://azure.microsoft.com/en-us/products/azure-firewall
+    category: network-firewalls
+    licence: proprietary service
+    status: active
+  google-cloud-ngfw:
+    name: Google Cloud Next Generation Firewall
+    url: https://cloud.google.com/firewall
+    category: network-firewalls
+    licence: proprietary service
+    status: active
+  nftables:
+    name: nftables
+    url: https://netfilter.org/projects/nftables/
+    category: network-firewalls
+    licence: GPL-2.0
+    status: active
+  opnsense:
+    name: OPNsense
+    url: https://opnsense.org/
+    category: network-firewalls
+    licence: BSD-2-Clause
+    status: active
+  pfsense-ce:
+    name: pfSense Community Edition
+    url: https://www.pfsense.org/
+    category: network-firewalls
+    licence: Apache-2.0
+    status: active
+  akamai-app-api-protector:
+    name: Akamai App and API Protector
+    url: https://www.akamai.com/products/app-and-api-protector
+    category: web-application-firewalls
+    licence: proprietary service
+    status: active
+  cloudflare-waf:
+    name: Cloudflare WAF
+    url: https://www.cloudflare.com/application-services/products/waf/
+    category: web-application-firewalls
+    licence: proprietary service
+    status: active
+  fastly-next-gen-waf:
+    name: Fastly Next-Gen WAF
+    url: https://www.fastly.com/products/web-application-api-protection
+    category: web-application-firewalls
+    licence: proprietary service
+    status: active
+  aws-waf:
+    name: AWS WAF
+    url: https://aws.amazon.com/waf/
+    category: web-application-firewalls
+    licence: proprietary service
+    status: active
+  azure-web-application-firewall:
+    name: Azure Web Application Firewall
+    url: https://azure.microsoft.com/en-us/products/web-application-firewall
+    category: web-application-firewalls
+    licence: proprietary service
+    status: active
+  google-cloud-armor:
+    name: Google Cloud Armor
+    url: https://cloud.google.com/security/products/armor
+    category: web-application-firewalls
+    licence: proprietary service
+    status: active
+  f5-big-ip-advanced-waf:
+    name: F5 BIG-IP Advanced WAF
+    url: https://www.f5.com/products/big-ip-services/advanced-waf
+    category: web-application-firewalls
+    licence: proprietary
+    status: active
+  fortinet-fortiweb:
+    name: Fortinet FortiWeb
+    url: https://www.fortinet.com/products/web-application-firewall/fortiweb
+    category: web-application-firewalls
+    licence: proprietary
+    status: active
+  imperva-waf:
+    name: Imperva Web Application Firewall
+    url: https://www.imperva.com/products/web-application-firewall-waf/
+    category: web-application-firewalls
+    licence: proprietary
+    status: active
+  coraza:
+    name: Coraza
+    url: https://coraza.io/
+    category: web-application-firewalls
+    licence: Apache-2.0
+    status: active
+  modsecurity:
+    name: ModSecurity
+    url: https://github.com/owasp-modsecurity/ModSecurity
+    category: web-application-firewalls
+    licence: Apache-2.0
+    status: active
+  cato-networks-sase:
+    name: Cato SASE Cloud
+    url: https://www.catonetworks.com/
+    category: security-service-edge-and-sase-platforms
+    licence: proprietary service
+    status: active
+    aliases:
+    - Cato Networks
+  cisco-secure-access:
+    name: Cisco Secure Access
+    url: https://www.cisco.com/site/us/en/products/security/secure-access/index.html
+    category: security-service-edge-and-sase-platforms
+    licence: proprietary service
+    status: active
+  prisma-access:
+    name: Prisma Access
+    url: https://www.paloaltonetworks.com/sase/access
+    category: security-service-edge-and-sase-platforms
+    licence: proprietary service
+    status: active
+    aliases:
+    - Palo Alto Networks Prisma Access
+  squid:
+    name: Squid
+    url: https://www.squid-cache.org/
+    category: forward-proxy
+    licence: GPL-2.0-or-later
     status: active
