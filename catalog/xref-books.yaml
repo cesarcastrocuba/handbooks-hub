@@ -39,3 +39,7 @@ books:
     slug: data-engineering-handbook
   ECS:
     slug: enterprise-cloud-strategy-handbook
+  CNA:
+    slug: cloud-network-architecture-handbook
+  INE:
+    slug: infrastructure-engineering-handbook
