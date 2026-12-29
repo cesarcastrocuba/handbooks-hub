@@ -63,6 +63,7 @@ sources:
   ansi-tia-942:
     kind: standard
     citation: 'Telecommunications Industry Association. ANSI/TIA-942-C, *Telecommunications Infrastructure Standard for Data Centers*. 2024.'
+    label: 'ANSI/TIA-942-C'
     year: 2024
     title: Telecommunications Infrastructure Standard for Data Centers
     url: https://tiaonline.org/products-and-services/tia942certification/
@@ -72,11 +73,16 @@ sources:
     year: 2026
     title: AWS Cloud Adoption Framework (AWS CAF)
     url: https://aws.amazon.com/cloud-adoption-framework/
+    aliases:
+    - 'AWS Cloud Adoption Framework'
+    - 'AWS CAF'
   axelos-itil-4:
     kind: framework
     citation: 'AXELOS. *ITIL 4: Foundation*, ITIL 4 edition. TSO, 2019.'
     year: 2019
     title: 'ITIL 4: Foundation'
+    aliases:
+    - 'ITIL 4'
   bainbridge-1983-ironies-automation:
     kind: article
     citation: Bainbridge, L. "Ironies of Automation". *Automatica*, 19(6), 1983.
@@ -126,6 +132,8 @@ sources:
     citation: 'Briggs, B. and Kassner, E. *Enterprise Cloud Strategy*, 2nd edition. Microsoft Press, 2017.'
     year: 2017
     title: Enterprise Cloud Strategy
+    aliases:
+    - '*Enterprise Cloud Strategy*'
   brown-c4-model-visualising:
     kind: framework
     citation: Brown, S. *The C4 Model for Visualising Software Architecture*. c4model.com.
@@ -190,6 +198,9 @@ sources:
     citation: Cloud Security Alliance. *Cloud Controls Matrix (CCM)* and *Consensus Assessments Initiative
       Questionnaire (CAIQ)*.
     title: Cloud Controls Matrix (CCM)
+    aliases:
+    - 'Cloud Controls Matrix'
+    - 'CCM'
   cooper-2017-winning-new-products:
     kind: book
     citation: 'Cooper, R. G. *Winning at New Products: Creating Value Through Innovation*. Basic Books,
@@ -321,6 +332,7 @@ sources:
   en-50600:
     kind: standard
     citation: 'CENELEC. EN 50600 series, *Information Technology — Data Centre Facilities and Infrastructures* (also ISO/IEC 22237 series).'
+    label: EN 50600
     title: Information Technology — Data Centre Facilities and Infrastructures
     url: https://www.cenelec.eu/
   etsi-en-304-223:
@@ -350,8 +362,12 @@ sources:
   eu-directive-2022-2464:
     kind: law
     citation: Directive (EU) 2022/2464 of the European Parliament and of the Council of 14 December 2022 as regards corporate sustainability reporting (CSRD).
+    label: 'Directive (EU) 2022/2464'
     year: 2022
     url: https://eur-lex.europa.eu/eli/dir/2022/2464/oj
+    aliases:
+    - 'Corporate Sustainability Reporting Directive'
+    - 'CSRD'
   eu-directive-2022-2555:
     kind: law
     citation: Directive (EU) 2022/2555 on measures for a high common level of cybersecurity across the
@@ -359,11 +375,17 @@ sources:
     label: Directive (EU) 2022/2555
     year: 2022
     url: https://eur-lex.europa.eu/eli/dir/2022/2555/oj
+    aliases:
+    - 'NIS2'
+    - 'NIS2 Directive'
   eu-directive-2023-1791:
     kind: law
     citation: Directive (EU) 2023/1791 of the European Parliament and of the Council of 13 September 2023 on energy efficiency (Energy Efficiency Directive).
+    label: 'Directive (EU) 2023/1791'
     year: 2023
     url: https://eur-lex.europa.eu/eli/dir/2023/1791/oj
+    aliases:
+    - 'Energy Efficiency Directive'
   eu-directive-2024-2853:
     kind: law
     citation: Directive (EU) 2024/2853 on liability for defective products. 2024.
@@ -384,6 +406,9 @@ sources:
     label: Regulation (EU) 2022/2554
     year: 2022
     url: https://eur-lex.europa.eu/eli/reg/2022/2554/oj
+    aliases:
+    - 'Digital Operational Resilience Act'
+    - 'DORA'
   eu-regulation-2023-2854:
     kind: law
     citation: Regulation (EU) 2023/2854. *Data Act*. 2023.
@@ -391,9 +416,12 @@ sources:
     year: 2023
     title: Data Act
     url: https://eur-lex.europa.eu/eli/reg/2023/2854/oj
+    aliases:
+    - 'Data Act'
   eu-regulation-2024-1364:
     kind: law
     citation: Commission Delegated Regulation (EU) 2024/1364 of 14 March 2024 on the first phase of the establishment of a common Union rating scheme for data centres.
+    label: 'Delegated Regulation (EU) 2024/1364'
     year: 2024
     url: https://eur-lex.europa.eu/eli/reg_del/2024/1364/oj
   eu-regulation-2024-1689:
@@ -480,12 +508,17 @@ sources:
       2026.
     year: 2026
     title: Proposal for a Cloud and AI Development Act
+    aliases:
+    - 'Cloud and AI Development Act'
   european-commission-cloud-sovereignty-framework:
     kind: framework
     citation: 'European Commission. *Cloud Sovereignty Framework*. Directorate-General for Digital Services, 2025-2026 (used in the Cloud III dynamic purchasing system).'
     year: 2025
     title: Cloud Sovereignty Framework
     url: https://commission.europa.eu/news-and-media/news/sovereign-cloud-framework-explained-2026-06-01_en
+    aliases:
+    - 'EU Cloud Sovereignty Framework'
+    - 'Cloud Sovereignty Framework'
   european-union-2002-directive-2002-14:
     kind: framework
     citation: European Union. *Directive 2002/14/EC Establishing a General Framework for Informing and
@@ -574,19 +607,26 @@ sources:
     year: 2004
     title: 'The Greenhouse Gas Protocol: A Corporate Accounting and Reporting Standard'
     url: https://ghgprotocol.org/corporate-standard
+    aliases:
+    - 'GHG Protocol Corporate Standard'
+    - 'GHG Protocol'
   ghg-protocol-scope-2-guidance:
     kind: standard
     citation: 'Sotos, M. *GHG Protocol Scope 2 Guidance*. World Resources Institute, 2015.'
-    label: Sotos, M
+    label: GHG Protocol Scope 2 Guidance
     year: 2015
     title: GHG Protocol Scope 2 Guidance
     url: https://ghgprotocol.org/scope-2-guidance
+    aliases:
+    - 'Scope 2 Guidance'
   google-cloud-adoption-framework:
     kind: framework
     citation: 'Google Cloud. *Google Cloud Adoption Framework*. Consulted December 2026.'
     year: 2026
     title: Google Cloud Adoption Framework
     url: https://cloud.google.com/adoption-framework
+    aliases:
+    - 'Google Cloud Adoption Framework'
   google-cloud-well-architected-framework:
     kind: framework
     citation: 'Google Cloud. *Well-Architected Framework: AI and ML Perspective*. Google Cloud documentation.'
@@ -683,6 +723,8 @@ sources:
     year: 2019
     title: Security and Resilience — Business Continuity Management Systems — Requirements
     url: https://www.iso.org/standard/22301
+    aliases:
+    - 'ISO 22301'
   iso-22361:
     kind: standard
     citation: ISO 22361:2022. *Security and Resilience — Crisis Management — Guidelines*.
@@ -705,6 +747,8 @@ sources:
     year: 2016
     title: 'Information Technology — Cloud Computing — Service Level Agreement (SLA) Framework — Part 1: Overview and Concepts'
     url: https://www.iso.org/standard/67545.html
+    aliases:
+    - 'ISO/IEC 19086-1'
   iso-iec-19770-1:
     kind: standard
     citation: 'ISO/IEC 19770-1:2017. *Information Technology — IT Asset Management — Part 1: IT Asset Management Systems — Requirements*.'
@@ -802,6 +846,8 @@ sources:
     citation: ISO/IEC 27036 series. *Cybersecurity — Supplier Relationships*.
     label: ISO/IEC 27036 series
     title: Cybersecurity — Supplier Relationships
+    aliases:
+    - 'ISO/IEC 27036'
   iso-iec-27701:
     kind: standard
     citation: ISO/IEC 27701:2025. *Privacy Information Management Systems — Requirements and Guidance*.
@@ -816,6 +862,8 @@ sources:
     year: 2016
     title: 'Information Technology — Data Centres — Key Performance Indicators — Part 2: Power Usage Effectiveness (PUE)'
     url: https://www.iso.org/standard/63451.html
+    aliases:
+    - 'ISO/IEC 30134-2'
   iso-iec-38500:
     kind: standard
     citation: ISO/IEC 38500:2024. *Information Technology — Governance of IT for the Organization*.
@@ -1020,6 +1068,8 @@ sources:
     year: 2026
     title: Cloud Adoption Framework for Azure
     url: https://learn.microsoft.com/azure/cloud-adoption-framework/
+    aliases:
+    - 'Microsoft Cloud Adoption Framework'
   mitchell-2019-model-cards-model:
     kind: article
     citation: Mitchell, M. et al. "Model Cards for Model Reporting". *Proceedings of the Conference on
@@ -1104,21 +1154,21 @@ sources:
   nist-sp-800-145:
     kind: standard
     citation: 'Mell, P. and Grance, T. *The NIST Definition of Cloud Computing*. NIST SP 800-145, September 2011.'
-    label: Mell, P. and Grance, T
+    label: NIST SP 800-145
     year: 2011
     title: The NIST Definition of Cloud Computing
     url: https://csrc.nist.gov/pubs/sp/800/145/final
   nist-sp-800-207:
     kind: standard
     citation: 'Rose, S., Borchert, O., Mitchell, S. and Connelly, S. *Zero Trust Architecture*. NIST Special Publication 800-207. National Institute of Standards and Technology, 2020.'
-    label: Rose, S., Borchert, O., Mitchell, S. and Connelly, S
+    label: NIST SP 800-207
     year: 2020
     title: Zero Trust Architecture
     url: https://doi.org/10.6028/NIST.SP.800-207
   nist-sp-800-215:
     kind: standard
     citation: 'Chandramouli, R. and Butcher, Z. *Guide to a Secure Enterprise Network Landscape*. NIST Special Publication 800-215. National Institute of Standards and Technology, 2022.'
-    label: Chandramouli, R. and Butcher, Z
+    label: NIST SP 800-215
     year: 2022
     title: Guide to a Secure Enterprise Network Landscape
     url: https://doi.org/10.6028/NIST.SP.800-215
@@ -1186,6 +1236,8 @@ sources:
     label: OpenTelemetry Authors
     title: OpenTelemetry Specification
     url: https://opentelemetry.io/docs/specs/otel/
+    aliases:
+    - 'OpenTelemetry'
   osterwalder-2010-business-model-generation:
     kind: book
     citation: Osterwalder, A. and Pigneur, Y. *Business Model Generation*. Wiley, 2010.
@@ -1252,21 +1304,21 @@ sources:
   rfc-1918:
     kind: standard
     citation: 'Rekhter, Y. et al. *Address Allocation for Private Internets*. RFC 1918. IETF, 1996.'
-    label: Rekhter, Y. et al
+    label: RFC 1918
     year: 1918
     title: Address Allocation for Private Internets
     url: https://www.rfc-editor.org/rfc/rfc1918
   rfc-6598:
     kind: standard
     citation: 'Weil, J. et al. *IANA-Reserved IPv4 Prefix for Shared Address Space*. RFC 6598. IETF, 2012.'
-    label: Weil, J. et al
+    label: RFC 6598
     year: 2012
     title: IANA-Reserved IPv4 Prefix for Shared Address Space
     url: https://www.rfc-editor.org/rfc/rfc6598
   rfc-8200:
     kind: standard
     citation: 'Deering, S. and Hinden, R. *Internet Protocol, Version 6 (IPv6) Specification*. RFC 8200. IETF, 2017.'
-    label: Deering, S. and Hinden, R
+    label: RFC 8200
     year: 2017
     title: Internet Protocol, Version 6 (IPv6) Specification
     url: https://www.rfc-editor.org/rfc/rfc8200
@@ -1340,6 +1392,8 @@ sources:
     citation: Storment, J.R. and Fuller, M. *Cloud FinOps*. O'Reilly Media, 2nd edition, 2023.
     year: 2023
     title: Cloud FinOps
+    aliases:
+    - 'Cloud FinOps'
   strathern-1997-improving-ratings-audit:
     kind: article
     citation: 'Strathern, M. "''Improving Ratings'': Audit in the British University System". *European
