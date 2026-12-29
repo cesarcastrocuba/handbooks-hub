@@ -15,6 +15,12 @@ terms:
     source: book:AIG:13.5.3
     areas:
     - governance-compliance
+  acceptance-rate:
+    term: Acceptance rate
+    definition: The minimum share of acceptable results, stated together with the size of the sample.
+    source: book:AIS:2.4.2
+    areas:
+    - ai
   account-hierarchy:
     term: Account hierarchy
     definition: 'The grouping of a provider''s accounts, subscriptions or projects into units by environment and sensitivity, under which policies apply.'
@@ -34,6 +40,22 @@ terms:
     areas:
     - security
     - networking
+  action-guardrail:
+    term: Action guardrail
+    definition: A rule outside the model that evaluates each intended action before the system concerned
+      carries it out.
+    source: book:AIS:15.3.1
+    areas:
+    - ai
+    - security
+  action-provenance:
+    term: Action provenance
+    definition: The unbroken record of who triggered an action, by which agent, on what basis and under
+      which right.
+    source: book:AIS:16.3.5
+    areas:
+    - ai
+    - security
   address-plan:
     term: Address plan
     definition: The allocation of address space to regions, clouds, sites and environments in a hierarchy.
@@ -83,6 +105,22 @@ terms:
     broader:
     - ai-system
     reviewed: 2026-12-28
+    book_definitions:
+      AIS: A model with a goal, tools, a state, a control loop and limits, which chooses its own steps.
+  agent-budget:
+    term: Agent budget
+    definition: The limits on steps, tokens, time and cost for a task and for a period.
+    source: book:AIS:10.2.4
+    areas:
+    - ai
+  agent-commerce-protocol:
+    term: Agent commerce protocol
+    definition: 'An open specification for one part of a purchase made by an agent: basket and checkout,
+      permission, identity of the agent or payment.'
+    source: book:AIS:8.2.6
+    areas:
+    - ai
+    - architecture
   agent-registry:
     term: Agent registry
     definition: The list of all agents with their owner, identity, mandate, tools and effects, connected
@@ -100,6 +138,13 @@ terms:
     - ai
     - security
     - cloud-infrastructure
+  agentic-retrieval:
+    term: Agentic retrieval
+    definition: Search in which a model plans several queries, judges the results and searches again if
+      something is missing.
+    source: book:AIS:6.3.6
+    areas:
+    - ai
   ai-act:
     term: AI Act
     definition: Regulation (EU) 2024/1689, the European law on artificial intelligence, as amended in
@@ -115,6 +160,15 @@ terms:
     not_confused_with:
     - gdpr-acronym
     reviewed: 2026-12-28
+  ai-bill-of-materials:
+    term: AI bill of materials
+    definition: A machine-readable list of all models, data sets, tools and libraries of a system with
+      version and origin.
+    source: book:AIS:22.2.4
+    areas:
+    - ai
+    - governance-compliance
+    - security
   ai-debt:
     term: AI debt
     definition: Future effort caused by shortcuts in AI solutions, such as missing test cases or prompts
@@ -138,6 +192,14 @@ terms:
     areas:
     - architecture
     - ai
+  ai-incident:
+    term: AI incident
+    definition: An event in which the results, actions or absence of a system cause damage or almost cause
+      it.
+    source: book:AIS:21.5.1
+    areas:
+    - ai
+    - governance-compliance
   ai-literacy:
     term: AI literacy
     definition: The ability of people to use, question and limit AI in their own tasks.
@@ -183,6 +245,17 @@ terms:
     - model
     - use
     reviewed: 2026-12-28
+    book_definitions:
+      AIS: A system that infers from its input how to produce outputs such as predictions, content, recommendations
+        or decisions.
+  ai-technical-debt:
+    term: AI technical debt
+    definition: The future additional effort that arises from hidden dependencies, provisional solutions
+      and missing care in AI systems.
+    source: book:AIS:23.2.1
+    areas:
+    - ai
+    - architecture
   ambition:
     term: Ambition
     definition: 'How far AI should change a capability: assist, redesign or reinvent.'
@@ -197,6 +270,13 @@ terms:
     not_confused_with:
     - maturity-level
     reviewed: 2026-12-28
+  ann-acronym:
+    term: ANN
+    definition: Approximate nearest neighbour search
+    full_name: Approximate nearest neighbour search
+    areas:
+    - data
+    - ai
   annex-a:
     term: Annex A
     definition: The list of 38 reference controls in ISO/IEC 42001, arranged in nine groups.
@@ -231,6 +311,14 @@ terms:
     broader:
     - high-risk
     reviewed: 2026-12-28
+  answer-cache:
+    term: Answer cache
+    definition: A store that returns an earlier answer if a request is regarded as equal, by text (exact)
+      or by meaning (semantic).
+    source: book:AIS:17.2.3
+    areas:
+    - ai
+    - architecture
   anycast:
     term: 'Anycast'
     definition: 'A routing method in which the same address is announced from many locations, so that each user reaches the nearest one.'
@@ -243,6 +331,13 @@ terms:
     source: book:AIG:11.6
     areas:
     - governance-compliance
+  appropriate-reliance:
+    term: Appropriate reliance
+    definition: Behaviour in which people follow a system when it is right and do not follow it when it
+      is wrong.
+    source: book:AIS:13.2.1
+    areas:
+    - ai
   approval:
     term: Approval
     definition: The consent of a person before a system acts; useful only if refusal is possible and time
@@ -260,6 +355,22 @@ terms:
     broader:
     - human-oversight
     reviewed: 2026-12-28
+  approval-fatigue:
+    term: Approval fatigue
+    definition: The decline in attention when people have to confirm many similar requests that are almost
+      always correct.
+    source: book:AIS:13.3.3
+    areas:
+    - ai
+    - governance-compliance
+  approximate-search:
+    term: Approximate search
+    definition: A method that finds most of the nearest vectors very quickly without comparing all of
+      them.
+    source: book:AIS:6.2.3
+    areas:
+    - data
+    - ai
   architecture-decision-record:
     term: 'Architecture decision record'
     definition: 'A document of one significant decision: its context, the options considered, the choice and its consequences (ADR).'
@@ -280,6 +391,12 @@ terms:
     source: book:AIG:21.1
     areas:
     - governance-compliance
+  authoritative-source:
+    term: Authoritative source
+    definition: The system or document whose statement counts if several sources contradict each other.
+    source: book:AIS:5.1.2
+    areas:
+    - data
   authority-level:
     term: Authority level
     definition: One of five levels, from *informs* to *acts alone*, that state how far a system may go
@@ -301,6 +418,12 @@ terms:
     source: book:ECS:5.1.2
     areas:
     - cloud-infrastructure
+  autonomy-level:
+    term: Autonomy level
+    definition: A statement, for one action, of what the system does itself and what remains with people.
+    source: book:AIS:10.4.1
+    areas:
+    - ai
   autoscaling:
     term: 'Autoscaling'
     definition: 'The automatic adjustment of the number or size of instances according to load.'
@@ -326,6 +449,12 @@ terms:
     areas:
     - cloud-infrastructure
     - security
+  base-rate:
+    term: Base rate
+    definition: The share of dangerous cases among all cases, which determines how many alarms are justified.
+    source: book:AIS:15.2.4
+    areas:
+    - ai
   baseline:
     term: Baseline
     definition: The measured state before an AI use is introduced, against which its effect is judged.
@@ -337,6 +466,8 @@ terms:
       source: book:AIG:4.1.3
     note: 'Not a target: the baseline is what was measured before the change.'
     reviewed: 2026-12-28
+    book_definitions:
+      AIS: The present process or a simple method, with measured results, against which a system is compared.
   bastion-host:
     term: 'Bastion host'
     definition: 'A hardened server that administrators pass through to reach servers in a private network.'
@@ -364,6 +495,20 @@ terms:
     areas:
     - cloud-infrastructure
     - architecture
+  bm25-acronym:
+    term: BM25
+    definition: A formula for ranking texts by the terms of a question
+    full_name: A formula for ranking texts by the terms of a question
+    areas:
+    - data
+  bounded-authority:
+    term: Bounded authority
+    definition: Rights, amounts and quantities that are enforced by components which the model cannot
+      influence.
+    source: book:AIS:10.4.2
+    areas:
+    - ai
+    - security
   break-even-point:
     term: Break-even point
     definition: The rate of successful outcomes at which a use covers its cost.
@@ -384,6 +529,39 @@ terms:
     areas:
     - cloud-infrastructure
     full_name: Bring your own licence
+  canary-cases:
+    term: Canary cases
+    definition: A small set of known questions that is run at short intervals against the live system.
+    source: book:AIS:19.3.3
+    areas:
+    - ai
+  canary-release:
+    term: Canary release
+    definition: A release that gives the new version to a small, fixed group of users before all the others.
+    source: book:AIS:20.4.2
+    areas:
+    - architecture
+    - cloud-infrastructure
+  capability-set:
+    term: Capability set
+    definition: Evaluation cases that the system does not yet solve reliably.
+    source: book:AIS:14.5.2
+    areas:
+    - ai
+  cascade:
+    term: Cascade
+    definition: An arrangement in which a small model answers first and a larger one only if the result
+      does not suffice.
+    source: book:AIS:17.3.3
+    areas:
+    - ai
+    - architecture
+  case:
+    term: Case
+    definition: An input with its conditions and the properties that an acceptable output must have.
+    source: book:AIS:2.4.1
+    areas:
+    - ai
   central-assumption:
     term: Central assumption
     definition: The sentence on which an approval rests, and which must therefore be measured from the
@@ -420,6 +598,14 @@ terms:
     areas:
     - data
     - cloud-infrastructure
+  chunking:
+    term: Chunking
+    definition: The division of a document into passages that are embedded, found and shown to the model
+      individually.
+    source: book:AIS:6.1.2
+    areas:
+    - data
+    - ai
   circularity:
     term: Circularity
     definition: Giving hardware a second life by reuse inside the enterprise, resale or refurbishment.
@@ -488,6 +674,18 @@ terms:
     source: book:ECS:12.2.1
     areas:
     - networking
+  compaction:
+    term: Compaction
+    definition: The replacement of older parts of a history with a summary with which the work continues.
+    source: book:AIS:7.4.2
+    areas:
+    - ai
+  compensation:
+    term: Compensation
+    definition: Opposite actions that reverse the completed steps of a process when a later step fails.
+    source: book:AIS:8.5.5
+    areas:
+    - architecture
   concentration:
     term: Concentration
     definition: Dependence of many uses on the same supplier, model, platform, region or person.
@@ -526,6 +724,12 @@ terms:
     source: book:AIG:21.2
     areas:
     - governance-compliance
+  connector:
+    term: Connector
+    definition: A ready-made part of a platform that reads from or writes to another system.
+    source: book:AIS:10.1.6
+    areas:
+    - architecture
   container-storage-interface:
     term: 'Container Storage Interface'
     definition: 'Standard API through which Kubernetes asks storage drivers to create, attach and snapshot volumes.'
@@ -533,6 +737,14 @@ terms:
     areas:
     - cloud-infrastructure
     - data
+  content-credentials:
+    term: Content Credentials
+    definition: Signed metadata under the C2PA specification that records who made a content and with
+      which tool.
+    source: book:AIS:13.5.6
+    areas:
+    - ai
+    - security
   content-delivery-network:
     term: 'Content delivery network'
     definition: 'A distributed set of edge caches that serve content to users from locations close to them (CDN).'
@@ -540,6 +752,60 @@ terms:
     areas:
     - networking
     - cloud-infrastructure
+  context:
+    term: Context
+    definition: The complete input of a model for one call, measured in tokens.
+    source: book:AIS:7.1.1
+    areas:
+    - ai
+  context-budget:
+    term: Context budget
+    definition: A maximum length and a rule for overflow for each part of the context.
+    source: book:AIS:7.1.3
+    areas:
+    - ai
+  context-degradation:
+    term: Context degradation
+    definition: The decline in quality that occurs as the amount of input grows, long before the window
+      is full.
+    source: book:AIS:7.1.2
+    areas:
+    - ai
+  context-engineering:
+    term: Context engineering
+    definition: 'Designing what a model sees when it answers: selection, order and size of instructions,
+      documents, tool results and memory.'
+    source: book:AIS:10.1.8
+    areas:
+    - ai
+  context-leakage:
+    term: Context leakage
+    definition: The transfer of information from one person, case or tenant into the context of another.
+    source: book:AIS:7.5.4
+    areas:
+    - ai
+    - security
+  context-window:
+    term: Context window
+    definition: The maximum amount of tokens that a model can take into account in one call, including
+      input and output.
+    source: book:AIS:4.1.2
+    areas:
+    - ai
+  contextual-enrichment:
+    term: Contextual enrichment
+    definition: Information added to a passage that would be missing when it stands alone.
+    source: book:AIS:6.1.3
+    areas:
+    - data
+    - ai
+  contract-at-the-edge-of-the-model:
+    term: Contract at the edge of the model
+    definition: The form and properties that an output must have before the system may use it.
+    source: book:AIS:1.2.3
+    areas:
+    - ai
+    - architecture
   contract-register:
     term: Contract register
     definition: The list of every contract that pays for infrastructure, with supplier, scope, value and dates.
@@ -568,6 +834,13 @@ terms:
     - architecture
     - security
     - ai
+  control-loop:
+    term: Control loop
+    definition: The alternation of a decision of the model, an action by a tool and an observation of
+      the result.
+    source: book:AIS:10.2.1
+    areas:
+    - ai
   control-plane:
     term: Control plane
     definition: The management functions of a platform that create, change and monitor resources, as distinct from the resources that run workloads.
@@ -586,6 +859,20 @@ terms:
     source: book:ECS:7.3.2
     areas:
     - cloud-infrastructure
+  correlated-failure:
+    term: Correlated failure
+    definition: The simultaneous loss of several parts because they depend on the same thing.
+    source: book:AIS:19.1.4
+    areas:
+    - architecture
+    - cloud-infrastructure
+  cost-of-a-solved-case:
+    term: Cost of a solved case
+    definition: All costs of a group of cases, including those that people finish, divided by the cases
+      solved correctly.
+    source: book:AIS:18.2.2
+    areas:
+    - ai
   cost-of-delay:
     term: Cost of delay
     definition: The value that is lost for each month in which a use is not available.
@@ -606,6 +893,13 @@ terms:
     source: book:AIG:22.5.1
     areas:
     - governance-compliance
+  cumulative-limit:
+    term: Cumulative limit
+    definition: A limit on the sum of actions over time, persons and cases, and not only on the single
+      action.
+    source: book:AIS:15.3.2
+    areas:
+    - ai
   cut-over:
     term: Cut-over
     definition: The moment and procedure by which an application switches from its old place to its new one.
@@ -632,6 +926,9 @@ terms:
     source: book:AIG:17.2.2
     areas:
     - data
+    book_definitions:
+      AIS: An agreement between a source owner and an AI team on content, quality, timing, changes and permitted
+        use.
   data-gravity:
     term: 'Data gravity'
     definition: 'The tendency of large datasets to attract the applications and services that use them, because moving the data is slow and costly.'
@@ -639,6 +936,14 @@ terms:
     areas:
     - data
     - cloud-infrastructure
+  data-minimization-for-prompts:
+    term: Data minimization for prompts
+    definition: The principle that only data needed for the present step reach the model.
+    source: book:AIS:16.4.1
+    areas:
+    - ai
+    - data
+    - governance-compliance
   data-product:
     term: Data product
     definition: A maintained set of data with an owner, a description and a promise to its users.
@@ -705,6 +1010,18 @@ terms:
     areas:
     - networking
     - cloud-infrastructure
+  degradation-level:
+    term: Degradation level
+    definition: A prepared mode with less autonomy or scope into which a system can switch.
+    source: book:AIS:15.4.2
+    areas:
+    - architecture
+  delegated-access:
+    term: Delegated access
+    definition: A limited part of the rights of a principal, given to an agent for a certain task.
+    source: book:AIS:16.3.2
+    areas:
+    - security
   dependency-group:
     term: Dependency group
     definition: A set of applications and infrastructure that must move together because of the dependencies between them.
@@ -727,6 +1044,12 @@ terms:
     not_confused_with:
     - provider
     reviewed: 2026-12-28
+  derived-data:
+    term: Derived data
+    definition: Features, embeddings, summaries and caches that were created from original data.
+    source: book:AIS:5.3.5
+    areas:
+    - data
   design-authority:
     term: Design authority
     definition: The forum that applies the infrastructure strategy to proposals, decides on exceptions within its mandate and keeps the roadmap current.
@@ -741,6 +1064,13 @@ terms:
     areas:
     - cloud-infrastructure
     - security
+  deterministic-part:
+    term: Deterministic part
+    definition: A component that gives the same result for the same input by following a rule.
+    source: book:AIS:1.1.3
+    areas:
+    - ai
+    - architecture
   development-container:
     term: 'Development container'
     definition: 'A container image that packages the tools for working on a repository, so that engineers and pipelines use the same versions.'
@@ -768,6 +1098,12 @@ terms:
     areas:
     - cloud-infrastructure
     - architecture
+  distillation:
+    term: Distillation
+    definition: Solving a task with a strong model first and training a small one with its verified results.
+    source: book:AIS:4.5.4
+    areas:
+    - ai
   dmn-acronym:
     term: DMN
     definition: Decision Model and Notation
@@ -798,6 +1134,9 @@ terms:
     areas:
     - ai
     - data
+    book_definitions:
+      AIS: The gradual or sudden change of conditions through which a system becomes worse without having been
+        changed.
   dual-stack:
     term: Dual stack
     definition: Running IPv4 and IPv6 side by side on the same networks and hosts.
@@ -810,6 +1149,12 @@ terms:
     source: book:ECS:3.4.5
     areas:
     - governance-compliance
+  durable-execution:
+    term: Durable execution
+    definition: Processing that stores the state of a task after each step, so that it can continue elsewhere.
+    source: book:AIS:19.5.1
+    areas:
+    - architecture
   east-west-traffic:
     term: 'East-west traffic'
     definition: 'The traffic between services, workloads and data stores inside an environment, as opposed to traffic entering or leaving it.'
@@ -850,12 +1195,26 @@ terms:
     source: book:AIG:9.3.2
     areas:
     - governance-compliance
+  egress-control:
+    term: Egress control
+    definition: Limits on the paths by which data can leave the system.
+    source: book:AIS:16.2.5
+    areas:
+    - security
+    - networking
   embedded-ai:
     term: Embedded AI
     definition: AI functions inside a purchased product, often activated by an update.
     source: book:AIG:1.3.3
     areas:
     - architecture
+    - ai
+  embedding:
+    term: Embedding
+    definition: A vector that represents the meaning of a text, so that similar texts lie close together.
+    source: book:AIS:6.2.1
+    areas:
+    - data
     - ai
   endpoint-management:
     term: Endpoint management
@@ -877,6 +1236,13 @@ terms:
     source: book:INE:8.4.2
     areas:
     - cloud-infrastructure
+  error-amplification:
+    term: Error amplification
+    definition: The growth of an error as it passes through several agents that each trust the previous
+      one.
+    source: book:AIS:11.5.2
+    areas:
+    - ai
   error-budget:
     term: 'Error budget'
     definition: 'The amount of unavailability an availability target allows in a period, used to balance reliability and change.'
@@ -884,6 +1250,21 @@ terms:
     areas:
     - cloud-infrastructure
     - architecture
+    book_definitions:
+      AIS: The amount of failure or wrong results that a service level permits within a period.
+  error-cost:
+    term: Error cost
+    definition: The expected damage of a kind of error, including the effort of correcting it.
+    source: book:AIS:2.2.4
+    areas:
+    - ai
+  etsi-acronym:
+    term: ETSI
+    definition: European Telecommunications Standards Institute
+    full_name: European Telecommunications Standards Institute
+    areas:
+    - security
+    - governance-compliance
   evaluation:
     term: Evaluation
     definition: Systematic testing of outputs against defined expectations, before release and in operation.
@@ -899,6 +1280,21 @@ terms:
     - impact-assessment
     - evaluation-service
     reviewed: 2026-12-28
+    book_definitions:
+      AIS: The planned proof, with cases, of how well a system does its task and where it does not.
+  evaluation-awareness:
+    term: Evaluation awareness
+    definition: The ability of a model to notice that it is being tested.
+    source: book:AIS:15.5.6
+    areas:
+    - ai
+  evaluation-plan:
+    term: Evaluation plan
+    definition: The document that states for each risk which evidence is produced, how, how often and
+      by whom.
+    source: book:AIS:14.1.5
+    areas:
+    - ai
   evaluation-service:
     term: Evaluation service
     definition: A shared platform service with tools, methods and storage for testing AI uses.
@@ -912,6 +1308,14 @@ terms:
     not_confused_with:
     - evaluation
     reviewed: 2026-12-28
+  evidence-file:
+    term: Evidence file
+    definition: The ordered collection of claims about a system together with the proof for each claim,
+      for a certain version.
+    source: book:AIS:22.5.1
+    areas:
+    - ai
+    - governance-compliance
   exception:
     term: Exception
     definition: A limited, documented permission to deviate from a standard, with a compensating measure
@@ -927,6 +1331,12 @@ terms:
     not_confused_with:
     - red-line
     reviewed: 2026-12-28
+  exclusion-criterion:
+    term: Exclusion criterion
+    definition: A condition that a model must meet regardless of its quality.
+    source: book:AIS:4.2.1
+    areas:
+    - ai
   exit-plan:
     term: Exit plan
     definition: A description of how a use can leave its provider, in an orderly way or in an emergency.
@@ -954,6 +1364,14 @@ terms:
     areas:
     - architecture
     - ai
+  failover-exercise:
+    term: Failover exercise
+    definition: The deliberate loss of a dependency in order to test the switch, the alternative and the
+      return.
+    source: book:AIS:19.2.5
+    areas:
+    - architecture
+    - cloud-infrastructure
   failure-domain:
     term: 'Failure domain'
     definition: 'A set of components that can fail together because they share a cause, such as power, software or an operator.'
@@ -982,12 +1400,35 @@ terms:
     source: book:AIG:14.5.4
     areas:
     - architecture
+  feature:
+    term: Feature
+    definition: A prepared value that describes a property of an object for a model, such as sales of
+      the last seven days.
+    source: book:AIS:5.3.1
+    areas:
+    - data
+    - ai
+  feature-store:
+    term: Feature store
+    definition: A service that supplies features for training with historical values and for operation
+      with current ones.
+    source: book:AIS:5.3.2
+    areas:
+    - data
+    - ai
   federation:
     term: Federation
     definition: Signing in to a service with the enterprise identity, without separate user accounts in that service.
     source: book:ECS:16.3.1
     areas:
     - security
+  feedback-loop:
+    term: Feedback loop
+    definition: A situation in which a system influences the data from which it later learns or by which
+      it is judged.
+    source: book:AIS:5.5.4
+    areas:
+    - ai
   finops:
     term: FinOps
     definition: The practice of making technology cost visible, assigning it and steering it together
@@ -1007,6 +1448,12 @@ terms:
     source: book:CNA:6.2.2
     areas:
     - cloud-infrastructure
+  focus-acronym:
+    term: FOCUS
+    definition: FinOps Open Cost and Usage Specification
+    full_name: FinOps Open Cost and Usage Specification
+    areas:
+    - cloud-infrastructure
   foundation-increment:
     term: Foundation increment
     definition: A limited improvement of a shared ability, delivered together with the first use that
@@ -1022,6 +1469,12 @@ terms:
     source: book:AIG:1.2.2
     areas:
     - ai
+  freshness:
+    term: Freshness
+    definition: The time between a change in the source and its effect in the answers.
+    source: book:AIS:6.5.2
+    areas:
+    - data
   frontier-safety-policy:
     term: Frontier safety policy
     definition: A developer's published rules for judging dangerous capabilities of its largest models
@@ -1118,6 +1571,19 @@ terms:
     areas:
     - ai
     full_name: General-purpose artificial intelligence
+  graph-engineering:
+    term: Graph engineering
+    definition: Designing an agentic system as nodes, routes and checkpoints fixed in advance, so that
+      the graph and not the model decides the next step.
+    source: book:AIS:10.1.8
+    areas:
+    - ai
+  grounded-answer:
+    term: Grounded answer
+    definition: An answer that rests on supplied passages or data and cites them.
+    source: book:AIS:3.3.2
+    areas:
+    - ai
   grounded-assistant:
     term: Grounded assistant
     definition: An assistant whose answers are based on approved sources and show them.
@@ -1142,6 +1608,8 @@ terms:
     - red-line
     - control
     reviewed: 2026-12-28
+    book_definitions:
+      AIS: A check on inputs, outputs or actions that limits the consequences of errors of a model.
   hand-over:
     term: Hand-over
     definition: The transfer of a case from AI to a person, with the facts and the open question.
@@ -1155,11 +1623,45 @@ terms:
     not_confused_with:
     - fallback
     reviewed: 2026-12-28
+  handover-package:
+    term: Handover package
+    definition: Everything that a receiving person needs in order to continue a case without asking again.
+    source: book:AIS:13.4.2
+    areas:
+    - ai
+  hard-limit:
+    term: Hard limit
+    definition: A requirement whose violation is unacceptable in every single case, regardless of average
+      quality.
+    source: book:AIS:2.3.3
+    areas:
+    - ai
+  harm-catalogue:
+    term: Harm catalogue
+    definition: A list of the kinds of damage that a system can cause, with examples from its own field.
+    source: book:AIS:15.1.2
+    areas:
+    - ai
+    - governance-compliance
+  harness:
+    term: Harness
+    definition: 'The frame of ordinary software around a model in an agent: control loop, tools, state,
+      limits and checks.'
+    source: book:AIS:10.1.3
+    areas:
+    - ai
   headroom:
     term: 'Headroom'
     definition: 'Spare capacity kept above the expected peak to absorb forecast errors, failures and sudden spikes.'
     source: book:CNA:2.2.4
     areas:
+    - cloud-infrastructure
+  hidden-consumption:
+    term: Hidden consumption
+    definition: Calls that are not triggered directly by a user request, or that lead to no useful result.
+    source: book:AIS:18.1.3
+    areas:
+    - ai
     - cloud-infrastructure
   high-risk:
     term: High-risk
@@ -1177,6 +1679,13 @@ terms:
     not_confused_with:
     - risk-tier
     reviewed: 2026-12-28
+  hnsw-acronym:
+    term: HNSW
+    definition: Hierarchical navigable small world, a graph structure for approximate search
+    full_name: Hierarchical navigable small world, a graph structure for approximate search
+    areas:
+    - data
+    - ai
   horizon-scanning:
     term: Horizon scanning
     definition: Regular observation of technology, regulation and research, with a filter and a link to
@@ -1204,6 +1713,13 @@ terms:
     areas:
     - ai
     - governance-compliance
+  hybrid-search:
+    term: Hybrid search
+    definition: Search by several methods in parallel, with their lists of hits merged into one.
+    source: book:AIS:6.3.2
+    areas:
+    - data
+    - ai
   hybrid-stack:
     term: Hybrid stack
     definition: 'A public provider''s services run on hardware in the enterprise''s site and managed from the provider''s cloud.'
@@ -1235,6 +1751,19 @@ terms:
     areas:
     - cloud-infrastructure
     - architecture
+  idempotency:
+    term: Idempotency
+    definition: The property that carrying out an operation several times has the same effect as carrying
+      it out once.
+    source: book:AIS:8.5.2
+    areas:
+    - architecture
+  identity-propagation:
+    term: Identity propagation
+    definition: Passing on who is acting, through application, gateway and tool to the system.
+    source: book:AIS:8.3.3
+    areas:
+    - security
   iia-acronym:
     term: IIA
     definition: Institute of Internal Auditors
@@ -1306,6 +1835,14 @@ terms:
     not_confused_with:
     - near-miss
     reviewed: 2026-12-28
+  index-version:
+    term: Index version
+    definition: A build of the search collection with fixed sources, method of division, vector model
+      and time.
+    source: book:AIS:20.2.4
+    areas:
+    - data
+    - ai
   inference:
     term: Inference
     definition: Running a trained model to produce outputs for users or systems.
@@ -1313,6 +1850,12 @@ terms:
     areas:
     - ai
     - cloud-infrastructure
+  information-flow-control:
+    term: Information flow control
+    definition: The recording of where each value comes from, and a rule on which actions may use it.
+    source: book:AIS:16.2.4
+    areas:
+    - security
   infrastructure-as-code:
     term: 'Infrastructure as code'
     definition: 'The practice of defining infrastructure in machine-readable files that tools apply to create and change it.'
@@ -1357,6 +1900,13 @@ terms:
     areas:
     - cloud-infrastructure
     - architecture
+  instruction:
+    term: Instruction
+    definition: The versioned text that describes task, limits, behaviour and form of the answer for a
+      component.
+    source: book:AIS:7.2.1
+    areas:
+    - ai
   intended-purpose:
     term: Intended purpose
     definition: The use for which a system is meant according to its provider; it determines the legal
@@ -1405,6 +1955,21 @@ terms:
     areas:
     - security
     - cloud-infrastructure
+  judge-calibration:
+    term: Judge calibration
+    definition: The measurement of how well an automated judge agrees with careful people and where it
+      errs.
+    source: book:AIS:14.3.5
+    areas:
+    - ai
+  knowledge-graph:
+    term: Knowledge graph
+    definition: A store of objects and their named relationships, such as product, ingredient, supplier
+      and recipe.
+    source: book:AIS:6.4.3
+    areas:
+    - data
+    - ai
   knowledge-owner:
     term: Knowledge owner
     definition: The person in the business who answers for the content and validity of a knowledge source.
@@ -1438,6 +2003,15 @@ terms:
     areas:
     - cloud-infrastructure
     - architecture
+    book_definitions:
+      AIS: The permitted total time, distributed among the steps with an owner for each share.
+  layered-safety:
+    term: Layered safety
+    definition: Several controls arranged so that the failure of one does not lead to the harm.
+    source: book:AIS:15.1.5
+    areas:
+    - ai
+    - security
   least-privilege:
     term: 'Least privilege'
     definition: 'The principle that each identity has only the permissions needed for its tasks, for as long as it needs them.'
@@ -1457,6 +2031,20 @@ terms:
     source: book:ECS:20.1.2
     areas:
     - cloud-infrastructure
+  lineage:
+    term: Lineage
+    definition: The record of the sources and steps from which a data set, an index, a model or an answer
+      arose.
+    source: book:AIS:5.4.3
+    areas:
+    - data
+    - governance-compliance
+  llm-acronym:
+    term: LLM
+    definition: Large language model
+    full_name: Large language model
+    areas:
+    - ai
   load-balancer:
     term: 'Load balancer'
     definition: 'A component that receives traffic on one address and distributes it across several backend instances.'
@@ -1477,6 +2065,19 @@ terms:
     areas:
     - cloud-infrastructure
     - data
+  loop-engineering:
+    term: Loop engineering
+    definition: Designing an agentic system as a model that uses tools and repeats until a stop condition
+      holds, deciding the next step itself.
+    source: book:AIS:10.1.8
+    areas:
+    - ai
+  lora-acronym:
+    term: LoRA
+    definition: Low-rank adaptation, a method of tuning with few additional parameters
+    full_name: Low-rank adaptation, a method of tuning with few additional parameters
+    areas:
+    - ai
   managed-network-service:
     term: Managed network service
     definition: 'A contract under which a provider operates part or all of the enterprise''s network to agreed service levels.'
@@ -1516,12 +2117,39 @@ terms:
       source: book:AIG:14.3.2
     note: Marking makes generated content recognizable; it does not say whether the content is true.
     reviewed: 2026-12-28
+  mast-acronym:
+    term: MAST
+    definition: Multi-Agent System Failure Taxonomy
+    full_name: Multi-Agent System Failure Taxonomy
+    areas:
+    - ai
   maturity-level:
     term: Maturity level
     definition: A state of a capability that an assessor can confirm or reject by looking at evidence.
     source: book:AIG:3.2.1
     areas:
     - governance-compliance
+  mcp-acronym:
+    term: MCP
+    definition: Model Context Protocol
+    full_name: Model Context Protocol
+    areas:
+    - ai
+    - architecture
+  memory:
+    term: Memory
+    definition: All information that is stored outside the model and is available to it in later calls.
+    source: book:AIS:12.1.1
+    areas:
+    - ai
+  memory-poisoning:
+    term: Memory poisoning
+    definition: The deliberate insertion of false or harmful content into the memory of a system so that
+      it takes effect later.
+    source: book:AIS:12.5.3
+    areas:
+    - ai
+    - security
   microvm:
     term: 'MicroVM'
     definition: 'A lightweight virtual machine with a minimal device model that starts in a fraction of a second and gives each workload its own kernel.'
@@ -1548,6 +2176,18 @@ terms:
     areas:
     - security
     - governance-compliance
+  ml-acronym:
+    term: ML
+    definition: Machine learning
+    full_name: Machine learning
+    areas:
+    - ai
+  mlops-acronym:
+    term: MLOps
+    definition: Machine learning operations
+    full_name: Machine learning operations
+    areas:
+    - ai
   model:
     term: Model
     definition: The trained component that turns inputs into outputs; one part of an AI system.
@@ -1571,6 +2211,8 @@ terms:
     source: book:AIG:14.3.4
     areas:
     - ai
+    book_definitions:
+      AIS: 'A description of a model on a few pages: intended use, training, results by group, limits and risks.'
   model-catalogue:
     term: Model catalogue
     definition: The list of approved models with versions, data classes, conditions and recommendations.
@@ -1586,6 +2228,27 @@ terms:
     - architecture
     - ai
     abbreviation: MCP
+  model-fallback:
+    term: Model fallback
+    definition: A different model that takes over the tasks of the first and has been tested for exactly
+      this purpose.
+    source: book:AIS:19.2.3
+    areas:
+    - ai
+    - architecture
+  model-free-mode:
+    term: Model-free mode
+    definition: The core of a service, provided with search, rules, forms and people when no model is
+      available.
+    source: book:AIS:19.2.4
+    areas:
+    - ai
+  model-judge:
+    term: Model judge
+    definition: A language model that assesses the outputs of another system according to a written criterion.
+    source: book:AIS:14.3.4
+    areas:
+    - ai
   mpls-acronym:
     term: MPLS
     definition: Multiprotocol label switching
@@ -1664,6 +2327,12 @@ terms:
     areas:
     - governance-compliance
     full_name: National Institute of Standards and Technology
+  non-goal:
+    term: Non-goal
+    definition: A task, a user or a situation that the system deliberately does not serve.
+    source: book:AIS:2.1.4
+    areas:
+    - architecture
   notified-body:
     term: Notified body
     definition: An independent organization designated by a Member State to assess the conformity of certain
@@ -1685,6 +2354,13 @@ terms:
     areas:
     - security
     - ai
+  offline-and-online-evaluation:
+    term: Offline and online evaluation
+    definition: Tests of a version with collected cases before use, and assessment with real cases during
+      use.
+    source: book:AIS:14.1.2
+    areas:
+    - ai
   offline-operation:
     term: Offline operation
     definition: The ability of site applications to keep critical functions running without the wide-area network.
@@ -1705,6 +2381,14 @@ terms:
     source: book:ECS:23.1.1
     areas:
     - governance-compliance
+  oversight-point:
+    term: Oversight point
+    definition: A place in the sequence at which a person can influence the result with information, time
+      and authority.
+    source: book:AIS:13.3.1
+    areas:
+    - ai
+    - governance-compliance
   owasp-acronym:
     term: OWASP
     definition: Open Worldwide Application Security Project
@@ -1712,6 +2396,13 @@ terms:
     areas:
     - security
     full_name: Open Worldwide Application Security Project
+  paired-comparison:
+    term: Paired comparison
+    definition: The evaluation of two versions on the same cases, in which only differing results are
+      counted.
+    source: book:AIS:14.5.3
+    areas:
+    - ai
   path-diversity:
     term: Diversity
     definition: 'The property of a site''s links not sharing the same failure points, such as a cable route, exchange or provider.'
@@ -1739,6 +2430,8 @@ terms:
     broader:
     - reference-architecture
     reviewed: 2026-12-28
+    book_definitions:
+      AIS: A named structure of parts that solves a recurring task, with its conditions, weaknesses and checks.
   permitted-act:
     term: Permitted act
     definition: 'What may be done with a source: read, search, summarize or quote.'
@@ -1767,6 +2460,12 @@ terms:
     source: book:ECS:15.1.3
     areas:
     - cloud-infrastructure
+  plausible-error:
+    term: Plausible error
+    definition: An incorrect output that in form and tone cannot be distinguished from a correct one.
+    source: book:AIS:1.2.4
+    areas:
+    - ai
   policy-as-code:
     term: Policy as code
     definition: Guardrails written as versioned code, tested and deployed through pipelines.
@@ -1800,6 +2499,13 @@ terms:
     source: book:AIG:1.2.3
     areas:
     - ai
+  prefix-caching:
+    term: Prefix caching
+    definition: Reuse of the processed beginning of an input, so that it does not have to be read again.
+    source: book:AIS:17.2.2
+    areas:
+    - ai
+    - cloud-infrastructure
   preventive-guardrail:
     term: Preventive guardrail
     definition: A policy that blocks an action before a resource is created or changed.
@@ -1851,11 +2557,31 @@ terms:
     areas:
     - networking
     - cloud-infrastructure
+  probabilistic-forecast:
+    term: Probabilistic forecast
+    definition: A forecast that gives a range or several quantiles instead of one value.
+    source: book:AIS:9.1.4
+    areas:
+    - ai
+  probabilistic-part:
+    term: Probabilistic part
+    definition: A component whose result is likely to be suitable, based on learned patterns.
+    source: book:AIS:1.1.3
+    areas:
+    - ai
+    - architecture
   productivity-j-curve:
     term: Productivity J-curve
     definition: The observation that a new general-purpose technology first costs productivity, because
       complements must be built.
     source: book:AIG:1.3.2
+    areas:
+    - ai
+  programmatic-tool-calling:
+    term: Programmatic tool calling
+    definition: A way of working in which the model writes a program that calls tools and returns only
+      the result.
+    source: book:AIS:8.1.6
     areas:
     - ai
   progressive-delivery:
@@ -1886,6 +2612,22 @@ terms:
     not_confused_with:
     - retrieval
     reviewed: 2026-12-28
+    book_definitions:
+      AIS: The input of a model for one call; in this book mostly divided into instruction and other context.
+  prompt-injection:
+    term: Prompt injection
+    definition: The attempt to steer a model by text that it processes, written by the user (direct) or
+      hidden in other content (indirect).
+    source: book:AIS:16.2.1
+    areas:
+    - ai
+    - security
+  prompt-migration:
+    term: Prompt migration
+    definition: The revision of instructions, examples and limits for a new model.
+    source: book:AIS:23.1.3
+    areas:
+    - ai
   protective-dns:
     term: Protective DNS
     definition: Name resolution that blocks known malicious domains and logs queries for security monitoring.
@@ -1944,6 +2686,25 @@ terms:
     areas:
     - governance-compliance
     full_name: Quality management system
+  quality-gate:
+    term: Quality gate
+    definition: A point in the delivery process at which a change only continues if defined evaluation
+      results are present.
+    source: book:AIS:14.5.1
+    areas:
+    - ai
+  quality-scenario:
+    term: Quality scenario
+    definition: A requirement stated as source, stimulus, conditions, part concerned, reaction and measure.
+    source: book:AIS:2.3.2
+    areas:
+    - architecture
+  quota:
+    term: Quota
+    definition: A limit set by a provider for requests and tokens per unit of time.
+    source: book:AIS:17.4.2
+    areas:
+    - cloud-infrastructure
   rack-density:
     term: Rack density
     definition: The power drawn per rack, which determines cooling and power distribution design.
@@ -1959,6 +2720,8 @@ terms:
     - ai
     - data
     full_name: Retrieval-augmented generation
+    book_definitions:
+      AIS: Retrieval-augmented generation
   rate-limiting:
     term: 'Rate limiting'
     definition: 'The restriction of the number of requests a client, consumer or source can make in a period.'
@@ -1973,6 +2736,12 @@ terms:
     areas:
     - ai
     - governance-compliance
+  reasoning-model:
+    term: Reasoning model
+    definition: A model that generates intermediate steps before it answers and was trained to use them.
+    source: book:AIS:4.1.3
+    areas:
+    - ai
   rebuild-test:
     term: Service rebuild test
     definition: A test that redeploys an important service in an alternative environment and checks that it works.
@@ -1991,6 +2760,12 @@ terms:
     source: book:INE:9.1.2
     areas:
     - cloud-infrastructure
+  record:
+    term: Record
+    definition: An unalterable entry about an event, kept for proof, with a fixed period and a fixed purpose.
+    source: book:AIS:22.3.1
+    areas:
+    - data
   recovery-point-objective:
     term: 'Recovery point objective'
     definition: 'The maximum data loss, expressed as a time, that a service or data store may suffer in a disaster (RPO).'
@@ -2019,6 +2794,13 @@ terms:
     - guardrail
     - prohibited-practice
     reviewed: 2026-12-28
+  red-teaming:
+    term: Red teaming
+    definition: A time-limited search by people for ways to bring a system to harmful behaviour.
+    source: book:AIS:15.5.2
+    areas:
+    - ai
+    - security
   reference-architecture:
     term: Reference architecture
     definition: A reusable description of building blocks, responsibilities and connections for a class
@@ -2053,6 +2835,12 @@ terms:
     source: book:ECS:18.2.5
     areas:
     - governance-compliance
+  regression-set:
+    term: Regression set
+    definition: Evaluation cases that the system must never lose again.
+    source: book:AIS:14.5.2
+    areas:
+    - ai
   regulatory-sandbox:
     term: Regulatory sandbox
     definition: An environment in which an authority supervises the test of an AI system before it reaches
@@ -2067,6 +2855,21 @@ terms:
     source: book:ECS:9.1.3
     areas:
     - cloud-infrastructure
+  reinforcement-tuning:
+    term: Reinforcement tuning
+    definition: Training in which a grader gives points to the answers of a model, and high-scoring behaviour
+      is strengthened.
+    source: book:AIS:4.5.1
+    areas:
+    - ai
+  release-bundle:
+    term: Release bundle
+    definition: The fixed combination of all parts that were evaluated together and that go into production
+      together under one number.
+    source: book:AIS:20.2.2
+    areas:
+    - ai
+    - architecture
   renewal-calendar:
     term: Renewal calendar
     definition: A common view of model versions, product changes, contracts, laws and peak seasons.
@@ -2092,6 +2895,13 @@ terms:
     areas:
     - data
     - cloud-infrastructure
+  reranker:
+    term: Reranker
+    definition: A model that reads question and passage together and orders the candidates by how well
+      they answer.
+    source: book:AIS:6.3.3
+    areas:
+    - ai
   reservation:
     term: Reservation
     definition: A commitment to capacity or hourly spend on a cloud service for one or three years, in exchange for a discount.
@@ -2117,6 +2927,14 @@ terms:
     source: book:ECS:19.1.2
     areas:
     - cloud-infrastructure
+  retention-schedule:
+    term: Retention schedule
+    definition: The table that states for each kind of stored content how long it is kept and what triggers
+      its deletion.
+    source: book:AIS:16.5.2
+    areas:
+    - data
+    - governance-compliance
   retrieval:
     term: Retrieval
     definition: The search for relevant passages in approved sources, which are given to a model as context.
@@ -2132,6 +2950,14 @@ terms:
     not_confused_with:
     - prompt
     reviewed: 2026-12-28
+    book_definitions:
+      AIS: The search for passages or data that a model needs for a request.
+  return-path:
+    term: Return path
+    definition: The way in which a system continues after a person has decided or completed a step.
+    source: book:AIS:13.4.4
+    areas:
+    - ai
   rightsizing:
     term: 'Rightsizing'
     definition: 'The adjustment of the size and type of resources to match their measured use.'
@@ -2172,12 +2998,31 @@ terms:
     not_confused_with:
     - high-risk
     reviewed: 2026-12-28
+  rollback:
+    term: Rollback
+    definition: The replacement of the current release bundle by the previous one, with all of its parts.
+    source: book:AIS:20.5.1
+    areas:
+    - architecture
+  routing:
+    term: Routing
+    definition: The assignment of each input to one of several paths or models.
+    source: book:AIS:3.4.2
+    areas:
+    - ai
+    - architecture
   runbook:
     term: 'Runbook'
     definition: 'A documented procedure for an operational task or failure, with steps, decisions and commands.'
     source: book:CNA:22.4.1
     areas:
     - cloud-infrastructure
+    - architecture
+  safe-state:
+    term: Safe state
+    definition: The condition in which a system causes no harm, even if it no longer fulfils its task.
+    source: book:AIS:15.4.1
+    areas:
     - architecture
   sase:
     term: SASE
@@ -2186,6 +3031,12 @@ terms:
     areas:
     - networking
     - security
+  screen-operating-agent:
+    term: Screen-operating agent
+    definition: An agent that reads a user interface and acts through mouse, keyboard or browser.
+    source: book:AIS:8.4.6
+    areas:
+    - ai
   sd-wan:
     term: SD-WAN
     definition: A software-defined overlay that builds encrypted tunnels over any transport and steers traffic by application policy from a central controller.
@@ -2199,6 +3050,20 @@ terms:
     source: book:AIG:1.4.4
     areas:
     - architecture
+  segment:
+    term: Segment
+    definition: A group of cases with common properties, such as a topic, a language or a country, that
+      has its own result.
+    source: book:AIS:2.4.3
+    areas:
+    - ai
+  service-level:
+    term: Service level
+    definition: The share of requests that receive a usable result within the agreed time.
+    source: book:AIS:19.4.1
+    areas:
+    - architecture
+    - cloud-infrastructure
   service-mesh:
     term: 'Service mesh'
     definition: 'An infrastructure layer that handles service-to-service communication: identity, encryption, routing, retries and telemetry.'
@@ -2220,6 +3085,13 @@ terms:
     - security
     - ai
     - governance-compliance
+  shadow-operation:
+    term: Shadow operation
+    definition: Processing of real requests by a new version without anyone seeing its results.
+    source: book:AIS:20.4.1
+    areas:
+    - ai
+    - architecture
   shared-responsibility-model:
     term: 'Shared responsibility model'
     definition: 'The division of tasks between a cloud provider and its customer for each service, from facilities and platform to data, identity and configuration.'
@@ -2227,6 +3099,19 @@ terms:
     areas:
     - cloud-infrastructure
     - security
+  skill:
+    term: Skill
+    definition: A described procedure stored outside the instruction and loaded only when a case requires
+      it.
+    source: book:AIS:7.3.6
+    areas:
+    - ai
+  smallest-sufficient-model:
+    term: Smallest sufficient model
+    definition: The cheapest and fastest model that meets all requirements with a margin.
+    source: book:AIS:4.2.4
+    areas:
+    - ai
   software-carbon-intensity:
     term: 'Software carbon intensity'
     definition: 'The emissions of software expressed per unit of work, such as per order or per request (SCI).'
@@ -2241,12 +3126,25 @@ terms:
     areas:
     - cloud-infrastructure
     - architecture
+  source:
+    term: Source
+    definition: A system or document that supplies knowledge or data, with an owner and permitted uses.
+    source: book:AIS:5.1.1
+    areas:
+    - data
   sovereign-partition:
     term: Sovereign partition
     definition: 'A separate cloud operated by a provider''s European entity, with European staff and separate control systems.'
     source: book:ECS:17.4.2
     areas:
     - cloud-infrastructure
+    - governance-compliance
+  spdx-acronym:
+    term: SPDX
+    definition: System Package Data Exchange, a standard format for lists of software parts
+    full_name: System Package Data Exchange, a standard format for lists of software parts
+    areas:
+    - security
     - governance-compliance
   specialized-gpu-cloud:
     term: Specialized GPU cloud
@@ -2292,6 +3190,13 @@ terms:
     source: book:ECS:8.3.3
     areas:
     - cloud-infrastructure
+  staircase:
+    term: Staircase
+    definition: An ordered sequence of patterns of increasing complexity, from which the lowest sufficient
+      stage is chosen.
+    source: book:AIS:3.5.1
+    areas:
+    - ai
   standard-kit:
     term: Standard kit
     definition: The defined set of hardware, software and configuration installed in every site of a kind.
@@ -2305,6 +3210,13 @@ terms:
     areas:
     - cloud-infrastructure
     - architecture
+  state-machine:
+    term: State machine
+    definition: The permitted states of a case and the transitions between them, defined independently
+      of the model.
+    source: book:AIS:12.2.3
+    areas:
+    - architecture
   statement-of-applicability:
     term: Statement of applicability
     definition: The document that lists the chosen controls of a management system and justifies each
@@ -2312,11 +3224,24 @@ terms:
     source: book:AIG:10.3.2
     areas:
     - governance-compliance
+  step-up-confirmation:
+    term: Step-up confirmation
+    definition: A renewed, independent proof from the person before a critical action.
+    source: book:AIS:16.3.4
+    areas:
+    - security
   stop-criterion:
     term: Stop criterion
     definition: A result, agreed before a test, at which the work ends.
     source: book:AIG:5.5.3
     areas:
+    - governance-compliance
+  stop-switch:
+    term: Stop switch
+    definition: A means outside a system to end its activity or a part of it immediately.
+    source: book:AIS:15.4.4
+    areas:
+    - ai
     - governance-compliance
   stressed-exit:
     term: Stressed exit
@@ -2325,6 +3250,21 @@ terms:
     areas:
     - governance-compliance
     - cloud-infrastructure
+  structured-memory:
+    term: Structured memory
+    definition: Lasting information in named fields with permitted values.
+    source: book:AIS:12.3.1
+    areas:
+    - data
+    - ai
+  substantial-modification:
+    term: Substantial modification
+    definition: A change after introduction that was not planned in advance and affects compliance or
+      the intended purpose.
+    source: book:AIS:22.4.4
+    areas:
+    - ai
+    - governance-compliance
   switching:
     term: Switching
     definition: 'Moving workloads and data from one provider of data processing services to another, or to the enterprise''s own infrastructure.'
@@ -2332,6 +3272,45 @@ terms:
     areas:
     - cloud-infrastructure
     - governance-compliance
+  synthetic-case:
+    term: Synthetic case
+    definition: An input or a situation that a model or a program has produced for testing.
+    source: book:AIS:14.2.4
+    areas:
+    - ai
+  system-boundary:
+    term: System boundary
+    definition: The line between what the team designs and answers for and what it takes as given.
+    source: book:AIS:1.1.5
+    areas:
+    - architecture
+  system-card:
+    term: System card
+    definition: A description of a complete AI system in its use, in plain language, on one or two pages.
+    source: book:AIS:1.5.4
+    areas:
+    - ai
+    - governance-compliance
+  tail-latency:
+    term: Tail latency
+    definition: The response time of the slowest cases, usually given as the value that 95% or 99% of
+      requests do not exceed.
+    source: book:AIS:17.1.4
+    areas:
+    - architecture
+    - cloud-infrastructure
+  task-budget:
+    term: Task budget
+    definition: An amount for a whole assignment of an agent, across all runs, subagents and repetitions.
+    source: book:AIS:18.5.2
+    areas:
+    - ai
+  task-quality:
+    term: Task quality
+    definition: The degree to which outputs fulfil the actual task for the intended users under real conditions.
+    source: book:AIS:1.3.2
+    areas:
+    - ai
   technological-sovereignty:
     term: Technological sovereignty
     definition: The ability to replace a technology or provider within an acceptable time and cost.
@@ -2352,6 +3331,14 @@ terms:
     areas:
     - networking
     - governance-compliance
+  telemetry-adapter:
+    term: Telemetry adapter
+    definition: The one place at which external field names are translated into the stable names of the
+      enterprise.
+    source: book:AIS:21.2.3
+    areas:
+    - ai
+    - architecture
   telemetry-pipeline:
     term: 'Telemetry pipeline'
     definition: 'The components that collect metrics, logs and traces from sources, process them and send them to stores.'
@@ -2359,12 +3346,24 @@ terms:
     areas:
     - cloud-infrastructure
     - architecture
+  termination-condition:
+    term: Termination condition
+    definition: A rule that ends the work of an agent because it has finished, cannot go on or must not.
+    source: book:AIS:10.2.2
+    areas:
+    - ai
   three-lines-model:
     term: Three lines model
     definition: The distinction between managing risk, supporting and challenging it, and assuring independently.
     source: book:AIG:9.3.1
     areas:
     - governance-compliance
+  threshold:
+    term: Threshold
+    definition: The value from which a result is used, shown to a person, rejected or assigned to a class.
+    source: book:AIS:2.2.5
+    areas:
+    - ai
   togaf-acronym:
     term: TOGAF
     definition: The Open Group Architecture Framework
@@ -2384,6 +3383,37 @@ terms:
     source: book:AIG:4.5
     areas:
     - ai
+    - cloud-infrastructure
+    book_definitions:
+      AIS: The unit of text that a model reads and writes and for which a provider charges.
+  tool:
+    term: Tool
+    definition: A named function with parameters that a model can propose to call.
+    source: book:AIS:8.1.1
+    areas:
+    - ai
+    - architecture
+  tool-double:
+    term: Tool double
+    definition: A replacement for a real tool that behaves like it and has no effect outside the test.
+    source: book:AIS:20.1.4
+    areas:
+    - ai
+  tool-gateway:
+    term: Tool gateway
+    definition: A component through which all tool calls of AI applications pass.
+    source: book:AIS:8.3.1
+    areas:
+    - ai
+    - security
+    - architecture
+  trace:
+    term: Trace
+    definition: The connected record of all steps that belong to one request or one case, with their order,
+      duration and results.
+    source: book:AIS:21.1.1
+    areas:
+    - architecture
     - cloud-infrastructure
   transit-hub:
     term: Transit hub
@@ -2425,6 +3455,12 @@ terms:
     areas:
     - architecture
     - security
+  tuning:
+    term: Tuning
+    definition: The change of the parameters of a model with the enterprise's own examples.
+    source: book:AIS:3.3.3
+    areas:
+    - ai
   unit-cost:
     term: Unit cost
     definition: Cost divided by a business measure, such as an order, a store or an employee.
@@ -2432,6 +3468,12 @@ terms:
     areas:
     - cloud-infrastructure
     - governance-compliance
+  uplift-model:
+    term: Uplift model
+    definition: A model that estimates how much a measure changes the behaviour of a person.
+    source: book:AIS:9.2.6
+    areas:
+    - ai
   use:
     term: Use
     definition: An AI system with a purpose, a context and a business owner; the unit of governance in
@@ -2474,12 +3516,32 @@ terms:
     areas:
     - cloud-infrastructure
     full_name: Virtual desktop infrastructure
+  vector-store:
+    term: Vector store
+    definition: A store that holds embeddings and finds the ones most similar to a given one.
+    source: book:AIS:5.3.3
+    areas:
+    - data
+    - ai
   virtual-desktop:
     term: Virtual desktop
     definition: 'A user''s desktop run in a data centre or cloud and streamed to any device.'
     source: book:ECS:8.4.3
     areas:
     - cloud-infrastructure
+  visual-platform:
+    term: Visual platform
+    definition: A product on which people draw flows of triggers, connectors, conditions and model steps
+      and run them without code.
+    source: book:AIS:10.1.6
+    areas:
+    - ai
+  voice-assistant:
+    term: Voice assistant
+    definition: A system that holds a spoken conversation, as a chain of models or with one direct model.
+    source: book:AIS:13.1.6
+    areas:
+    - ai
   warm-alternative:
     term: Warm alternative
     definition: A second model that carries a small share of real traffic, so that a switch is possible
@@ -2494,6 +3556,12 @@ terms:
     areas:
     - cloud-infrastructure
     - architecture
+  wcag-acronym:
+    term: WCAG
+    definition: Web Content Accessibility Guidelines
+    full_name: Web Content Accessibility Guidelines
+    areas:
+    - architecture
   web-application-firewall:
     term: 'Web application firewall'
     definition: 'A component that inspects HTTP requests and blocks those that match attack patterns or violate rules (WAF).'
@@ -2507,6 +3575,12 @@ terms:
     source: book:CNA:4.2.1
     areas:
     - cloud-infrastructure
+    - architecture
+  workflow:
+    term: Workflow
+    definition: A process in which code determines the sequence of steps, some of which use a model.
+    source: book:AIS:10.1.1
+    areas:
     - architecture
   workload-identity:
     term: Workload identity
