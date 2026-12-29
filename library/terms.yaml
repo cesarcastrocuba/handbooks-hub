@@ -102,6 +102,9 @@ terms:
     source: book:DIR:11.6
     areas:
     - security
+    note: A recurring blind spot; the book treats it as its own hunting and coverage target until integration
+      ends.
+    reviewed: 2026-12-29
   acquirer-card:
     term: Acquirer (card)
     definition: The bank that processes card payments for a merchant and must be notified of a suspected
@@ -109,6 +112,12 @@ terms:
     source: book:DIR:16.3.3
     areas:
     - security
+    example:
+      source: book:DIR:16.3.3
+      text: The acquiring agreement required notification within 24 hours of a suspected card data compromise,
+        a deadline found in a tabletop.
+    note: A contractual notification route that runs alongside the regulatory ones.
+    reviewed: 2026-12-29
   action-guardrail:
     term: Action guardrail
     definition: A rule outside the model that evaluates each intended action before the system concerned
@@ -206,6 +215,15 @@ terms:
     source: book:DIR:6.3.2
     areas:
     - security
+    example:
+      source: book:DIR:6.3.2
+      text: Daily safe technique tests in a lab with a replica store, corporate endpoints and cloud test
+        accounts.
+    not_confused_with:
+    - breach-and-attack-simulation-bas
+    - red-team
+    note: Follows one adversary's documented techniques in sequence; a simulation tool repeats single techniques.
+    reviewed: 2026-12-29
   adversary-in-the-middle-aitm-phishing:
     term: Adversary-in-the-middle (AiTM) phishing
     definition: Phishing that proxies a real sign-in page to steal the session token issued after multi-factor
@@ -213,6 +231,11 @@ terms:
     source: book:DIR:8.6
     areas:
     - security
+    note: Defeats push and one-time-code MFA because it steals the session issued after them; phishing-resistant
+      authentication stops it.
+    broader:
+    - session-token-theft
+    reviewed: 2026-12-29
   affected-person:
     term: Affected person
     definition: Anybody on whom an AI system has an effect, whether that person uses it, knows about it
@@ -396,12 +419,19 @@ terms:
     - agent
   agentic-offensive-framework:
     term: Agentic offensive framework
-    definition: Software that connects a language model to attack tools and lets agents plan, run and
-      adjust the steps of an intrusion.
+    definition: Software that connects a language model to attack tools and lets agents plan, run and adjust
+      the steps of an intrusion.
     source: book:DIR:21.1.7
     areas:
     - security
     - ai
+    example:
+      source: book:DIR:21.1.7
+      text: Hunters searched three months of egress logs for servers calling public model services and found
+        an unapproved test with a production password.
+    note: Shortens the time between disclosure and exploitation; the defence is the same telemetry, applied
+      faster.
+    reviewed: 2026-12-29
   agentic-retrieval:
     term: Agentic retrieval
     definition: Search in which a model plans several queries, judges the results and searches again if
@@ -584,12 +614,22 @@ terms:
     source: book:DIR:6.5.1
     areas:
     - security
+    example:
+      source: book:DIR:6.5.1
+      text: About 4,200 alerts a day, about 92 percent closed as false positives, before tuning.
+    not_confused_with:
+    - incident
+    - investigation-case
+    note: A signal for an analyst, not yet a judgement; triage decides whether it becomes a case or an incident.
+    reviewed: 2026-12-29
   alert-fatigue:
     term: Alert fatigue
     definition: Loss of attention and accuracy among analysts exposed to a high volume of low-value alerts.
     source: book:DIR:1.4.4
     areas:
     - security
+    note: A safety problem as much as a cost one; analysts start missing the true positives.
+    reviewed: 2026-12-29
   alert-triage:
     term: Triage
     definition: The first assessment of an alert to decide whether it is benign, needs investigation or
@@ -597,13 +637,23 @@ terms:
     source: book:DIR:12.1.1
     areas:
     - security
+    example:
+      source: book:DIR:12.1.1
+      text: Six standard questions shared with the MDR provider and a weekly review of 30 closed alerts.
+    note: Decides whether an alert is benign, needs investigation or is an incident.
+    reviewed: 2026-12-29
   allow-list-detection:
     term: Allow list (detection)
-    definition: A maintained list of known-good entities excluded from a detection, with an owner and
-      an expiry.
+    definition: A maintained list of known-good entities excluded from a detection, with an owner and an
+      expiry.
     source: book:DIR:10.2.4
     areas:
     - security
+    example:
+      source: book:DIR:10.2.4
+      text: 58 of 64 denied egress cases in a quarter were changes that had missed an allow list update.
+    note: Each entry has an owner and an expiry, so exclusions do not become permanent blind spots.
+    reviewed: 2026-12-29
   ambition:
     term: Ambition
     definition: 'How far AI should change a capability: assist, redesign or reinvent.'
@@ -672,11 +722,15 @@ terms:
     reviewed: 2026-12-28
   anomaly-detection:
     term: Anomaly detection
-    definition: Detection of deviations from a learned baseline of normal behaviour, rather than of a
-      known pattern.
+    definition: Detection of deviations from a learned baseline of normal behaviour, rather than of a known
+      pattern.
     source: book:DIR:6.1.3
     areas:
     - security
+    not_confused_with:
+    - ueba
+    note: Finds what is unusual, not what is malicious; it needs context to keep precision.
+    reviewed: 2026-12-29
   answer-cache:
     term: Answer cache
     definition: A store that returns an earlier answer if a request is regarded as equal, by text (exact)
@@ -879,13 +933,26 @@ terms:
     areas:
     - security
     - ai
+    note: The AI counterpart of ATT&CK, used to describe attacks on models and AI applications.
+    not_confused_with:
+    - att-ck
+    reviewed: 2026-12-29
   att-ck:
     term: ATT&CK
-    definition: MITRE's knowledge base of adversary tactics and techniques, used to describe threats,
-      plan detections and measure coverage.
+    definition: MITRE's knowledge base of adversary tactics and techniques, used to describe threats, plan
+      detections and measure coverage.
     source: book:DIR:1.3.3
     areas:
     - security
+    example:
+      source: book:DIR:1.3.3
+      text: Three priority scenarios were mapped to ATT&CK techniques and business abuse patterns, the basis
+        of detection priorities.
+    note: A shared vocabulary for coverage; board reports use scenarios instead of the matrix.
+    not_confused_with:
+    - atlas
+    - kill-chain
+    reviewed: 2026-12-29
   attack-path:
     term: Attack path
     definition: A sequence of identities, permissions, hosts and weaknesses that leads an attacker from
@@ -907,6 +974,8 @@ terms:
     source: book:DIR:5.1.4
     areas:
     - security
+    note: Includes identities and interfaces, not only exposed hosts.
+    reviewed: 2026-12-29
   attack-surface-management:
     term: Attack surface management
     definition: Continuous discovery and assessment of an organization's internet-facing assets and exposures.
@@ -1086,6 +1155,11 @@ terms:
     source: book:DIR:6.1.2
     areas:
     - security
+    example:
+      source: book:DIR:6.1.2
+      text: One backlog, an ADS-based template for every detection and an owner for each.
+    note: Fed by the threat profile, incidents, hunts and exercises, and ranked by risk.
+    reviewed: 2026-12-29
   base-image:
     term: Base image
     definition: A standard, hardened image from which servers or containers are built.
@@ -1127,6 +1201,8 @@ terms:
     source: book:DIR:1.6
     areas:
     - security
+    note: Learned per entity; anomaly detection and UEBA measure against it.
+    reviewed: 2026-12-29
   bastion-host:
     term: 'Bastion host'
     definition: 'A hardened server that administrators pass through to reach servers in a private network.'
@@ -1140,6 +1216,8 @@ terms:
     source: book:DIR:5.6
     areas:
     - security
+    note: Detected by regular timing and size of outbound connections, even when the content is encrypted.
+    reviewed: 2026-12-29
   benchmark-contamination:
     term: Benchmark contamination
     definition: The presence of the tasks of a benchmark in the training data of a model.
@@ -1172,6 +1250,14 @@ terms:
     source: book:DIR:19.1
     areas:
     - security
+    example:
+      source: book:DIR:19.1
+      text: 14 full reviews and 31 short write-ups in the first year, with the same facilitators as site
+        reliability engineering.
+    broader:
+    - post-incident-review
+    note: Asks how the system made an action reasonable at the time, so people report what happened.
+    reviewed: 2026-12-29
   blast-radius:
     term: 'Blast radius'
     definition: 'The share of users, services or data affected when a component fails.'
@@ -1205,6 +1291,12 @@ terms:
     source: book:DIR:10.4.1
     areas:
     - security
+    example:
+      source: book:DIR:10.4.1
+      text: Bot management decisions fed both the SIEM and the fraud platform for joint account takeover
+        detections.
+    note: Shared between security and fraud teams; its scores are a detection input.
+    reviewed: 2026-12-29
   bounded-authority:
     term: Bounded authority
     definition: Rights, amounts and quantities that are enforced by components which the model cannot influence.
@@ -1240,6 +1332,15 @@ terms:
     source: book:DIR:20.3
     areas:
     - security
+    example:
+      source: book:DIR:20.3
+      text: Weekly simulation from agents in eight production zones found a guest wireless path to a store
+        server opened by a maintenance change.
+    not_confused_with:
+    - adversary-emulation
+    - red-team
+    note: Checks repeatedly that controls still work; it does not test people or decisions.
+    reviewed: 2026-12-29
   break-even-point:
     term: Break-even point
     definition: The rate of successful outcomes at which a use covers its cost.
@@ -1352,11 +1453,16 @@ terms:
     reviewed: 2026-12-29
   business-email-compromise-bec:
     term: Business email compromise (BEC)
-    definition: Fraud in which an attacker uses or imitates a business email account to have money or
-      data sent to them.
+    definition: Fraud in which an attacker uses or imitates a business email account to have money or data
+      sent to them.
     source: book:DIR:10.3
     areas:
     - security
+    example:
+      source: book:DIR:10.3
+      text: 23 reported payment change requests in a year, 9 from compromised supplier mailboxes.
+    note: The playbook's first action is a call to the bank, because recovery of funds depends on hours.
+    reviewed: 2026-12-29
   byol-acronym:
     term: BYOL
     definition: Bring your own licence
@@ -1366,11 +1472,13 @@ terms:
     full_name: Bring your own licence
   call-back:
     term: Call-back
-    definition: Verification of a request by calling the requester on a number already on record, not
-      one given in the request.
+    definition: Verification of a request by calling the requester on a number already on record, not one
+      given in the request.
     source: book:DIR:8.6
     areas:
     - security
+    note: Uses a number already on record; a number given in the request proves nothing.
+    reviewed: 2026-12-29
   canary-cases:
     term: Canary cases
     definition: A small set of known questions that is run at short intervals against the live system.
@@ -1392,6 +1500,10 @@ terms:
     source: book:DIR:6.7
     areas:
     - security
+    note: A release practice; in detection it lets new rules or changes be watched on a small share first.
+    not_confused_with:
+    - canary-token
+    reviewed: 2026-12-29
   canary-release:
     term: Canary release
     definition: A release that gives the new version to a small, fixed group of users before all the others.
@@ -1418,6 +1530,12 @@ terms:
     source: book:DIR:8.5.4
     areas:
     - security
+    not_confused_with:
+    - canary-deployment
+    broader:
+    - deception
+    note: Any use is suspicious, so alerts have very high precision.
+    reviewed: 2026-12-29
   capability-set:
     term: Capability set
     definition: Evaluation cases that the system does not yet solve reliably.
@@ -1477,6 +1595,12 @@ terms:
     source: book:DIR:12.3.1
     areas:
     - security
+    example:
+      source: book:DIR:12.3.1
+      text: Security cases moved from general ticketing to the orchestration platform, integrated with the
+        SIEM, EDR and paging.
+    note: Keeps one account of an investigation that later feeds notifications and reviews.
+    reviewed: 2026-12-29
   cell-partition:
     term: Cell
     definition: An independent partition of a system or estate, so that a failure or compromise affects
@@ -1525,6 +1649,11 @@ terms:
     source: book:DIR:14.2.4
     areas:
     - security
+    example:
+      source: book:DIR:14.2.4
+      text: An evidence register creates a custody record for every collection and hashes each item on arrival.
+    note: Makes evidence usable in legal proceedings; without it, findings can be challenged.
+    reviewed: 2026-12-29
   change-advisory-board:
     term: Change advisory board (CAB)
     definition: A group that reviews and approves planned production changes, usually in a regular meeting.
@@ -2005,6 +2134,15 @@ terms:
     source: book:DIR:9.5.2
     areas:
     - security
+    example:
+      source: book:DIR:9.5.2
+      text: A containment role in every cloud account, assumable from the security tooling account and drilled
+        monthly.
+    not_confused_with:
+    - eradication
+    - recovery
+    note: Stops harm first; it can be silent and partial while scoping continues.
+    reviewed: 2026-12-29
   content-credentials:
     term: Content Credentials
     definition: Signed metadata under the C2PA specification that records who made a content and with which
@@ -2223,11 +2361,18 @@ terms:
     reviewed: 2026-12-29
   contributing-factor:
     term: Contributing factor
-    definition: A condition that made an incident possible or worse, identified in a review instead of
-      a single root cause.
+    definition: A condition that made an incident possible or worse, identified in a review instead of a
+      single root cause.
     source: book:DIR:19.2
     areas:
     - security
+    example:
+      source: book:DIR:19.2
+      text: Contributing factors in four categories, each citing evidence from the case.
+    not_confused_with:
+    - root-cause
+    note: Reviews look for several conditions instead of a single cause.
+    reviewed: 2026-12-29
   control:
     term: Control
     definition: A safeguard with a testable sentence, a performer and evidence.
@@ -2375,6 +2520,12 @@ terms:
     source: book:DIR:6.4.3
     areas:
     - security
+    example:
+      source: book:DIR:6.4.3
+      text: 9 of 30 tested techniques alerted at the baseline; the map was extended to 42 techniques and
+        9 abuse patterns with five quality levels.
+    note: Counts only validated detections, not rules that claim a technique.
+    reviewed: 2026-12-29
   cra-technical-documentation:
     term: Technical documentation (CRA)
     definition: Documents showing how a product meets the CRA essential requirements, kept for authorities.
@@ -2406,6 +2557,8 @@ terms:
     source: book:DIR:10.6
     areas:
     - security
+    note: Detected by sign-in failure rates and bot scores rather than by single accounts.
+    reviewed: 2026-12-29
   crisis-management-team:
     term: Crisis management team
     definition: The executive team that manages the business consequences of a severe incident, separate
@@ -2413,6 +2566,14 @@ terms:
     source: book:DIR:17.1.2
     areas:
     - security
+    example:
+      source: book:DIR:17.1.2
+      text: One structure for all crises, the chief operating officer as default lead, convened within an
+        hour for level 1 incidents.
+    not_confused_with:
+    - incident-commander
+    note: Manages business consequences; the incident commander keeps running the technical response.
+    reviewed: 2026-12-29
   critical-case:
     term: Critical case
     definition: An evaluation case of which a single failure blocks the release.
@@ -2483,6 +2644,10 @@ terms:
     source: book:DIR:2.1.2
     areas:
     - security
+    note: Also names the national team that receives NIS2 early warnings.
+    not_confused_with:
+    - soc
+    reviewed: 2026-12-29
   cspm:
     term: CSPM
     definition: 'Cloud security posture management: continuous checking of cloud configurations against
@@ -2590,6 +2755,8 @@ terms:
     source: book:DIR:2.1.1
     areas:
     - security
+    note: Judged by the detections, hunts and control changes it produces, not by the volume of feeds.
+    reviewed: 2026-12-29
   cyclonedx:
     term: CycloneDX
     definition: An SBOM and transparency specification, standardized as ECMA-424, also covering VEX and
@@ -2664,12 +2831,19 @@ terms:
     - cloud-infrastructure
   data-lake-security:
     term: Data lake (security)
-    definition: Low-cost storage of security telemetry for long retention, hunting and investigation,
-      queried less often than the SIEM.
+    definition: Low-cost storage of security telemetry for long retention, hunting and investigation, queried
+      less often than the SIEM.
     source: book:DIR:5.4
     areas:
     - security
     - data
+    example:
+      source: book:DIR:5.4
+      text: A security data lake in OCSF and open formats with 13 months of retention behind a 90-day SIEM.
+    not_confused_with:
+    - siem
+    note: Cheap long retention for hunting and investigation; the SIEM keeps the detection-relevant data.
+    reviewed: 2026-12-29
   data-loss-prevention:
     term: Data loss prevention (DLP)
     definition: Controls that detect and block the movement of sensitive data to unapproved destinations.
@@ -2745,6 +2919,12 @@ terms:
     source: book:DIR:11.4.1
     areas:
     - security
+    example:
+      source: book:DIR:11.4.1
+      text: 'About 120 honeytokens: fake privileged accounts, fake cloud keys in repositories, fake credentials
+        on store servers and seeded customer records.'
+    note: Legitimate users never touch the decoys, so any use is a strong signal.
+    reviewed: 2026-12-29
   decision-list:
     term: Decision list
     definition: A list of recurring decisions with one decider, the roles to be heard, a maximum time
@@ -2754,11 +2934,16 @@ terms:
     - governance-compliance
   decision-paper:
     term: Decision paper
-    definition: A short, pre-drafted brief for a recurring crisis decision, listing options, criteria
-      and owners.
+    definition: A short, pre-drafted brief for a recurring crisis decision, listing options, criteria and
+      owners.
     source: book:DIR:17.2.5
     areas:
     - security
+    example:
+      source: book:DIR:17.2.5
+      text: Papers for six likely crisis decisions, from isolating stores to ransom and public statements.
+    note: Prepared in calm, so executives decide on criteria rather than improvise.
+    reviewed: 2026-12-29
   decision-point:
     term: Decision point
     definition: 'One of four moments in the life of a use: fund, release, re-evaluate and retire.'
@@ -2800,6 +2985,8 @@ terms:
     source: book:DIR:20.5.3
     areas:
     - security
+    note: Needs a channel and a test schedule shared with the MDR provider and the on-call.
+    reviewed: 2026-12-29
   dedicated-interconnect:
     term: Dedicated interconnect
     definition: 'A private physical or virtual link between the enterprise''s network and a cloud provider''s network, outside the public internet.'
@@ -2814,6 +3001,8 @@ terms:
     areas:
     - security
     - ai
+    note: Defeated by process (call-back, second approval), not by spotting artefacts.
+    reviewed: 2026-12-29
   defence-in-depth:
     term: Defence in depth
     definition: Independent layers of controls, so that the failure of one does not expose the asset.
@@ -2980,6 +3169,14 @@ terms:
     source: book:DIR:6.2.1
     areas:
     - security
+    example:
+      source: book:DIR:6.2.1
+      text: Rules in a repository, Sigma where possible, deployed in monitoring mode for seven days before
+        alerting.
+    broader:
+    - detection-engineering
+    note: Brings review, tests and rollback to detections.
+    reviewed: 2026-12-29
   detection-engineering:
     term: Detection engineering
     definition: The discipline of designing, building, testing, deploying and maintaining detections as
@@ -2987,6 +3184,8 @@ terms:
     source: book:DIR:11.3.5
     areas:
     - security
+    note: Treats detections as a product with a lifecycle, owners and measures.
+    reviewed: 2026-12-29
   detection-specification:
     term: Detection specification
     definition: 'The documented design of a detection: purpose, technique, data, logic, triage, response
@@ -2994,6 +3193,11 @@ terms:
     source: book:DIR:6.1.4
     areas:
     - security
+    example:
+      source: book:DIR:6.1.4
+      text: Every detection is written on an ADS-based template with an owner.
+    note: Records purpose, data, logic, triage and response, so others can maintain the rule.
+    reviewed: 2026-12-29
   detection-tuning:
     term: Tuning
     definition: Adjusting a detection's logic, thresholds or exclusions to improve its precision without
@@ -3001,6 +3205,11 @@ terms:
     source: book:DIR:6.5.2
     areas:
     - security
+    example:
+      source: book:DIR:6.5.2
+      text: Twenty-two low-fidelity detections became risk contributors that alert only in combination.
+    note: Improves precision without losing recall; exclusions carry an owner and an expiry.
+    reviewed: 2026-12-29
   detective-guardrail:
     term: Detective guardrail
     definition: A policy that finds resources that violate a rule after they are created.
@@ -3064,6 +3273,10 @@ terms:
     source: book:DIR:3.3.3
     areas:
     - security
+    note: Relates adversary, capability, infrastructure and victim; used to pivot during analysis.
+    not_confused_with:
+    - kill-chain
+    reviewed: 2026-12-29
   differential-privacy:
     term: Differential privacy
     definition: A mathematical guarantee that limits what can be learned about any individual from published
@@ -3086,6 +3299,8 @@ terms:
     source: book:DIR:9.5.3
     areas:
     - security
+    note: Answers what happened with evidence that can withstand scrutiny.
+    reviewed: 2026-12-29
   digital-sovereignty:
     term: Digital sovereignty
     definition: The ability to decide independently on data, systems and suppliers, even under legal or
@@ -3142,6 +3357,8 @@ terms:
     source: book:DIR:10.3.1
     areas:
     - security
+    note: Stops spoofing of the organization's own domains; it does not stop lookalike domains.
+    reviewed: 2026-12-29
   dmn-acronym:
     term: DMN
     definition: Decision Model and Notation
@@ -3256,13 +3473,20 @@ terms:
     source: book:DIR:1.1.5
     areas:
     - security
+    note: Shortened by detection; long dwell times usually mean discovery by a third party.
+    reviewed: 2026-12-29
   early-warning-nis2:
     term: Early warning (NIS2)
-    definition: The first notification of a significant incident to the CSIRT or authority, due within
-      24 hours of awareness.
+    definition: The first notification of a significant incident to the CSIRT or authority, due within 24
+      hours of awareness.
     source: book:DIR:3.1.4
     areas:
     - security
+    note: Due within 24 hours of awareness of a significant incident; it can be sent before the facts are
+      known.
+    broader:
+    - notification-clock
+    reviewed: 2026-12-29
   ears-acronym:
     term: EARS
     definition: Easy Approach to Requirements Syntax
@@ -3289,6 +3513,8 @@ terms:
     source: book:DIR:23.7
     areas:
     - security
+    note: Used to map security roles and career tracks.
+    reviewed: 2026-12-29
   edge:
     term: Edge
     definition: Places outside data centres and cloud regions where workloads run close to users, devices or sites.
@@ -3316,6 +3542,14 @@ terms:
     source: book:DIR:7.1
     areas:
     - security
+    example:
+      source: book:DIR:7.1
+      text: The platform reported 97 percent coverage but missed most Linux servers, about 60 cloud instances
+        and the acquired stores.
+    not_confused_with:
+    - xdr
+    note: Coverage must be checked against inventories and sensor health, not taken from the console.
+    reviewed: 2026-12-29
   effective-challenge:
     term: Effective challenge
     definition: Critical examination by people with the competence, independence and standing to change
@@ -3378,11 +3612,15 @@ terms:
     - security
   enrichment:
     term: Enrichment
-    definition: Adding context, such as asset owner, user role or threat intelligence, to an alert or
-      event.
+    definition: Adding context, such as asset owner, user role or threat intelligence, to an alert or event.
     source: book:DIR:12.1.3
     areas:
     - security
+    example:
+      source: book:DIR:12.1.3
+      text: Automatic enrichment of every alert with asset, identity and alert history.
+    note: The first thing to automate; it saves analyst time on every alert.
+    reviewed: 2026-12-29
   envelope-encryption:
     term: 'Envelope encryption'
     definition: 'The encryption of data with a data key, which is itself encrypted with a master key held in a key service.'
@@ -3433,6 +3671,15 @@ terms:
     source: book:DIR:15.2
     areas:
     - security
+    example:
+      source: book:DIR:15.2
+      text: All ten affected hosts were rebuilt from golden images because the adversary had held administrative
+        rights.
+    not_confused_with:
+    - containment
+    - recovery
+    note: Removes the adversary's access and tools; rebuild is safer than cleaning.
+    reviewed: 2026-12-29
   erosion:
     term: Erosion
     definition: The gradual loss of a structure through individually sensible changes.
@@ -3485,6 +3732,8 @@ terms:
     source: book:DIR:9.2.3
     areas:
     - security
+    note: Needs a tested route and an acknowledgement time, not a mailbox.
+    reviewed: 2026-12-29
   essential-complexity:
     term: Essential complexity
     definition: The difficulty that lies in the problem itself and that no tool removes.
@@ -3620,11 +3869,14 @@ terms:
     reviewed: 2026-12-29
   evidence-register:
     term: Evidence register
-    definition: The list of evidence items in an investigation, with their source, hash, location and
-      custody.
+    definition: The list of evidence items in an investigation, with their source, hash, location and custody.
     source: book:DIR:14.2.5
     areas:
     - security
+    broader:
+    - chain-of-custody
+    note: Lists every evidence item with its hash and custody record.
+    reviewed: 2026-12-29
   evidence-store:
     term: Evidence store
     definition: The system that collects delivery records into tamper-evident, retained, queryable storage
@@ -3702,12 +3954,16 @@ terms:
     source: book:DIR:19.5.3
     areas:
     - security
+    note: Includes tabletops, purple team weeks, simulation and red team engagements.
+    reviewed: 2026-12-29
   exfiltration:
     term: Exfiltration
     definition: Unauthorized transfer of data out of the organization.
     source: book:DIR:9.2.5
     areas:
     - security
+    note: Detected by egress volumes and destinations; it often decides whether notification is required.
+    reviewed: 2026-12-29
   exit-plan:
     term: Exit plan
     definition: A description of how a use can leave its provider, in an orderly way or in an emergency.
@@ -3764,6 +4020,11 @@ terms:
     source: book:DIR:18.3.1
     areas:
     - security
+    example:
+      source: book:DIR:18.3.1
+      text: Every notification template cites the fact sheet version it was drafted from.
+    note: One versioned set of facts, so notifications to different regimes do not contradict each other.
+    reviewed: 2026-12-29
   fail-closed:
     term: Fail closed
     definition: A design in which an error or missing decision results in denial rather than access.
@@ -3826,6 +4087,8 @@ terms:
     source: book:DIR:16.2.6
     areas:
     - security
+    note: Handled with takedown requests and customer warnings rather than containment.
+    reviewed: 2026-12-29
   fallback:
     term: Fallback
     definition: The way in which work continues when an AI system is wrong, limited or absent.
@@ -3846,6 +4109,12 @@ terms:
     source: book:DIR:13.4.5
     areas:
     - security
+    example:
+      source: book:DIR:13.4.5
+      text: An investigation agent matched analysts on 88 percent of 1,900 alerts but produced four false
+        clearances.
+    note: Measured separately from accuracy, because one missed intrusion outweighs many correct closures.
+    reviewed: 2026-12-29
   false-positive:
     term: False positive
     definition: A reported finding that is not a real vulnerability in the context where it was found.
@@ -3987,12 +4256,15 @@ terms:
     - cloud-infrastructure
   flow-logs:
     term: Flow logs
-    definition: Records of network connections, without content, used to reconstruct communication in
-      investigation.
+    definition: Records of network connections, without content, used to reconstruct communication in investigation.
     source: book:DIR:9.1.1
     areas:
     - security
     - networking
+    note: Show who talked to whom without content; cheap enough to keep longer than packets.
+    not_confused_with:
+    - packet-capture
+    reviewed: 2026-12-29
   focus-acronym:
     term: FOCUS
     definition: FinOps Open Cost and Usage Specification
@@ -4132,6 +4404,8 @@ terms:
     source: book:DIR:3.3.1
     areas:
     - security
+    note: A business abuse pattern that needs fraud and security data together.
+    reviewed: 2026-12-29
   gitops:
     term: 'GitOps'
     definition: 'An operating model in which systems are declared in Git and software agents continuously reconcile them to match.'
@@ -4348,6 +4622,10 @@ terms:
     source: book:DIR:14.2.3
     areas:
     - security
+    broader:
+    - chain-of-custody
+    note: Proves that an evidence item has not changed since collection.
+    reviewed: 2026-12-29
   headroom:
     term: 'Headroom'
     definition: 'Spare capacity kept above the expected peak to absorb forecast errors, failures and sudden spikes.'
@@ -4419,6 +4697,14 @@ terms:
     source: book:DIR:11.4.2
     areas:
     - security
+    example:
+      source: book:DIR:11.4.2
+      text: Fake privileged accounts, fake cloud keys, fake store-server credentials and seeded customer
+        records with unique email addresses.
+    broader:
+    - deception
+    note: Tested monthly so that a silent decoy is noticed.
+    reviewed: 2026-12-29
   hook:
     term: Hook
     definition: A program that runs at a fixed event in the work of an agent and can refuse the step.
@@ -4454,6 +4740,8 @@ terms:
     source: book:DIR:4.5.3
     areas:
     - security
+    note: Tiers trade query speed for cost; retention follows how long intrusions go unnoticed.
+    reviewed: 2026-12-29
   hsm:
     term: HSM
     definition: 'Hardware security module: a tamper-resistant device that generates, stores and uses keys.'
@@ -4487,6 +4775,14 @@ terms:
     source: book:DIR:11.1.2
     areas:
     - security
+    example:
+      source: book:DIR:11.1.2
+      text: 'Nine hunts in the first quarter: four intelligence-driven, three on coverage gaps and two baseline
+        hunts.'
+    broader:
+    - threat-hunting
+    note: A testable statement; its result is recorded whether or not something is found.
+    reviewed: 2026-12-29
   hybrid-key-exchange:
     term: Hybrid key exchange
     definition: A key exchange that combines a classical and a post-quantum algorithm, secure if either
@@ -4514,11 +4810,17 @@ terms:
     reviewed: 2026-12-29
   hybrid-soc:
     term: Hybrid SOC
-    definition: A security operations model that combines an in-house team with a managed provider for
-      some hours or services.
+    definition: A security operations model that combines an in-house team with a managed provider for some
+      hours or services.
     source: book:DIR:2.2.4
     areas:
     - security
+    note: Splits work by hours or services between an internal team and a provider, under one set of service
+      levels.
+    not_confused_with:
+    - mssp
+    - managed-detection-and-response-mdr
+    reviewed: 2026-12-29
   hybrid-stack:
     term: Hybrid stack
     definition: 'A public provider''s services run on hardware in the enterprise''s site and managed from the provider''s cloud.'
@@ -4635,6 +4937,8 @@ terms:
     source: book:DIR:8.6
     areas:
     - security
+    note: Detection and response focused on identity systems and sessions, where most intrusions now start.
+    reviewed: 2026-12-29
   iga:
     term: IGA
     definition: 'Identity governance and administration: joiner, mover and leaver processes, access requests,
@@ -4670,12 +4974,14 @@ terms:
     full_name: Infocomm Media Development Authority
   imds:
     term: IMDS
-    definition: 'Instance metadata service: the cloud endpoint that provides credentials to workloads,
-      a common target of server-side request forgery.'
+    definition: 'Instance metadata service: the cloud endpoint that provides credentials to workloads, a
+      common target of server-side request forgery.'
     source: book:DIR:9.2.1
     areas:
     - security
     - cloud-infrastructure
+    note: A common target of server-side request forgery; requiring session tokens limits it.
+    reviewed: 2026-12-29
   immutable-backup:
     term: Immutable backup
     definition: A backup that cannot be changed or deleted before its retention ends, even by administrators.
@@ -4709,6 +5015,11 @@ terms:
     source: book:DIR:5.5.2
     areas:
     - security
+    example:
+      source: book:DIR:5.5.2
+      text: Immutable archive storage only for audit logs that PCI DSS or other obligations require.
+    note: Protects logs as evidence from an adversary with administrative rights.
+    reviewed: 2026-12-29
   impact-assessment:
     term: Impact assessment
     definition: An examination of the effects of an AI system on individuals, groups and society.
@@ -4749,6 +5060,8 @@ terms:
     source: book:DIR:8.2.4
     areas:
     - security
+    note: Weak alone because of VPNs and proxies; combined with other signals it is useful.
+    reviewed: 2026-12-29
   in-toto:
     term: in-toto
     definition: A framework and format for signed attestations about the steps and artefacts of a software
@@ -4764,6 +5077,15 @@ terms:
     source: book:DIR:1.4.3
     areas:
     - security
+    example:
+      source: book:DIR:1.4.3
+      text: Security and reliability teams worked on separate bridges for two hours on the same incident,
+        which led to one declaration process.
+    not_confused_with:
+    - alert
+    - investigation-case
+    note: Declared by a person against criteria; severity drives who is involved.
+    reviewed: 2026-12-29
   incident-ai:
     term: Incident (AI)
     definition: An event in which an AI system caused or nearly caused harm, or acted outside its limits.
@@ -4786,12 +5108,22 @@ terms:
     source: book:DIR:4.2.1
     areas:
     - security
+    example:
+      source: book:DIR:4.2.1
+      text: A rota of six incident commanders from security operations, site reliability and IT operations,
+        each on call one week in six.
+    not_confused_with:
+    - crisis-management-team
+    note: Coordinates the response and decides; does not do the technical work.
+    reviewed: 2026-12-29
   incident-report:
     term: Incident report
     definition: The written account of an incident's facts, impact, response and lessons.
     source: book:DIR:18.1.1
     areas:
     - security
+    note: Written from the fact sheet of record for each recipient.
+    reviewed: 2026-12-29
   incident-response-plan:
     term: Incident response plan
     definition: The document that sets out roles, severity levels, escalation, authority and communication
@@ -4799,6 +5131,12 @@ terms:
     source: book:DIR:4.1.2
     areas:
     - security
+    example:
+      source: book:DIR:4.1.2
+      text: A two-page policy, a plan of about 14 pages with checklists, and playbooks for the priority
+        scenarios.
+    note: Written for people under stress; tested by tabletop before it is needed.
+    reviewed: 2026-12-29
   index-version:
     term: Index version
     definition: A build of the search collection with fixed sources, method of division, vector model and
@@ -4820,6 +5158,10 @@ terms:
     source: book:DIR:16.3.1
     areas:
     - security
+    note: Cheap for an adversary to change; behaviour-based detection lasts longer.
+    not_confused_with:
+    - att-ck
+    reviewed: 2026-12-29
   indirect-prompt-injection:
     term: Indirect prompt injection
     definition: Instructions for a model that are hidden in content it reads.
@@ -4908,6 +5250,8 @@ terms:
     source: book:DIR:1.3.5
     areas:
     - security
+    note: Involves human resources and employment law from the start.
+    reviewed: 2026-12-29
   install-script:
     term: Install script
     definition: Code that a package manager runs when installing a package; a common vector for malicious
@@ -4939,6 +5283,8 @@ terms:
     source: book:DIR:3.1
     areas:
     - security
+    note: Set with the people who use the intelligence, so its products answer their questions.
+    reviewed: 2026-12-29
   intended-purpose:
     term: Intended purpose
     definition: The use for which a system is meant according to its provider; it determines the legal
@@ -4986,6 +5332,14 @@ terms:
     source: book:DIR:12.3.2
     areas:
     - security
+    example:
+      source: book:DIR:12.3.2
+      text: Cases follow seven states, with required fields for the transitions to incident and to closed.
+    not_confused_with:
+    - alert
+    - incident
+    note: The record of one investigation; it holds the decisions as well as the evidence.
+    reviewed: 2026-12-29
   ip-address-management:
     term: IP address management
     definition: The tool and process that records address allocations, assigns addresses and tracks their use.
@@ -5013,6 +5367,13 @@ terms:
     source: book:DIR:15.1.2
     areas:
     - security
+    example:
+      source: book:DIR:15.1.2
+      text: EDR isolation for laptops and servers, with backup servers excepted.
+    broader:
+    - containment
+    note: Keeps the response tooling connected, so investigation can continue.
+    reviewed: 2026-12-29
   json-acronym:
     term: JSON
     definition: JavaScript Object Notation
@@ -5039,12 +5400,16 @@ terms:
     source: book:DIR:17.6
     areas:
     - security
+    note: A privileged path whose compromise reaches management networks; in 17.6 it led to the hypervisors.
+    reviewed: 2026-12-29
   just-in-time-jit-elevation:
     term: Just-in-time (JIT) elevation
     definition: Granting privileged access only when needed, for a limited time, with approval and logging.
     source: book:DIR:9.2.3
     areas:
     - security
+    note: Removes standing privileges that a stolen session could use.
+    reviewed: 2026-12-29
   kev:
     term: KEV
     definition: 'Known Exploited Vulnerabilities catalogue: CISA''s list of vulnerabilities with evidence
@@ -5087,14 +5452,21 @@ terms:
     source: book:DIR:1.3.2
     areas:
     - security
+    note: Places detections at several stages, so one miss does not mean the intrusion is unseen.
+    not_confused_with:
+    - att-ck
+    - diamond-model
+    reviewed: 2026-12-29
   kill-switch-ai-feature:
     term: Kill switch (AI feature)
-    definition: A tested means of disabling an AI feature, or one of its capabilities, quickly during
-      an incident.
+    definition: A tested means of disabling an AI feature, or one of its capabilities, quickly during an
+      incident.
     source: book:DIR:13.3.3
     areas:
     - security
     - ai
+    note: Tested in advance; disabling one capability can keep the rest of a feature running.
+    reviewed: 2026-12-29
   knowledge-graph:
     term: Knowledge graph
     definition: A store of objects and their named relationships, such as product, ingredient, supplier
@@ -5139,6 +5511,12 @@ terms:
     source: book:DIR:8.1.6
     areas:
     - security
+    example:
+      source: book:DIR:8.1.6
+      text: 'Detections for new joiners: remote-control tools, anonymizing services and laptops forwarded
+        from the delivery address.'
+    note: Signals a fraudulent remote worker operating someone else's identity.
+    reviewed: 2026-12-29
   large-legacy-platform:
     term: Large legacy platform
     definition: A system too large, old or specific for standard migration methods, such as a mainframe or a heavily customized enterprise package.
@@ -5164,6 +5542,8 @@ terms:
     source: book:DIR:7.2.4
     areas:
     - security
+    note: Detected by unusual remote service creation and credential use between hosts.
+    reviewed: 2026-12-29
   layered-safety:
     term: Layered safety
     definition: Several controls arranged so that the failure of one does not lead to the harm.
@@ -5206,12 +5586,22 @@ terms:
     source: book:DIR:5.5
     areas:
     - security
+    example:
+      source: book:DIR:5.5
+      text: Triggered by counsel through a documented procedure.
+    note: Suspends deletion for the data in scope; retention rules must allow it.
+    reviewed: 2026-12-29
   lessons-learned:
     term: Lessons learned
     definition: Findings from an incident or exercise that are turned into owned, tracked actions.
     source: book:DIR:19.4
     areas:
     - security
+    example:
+      source: book:DIR:19.4
+      text: Anonymized lessons shared twice a year with the European retail sharing community.
+    note: Valuable only when actions are tracked to verification.
+    reviewed: 2026-12-29
   licence-metric:
     term: Licence metric
     definition: The unit by which software is licensed, such as physical cores, virtual cores, sockets, hosts or users.
@@ -5260,6 +5650,8 @@ terms:
     source: book:DIR:7.2.1
     areas:
     - security
+    note: Uses the system's own tools, so detection relies on behaviour and context.
+    reviewed: 2026-12-29
   living-threat-model:
     term: Living threat model
     definition: A threat model kept with the code and updated with each triggered change.
@@ -5305,6 +5697,11 @@ terms:
     source: book:DIR:5.1
     areas:
     - security
+    example:
+      source: book:DIR:5.1
+      text: 54 required source types, of which 23 were not collected and 9 of the collected were misparsed.
+    note: Counts as covered only when parsed, searchable and validated.
+    reviewed: 2026-12-29
   logical-volume-management:
     term: 'Logical volume management'
     definition: 'A storage layer that groups block devices and divides them into volumes that can be resized without repartitioning.'
@@ -5355,6 +5752,14 @@ terms:
     source: book:DIR:2.2.3
     areas:
     - security
+    example:
+      source: book:DIR:2.2.3
+      text: An MDR service at about 0.4 million euros a year replaced a notification contract and cut night
+        containment from nine hours to 40 minutes.
+    not_confused_with:
+    - mssp
+    note: Investigates and contains, not only notifies.
+    reviewed: 2026-12-29
   managed-network-service:
     term: Managed network service
     definition: 'A contract under which a provider operates part or all of the enterprise''s network to agreed service levels.'
@@ -5419,6 +5824,9 @@ terms:
     source: book:DIR:1.4.5
     areas:
     - security
+    note: Its definition matters; marking cases contained at the first host isolation understated it by
+      more than half.
+    reviewed: 2026-12-29
   memory:
     term: Memory
     definition: All information that is stored outside the model and is available to it in later calls.
@@ -5440,6 +5848,13 @@ terms:
     source: book:DIR:14.3.2
     areas:
     - security
+    example:
+      source: book:DIR:14.3.2
+      text: Memory capture added to the EDR policy for all servers.
+    broader:
+    - digital-forensics
+    note: Collected before shutdown, because memory holds evidence that disks do not.
+    reviewed: 2026-12-29
   memory-poisoning:
     term: Memory poisoning
     definition: The deliberate insertion of false or harmful content into the memory of a system so that
@@ -5476,6 +5891,8 @@ terms:
     source: book:DIR:7.3.4
     areas:
     - security
+    note: Targets card data in point-of-sale memory; P2PE terminals remove the target.
+    reviewed: 2026-12-29
   merge-queue:
     term: Merge queue
     definition: A mechanism that tests changes in the order and combination in which they will be merged.
@@ -5518,6 +5935,9 @@ terms:
     source: book:DIR:17.2.4
     areas:
     - security
+    note: Repeated push prompts until a user approves; number matching and phishing-resistant methods stop
+      it.
+    reviewed: 2026-12-29
   micro-virtual-machine:
     term: Micro virtual machine
     definition: A small virtual machine with its own kernel that starts in a fraction of a second; used
@@ -5769,6 +6189,11 @@ terms:
     source: book:DIR:2.2.2
     areas:
     - security
+    not_confused_with:
+    - managed-detection-and-response-mdr
+    - hybrid-soc
+    note: Typically notifies rather than contains; contracts may keep the logs.
+    reviewed: 2026-12-29
   mtls:
     term: mTLS
     definition: 'Mutual TLS: TLS in which both client and server authenticate with certificates.'
@@ -5828,6 +6253,11 @@ terms:
     areas:
     - security
     - networking
+    not_confused_with:
+    - edr
+    - xdr
+    note: Sees devices that cannot run an agent.
+    reviewed: 2026-12-29
   near-miss:
     term: Near miss
     definition: An event that could have caused harm and did not, reported for the sake of learning.
@@ -5891,6 +6321,12 @@ terms:
     source: book:DIR:18.2.1
     areas:
     - security
+    example:
+      source: book:DIR:18.2.1
+      text: The cloud breach of Chapter 14 was judged not significant under NIS2 but still notifiable under
+        GDPR.
+    note: Its significance test is separate from the GDPR test; both are assessed for each incident.
+    reviewed: 2026-12-29
   nist-acronym:
     term: NIST
     definition: National Institute of Standards and Technology, United States
@@ -5934,6 +6370,10 @@ terms:
     source: book:DIR:5.2
     areas:
     - security
+    note: Maps sources to one schema so detections are written once.
+    broader:
+    - parsing
+    reviewed: 2026-12-29
   notification-clock:
     term: Notification clock
     definition: A legal or contractual deadline for notifying an authority, partner or person, starting
@@ -5941,6 +6381,12 @@ terms:
     source: book:DIR:18.1.3
     areas:
     - security
+    example:
+      source: book:DIR:18.1.3
+      text: A notification map of 11 regimes, each with trigger, threshold, clock, recipient, owner and
+        template.
+    note: Each regime starts its clock at a different moment; the case records when awareness began.
+    reviewed: 2026-12-29
   notified-body:
     term: Notified body
     definition: An independent organization designated by a Member State to assess the conformity of certain
@@ -5954,6 +6400,11 @@ terms:
     source: book:DIR:5.2
     areas:
     - security
+    example:
+      source: book:DIR:5.2
+      text: Adopted for new sources and the data lake; the 20 highest-value existing sources were mapped.
+    note: An open schema that lets queries and detections move between tools.
+    reviewed: 2026-12-29
   oecd-acronym:
     term: OECD
     definition: Organisation for Economic Co-operation and Development
@@ -5995,6 +6446,8 @@ terms:
     source: book:DIR:2.4.3
     areas:
     - security
+    note: Needs paging with acknowledgement and a second escalation.
+    reviewed: 2026-12-29
   openvex:
     term: OpenVEX
     definition: A lightweight format for VEX statements.
@@ -6055,6 +6508,12 @@ terms:
     source: book:DIR:4.5.1
     areas:
     - security
+    example:
+      source: book:DIR:4.5.1
+      text: A separate collaboration tenant with 40 accounts and hardware security keys, plus printed contact
+        cards.
+    note: For when email and chat may be compromised.
+    reviewed: 2026-12-29
   outcome-indicator:
     term: Outcome indicator
     definition: A measure of a result that matters to the business, as distinct from an activity indicator that measures work done.
@@ -6115,13 +6574,22 @@ terms:
     areas:
     - security
     - networking
+    example:
+      source: book:DIR:10.1.2
+      text: Full packet capture kept for seven days at the internet edge and the cardholder data environment.
+    not_confused_with:
+    - flow-logs
+    note: Costly, so targeted at the most sensitive boundaries.
+    reviewed: 2026-12-29
   paging:
     term: Paging
-    definition: Alerting a person on call by a channel that demands acknowledgement, such as phone or
-      a paging application.
+    definition: Alerting a person on call by a channel that demands acknowledgement, such as phone or a
+      paging application.
     source: book:DIR:2.4.3
     areas:
     - security
+    note: Replaces email for urgent escalations; tested monthly.
+    reviewed: 2026-12-29
   paired-comparison:
     term: Paired comparison
     definition: The evaluation of two versions on the same cases, in which only differing results are counted.
@@ -6166,6 +6634,8 @@ terms:
     source: book:DIR:5.2.1
     areas:
     - security
+    note: A misparsed source looks collected but supports no detection.
+    reviewed: 2026-12-29
   passkey:
     term: Passkey
     definition: A FIDO credential that replaces passwords with a key pair bound to a site, synced or bound
@@ -6250,11 +6720,14 @@ terms:
     reviewed: 2026-12-29
   payment-card-industry-forensic-investigator-pfi:
     term: Payment card industry forensic investigator (PFI)
-    definition: An investigator approved by the PCI Security Standards Council to investigate payment
-      card compromises.
+    definition: An investigator approved by the PCI Security Standards Council to investigate payment card
+      compromises.
     source: book:DIR:14.7
     areas:
     - security
+    note: Required by card brands after a suspected card data compromise; confirm the retainer includes
+      one.
+    reviewed: 2026-12-29
   pdp-and-pep:
     term: PDP and PEP
     definition: 'Policy decision point and policy enforcement point: the components that decide and enforce
@@ -6291,6 +6764,8 @@ terms:
     source: book:DIR:7.2.3
     areas:
     - security
+    note: Hunted for before integration and after eradication.
+    reviewed: 2026-12-29
   phishing-resistant-authentication:
     term: Phishing-resistant authentication
     definition: Authentication that cannot be relayed by a fake site, such as passkeys or certificate-based
@@ -6399,6 +6874,10 @@ terms:
     source: book:DIR:4.1.3
     areas:
     - security
+    not_confused_with:
+    - runbook
+    note: Covers decisions for one incident type; runbooks hold the technical steps.
+    reviewed: 2026-12-29
   plugin:
     term: Plugin
     definition: A package that installs several extensions of a coding agent together, with a version.
@@ -6432,6 +6911,11 @@ terms:
     source: book:DIR:14.4.3
     areas:
     - security
+    example:
+      source: book:DIR:14.4.3
+      text: A vendor-agreed procedure for collecting memory and disk from legacy tills during closing hours.
+    note: Store systems that process card data and need their own collection procedures.
+    reviewed: 2026-12-29
   policy-as-code:
     term: Policy as code
     definition: Guardrails written as versioned code, tested and deployed through pipelines.
@@ -6475,11 +6959,13 @@ terms:
     - cloud-infrastructure
   post-incident-review:
     term: Post-incident review
-    definition: A structured, blameless analysis of an incident to understand contributing factors and
-      agree actions.
+    definition: A structured, blameless analysis of an incident to understand contributing factors and agree
+      actions.
     source: book:DIR:1.2.5
     areas:
     - security
+    note: Produces tracked actions, verified by test or exercise.
+    reviewed: 2026-12-29
   post-market-monitoring:
     term: Post-market monitoring
     definition: The duty of providers of high-risk systems to collect and analyse experience from operation.
@@ -6530,6 +7016,11 @@ terms:
     source: book:DIR:6.5.1
     areas:
     - security
+    example:
+      source: book:DIR:6.5.1
+      text: Top-50 precision rose from about 8 to about 61 percent in a year.
+    note: The share of alerts that are true positives; it shows whether analyst effort is well spent.
+    reviewed: 2026-12-29
   predictive-ai:
     term: Predictive AI
     definition: AI that estimates a value or a class, such as a demand forecast.
@@ -6557,6 +7048,8 @@ terms:
     source: book:DIR:4.5.4
     areas:
     - security
+    note: Keeps evidence before containment or rebuild destroys it.
+    reviewed: 2026-12-29
   preventive-guardrail:
     term: Preventive guardrail
     definition: A policy that blocks an action before a resource is created or changed.
@@ -6901,6 +7394,10 @@ terms:
     source: book:DIR:1.3.4
     areas:
     - security
+    note: Ranks indicators by how costly they are for an adversary to change; techniques sit at the top.
+    not_confused_with:
+    - kill-chain
+    reviewed: 2026-12-29
   qms-acronym:
     term: QMS
     definition: Quality management system
@@ -6973,6 +7470,8 @@ terms:
     source: book:DIR:7.2.5
     areas:
     - security
+    note: Today usually combines encryption with data theft, so notification is often needed.
+    reviewed: 2026-12-29
   rate-limiting:
     term: 'Rate limiting'
     definition: 'The restriction of the number of requests a client, consumer or source can make in a period.'
@@ -7004,6 +7503,12 @@ terms:
     source: book:DIR:14.1.1
     areas:
     - security
+    example:
+      source: book:DIR:14.1.1
+      text: A review of the 19 crown jewels found 30-day EDR retention, 11 servers without memory capture
+        and no real cloud snapshot drill.
+    note: Prepared before incidents, so evidence exists when needed.
+    reviewed: 2026-12-29
   reasoning:
     term: Reasoning
     definition: Intermediate text that a model produces before its answer.
@@ -7093,6 +7598,11 @@ terms:
     source: book:DIR:8.1.5
     areas:
     - security
+    not_confused_with:
+    - containment
+    - eradication
+    note: Ends with verification and heightened monitoring, not with a restore alone.
+    reviewed: 2026-12-29
   recovery-point-objective:
     term: 'Recovery point objective'
     definition: 'The maximum data loss, expressed as a time, that a service or data store may suffer in a disaster (RPO).'
@@ -7144,6 +7654,11 @@ terms:
     source: book:DIR:19.5.3
     areas:
     - security
+    not_confused_with:
+    - breach-and-attack-simulation-bas
+    - adversary-emulation
+    note: Tests people and processes as well as controls, under rules of engagement.
+    reviewed: 2026-12-29
   red-teaming:
     term: Red teaming
     definition: A time-limited search by people for ways to bring a system to harmful behaviour.
@@ -7378,12 +7893,23 @@ terms:
     source: book:DIR:4.4.1
     areas:
     - security
+    example:
+      source: book:DIR:4.4.1
+      text: A firm on the insurer's panel with 200 pre-paid hours and remote response within four hours.
+    note: Checked against the insurance policy, which may require panel firms.
+    reviewed: 2026-12-29
   retention:
     term: Retention
     definition: How long telemetry or evidence is kept, by tier and source.
     source: book:DIR:2.4.5
     areas:
     - security
+    example:
+      source: book:DIR:5.5
+      text: 90 days in the SIEM, 13 months in the security data lake, longer in immutable archive only where
+        obligations require it.
+    note: Set by how long intrusions go unnoticed and by legal duties, per tier and source.
+    reviewed: 2026-12-29
   retention-schedule:
     term: Retention schedule
     definition: The table that states for each kind of stored content how long it is kept and what triggers
@@ -7528,6 +8054,10 @@ terms:
     source: book:DIR:15.2.5
     areas:
     - security
+    not_confused_with:
+    - contributing-factor
+    note: Fixed before recovery is declared complete.
+    reviewed: 2026-12-29
   routing:
     term: Routing
     definition: The assignment of each input to one of several paths or models.
@@ -7731,6 +8261,12 @@ terms:
     source: book:DIR:22.3.2
     areas:
     - security
+    example:
+      source: book:DIR:22.3.2
+      text: A one-page monthly scorecard for the executive committee; the board sees five of its measures
+        quarterly.
+    note: Shows targets, status and trend, with a short narrative.
+    reviewed: 2026-12-29
   screen-operating-agent:
     term: Screen-operating agent
     definition: An agent that reads a user interface and acts through mouse, keyboard or browser.
@@ -7782,11 +8318,17 @@ terms:
     reviewed: 2026-12-29
   sector-sharing-community:
     term: Sector sharing community
-    definition: A trusted group of organizations in one sector that share threat information, such as
-      an ISAC.
+    definition: A trusted group of organizations in one sector that share threat information, such as an
+      ISAC.
     source: book:DIR:3.2.5
     areas:
     - security
+    example:
+      source: book:DIR:3.2.5
+      text: A European retail sharing community, with contributions marked with TLP labels under a policy
+        approved by legal.
+    note: Gives and receives; contribution earns earlier warning.
+    reviewed: 2026-12-29
   security-acceptance-criterion:
     term: Acceptance criterion (security)
     definition: A testable condition in the Definition of Done that shows a security requirement is met.
@@ -7866,6 +8408,12 @@ terms:
     areas:
     - security
     - data
+    example:
+      source: book:DIR:5.3
+      text: A shared pipeline routing to both the SIEM and the observability platform cut SIEM ingest from
+        about 600 to 290 GB a day.
+    note: Routes data by value and cost before storage.
+    reviewed: 2026-12-29
   security-debt:
     term: Security debt
     definition: Known gaps between the security architecture as built and the target, recorded with risk,
@@ -7992,6 +8540,8 @@ terms:
     source: book:DIR:2.2.3
     areas:
     - security
+    note: Non-human identities need owners and behaviour baselines.
+    reviewed: 2026-12-29
   service-level:
     term: Service level
     definition: The share of requests that receive a usable result within the agreed time.
@@ -8012,6 +8562,12 @@ terms:
     source: book:DIR:2.5.2
     areas:
     - security
+    example:
+      source: book:DIR:2.5.2
+      text: Critical alerts triaged within 15 minutes and pre-authorized containment within one hour, for
+        the internal team and the provider.
+    note: One set of service levels for internal teams and providers.
+    reviewed: 2026-12-29
   service-mesh:
     term: 'Service mesh'
     definition: 'An infrastructure layer that handles service-to-service communication: identity, encryption, routing, retries and telemetry.'
@@ -8045,6 +8601,8 @@ terms:
     source: book:DIR:8.3
     areas:
     - security
+    note: Bypasses MFA by reusing a session; detected by replay from a new network or device.
+    reviewed: 2026-12-29
   severity:
     term: Severity
     definition: The level assigned to an incident from its impact and urgency, which sets who is involved
@@ -8052,6 +8610,11 @@ terms:
     source: book:DIR:4.3.1
     areas:
     - security
+    example:
+      source: book:DIR:4.3.1
+      text: One four-level scale replaced separate security and reliability scales.
+    note: Drives who is involved and how fast; the same scale serves security and reliability.
+    reviewed: 2026-12-29
   shadow-ai:
     term: Shadow AI
     definition: AI tools that employees use for work without approval.
@@ -8107,6 +8670,8 @@ terms:
     source: book:DIR:8.3.5
     areas:
     - security
+    note: Lets identity providers and applications share session revocation and risk events.
+    reviewed: 2026-12-29
   shift-left:
     term: Shift left
     definition: Moving security activities earlier in delivery, where feedback is cheaper.
@@ -8121,17 +8686,27 @@ terms:
     reviewed: 2026-12-29
   siem:
     term: SIEM
-    definition: 'Security information and event management: the platform that collects, correlates and
-      alerts on security telemetry.'
+    definition: 'Security information and event management: the platform that collects, correlates and alerts
+      on security telemetry.'
     source: book:DIR:5.4
     areas:
     - security
+    not_confused_with:
+    - data-lake-security
+    - soar
+    note: Keeps the detection-relevant data hot; volume drives its cost.
+    reviewed: 2026-12-29
   sigma:
     term: Sigma
     definition: An open, vendor-neutral format for writing detection rules over log data.
     source: book:DIR:6.2.2
     areas:
     - security
+    example:
+      source: book:DIR:6.2.2
+      text: New detections written in Sigma where possible, native queries for correlations.
+    note: A portable rule format converted to each SIEM's language.
+    reviewed: 2026-12-29
   signature-verification:
     term: Signature verification
     definition: Checking that an artefact was signed by a trusted identity before using it.
@@ -8201,6 +8776,8 @@ terms:
     areas:
     - security
     - cloud-infrastructure
+    note: The cloud equivalent of a disk image; taken before an instance is terminated.
+    reviewed: 2026-12-29
   soar:
     term: SOAR
     definition: 'Security orchestration, automation and response: tooling that runs playbooks across security
@@ -8208,6 +8785,10 @@ terms:
     source: book:DIR:13.1.1
     areas:
     - security
+    not_confused_with:
+    - siem
+    note: Automates enrichment, evidence collection and pre-authorized containment.
+    reviewed: 2026-12-29
   soc:
     term: SOC
     definition: 'Security operations centre: the function that monitors, detects, investigates and responds
@@ -8215,12 +8796,18 @@ terms:
     source: book:DIR:2.1
     areas:
     - security
+    not_confused_with:
+    - csirt
+    note: Defined by its service catalogue, not by its tools.
+    reviewed: 2026-12-29
   soc-cmm:
     term: SOC-CMM
     definition: A capability and maturity model for security operations centres, used for self-assessment.
     source: book:DIR:2.1.2
     areas:
     - security
+    note: A maturity self-assessment, calibrated yearly with external views.
+    reviewed: 2026-12-29
   software-carbon-intensity:
     term: 'Software carbon intensity'
     definition: 'The emissions of software expressed per unit of work, such as per order or per request (SCI).'
@@ -8433,6 +9020,8 @@ terms:
     source: book:DIR:14.6
     areas:
     - security
+    note: Lets an application be used to reach internal endpoints such as the metadata service.
+    reviewed: 2026-12-29
   ssvc:
     term: SSVC
     definition: 'Stakeholder-Specific Vulnerability Categorization: a decision-tree model mapping vulnerability
@@ -8553,6 +9142,8 @@ terms:
     source: book:DIR:3.2.4
     areas:
     - security
+    note: STIX structures threat information; TAXII exchanges it over HTTPS.
+    reviewed: 2026-12-29
   stop-criterion:
     term: Stop criterion
     definition: A result, agreed before a test, at which the work ends.
@@ -8662,6 +9253,8 @@ terms:
     source: book:DIR:16.5
     areas:
     - security
+    note: Starts with an SBOM query and a check of what the code did while it ran.
+    reviewed: 2026-12-29
   support-period:
     term: Support period
     definition: The time during which a manufacturer must handle vulnerabilities and provide security updates.
@@ -8709,6 +9302,8 @@ terms:
     source: book:DIR:1.6
     areas:
     - security
+    note: A daily test event per source type that proves the source still arrives and parses.
+    reviewed: 2026-12-29
   system-boundary:
     term: System boundary
     definition: The line between what the team designs and answers for and what it takes as given.
@@ -8740,6 +9335,13 @@ terms:
     source: book:DIR:20.1
     areas:
     - security
+    example:
+      source: book:DIR:20.1
+      text: Tabletops produced 37 findings in a year, including the acquirer's 24-hour notification deadline.
+    broader:
+    - exercise
+    note: Tests decisions and roles without touching systems.
+    reviewed: 2026-12-29
   tail-latency:
     term: Tail latency
     definition: The response time of the slowest cases, usually given as the value that 95% or 99% of requests
@@ -8762,6 +9364,8 @@ terms:
     source: book:DIR:16.2.6
     areas:
     - security
+    note: Requested from registrars and hosts for fake shops and phishing sites.
+    reviewed: 2026-12-29
   task-budget:
     term: Task budget
     definition: An amount for a whole assignment of an agent, across all runs, subagents and repetitions.
@@ -8813,6 +9417,8 @@ terms:
     source: book:DIR:1.4.2
     areas:
     - security
+    note: Valued by the detections and investigations it supports, not by volume.
+    reviewed: 2026-12-29
   telemetry-adapter:
     term: Telemetry adapter
     definition: The one place at which external field names are translated into the stable names of the
@@ -8857,11 +9463,12 @@ terms:
     reviewed: 2026-12-29
   threat-hunting:
     term: Threat hunting
-    definition: A proactive, hypothesis-driven search for adversary activity that detections have not
-      found.
+    definition: A proactive, hypothesis-driven search for adversary activity that detections have not found.
     source: book:DIR:11.1.1
     areas:
     - security
+    note: Proactive search for adversaries that detections missed; results feed new detections.
+    reviewed: 2026-12-29
   threat-model:
     term: Threat model
     definition: A structured analysis of what can go wrong with a system and what the design does about
@@ -8882,6 +9489,11 @@ terms:
     source: book:DIR:3.3
     areas:
     - security
+    example:
+      source: book:DIR:3.3
+      text: Six adversary classes produced 42 priority techniques and 9 business abuse patterns.
+    note: Ranks adversaries and their techniques, the basis of detection priorities.
+    reviewed: 2026-12-29
   three-lines-model:
     term: Three lines model
     definition: The distinction between managing risk, supporting and challenging it, and assuring independently.
@@ -8907,6 +9519,14 @@ terms:
     source: book:DIR:20.4
     areas:
     - security
+    example:
+      source: book:DIR:20.4
+      text: A red team every two years with separate threat intelligence and red team providers and a control
+        group of four.
+    broader:
+    - red-team
+    note: Used voluntarily outside the financial sector.
+    reviewed: 2026-12-29
   time-horizon:
     term: Time horizon
     definition: The length of tasks, in human time, that a model solves with a stated probability.
@@ -8923,6 +9543,11 @@ terms:
     source: book:DIR:12.2.2
     areas:
     - security
+    example:
+      source: book:DIR:12.2.2
+      text: A structured timeline in the case from escalation, each event with its source and saved query.
+    note: Built during the investigation, not reconstructed afterwards.
+    reviewed: 2026-12-29
   tlp:
     term: TLP
     definition: 'Traffic Light Protocol: FIRST''s labels for how widely shared information may be passed
@@ -8930,6 +9555,8 @@ terms:
     source: book:DIR:3.2.4
     areas:
     - security
+    note: Labels how far shared information may travel, from TLP:RED to TLP:CLEAR.
+    reviewed: 2026-12-29
   togaf-acronym:
     term: TOGAF
     definition: The Open Group Architecture Framework
@@ -9102,6 +9729,11 @@ terms:
     source: book:DIR:1.5.3
     areas:
     - security
+    not_confused_with:
+    - false-positive
+    note: A benign true positive is real activity that is authorized; it is tuned differently from a false
+      positive.
+    reviewed: 2026-12-29
   trust-boundary:
     term: Trust boundary
     definition: A point at which data or control passes between parties or components with different levels
@@ -9163,11 +9795,14 @@ terms:
     - package-hallucination
   ueba:
     term: UEBA
-    definition: 'User and entity behaviour analytics: detection based on baselines of user and entity
-      behaviour.'
+    definition: 'User and entity behaviour analytics: detection based on baselines of user and entity behaviour.'
     source: book:DIR:5.4.1
     areas:
     - security
+    broader:
+    - anomaly-detection
+    note: Baselines users and entities; its alerts need context to be useful.
+    reviewed: 2026-12-29
   unit-cost:
     term: Unit cost
     definition: Cost divided by a business measure, such as an order, a store or an employee.
@@ -9218,12 +9853,19 @@ terms:
     source: book:DIR:6.4.2
     areas:
     - security
+    note: Expresses what to detect in business terms, mapped to techniques and data.
+    reviewed: 2026-12-29
   validation-detection:
     term: Validation (detection)
     definition: Testing that a detection fires on the behaviour it targets, for example by emulation.
     source: book:DIR:6.3.3
     areas:
     - security
+    example:
+      source: book:DIR:6.3.3
+      text: In the first month, 14 detections that had passed unit tests failed end to end.
+    note: Proves that a detection fires on real activity in the real pipeline.
+    reviewed: 2026-12-29
   value-hypothesis:
     term: Value hypothesis
     definition: 'A testable statement about the effect of a use: measure, group, amount and date.'
@@ -9413,6 +10055,10 @@ terms:
     source: book:DIR:7.2.3
     areas:
     - security
+    note: In 11.6 one sat unused for about seven months on a legacy server of the acquired chain.
+    broader:
+    - persistence
+    reviewed: 2026-12-29
   well-architected-framework:
     term: 'Well-architected framework'
     definition: 'A provider''s structured guide of design principles, questions and practices for building good cloud solutions, organized in pillars.'
@@ -9422,11 +10068,14 @@ terms:
     - architecture
   worked-example:
     term: Worked example
-    definition: The end-of-chapter account of the reference retailer applying the chapter's practices,
-      including what went wrong.
+    definition: The end-of-chapter account of the reference retailer applying the chapter's practices, including
+      what went wrong.
     source: book:DIR:1.6
     areas:
     - security
+    note: The last section of each chapter, a decision of the reference retailer with options, costs and
+      a failure scenario.
+    reviewed: 2026-12-29
   workflow:
     term: Workflow
     definition: A process in which code determines the sequence of steps, some of which use a model.
@@ -9487,6 +10136,11 @@ terms:
     source: book:DIR:7.5
     areas:
     - security
+    not_confused_with:
+    - edr
+    - siem
+    note: Correlates endpoint, identity, email and cloud signals in one platform.
+    reviewed: 2026-12-29
   zero-touch-provisioning:
     term: Zero-touch provisioning
     definition: Automatic configuration of a new or replacement device when it is plugged in, without skilled staff on site.

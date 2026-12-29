@@ -18,6 +18,9 @@ cann = "cann"
 # German title of a data protection guidance on RAG (AI Systems Architecture records).
 methode = "methode"
 OT = "OT"
+Sarter = "Sarter"
+Ligh = "Ligh"
+ligh = "ligh"
 # Recovery time objective, PDF and PNG terms, and names used across the books and tools.
 rto = "rto"
 pn = "pn"
