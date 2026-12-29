@@ -155,6 +155,12 @@ sources:
     citation: Albada, M. *Building Applications with AI Agents*. O'Reilly Media, 2025.
     year: 2025
     title: Building Applications with AI Agents
+  allen-2015-multi-domain-master:
+    kind: book
+    citation: 'Allen, M. and Cervo, D. *Multi-Domain Master Data Management: Advanced MDM and Data Governance
+      in Practice*. Morgan Kaufmann, 2015.'
+    year: 2015
+    title: 'Multi-Domain Master Data Management: Advanced MDM and Data Governance in Practice'
   allspaw-2016-debriefing-facilitation:
     kind: web
     citation: Allspaw, J., Evans, M. and Schauenberg, D. *Debriefing Facilitation Guide*. Etsy, 2016.
@@ -199,6 +205,10 @@ sources:
     year: 2026
     title: 'Well-Architected Framework: Agentic AI Lens'
     label: AWS Well-Architected Agentic AI Lens
+  amazon-web-services-amazon-macie-user:
+    kind: documentation
+    citation: Amazon Web Services. *Amazon Macie User Guide*.
+    title: Amazon Macie User Guide
   amazon-web-services-aws-prescriptive-guidance:
     kind: web
     citation: 'Amazon Web Services. “About the migration strategies.” *AWS Prescriptive Guidance: Guide
@@ -380,6 +390,13 @@ sources:
     label: ArchiMate 4
     aliases:
     - ArchiMate 4 Specification
+  arma-recordkeeping-principles:
+    kind: framework
+    citation: ARMA International. *Generally Accepted Recordkeeping Principles*. ARMA.
+    title: Generally Accepted Recordkeeping Principles
+    label: Generally Accepted Recordkeeping Principles
+    aliases:
+    - GARP
   asd-2024-best-practices-event:
     kind: web
     citation: Australian Signals Directorate and partners, including CISA. *Best Practices for Event Logging
@@ -556,6 +573,13 @@ sources:
       Essentials*. Addison-Wesley, 2025.'
     year: 2025
     title: 'Engineering AI Systems: Architecture and DevOps Essentials'
+  bcbs-239:
+    kind: guideline
+    citation: Basel Committee on Banking Supervision. *Principles for Effective Risk Data Aggregation
+      and Risk Reporting* (BCBS 239). Bank for International Settlements, 2013.
+    year: 2013
+    title: Principles for Effective Risk Data Aggregation and Risk Reporting
+    label: BCBS 239
   beck-2002-test-driven-development:
     kind: book
     citation: 'Beck, K. *Test-Driven Development: By Example*. Addison-Wesley, 2002.'
@@ -928,6 +952,21 @@ sources:
     citation: Carvey, H. *Investigating Windows Systems*. Academic Press, 2018. Recommended acquisition.
     year: 2018
     title: Investigating Windows Systems
+  cavoukian-2009-privacy-by-design:
+    kind: framework
+    citation: 'Cavoukian, A. *Privacy by Design: The 7 Foundational Principles*. Information and Privacy
+      Commissioner of Ontario, 2009.'
+    year: 2009
+    title: 'Privacy by Design: The 7 Foundational Principles'
+    label: Privacy by Design
+    aliases:
+    - 7 Foundational Principles
+  ccc-2022-technical-analysis-confidential-computing:
+    kind: article
+    citation: Confidential Computing Consortium. *A Technical Analysis of Confidential Computing*. Linux
+      Foundation, 2022.
+    year: 2022
+    title: A Technical Analysis of Confidential Computing
   ccpa-2026-c2pa-technical-specification:
     kind: specification
     citation: Coalition for Content Provenance and Authenticity. *C2PA Technical Specification*, version
@@ -937,6 +976,12 @@ sources:
     label: C2PA Technical Specification
     aliases:
     - C2PA
+  cddo-2020-data-ethics-framework:
+    kind: framework
+    citation: Central Digital and Data Office. *Data Ethics Framework*. UK Government, updated 2020.
+    year: 2020
+    title: Data Ethics Framework
+    label: Data Ethics Framework
   cedar-documentation:
     kind: documentation
     citation: Cedar policy language. *Cedar documentation*.
@@ -966,6 +1011,13 @@ sources:
       Addison-Wesley, 2016.'
     year: 2016
     title: 'Designing Software Architectures: A Practical Approach'
+  ch-fadp:
+    kind: law
+    citation: Swiss Confederation. Federal Act on Data Protection (FADP). 2020, in force 2023.
+    year: 2023
+    label: FADP
+    aliases:
+    - Federal Act on Data Protection
   chandramouli-2024-strategies-integration-software:
     kind: report
     citation: Chandramouli, R. and others. *Strategies for the Integration of Software Supply Chain Security
@@ -1188,6 +1240,12 @@ sources:
       and Access Management Recommended Best Practices for Administrators*. 2023.
     year: 2023
     title: Identity and Access Management Recommended Best Practices for Administrators
+  cjeu-2022-case-c-184:
+    kind: law
+    citation: Court of Justice of the European Union. Judgment of 1 August 2022, *OT v Vyriausioji tarnybinės
+      etikos komisija*, C-184/20.
+    year: 2022
+    title: OT v Vyriausioji tarnybinės etikos komisija
   cjeu-2023-case-c-634:
     kind: web
     citation: Court of Justice of the European Union. *Case C-634/21, SCHUFA Holding (Scoring)*. Judgment
@@ -1200,6 +1258,12 @@ sources:
       of 27 February 2025.
     year: 2025
     title: Case C-203/22, Dun & Bradstreet Austria
+  cjeu-2025-case-c-413:
+    kind: law
+    citation: Court of Justice of the European Union. Judgment of 4 September 2025, *EDPS v SRB*, C-413/23
+      P.
+    year: 2025
+    title: EDPS v SRB
   cjeu-2026-case-c-250:
     kind: web
     citation: Court of Justice of the European Union. *Case C-250/25, Like Company v Google Ireland*.
@@ -1335,12 +1399,27 @@ sources:
       Individual Rank Learning Methods". *ACM SIGIR Conference*, 2009.
     year: 2009
     title: Reciprocal Rank Fusion Outperforms Condorcet and Individual Rank Learning Methods
+  coso-2013-internal-control:
+    kind: framework
+    citation: COSO. *Internal Control — Integrated Framework*. Committee of Sponsoring Organizations of
+      the Treadway Commission, 2013.
+    year: 2013
+    title: Internal Control — Integrated Framework
+    label: COSO Internal Control — Integrated Framework
+    aliases:
+    - COSO
   cottier-2025-llm-inference-prices:
     kind: article
     citation: Cottier, B. et al. "LLM Inference Prices Have Fallen Rapidly but Unequally Across Tasks".
       Epoch AI, 2025.
     year: 2025
     title: LLM Inference Prices Have Fallen Rapidly but Unequally Across Tasks
+  council-2026-digital-omnibus-mandate:
+    kind: web
+    citation: 'Council of the European Union. *Digital Omnibus: Council negotiating mandate*. Brussels,
+      21 October 2026.'
+    year: 2026
+    title: 'Digital Omnibus: Council negotiating mandate'
   council-of-europe-2024-framework-convention-artificial:
     kind: framework
     citation: Council of Europe. *Framework Convention on Artificial Intelligence and Human Rights, Democracy
@@ -1461,6 +1540,19 @@ sources:
     citation: Dahlquist, J. and Knight, R. *Principles of Finance*. OpenStax, 2022.
     year: 2022
     title: Principles of Finance
+  dallemule-2017-what-s-your:
+    kind: article
+    citation: DalleMule, L. and Davenport, T. H. "What's Your Data Strategy?". *Harvard Business Review*,
+      May–June 2017.
+    year: 2017
+    title: What's Your Data Strategy?
+  dama-dmbok-2r:
+    kind: book
+    citation: 'DAMA International. *DAMA-DMBOK: Data Management Body of Knowledge*, 2nd ed., revised.
+      Technics Publications, 2024.'
+    year: 2024
+    title: 'DAMA-DMBOK: Data Management Body of Knowledge'
+    label: DAMA-DMBOK
   dama-international-2017-dama-dmbok-data:
     kind: web
     citation: 'DAMA International. *DAMA-DMBOK: Data Management Body of Knowledge*. Technics Publications,
@@ -1473,6 +1565,10 @@ sources:
       Just Works". *FSE*, 2025.'
     year: 2025
     title: 'SmartNote: An LLM-Powered, Personalised Release Note Generator That Just Works'
+  datahub-project-datahub-documentation:
+    kind: documentation
+    citation: DataHub Project. *DataHub Documentation*. LF AI & Data Foundation.
+    title: DataHub Documentation
   datenschutzkonferenz-2025-orientierungshilfe-zu-datenschutzrechtlichen:
     kind: guideline
     citation: Datenschutzkonferenz. *Orientierungshilfe zu datenschutzrechtlichen Besonderheiten generativer
@@ -1496,6 +1592,11 @@ sources:
     citation: Davis, C. *Cloud Native Patterns*. Manning, 2019.
     year: 2019
     title: Cloud Native Patterns
+  dcam-3:
+    kind: framework
+    citation: EDM Council. *Data Management Capability Assessment Model (DCAM)*, version 3. EDM Council.
+    title: Data Management Capability Assessment Model (DCAM)
+    label: DCAM
   de-michele-2026-documentation-drift-ai:
     kind: article
     citation: De Michele, W. and Tantithamthavorn, K. "Documentation Drift in AI-Generated Pull Requests".
@@ -1703,6 +1804,35 @@ sources:
     label: EDPB Opinion 28/2024
     aliases:
     - Opinion 28/2024
+  edpb-guidelines-01-2022:
+    kind: guideline
+    citation: European Data Protection Board. *Guidelines 01/2022 on data subject rights — Right of access*.
+      EDPB, 2023.
+    year: 2023
+    title: Guidelines 01/2022 on data subject rights — Right of access
+  edpb-guidelines-01-2024:
+    kind: guideline
+    citation: European Data Protection Board. *Guidelines 1/2024 on processing of personal data based
+      on Article 6(1)(f) GDPR*. EDPB, 2024.
+    year: 2024
+    title: Guidelines 1/2024 on processing of personal data based on Article 6(1)(f) GDPR
+  edpb-guidelines-01-2025:
+    kind: guideline
+    citation: European Data Protection Board. *Guidelines 01/2025 on Pseudonymisation*. EDPB, 2025.
+    year: 2025
+    title: Guidelines 01/2025 on Pseudonymisation
+  edpb-guidelines-03-2022:
+    kind: guideline
+    citation: European Data Protection Board. *Guidelines 03/2022 on deceptive design patterns in social
+      media platform interfaces*, version 2.0. 2023.
+    year: 2023
+    title: Guidelines 03/2022 on deceptive design patterns in social media platform interfaces
+  edpb-guidelines-05-2021:
+    kind: guideline
+    citation: European Data Protection Board. *Guidelines 05/2021 on the interplay between Article 3 and
+      Chapter V of the GDPR*, version 2.0. 2023.
+    year: 2023
+    title: Guidelines 05/2021 on the interplay between Article 3 and Chapter V of the GDPR
   edpb-guidelines-9-2022:
     kind: guideline
     citation: European Data Protection Board. *Guidelines 9/2022 on personal data breach notification
@@ -1710,6 +1840,19 @@ sources:
     year: 2023
     title: Guidelines 9/2022 on personal data breach notification under GDPR
     label: EDPB Guidelines 9/2022
+  edpb-recommendations-01-2020:
+    kind: guideline
+    citation: European Data Protection Board. *Recommendations 01/2020 on measures that supplement transfer
+      tools*, version 2.0. 2021.
+    year: 2021
+    title: Recommendations 01/2020 on measures that supplement transfer tools
+  edrm:
+    kind: framework
+    citation: EDRM. *Electronic Discovery Reference Model*. EDRM, Duke Law.
+    title: Electronic Discovery Reference Model
+    label: EDRM
+    aliases:
+    - Electronic Discovery Reference Model
   eitel-porter-2025-governing-machine-how:
     kind: web
     citation: 'Eitel-Porter, R., Dongha, P. and Vogel, M. *Governing the Machine: How to Navigate the
@@ -1859,6 +2002,24 @@ sources:
       management*. Official Journal of the European Union, C/2025/3445, 2025.
     year: 2025
     title: Council Recommendation on an EU Blueprint for cyber crisis management
+  eu-com-2025-837-digital-omnibus:
+    kind: guideline
+    citation: 'European Commission. *Digital Omnibus: proposal for a regulation amending the GDPR, the
+      Data Act and other acts*. COM(2025) 837, November 2025.'
+    year: 2025
+    title: 'Digital Omnibus: proposal for a regulation amending the GDPR, the Data Act and other acts'
+    label: Digital Omnibus proposal
+  eu-decision-2021-914:
+    kind: law
+    citation: European Commission. *Implementing Decision (EU) 2021/914 on standard contractual clauses
+      for the transfer of personal data to third countries*. 2021.
+    year: 2021
+    title: Implementing Decision (EU) 2021/914 on standard contractual clauses for the transfer of personal
+      data to third countries
+    label: Standard contractual clauses
+    aliases:
+    - Implementing Decision (EU) 2021/914
+    - SCCs
   eu-digital-product-passport:
     kind: web
     citation: European Commission. *Digital Product Passport*. Single Market and Economy, 2026.
@@ -1874,6 +2035,15 @@ sources:
     label: Directive 2002/58/EC
     aliases:
     - ePrivacy Directive
+  eu-directive-2016-943:
+    kind: law
+    citation: Directive (EU) 2016/943 on the protection of undisclosed know-how and business information
+      (trade secrets). *Official Journal of the European Union*, 2016.
+    label: Trade Secrets Directive
+    year: 2016
+    title: Official Journal of the European Union
+    aliases:
+    - Directive (EU) 2016/943
   eu-directive-2019-790:
     kind: law
     citation: Directive (EU) 2019/790. *Directive on Copyright and Related Rights in the Digital Single
@@ -1918,12 +2088,31 @@ sources:
     url: https://eur-lex.europa.eu/eli/dir/2023/1791/oj
     aliases:
     - 'Energy Efficiency Directive'
+  eu-directive-2024-2831:
+    kind: law
+    citation: European Parliament and Council. *Directive (EU) 2024/2831 on improving working conditions
+      in platform work*. Official Journal of the EU, 2024.
+    year: 2024
+    title: Directive (EU) 2024/2831 on improving working conditions in platform work
+    label: Platform Work Directive
+    aliases:
+    - Directive (EU) 2024/2831
   eu-directive-2024-2853:
     kind: law
     citation: Directive (EU) 2024/2853 on liability for defective products. 2024.
     label: Directive (EU) 2024/2853
     year: 2024
     url: https://eur-lex.europa.eu/eli/dir/2024/2853/oj
+  eu-directive-2026-470:
+    kind: law
+    citation: European Parliament and Council. *Directive (EU) 2026/470 (Omnibus I) amending the sustainability
+      reporting and due diligence directives*. Official Journal of the EU, February 2026.
+    year: 2026
+    title: Directive (EU) 2026/470 (Omnibus I) amending the sustainability reporting and due diligence
+      directives
+    label: Omnibus I
+    aliases:
+    - Directive (EU) 2026/470
   eu-implementing-regulation-2024-2690:
     kind: law
     citation: Commission Implementing Regulation (EU) 2024/2690 laying down rules for the application
@@ -1938,6 +2127,16 @@ sources:
     aliases:
     - GDPR
     url: https://eur-lex.europa.eu/eli/reg/2016/679/oj
+  eu-regulation-2022-2065:
+    kind: law
+    citation: European Parliament and Council. *Regulation (EU) 2022/2065 (Digital Services Act)*. Official
+      Journal of the EU, 2022.
+    year: 2022
+    title: Regulation (EU) 2022/2065 (Digital Services Act)
+    label: Digital Services Act
+    aliases:
+    - DSA
+    - Regulation (EU) 2022/2065
   eu-regulation-2022-2554:
     kind: law
     citation: Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA).
@@ -1947,6 +2146,16 @@ sources:
     aliases:
     - 'Digital Operational Resilience Act'
     - 'DORA'
+  eu-regulation-2022-868:
+    kind: law
+    citation: European Parliament and Council. *Regulation (EU) 2022/868 (Data Governance Act)*. Official
+      Journal of the EU, 2022.
+    year: 2022
+    title: Regulation (EU) 2022/868 (Data Governance Act)
+    label: Data Governance Act
+    aliases:
+    - DGA
+    - Regulation (EU) 2022/868
   eu-regulation-2023-1230:
     kind: law
     citation: Regulation (EU) 2023/1230 on machinery. 2023.
@@ -2017,6 +2226,16 @@ sources:
     aliases:
     - Regulation (EU) 2024/1781
     - ESPR
+  eu-regulation-2025-327:
+    kind: law
+    citation: European Parliament and Council. *Regulation (EU) 2025/327 on the European Health Data Space*.
+      Official Journal of the EU, 2025.
+    year: 2025
+    title: Regulation (EU) 2025/327 on the European Health Data Space
+    label: European Health Data Space Regulation
+    aliases:
+    - EHDS
+    - Regulation (EU) 2025/327
   eu-regulation-2026-1744:
     kind: law
     citation: Regulation (EU) 2026/1744 of 8 July 2026 amending Regulations (EU) 2024/1689, (EU) 2018/1139
@@ -2167,6 +2386,12 @@ sources:
       2026.
     year: 2026
     title: Revised Guidance on Model Risk Management
+  fellegi-1969-theory-record-linkage:
+    kind: article
+    citation: Fellegi, I. P. and Sunter, A. B. "A Theory for Record Linkage". *Journal of the American
+      Statistical Association*, 64(328), 1969.
+    year: 1969
+    title: A Theory for Record Linkage
   fernandez-2013-security-patterns-practice:
     kind: book
     citation: 'Fernandez, E. B. *Security Patterns in Practice: Designing Secure Architectures Using Software
@@ -2382,6 +2607,17 @@ sources:
     citation: Fowler, M. "Strangler Fig Application". martinfowler.com, 2004, revised 2024.
     year: 2024
     title: Strangler Fig Application
+  franks-2025-records-information-management:
+    kind: book
+    citation: Franks, P. C. *Records and Information Management*, 3rd ed. ALA Neal-Schuman, 2025.
+    year: 2025
+    title: Records and Information Management
+  frcp-rule-37e:
+    kind: law
+    citation: United States Courts. *Federal Rules of Civil Procedure*, Rule 37(e). 2015 amendment.
+    year: 2015
+    title: Federal Rules of Civil Procedure
+    label: Federal Rules of Civil Procedure
   freeman-2009-growing-object-oriented:
     kind: book
     citation: Freeman, S. and Pryce, N. *Growing Object-Oriented Software, Guided by Tests*. Addison-Wesley,
@@ -2523,6 +2759,10 @@ sources:
     citation: Google Cloud. *Enterprise foundations blueprint*; documentation of Google Cloud Armor, Cloud
       Next Generation Firewall and Security Command Center.
     title: Enterprise foundations blueprint
+  google-cloud-knowledge-catalog-documentation:
+    kind: documentation
+    citation: Google Cloud. *Knowledge Catalog Documentation* (formerly Dataplex Universal Catalog).
+    title: Knowledge Catalog Documentation
   google-cloud-well-architected:
     kind: framework
     citation: 'Google Cloud. *Google Cloud Well-Architected Framework*. Consulted December 2026.'
@@ -2585,6 +2825,11 @@ sources:
     citation: Grigorik, I. *High Performance Browser Networking*. O’Reilly, 2013.
     year: 2013
     title: High Performance Browser Networking
+  gs1-general-specifications:
+    kind: standard
+    citation: GS1. *GS1 General Specifications*. GS1.
+    title: GS1 General Specifications
+    label: GS1 General Specifications
   gtig-2026-gtig-ai-threat:
     kind: article
     citation: 'Google Threat Intelligence Group. "GTIG AI Threat Tracker: Agentic Threat Activity Crosses
@@ -2738,6 +2983,12 @@ sources:
     citation: Huang, J. et al. "Large Language Models Cannot Self-Correct Reasoning Yet". *ICLR*, 2024.
     year: 2024
     title: Large Language Models Cannot Self-Correct Reasoning Yet
+  hubbard-2014-how-measure-anything:
+    kind: book
+    citation: 'Hubbard, D. W. *How to Measure Anything: Finding the Value of Intangibles in Business*,
+      3rd ed. Wiley, 2014.'
+    year: 2014
+    title: 'How to Measure Anything: Finding the Value of Intangibles in Business'
   hubbard-2023-how-measure-anything:
     kind: book
     citation: Hubbard, D. W. and Seiersen, R. *How to Measure Anything in Cybersecurity Risk*, 2nd ed.
@@ -2825,6 +3076,19 @@ sources:
     citation: Ibryam, B. and Huß, R. *Kubernetes Patterns*. O’Reilly, 2019.
     year: 2019
     title: Kubernetes Patterns
+  ico-2020-age-appropriate-design-code:
+    kind: guideline
+    citation: Information Commissioner's Office. *Age Appropriate Design Code*. ICO, 2020.
+    year: 2020
+    title: Age Appropriate Design Code
+    label: Age Appropriate Design Code
+    aliases:
+    - Children's Code
+  ico-anonymisation-guidance:
+    kind: guideline
+    citation: Information Commissioner's Office. *Anonymisation, pseudonymisation and privacy enhancing
+      technologies guidance*. ICO.
+    title: Anonymisation, pseudonymisation and privacy enhancing technologies guidance
   ict-scrm-2024-software-acquisition-guide:
     kind: guideline
     citation: 'ICT Supply Chain Risk Management Task Force. *Software Acquisition Guide for Government
@@ -2833,6 +3097,13 @@ sources:
     year: 2024
     title: 'Software Acquisition Guide for Government Enterprise Consumers: Software Assurance in the
       Cyber-Supply Chain Risk Management (C-SCRM) Lifecycle'
+  idsa-ram-4:
+    kind: framework
+    citation: International Data Spaces Association. *IDS Reference Architecture Model*, version 4. IDSA.
+    title: IDS Reference Architecture Model
+    label: IDS Reference Architecture Model
+    aliases:
+    - IDS-RAM
   iec-61508:
     kind: standard
     citation: IEC 61508:2010. *Functional safety of electrical/electronic/programmable electronic safety-related
@@ -2856,6 +3127,12 @@ sources:
       and control systems* (series). IEC, current parts.
     title: IEC 62443, Security for industrial automation and control systems
     label: IEC 62443
+  ieee-2883:
+    kind: standard
+    citation: IEEE. *IEEE Standard for Sanitizing Storage*. IEEE 2883-2022, 2022.
+    year: 2022
+    title: IEEE Standard for Sanitizing Storage
+    label: IEEE 2883
   ietf-2012-rfc-6749-oauth:
     kind: standard
     citation: 'IETF. *RFC 6749: The OAuth 2.0 Authorization Framework*. 2012.'
@@ -2887,6 +3164,12 @@ sources:
       of Defense*. 2020.'
     year: 2020
     title: 'The IIA''s Three Lines Model: An Update of the Three Lines of Defense'
+  iia-2024-global-internal-audit-standards:
+    kind: standard
+    citation: The Institute of Internal Auditors. *Global Internal Audit Standards*. IIA, 2024.
+    year: 2024
+    title: Global Internal Audit Standards
+    label: Global Internal Audit Standards
   iiba-2015-business-analysis-body:
     kind: web
     citation: International Institute of Business Analysis. *A Guide to the Business Analysis Body of
@@ -2941,6 +3224,46 @@ sources:
       Pipelines". arXiv 2606.09935, 2026.'
     year: 2026
     title: 'GitInject: Real-World Prompt Injection Attacks in AI-Powered CI/CD Pipelines'
+  iso-14721:
+    kind: standard
+    citation: ISO 14721:2025. *Space data and information transfer systems — Open archival information
+      system (OAIS) — Reference model*. ISO, 2025.
+    label: ISO 14721
+    edition: '2025'
+    year: 2025
+    title: Space data and information transfer systems — Open archival information system (OAIS) — Reference
+      model
+    aliases:
+    - OAIS
+  iso-15489-1:
+    kind: standard
+    citation: 'ISO 15489-1:2016. *Information and documentation — Records management — Part 1: Concepts
+      and principles*. ISO, 2016.'
+    label: ISO 15489-1
+    edition: '2016'
+    year: 2016
+    title: 'Information and documentation — Records management — Part 1: Concepts and principles'
+  iso-17442-1:
+    kind: standard
+    citation: 'ISO 17442-1:2020. *Financial services — Legal entity identifier (LEI) — Part 1: Assignment*.
+      ISO, 2020.'
+    label: ISO 17442-1
+    edition: '2020'
+    year: 2020
+    title: 'Financial services — Legal entity identifier (LEI) — Part 1: Assignment'
+    aliases:
+    - LEI
+  iso-19005-4:
+    kind: standard
+    citation: 'ISO 19005-4:2020. *Document management — Electronic document file format for long-term
+      preservation — Part 4: Use of ISO 32000-2 (PDF/A-4)*. ISO, 2020.'
+    label: ISO 19005-4
+    edition: '2020'
+    year: 2020
+    title: 'Document management — Electronic document file format for long-term preservation — Part 4:
+      Use of ISO 32000-2 (PDF/A-4)'
+    aliases:
+    - PDF/A-4
   iso-22301:
     kind: standard
     citation: ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*.
@@ -2966,6 +3289,15 @@ sources:
     year: 2018
     title: Risk Management — Guidelines
     url: https://www.iso.org/standard/31000
+  iso-3166-1:
+    kind: standard
+    citation: 'ISO 3166-1:2020. *Codes for the representation of names of countries and their subdivisions
+      — Part 1: Country code*. ISO, 2020.'
+    label: ISO 3166-1
+    edition: '2020'
+    year: 2020
+    title: 'Codes for the representation of names of countries and their subdivisions — Part 1: Country
+      code'
   iso-3691-4:
     kind: standard
     citation: 'ISO 3691-4:2023. *Industrial trucks — Safety requirements and verification — Part 4: Driverless
@@ -2982,6 +3314,14 @@ sources:
     citation: ISO. ISO 4217, *Codes for the representation of currencies*.
     title: Codes for the representation of currencies
     label: ISO 4217
+  iso-8000-8:
+    kind: standard
+    citation: 'ISO 8000-8:2015. *Data quality — Part 8: Information and data quality: Concepts and measuring*.
+      ISO, 2015.'
+    label: ISO 8000-8
+    edition: '2015'
+    year: 2015
+    title: 'Data quality — Part 8: Information and data quality: Concepts and measuring'
   iso-9241-210:
     kind: standard
     citation: ISO 9241-210:2019. *Ergonomics of human-system interaction — Part 210 — Human-centred design
@@ -2992,6 +3332,14 @@ sources:
     title: Ergonomics of human-system interaction — Part 210 — Human-centred design for interactive systems
     aliases:
     - ISO 9241-210
+  iso-iec-11179-1:
+    kind: standard
+    citation: 'ISO/IEC 11179-1:2023. *Information technology — Metadata registries (MDR) — Part 1: Framework*.
+      ISO, 2023.'
+    label: ISO/IEC 11179-1
+    edition: '2023'
+    year: 2023
+    title: 'Information technology — Metadata registries (MDR) — Part 1: Framework'
   iso-iec-19086-1:
     kind: standard
     citation: 'ISO/IEC 19086-1:2016. *Information Technology — Cloud Computing — Service Level Agreement (SLA) Framework — Part 1: Overview and Concepts*.'
@@ -3022,6 +3370,14 @@ sources:
     year: 2018
     title: 'Information Technology — Service Management — Part 1: Service Management System Requirements'
     url: https://www.iso.org/standard/70636.html
+  iso-iec-20889:
+    kind: standard
+    citation: ISO/IEC 20889:2018. *Privacy enhancing data de-identification terminology and classification
+      of techniques*. ISO, 2018.
+    label: ISO/IEC 20889
+    edition: '2018'
+    year: 2018
+    title: Privacy enhancing data de-identification terminology and classification of techniques
   iso-iec-21031:
     kind: standard
     citation: ISO/IEC 21031:2024. *Information Technology — Software Carbon Intensity (SCI) Specification*.
@@ -3088,6 +3444,15 @@ sources:
     url: https://www.iso.org/standard/78176.html
     aliases:
     - ISO/IEC 25010
+  iso-iec-25012:
+    kind: standard
+    citation: ISO/IEC 25012:2008. *Software engineering — Software product Quality Requirements and Evaluation
+      (SQuaRE) — Data quality model*. ISO, 2008.
+    label: ISO/IEC 25012
+    edition: '2008'
+    year: 2008
+    title: Software engineering — Software product Quality Requirements and Evaluation (SQuaRE) — Data
+      quality model
   iso-iec-25059:
     kind: standard
     citation: ISO/IEC 25059:2023, *Software engineering — Systems and software Quality Requirements and
@@ -3151,6 +3516,14 @@ sources:
     year: 2025
     title: Information Security, Cybersecurity and Privacy Protection — Code of Practice for Protection of PII in Public Clouds Acting as PII Processors
     url: https://www.iso.org/standard/27018
+  iso-iec-27031:
+    kind: standard
+    citation: ISO/IEC 27031:2025. *Cybersecurity — Information and communication technology readiness
+      for business continuity*. ISO, 2025.
+    label: ISO/IEC 27031
+    edition: '2025'
+    year: 2025
+    title: Cybersecurity — Information and communication technology readiness for business continuity
   iso-iec-27035-1:
     kind: standard
     citation: 'International Organization for Standardization. *ISO/IEC 27035-1:2023 Information technology
@@ -3184,6 +3557,14 @@ sources:
     year: 2012
     title: Information technology — Security techniques — Guidelines for identification, collection, acquisition
       and preservation of digital evidence
+  iso-iec-27040:
+    kind: standard
+    citation: ISO/IEC 27040:2024. *Information technology — Security techniques — Storage security*. ISO,
+      2024.
+    label: ISO/IEC 27040
+    edition: '2024'
+    year: 2024
+    title: Information technology — Security techniques — Storage security
   iso-iec-27041:
     kind: standard
     citation: ISO/IEC 27041:2015. *Guidance on assuring suitability and adequacy of incident investigative
@@ -3255,6 +3636,15 @@ sources:
     title: Information Technology — Governance of IT for the Organization
     aliases:
     - ISO/IEC 38500
+  iso-iec-38505-1:
+    kind: standard
+    citation: 'ISO/IEC 38505-1:2026. *Information technology — Governance of data — Part 1: Application
+      of ISO/IEC 38500 to the governance of data*. ISO, 2026.'
+    label: ISO/IEC 38505-1
+    edition: '2026'
+    year: 2026
+    title: 'Information technology — Governance of data — Part 1: Application of ISO/IEC 38500 to the
+      governance of data'
   iso-iec-38507:
     kind: standard
     citation: ISO/IEC 38507:2022. *Information technology — Governance of IT — Governance implications
@@ -3299,6 +3689,15 @@ sources:
     aliases:
     - ISO/IEC 42006
     url: https://www.iso.org/standard/42006
+  iso-iec-5259-2:
+    kind: standard
+    citation: 'ISO/IEC 5259-2:2024. *Artificial intelligence — Data quality for analytics and machine
+      learning — Part 2: Data quality measures*. ISO, 2024.'
+    label: ISO/IEC 5259-2
+    edition: '2024'
+    year: 2024
+    title: 'Artificial intelligence — Data quality for analytics and machine learning — Part 2: Data quality
+      measures'
   iso-iec-5259-series:
     kind: standard
     citation: ISO/IEC 5259 series. *Artificial intelligence — Data quality for analytics and machine learning
@@ -3316,6 +3715,14 @@ sources:
     title: Information technology — Artificial intelligence — AI system life cycle processes
     aliases:
     - ISO/IEC 5338
+  iso-iec-8183:
+    kind: standard
+    citation: ISO/IEC 8183:2023. *Information technology — Artificial intelligence — Data life cycle framework*.
+      ISO, 2023.
+    label: ISO/IEC 8183
+    edition: '2023'
+    year: 2023
+    title: Information technology — Artificial intelligence — Data life cycle framework
   iso-iec-9075:
     kind: standard
     citation: ISO/IEC 9075. *Information technology — Database languages — SQL*. System-versioned temporal
@@ -3775,6 +4182,12 @@ sources:
       Symposium on Security and Privacy*, 2023.'
     year: 2023
     title: 'SoK: Taxonomy of Attacks on Open-Source Software Supply Chains'
+  ladley-2019-data-governance-how:
+    kind: book
+    citation: 'Ladley, J. *Data Governance: How to Design, Deploy, and Sustain an Effective Data Governance
+      Program*, 2nd ed. Academic Press, 2019.'
+    year: 2019
+    title: 'Data Governance: How to Design, Deploy, and Sustain an Effective Data Governance Program'
   lakshmanan-2020-machine-learning-design:
     kind: book
     citation: Lakshmanan, V., Robinson, S. and Munn, M. *Machine Learning Design Patterns*. O'Reilly Media,
@@ -3792,6 +4205,12 @@ sources:
       of the ACM* 21(7), 1978.
     year: 1978
     title: Communications of the ACM
+  laney-2018-infonomics-how-monetize:
+    kind: book
+    citation: 'Laney, D. B. *Infonomics: How to Monetize, Manage, and Measure Information as an Asset
+      for Competitive Advantage*. Routledge, 2018.'
+    year: 2018
+    title: 'Infonomics: How to Monetize, Manage, and Measure Information as an Asset for Competitive Advantage'
   lankhorst-2017-enterprise-architecture-work:
     kind: book
     citation: 'Lankhorst, M. et al. *Enterprise Architecture at Work: Modelling, Communication and Analysis*.
@@ -3932,12 +4351,28 @@ sources:
       at Scale". arXiv 2601.10338, 2026.'
     year: 2026
     title: 'Agent Skills in the Wild: An Empirical Study of Security Vulnerabilities at Scale'
+  longpre-2024-consent-crisis-rapid:
+    kind: article
+    citation: 'Longpre, S. et al. "Consent in Crisis: The Rapid Decline of the AI Data Commons". *NeurIPS
+      Datasets and Benchmarks Track*, 2024.'
+    year: 2024
+    title: 'Consent in Crisis: The Rapid Decline of the AI Data Commons'
   lopopolo-2026-harness-engineering-leveraging:
     kind: article
     citation: 'Lopopolo, R. "Harness Engineering: Leveraging Codex in an Agent-First World". OpenAI, 11
       February 2026.'
     year: 2026
     title: 'Harness Engineering: Leveraging Codex in an Agent-First World'
+  loshin-2009-master-data-management:
+    kind: book
+    citation: Loshin, D. *Master Data Management*. Morgan Kaufmann, 2009.
+    year: 2009
+    title: Master Data Management
+  loshin-2010-practitioner-s-data:
+    kind: book
+    citation: Loshin, D. *The Practitioner's Guide to Data Quality Improvement*. Morgan Kaufmann, 2010.
+    year: 2010
+    title: The Practitioner's Guide to Data Quality Improvement
   lu-2023-responsible-ai-best:
     kind: book
     citation: 'Lu, Q., Zhu, L., Whittle, J. and Xu, X. *Responsible AI: Best Practices for Creating Trustworthy
@@ -4194,6 +4629,12 @@ sources:
     kind: documentation
     citation: 'Workflow engines: AWS Step Functions, Azure Durable Functions and the Durable Task framework,
       Cadence, Camunda, DBOS, Flowable, Google Cloud Workflows, Inngest, Restate, Temporal.'
+  marr-2021-data-strategy-how:
+    kind: book
+    citation: 'Marr, B. *Data Strategy: How to Profit from a World of Big Data, Analytics and Artificial
+      Intelligence*, 2nd ed. Kogan Page, 2021.'
+    year: 2021
+    title: 'Data Strategy: How to Profit from a World of Big Data, Analytics and Artificial Intelligence'
   martin-2002-agile-software-development:
     kind: book
     citation: 'Martin, R. C. *Agile Software Development: Principles, Patterns, and Practices*. Pearson,
@@ -4271,6 +4712,12 @@ sources:
       Software Quality". *MSR*, 2014.
     year: 2014
     title: The Impact of Code Review Coverage and Code Review Participation on Software Quality
+  mehrabi-2021-survey-bias-fairness:
+    kind: article
+    citation: Mehrabi, N. et al. "A Survey on Bias and Fairness in Machine Learning". *ACM Computing Surveys*
+      54(6), 2021.
+    year: 2021
+    title: A Survey on Bias and Fairness in Machine Learning
   memory-for-agents:
     kind: documentation
     citation: 'Memory for agents, from their documentation: Cognee, Graphiti and Zep, Letta, Mem0.'
@@ -4388,6 +4835,14 @@ sources:
       benchmark*; documentation of Azure Web Application Firewall, Azure Firewall, Microsoft Entra ID
       and Microsoft Entra External ID.
     title: Microsoft Cybersecurity Reference Architectures
+  microsoft-microsoft-purview-data:
+    kind: documentation
+    citation: Microsoft. *Microsoft Purview Data Map Documentation*. Microsoft Learn.
+    title: Microsoft Purview Data Map Documentation
+  microsoft-microsoft-purview-documentation:
+    kind: documentation
+    citation: Microsoft. *Microsoft Purview Documentation*. Microsoft Learn.
+    title: Microsoft Purview Documentation
   microsoft-microsoft-rest-api:
     kind: guideline
     citation: Microsoft. *Microsoft REST API Guidelines*. github.com/microsoft/api-guidelines.
@@ -4472,6 +4927,12 @@ sources:
     citation: MITRE. *MITRE Engage*. Current version.
     title: MITRE Engage
     label: MITRE Engage
+  mlcommons-2024-croissant:
+    kind: standard
+    citation: MLCommons. *Croissant Format Specification*, version 1.0. 2024.
+    year: 2024
+    title: Croissant Format Specification
+    label: Croissant
   model-context-protocol-2026-mcp-apps:
     kind: specification
     citation: Model Context Protocol. "MCP Apps". Extension documentation, 2026.
@@ -4502,6 +4963,13 @@ sources:
     citation: Molyneaux, I. *The Art of Application Performance Testing*. O’Reilly, 2009.
     year: 2009
     title: The Art of Application Performance Testing
+  moreq2010:
+    kind: standard
+    citation: 'DLM Forum. *MoReq2010: Modular Requirements for Records Systems*. DLM Forum Foundation,
+      2011.'
+    year: 2011
+    title: 'MoReq2010: Modular Requirements for Records Systems'
+    label: MoReq2010
   morris-2023-text-embeddings-reveal:
     kind: article
     citation: Morris, J. X. et al. "Text Embeddings Reveal (Almost) As Much As Text". *EMNLP*, 2023.
@@ -4514,6 +4982,17 @@ sources:
     year: 2025
     title: 'Infrastructure as Code: Designing and Delivering Dynamic Systems for the Cloud Age'
     url: https://www.thoughtworks.com/insights/books/infrastructure-as-code-3rd-ed
+  morrow-2021-be-data-literate:
+    kind: book
+    citation: 'Morrow, J. *Be Data Literate: The Data Literacy Skills Everyone Needs to Succeed*. Kogan
+      Page, 2021.'
+    year: 2021
+    title: 'Be Data Literate: The Data Literacy Skills Everyone Needs to Succeed'
+  moses-2022-data-quality-fundamentals:
+    kind: book
+    citation: Moses, B., Gavish, L. and Vorwerck, M. *Data Quality Fundamentals*. O'Reilly Media, 2022.
+    year: 2022
+    title: Data Quality Fundamentals
   mqtt-5-0:
     kind: standard
     citation: OASIS. *MQTT Version 5.0*. OASIS Standard, 2019.
@@ -4553,6 +5032,12 @@ sources:
     year: 2022
     title: 'Collaboration Challenges in Building ML-Enabled Systems: Communication, Documentation, Engineering,
       and Process'
+  narayanan-2008-robust-de-anonymization:
+    kind: article
+    citation: Narayanan, A. and Shmatikov, V. "Robust De-anonymization of Large Sparse Datasets". *IEEE
+      Symposium on Security and Privacy*, 2008.
+    year: 2008
+    title: Robust De-anonymization of Large Sparse Datasets
   narayanan-2024-ai-snake-oil:
     kind: book
     citation: 'Narayanan, A. and Kapoor, S. *AI Snake Oil: What Artificial Intelligence Can Do, What It
@@ -4757,6 +5242,13 @@ sources:
       (OSCAL)*. NIST, current version.
     title: Open Security Controls Assessment Language (OSCAL)
     label: OSCAL
+  nist-sp-1800-11:
+    kind: standard
+    citation: 'NIST. *Data Integrity: Recovering from Ransomware and Other Destructive Events*. SP 1800-11,
+      2020.'
+    year: 2020
+    title: 'Data Integrity: Recovering from Ransomware and Other Destructive Events'
+    label: NIST SP 1800-11
   nist-sp-1800-35:
     kind: guideline
     citation: National Cybersecurity Center of Excellence. *Implementing a Zero Trust Architecture*. NIST
@@ -4792,6 +5284,13 @@ sources:
     label: NIST SP 800-115
     aliases:
     - SP 800-115
+  nist-sp-800-122:
+    kind: standard
+    citation: NIST SP 800-122. *Guide to Protecting the Confidentiality of Personally Identifiable Information
+      (PII)*. National Institute of Standards and Technology, 2010.
+    label: NIST SP 800-122
+    year: 2010
+    title: Guide to Protecting the Confidentiality of Personally Identifiable Information (PII)
   nist-sp-800-123:
     kind: guideline
     citation: 'NIST SP 800-123. *Guide to General Server Security*. National Institute of Standards and Technology, 2008.'
@@ -4853,6 +5352,13 @@ sources:
     label: NIST SP 800-167
     aliases:
     - SP 800-167
+  nist-sp-800-175b-r1:
+    kind: standard
+    citation: 'NIST. *Guideline for Using Cryptographic Standards in the Federal Government: Cryptographic
+      Mechanisms*. SP 800-175B Rev. 1, 2020.'
+    year: 2020
+    title: 'Guideline for Using Cryptographic Standards in the Federal Government: Cryptographic Mechanisms'
+    label: NIST SP 800-175B
   nist-sp-800-181r1:
     kind: framework
     citation: Petersen, R., Santos, D., Wetzel, K., Smith, M. and Witte, G. *Workforce Framework for Cybersecurity
@@ -4893,6 +5399,12 @@ sources:
     year: 2020
     title: Zero Trust Architecture
     url: https://doi.org/10.6028/NIST.SP.800-207
+  nist-sp-800-209:
+    kind: standard
+    citation: NIST. *Security Guidelines for Storage Infrastructure*. SP 800-209, 2020.
+    year: 2020
+    title: Security Guidelines for Storage Infrastructure
+    label: NIST SP 800-209
   nist-sp-800-215:
     kind: standard
     citation: 'Chandramouli, R. and Butcher, Z. *Guide to a Secure Enterprise Network Landscape*. NIST Special Publication 800-215. National Institute of Standards and Technology, 2022.'
@@ -4978,6 +5490,20 @@ sources:
     year: 2020
     title: 'NIST SP 800-57 Part 1 Rev. 5: Recommendation for Key Management: Part 1 – General'
     url: https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final
+  nist-sp-800-57p2:
+    kind: standard
+    citation: 'NIST. *Recommendation for Key Management: Part 2 — Best Practices for Key Management Organizations*.
+      SP 800-57 Part 2 Rev. 1, 2019.'
+    year: 2019
+    title: 'Recommendation for Key Management: Part 2 — Best Practices for Key Management Organizations'
+    label: NIST SP 800-57 Part 2
+  nist-sp-800-60v1r1:
+    kind: standard
+    citation: NIST SP 800-60 Vol. 1 Rev. 1. *Guide for Mapping Types of Information and Information Systems
+      to Security Categories*. National Institute of Standards and Technology, 2008.
+    label: NIST SP 800-60
+    year: 2008
+    title: Guide for Mapping Types of Information and Information Systems to Security Categories
   nist-sp-800-61r3:
     kind: guideline
     citation: 'Nelson, A., Rekhi, S., Souppaya, M. and Scarfone, K. *Incident Response Recommendations
@@ -5133,6 +5659,12 @@ sources:
     label: OCSF
     aliases:
     - Open Cybersecurity Schema Framework
+  odi-2021-data-ethics-canvas:
+    kind: framework
+    citation: Open Data Institute. *Data Ethics Canvas*. ODI, 2021.
+    year: 2021
+    title: Data Ethics Canvas
+    label: Data Ethics Canvas
   oecd-2022-oecd-framework-classification:
     kind: framework
     citation: OECD. *OECD Framework for the Classification of AI Systems*. OECD Digital Economy Papers,
@@ -5148,6 +5680,14 @@ sources:
     label: OECD AI Principles
     aliases:
     - OECD
+  oecd-privacy-guidelines:
+    kind: guideline
+    citation: OECD. *Recommendation of the Council concerning Guidelines Governing the Protection of Privacy
+      and Transborder Flows of Personal Data*. OECD, 2013.
+    year: 2013
+    title: Recommendation of the Council concerning Guidelines Governing the Protection of Privacy and
+      Transborder Flows of Personal Data
+    label: OECD Privacy Guidelines
   ofac-2021-ransomware-advisory:
     kind: web
     citation: U.S. Department of the Treasury, Office of Foreign Assets Control. *Updated Advisory on
@@ -5176,6 +5716,12 @@ sources:
     label: OWASP Top 10 for LLM Applications
     aliases:
     - Top 10 for LLM Applications
+  olesen-bagneux-2023-enterprise-data-catalog:
+    kind: book
+    citation: 'Olesen-Bagneux, O. *The Enterprise Data Catalog: Improve Data Discovery, Ensure Data Governance,
+      and Enable Innovation*. O''Reilly Media, 2023.'
+    year: 2023
+    title: 'The Enterprise Data Catalog: Improve Data Discovery, Ensure Data Governance, and Enable Innovation'
   olewicki-2024-impact-llm-based:
     kind: article
     citation: 'Olewicki, D. et al. "Impact of LLM-based Review Comment Generation in Practice: A Mixed
@@ -5292,6 +5838,11 @@ sources:
     citation: OpenID Foundation. *Shared Signals Framework*, *Continuous Access Evaluation Profile* and
       *Risk Incident Sharing and Coordination Profile*. Current versions.
     title: Shared Signals Framework
+  openlineage-specification:
+    kind: standard
+    citation: OpenLineage. *OpenLineage Specification*. LF AI and Data Foundation.
+    title: OpenLineage Specification
+    label: OpenLineage
   openssf-2023-concise-guide-developing:
     kind: guideline
     citation: Open Source Security Foundation. *Concise Guide for Developing More Secure Software*. OpenSSF,
@@ -5733,6 +6284,12 @@ sources:
       Assistants". arXiv 2602.00180, 2026.'
     year: 2026
     title: 'Spec-Driven Development: From Code to Contract in the Age of AI Coding Assistants'
+  plotkin-2020-data-stewardship-actionable:
+    kind: book
+    citation: 'Plotkin, D. *Data Stewardship: An Actionable Guide to Effective Data Management and Data
+      Governance*, 2nd ed. Academic Press, 2020.'
+    year: 2020
+    title: 'Data Stewardship: An Actionable Guide to Effective Data Management and Data Governance'
   pmi-2021-pmbok-guide-7:
     kind: guideline
     citation: Project Management Institute. *The Standard for Project Management and A Guide to the Project
@@ -5793,6 +6350,12 @@ sources:
       version. 2025.
     year: 2025
     title: EU Model Contractual Clauses for the Procurement of AI
+  pushkarna-2022-data-cards-purposeful:
+    kind: article
+    citation: 'Pushkarna, M., Zaldivar, A. and Kjartansson, O. "Data Cards: Purposeful and Transparent
+      Dataset Documentation for Responsible AI". *ACM FAccT*, 2022.'
+    year: 2022
+    title: 'Data Cards: Purposeful and Transparent Dataset Documentation for Responsible AI'
   qian-2024-chatdev-communicative-agents:
     kind: article
     citation: 'Qian, C. et al. "ChatDev: Communicative Agents for Software Development". *ACL*, 2024.'
@@ -5862,6 +6425,11 @@ sources:
       Exploit in a Production LLM System". arXiv 2509.10540, 2025.'
     year: 2025
     title: 'EchoLeak: The First Real-World Zero-Click Prompt Injection Exploit in a Production LLM System'
+  redman-2016-getting-front-data:
+    kind: book
+    citation: 'Redman, T. C. *Getting in Front on Data: Who Does What*. Technics Publications, 2016.'
+    year: 2016
+    title: 'Getting in Front on Data: Who Does What'
   reilly-2022-staff-engineer-s:
     kind: book
     citation: Reilly, T. *The Staff Engineer's Path*. O'Reilly Media, 2022.
@@ -6440,6 +7008,26 @@ sources:
     year: 2023
     title: Cybersecurity Risk Management, Strategy, Governance, and Incident Disclosure
     label: SEC cybersecurity disclosure rule
+  sedona-2018-principles-3:
+    kind: article
+    citation: 'The Sedona Conference. "The Sedona Principles, Third Edition: Best Practices, Recommendations
+      & Principles for Addressing Electronic Document Production". *The Sedona Conference Journal* 19,
+      2018.'
+    year: 2018
+    title: 'The Sedona Principles, Third Edition: Best Practices, Recommendations & Principles for Addressing
+      Electronic Document Production'
+  sedona-2019-defensible-disposition:
+    kind: article
+    citation: The Sedona Conference. "Commentary on Defensible Disposition". *The Sedona Conference Journal*
+      20, 2019.
+    year: 2019
+    title: Commentary on Defensible Disposition
+  sedona-2019-legal-holds:
+    kind: article
+    citation: 'The Sedona Conference. "Commentary on Legal Holds, Second Edition: The Trigger & The Process".
+      *The Sedona Conference Journal* 20, 2019.'
+    year: 2019
+    title: 'Commentary on Legal Holds, Second Edition: The Trigger & The Process'
   seemann-2022-code-that-fits:
     kind: book
     citation: 'Seemann, M. *Code That Fits in Your Head: Heuristics for Software Engineering*. Addison-Wesley,
@@ -6452,6 +7040,12 @@ sources:
       Standard for Java*. Carnegie Mellon University, current editions.
     title: SEI CERT C Coding Standard
     label: SEI CERT coding standards
+  seiner-2014-non-invasive-data:
+    kind: book
+    citation: 'Seiner, R. S. *Non-Invasive Data Governance: The Path of Least Resistance and Greatest
+      Success*. Technics Publications, 2014.'
+    year: 2014
+    title: 'Non-Invasive Data Governance: The Path of Least Resistance and Greatest Success'
   sekaran-2026-why-microvms-architecture:
     kind: article
     citation: 'Sekaran, S. and Gumbley, C. "Why MicroVMs: The Architecture Behind Docker Sandboxes". Docker
@@ -6571,6 +7165,10 @@ sources:
     citation: Smart, J. F. *BDD in Action*. Manning, 2015.
     year: 2015
     title: BDD in Action
+  snia-dictionary:
+    kind: documentation
+    citation: SNIA. *SNIA Dictionary*. Storage Networking Industry Association.
+    title: SNIA Dictionary
   soc-cmm:
     kind: framework
     citation: 'van Os, R. *SOC-CMM: Security Operations Center Capability Maturity Model*. Current version.'
@@ -6718,6 +7316,12 @@ sources:
       2007.'
     year: 2007
     title: 'Fuzzing: Brute Force Vulnerability Discovery'
+  sweeney-2002-k-anonymity-model:
+    kind: article
+    citation: 'Sweeney, L. "k-Anonymity: A Model for Protecting Privacy". *International Journal of Uncertainty,
+      Fuzziness and Knowledge-Based Systems*, 10(5), 2002.'
+    year: 2002
+    title: 'k-Anonymity: A Model for Protecting Privacy'
   systemd-documentation:
     kind: web
     citation: 'systemd project. *systemd System and Service Manager*, documentation. Consulted December 2026.'
@@ -6966,6 +7570,10 @@ sources:
       Threat". 23 June 2026.
     year: 2026
     title: OpenClaw's Skill Marketplace and the Emerging AI Supply Chain Threat
+  unity-catalog-unity-catalog-documentation:
+    kind: documentation
+    citation: Unity Catalog. *Unity Catalog Documentation*. LF AI & Data Foundation.
+    title: Unity Catalog Documentation
   universal-commerce-protocol-2026:
     kind: specification
     citation: Universal Commerce Protocol. Specification, Google and partners. 2026.
@@ -7082,6 +7690,22 @@ sources:
     aliases:
     - WCAG
     - Web Content Accessibility Guidelines
+  w3c-dcat-3:
+    kind: standard
+    citation: W3C. *Data Catalog Vocabulary (DCAT) — Version 3*. W3C Recommendation, 2024.
+    year: 2024
+    title: Data Catalog Vocabulary (DCAT) — Version 3
+    label: DCAT
+    aliases:
+    - Data Catalog Vocabulary
+  w3c-prov-dm:
+    kind: standard
+    citation: 'W3C. *PROV-DM: The PROV Data Model*. W3C Recommendation, 2013.'
+    year: 2013
+    title: 'PROV-DM: The PROV Data Model'
+    label: PROV-DM
+    aliases:
+    - W3C PROV
   w3c-webauthn-level-2:
     kind: standard
     citation: 'W3C. *Web Authentication: An API for accessing Public Key Credentials, Level 2*. W3C Recommendation,
@@ -7091,6 +7715,12 @@ sources:
     label: WebAuthn
     aliases:
     - Web Authentication
+  wang-1996-beyond-accuracy-what:
+    kind: article
+    citation: 'Wang, R. Y. and Strong, D. M. "Beyond Accuracy: What Data Quality Means to Data Consumers".
+      *Journal of Management Information Systems*, 12(4), 1996.'
+    year: 1996
+    title: 'Beyond Accuracy: What Data Quality Means to Data Consumers'
   wang-2026-who-pays-price:
     kind: article
     citation: Wang, Z., Li, Y. et al. "Who Pays the Price? Stakeholder-Centric Prompt Injection Benchmarking
@@ -7183,6 +7813,12 @@ sources:
       2020.
     year: 2020
     title: Software Engineering at Google
+  wixom-2023-data-is-everybody:
+    kind: book
+    citation: 'Wixom, B. H., Beath, C. M. and Owens, L. *Data Is Everybody''s Business: The Fundamentals
+      of Data Monetization*. MIT Press, 2023.'
+    year: 2023
+    title: 'Data Is Everybody''s Business: The Fundamentals of Data Monetization'
   wlaschin-2018-domain-modeling-made:
     kind: book
     citation: Wlaschin, S. *Domain Modeling Made Functional*. Pragmatic Bookshelf, 2018. Recommended reading.
@@ -7213,6 +7849,26 @@ sources:
     citation: Wooldridge, M. *An Introduction to MultiAgent Systems*, 2nd ed. Wiley, 2009.
     year: 2009
     title: An Introduction to MultiAgent Systems
+  wp29-wp216:
+    kind: guideline
+    citation: Article 29 Working Party. *Opinion 05/2014 on Anonymisation Techniques*. WP216, 2014.
+    year: 2014
+    title: Opinion 05/2014 on Anonymisation Techniques
+    label: WP216
+  wp29-wp248:
+    kind: guideline
+    citation: Article 29 Working Party. *Guidelines on Data Protection Impact Assessment*. WP248 rev.01,
+      2017, endorsed by the EDPB.
+    year: 2017
+    title: Guidelines on Data Protection Impact Assessment
+    label: WP248
+  wp29-wp249:
+    kind: guideline
+    citation: Article 29 Data Protection Working Party. *Opinion 2/2017 on data processing at work* (WP
+      249). 2017.
+    year: 2017
+    title: Opinion 2/2017 on data processing at work
+    label: WP 249
   wu-2023-autogen-enabling-next:
     kind: article
     citation: 'Wu, Q. et al. "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation".

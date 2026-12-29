@@ -40,6 +40,7 @@ terms:
     - rebac
     reviewed: 2026-12-29
     book_definitions:
+      DG: Attribute-based access control
       SA: 'Attribute-based access control: authorization decided from attributes of the principal, resource
         and context.'
   abstraction:
@@ -105,6 +106,13 @@ terms:
     note: Permissions are applied before any passage reaches the prompt; filtering the model's answer afterwards
       is too late.
     reviewed: 2026-12-29
+  access-reviews:
+    term: Access Reviews
+    definition: An access review, or recertification, is the periodic confirmation by an accountable person
+      that each access right to a data set is still needed.
+    source: book:DG:12.4.3
+    areas:
+    - data
   accessibility:
     term: Accessibility
     definition: The degree to which people with different abilities can use the experience.
@@ -157,6 +165,16 @@ terms:
     - architecture
     note: One named owner per principle, decision or control; a committee is not accountable.
     reviewed: 2026-12-29
+    book_definitions:
+      DG: Accountability for data means that one named person answers for the decisions about a data set and
+        for their consequences.
+  accuracy:
+    term: Accuracy
+    definition: Accuracy is the degree to which data correctly represents the real-world object or event
+      it describes.
+    source: book:DG:7.1.2
+    areas:
+    - data
   acl:
     term: ACL
     definition: 'Access control list: the set of permissions attached to a resource or a network path.'
@@ -372,6 +390,19 @@ terms:
       source: book:AIG:8.5.4
     note: 'Not access or occasional use: adoption is regular use with a better result.'
     reviewed: 2026-12-28
+  adoption-indicators:
+    term: Adoption Indicators
+    definition: Adoption indicators measure how much people actually use governance services, such as
+      the catalog, the glossary and the request processes.
+    source: book:DG:22.1.5
+    areas:
+    - data
+  adoption-measures:
+    term: Adoption Measures
+    definition: Adoption measures track how many people use the catalog and for what.
+    source: book:DG:5.5.4
+    areas:
+    - data
   adr-acronym:
     term: ADR
     definition: Architecture decision record
@@ -878,6 +909,9 @@ terms:
     areas:
     - ai
     - governance-compliance
+    book_definitions:
+      DG: AI literacy is the ability of staff to understand how AI systems use data, what they can do and which
+        rules apply.
   ai-management-system:
     term: AI management system
     definition: The policies, objectives, processes and reviews with which an organization directs its
@@ -1183,6 +1217,9 @@ terms:
     note: Anonymized data falls outside the GDPR only when re-identification is no longer reasonably likely;
       otherwise it is still personal data.
     reviewed: 2026-12-29
+    book_definitions:
+      DG: Anonymization is the processing of personal data so that people can no longer be identified by any
+        means reasonably likely to be used.
   answer-cache:
     term: Answer cache
     definition: A store that returns an earlier answer if a request is regarded as equal, by text (exact)
@@ -1416,6 +1453,20 @@ terms:
     note: Reduces redundant, low-value and at-risk applications; benefits count only once systems are switched
       off.
     reviewed: 2026-12-29
+  application-retirement:
+    term: Application Retirement
+    definition: Application retirement switches off a system after moving its required data to an archive
+      or a successor, and ends its contracts and infrastructure.
+    source: book:DG:23.4.2
+    areas:
+    - data
+  application-retirement-archives:
+    term: Application Retirement Archives
+    definition: An application retirement archive keeps the data of a decommissioned system, in readable
+      form, for as long as retention requires.
+    source: book:DG:15.3.4
+    areas:
+    - data
   application-security:
     term: Application security
     definition: The set of controls that authenticate callers, authorize each requested resource, validate
@@ -1826,6 +1877,20 @@ terms:
     book_definitions:
       EA: A high-level description of the target, the outcomes it serves and the case for change, used to secure
         stakeholder agreement.
+  archive-versus-backup:
+    term: Archive versus Backup
+    definition: An archive keeps data for retention and retrieval. A backup keeps copies for recovery
+      after loss.
+    source: book:DG:15.3.2
+    areas:
+    - data
+  archiving:
+    term: Archiving
+    definition: Archiving moves data out of active use into a separate store, where it is kept for retention,
+      legal or historical needs.
+    source: book:DG:15.3.1
+    areas:
+    - data
   arid:
     term: ARID
     definition: 'Active Reviews for Intermediate Designs: a review in which future users of an incomplete
@@ -1919,6 +1984,13 @@ terms:
     note: Recognized by its effect on structure; a requirement can be important without being architecturally
       significant.
     reviewed: 2026-12-29
+  assessment-frameworks:
+    term: Assessment Frameworks
+    definition: Assessment frameworks are published models that define the capabilities and levels against
+      which data management maturity is scored.
+    source: book:DG:22.5.2
+    areas:
+    - data
   assume-breach:
     term: Assume breach
     definition: A design stance that asks what an attacker who controls a component can reach next, and
@@ -1963,6 +2035,13 @@ terms:
         and the SoA before accepting the evidence.
     note: Covers a stated scope and period; a provider's certificate does not prove the solution's own configuration.
     reviewed: 2026-12-29
+  assurance-over-processors:
+    term: Assurance over Processors
+    definition: Assurance over processors is the set of checks that give the enterprise confidence that
+      third parties process its data as agreed.
+    source: book:DG:21.3.4
+    areas:
+    - data
   asvs-acronym:
     term: ASVS
     definition: Application Security Verification Standard
@@ -2235,6 +2314,20 @@ terms:
     source: book:AIG:11.3.3
     areas:
     - ai
+  automated-discovery:
+    term: Automated Discovery
+    definition: Automated discovery is the use of tools to find data stores and their contents by connecting
+      to systems and scanning them.
+    source: book:DG:5.1.3
+    areas:
+    - data
+  automating-requests:
+    term: Automating Requests
+    definition: Automating requests uses workflows and system integrations to fulfil data subject requests
+      with little manual work.
+    source: book:DG:10.4.5
+    areas:
+    - data
   automation-bias:
     term: Automation bias
     definition: The tendency to follow a proposal of a machine without examining it.
@@ -2302,6 +2395,13 @@ terms:
     source: book:ECS:19.2.1
     areas:
     - cloud-infrastructure
+  avoided-loss:
+    term: Avoided Loss
+    definition: Avoided loss is the value of harm that governance prevents or reduces, such as fines,
+      breach costs, outage losses or wasted spend.
+    source: book:DG:22.3.4
+    areas:
+    - data
   babok:
     term: BABOK
     definition: 'Business Analysis Body of Knowledge: the IIBA guide to business analysis practice.'
@@ -2358,6 +2458,19 @@ terms:
     note: A slow consumer signals or forces the producer to slow down, rather than letting queues grow without
       limit.
     reviewed: 2026-12-29
+  backup-policy:
+    term: Backup Policy
+    definition: A backup policy states which data is backed up, how often, in how many copies, where,
+      for how long and how verified.
+    source: book:DG:17.2.1
+    areas:
+    - data
+  backup-retention:
+    term: Backup Retention
+    definition: Backup retention is the period for which backup copies are kept before they expire.
+    source: book:DG:17.2.4
+    areas:
+    - data
   base-image:
     term: Base image
     definition: A standard, hardened image from which servers or containers are built.
@@ -2427,6 +2540,12 @@ terms:
     - architecture
     note: Still the right answer for scheduled bulk exchanges; it needs completeness checks and replay rules.
     reviewed: 2026-12-29
+  bcbs-acronym:
+    term: BCBS
+    definition: Basel Committee on Banking Supervision
+    full_name: Basel Committee on Banking Supervision
+    areas:
+    - data
   bcp:
     term: BCP
     definition: 'Business continuity plan: the documented plan for continuing critical business services
@@ -2486,6 +2605,13 @@ terms:
         and memorized solutions.
     note: Public tasks inevitably end up in training data; keep a private set.
     reviewed: 2026-12-29
+  benefit-tracking:
+    term: Benefit Tracking
+    definition: Benefit tracking records the expected and achieved benefits of data initiatives in a register,
+      with an owner, a baseline and a method.
+    source: book:DG:22.3.2
+    areas:
+    - data
   benefits-map:
     term: Benefits map
     definition: A diagram that links enablers and changes to the intermediate and end benefits they produce
@@ -2545,6 +2671,20 @@ terms:
     note: The banking industry reference architecture; cited in the book as an example of an industry reference
       model.
     reviewed: 2026-12-29
+  big-bucket-classes:
+    term: Big Bucket Classes
+    definition: A big bucket schedule groups many detailed record types into a small number of broad classes
+      with the same period and trigger.
+    source: book:DG:16.2.2
+    areas:
+    - data
+  biometric-data:
+    term: Biometric Data
+    definition: Biometric data is personal data from physical or behavioural characteristics, such as
+      faces, fingerprints or voices.
+    source: book:DG:10.5.5
+    areas:
+    - data
   bizbok-acronym:
     term: BIZBOK
     definition: Business Architecture Body of Knowledge
@@ -2706,6 +2846,20 @@ terms:
     - red-team
     note: Checks repeatedly that controls still work; it does not test people or decisions.
     reviewed: 2026-12-29
+  breach-exercises:
+    term: Breach Exercises
+    definition: A breach exercise is a rehearsal of response to a simulated data breach, testing roles,
+      decisions, clocks and communications.
+    source: book:DG:21.4.5
+    areas:
+    - data
+  breach-readiness:
+    term: Breach Readiness
+    definition: Breach readiness is the set of preparations that let the enterprise respond to a data
+      breach quickly, correctly and with evidence.
+    source: book:DG:21.4.2
+    areas:
+    - data
   break-even-point:
     term: Break-even point
     definition: The rate of successful outcomes at which a use covers its cost.
@@ -2958,6 +3112,27 @@ terms:
       text: 23 reported payment change requests in a year, 9 from compromised supplier mailboxes.
     note: The playbook's first action is a call to the bank, because recovery of funds depends on hours.
     reviewed: 2026-12-29
+  business-glossary:
+    term: Business Glossary
+    definition: A business glossary is a controlled list of business terms with approved definitions,
+      owners and relationships.
+    source: book:DG:5.2.1
+    areas:
+    - data
+  business-lineage:
+    term: Business Lineage
+    definition: 'Business lineage is lineage expressed in business terms: from source processes through
+      business rules to reports and measures.'
+    source: book:DG:9.1.3
+    areas:
+    - data
+  business-metadata:
+    term: Business Metadata
+    definition: 'Business metadata describes data in business terms: meaning, owner, classification, purpose,
+      quality expectations and rules.'
+    source: book:DG:5.3.1
+    areas:
+    - data
   business-model-canvas:
     term: Business Model Canvas
     definition: A one-page template that describes how an organization creates, delivers and captures value.
@@ -3348,6 +3523,12 @@ terms:
         SIEM, EDR and paging.
     note: Keeps one account of an investigation that later feeds notifications and reviews.
     reviewed: 2026-12-29
+  catalog-capabilities:
+    term: Catalog Capabilities
+    definition: Catalog capabilities are the functions a catalog offers, which differ widely between products.
+    source: book:DG:5.4.2
+    areas:
+    - data
   cbam:
     term: CBAM
     definition: 'Cost Benefit Analysis Method: an SEI method that ranks architectural strategies by benefit
@@ -3415,6 +3596,13 @@ terms:
     source: book:AIG:13.5.5
     areas:
     - governance-compliance
+  central-model:
+    term: Central Model
+    definition: In a central model, one data office sets the rules, makes most decisions and performs
+      much of the governance work.
+    source: book:DG:3.3.1
+    areas:
+    - data
   certification:
     term: Certification
     definition: Confirmation by an accredited body that a management system meets a standard within a
@@ -3430,6 +3618,9 @@ terms:
     not_confused_with:
     - conformity-assessment
     reviewed: 2026-12-28
+    book_definitions:
+      DG: A certification is an independent attestation by an accredited body that the enterprise's management
+        system or controls meet a published standard.
   cets-acronym:
     term: CETS
     definition: Council of Europe Treaty Series
@@ -3482,6 +3673,13 @@ terms:
     areas:
     - data
     - cloud-infrastructure
+  change-notification:
+    term: Change Notification
+    definition: Change notification informs owners and consumers of affected assets before a change goes
+      live.
+    source: book:DG:9.4.3
+    areas:
+    - data
   change-risk-classification:
     term: Risk classification (change)
     definition: Assigning a change to a class from what it touches, so that review matches risk.
@@ -3560,6 +3758,12 @@ terms:
     not_confused_with:
     - durable-execution
     reviewed: 2026-12-29
+  children-s-data:
+    term: Children's Data
+    definition: Children's data is personal data about people below the age set by law for special protection.
+    source: book:DG:10.5.3
+    areas:
+    - data
   choreography:
     term: Choreography
     definition: Coordination of a multi-step process through events, without a central coordinator.
@@ -3677,6 +3881,13 @@ terms:
     - class-of-effect
     - risk-tier
     reviewed: 2026-12-29
+  classification-criteria:
+    term: Classification Criteria
+    definition: Classification criteria are the rules that decide which class a data set or document belongs
+      to.
+    source: book:DG:6.1.3
+    areas:
+    - data
   clean-architecture:
     term: Clean architecture
     definition: A style that keeps business rules independent of frameworks, databases and delivery mechanisms,
@@ -3895,6 +4106,13 @@ terms:
     not_confused_with:
     - coupling
     reviewed: 2026-12-29
+  collection-gates:
+    term: Collection Gates
+    definition: A collection gate is a checkpoint in design or change processes where a new data collection
+      is reviewed for purpose, necessity, retention and ownership.
+    source: book:DG:15.2.3
+    areas:
+    - data
   colocation:
     term: Colocation
     definition: 'Space, power, cooling and connectivity rented in an operator''s facility, where the enterprise installs and runs its own equipment.'
@@ -3960,6 +4178,20 @@ terms:
       text: Three layers with a timeout of ten seconds each make thirty.
     note: Passed on through all layers of one operation.
     reviewed: 2026-12-29
+  communicating-policies:
+    term: Communicating Policies
+    definition: Communicating policies means making rules known, understood and easy to find for the people
+      who must follow them.
+    source: book:DG:4.1.5
+    areas:
+    - data
+  communications-retention:
+    term: Communications Retention
+    definition: Communications retention governs how long e-mail, chat and meeting recordings are kept
+      and when they are deleted.
+    source: book:DG:15.5.4
+    areas:
+    - data
   community-of-practice:
     term: Community of practice
     definition: A voluntary group of practitioners who share knowledge and develop common practices across
@@ -4014,6 +4246,12 @@ terms:
     note: Recorded with an exception and an expiry; it treats the risk, not the wording of the requirement.
     broader:
     - control
+  compensating-measures:
+    term: Compensating Measures
+    definition: Compensating measures are alternative controls that reduce the risk of an exception.
+    source: book:DG:4.5.3
+    areas:
+    - data
   compensation:
     term: Compensation
     definition: Opposite actions that reverse the completed steps of a process when a later step fails.
@@ -4039,6 +4277,12 @@ terms:
     - architecture
     note: Scales processing at the cost of ordering; idempotent handlers absorb redelivery.
     reviewed: 2026-12-29
+  completeness:
+    term: Completeness
+    definition: Completeness is the degree to which required data is present.
+    source: book:DG:7.1.3
+    areas:
+    - data
   completion-mode:
     term: Completion (mode)
     definition: Working with suggestions that a person accepts or rejects while writing.
@@ -4078,6 +4322,13 @@ terms:
         process with the message consumer and the outbox relay.'
     note: The one place where objects are wired together, close to the entry point.
     reviewed: 2026-12-29
+  computational-governance:
+    term: Computational Governance
+    definition: Computational governance implements governance rules as code in the data platform, so
+      that compliance is checked and often enforced automatically.
+    source: book:DG:3.3.3
+    areas:
+    - data
   concentration:
     term: Concentration
     definition: Dependence of many uses on the same supplier, model, platform, region or person.
@@ -4127,6 +4378,13 @@ terms:
     - security-zone
     note: Carries its own security requirements, like the zones it connects.
     reviewed: 2026-12-29
+  confidential-business-data:
+    term: Confidential Business Data
+    definition: Confidential business data is non-personal information whose disclosure would harm the
+      enterprise or its partners.
+    source: book:DG:6.2.4
+    areas:
+    - data
   confidential-computing:
     term: Confidential computing
     definition: Processing data inside hardware-based trusted execution environments that protect it from
@@ -4215,6 +4473,13 @@ terms:
     - data
     note: Protocols such as Raft and Paxos tolerate node failures while keeping a majority available.
     reviewed: 2026-12-29
+  consent:
+    term: Consent
+    definition: Consent is a freely given, specific, informed and unambiguous indication of a person's
+      agreement to the processing of their data.
+    source: book:DG:14.3.1
+    areas:
+    - data
   consent-phishing:
     term: Consent phishing
     definition: Tricking a user into granting a malicious application access through a genuine consent screen.
@@ -4242,6 +4507,13 @@ terms:
     - data
     note: Ranges from linearizable to eventual; the application must handle what the chosen model allows.
     reviewed: 2026-12-29
+  consulting-stakeholders:
+    term: Consulting Stakeholders
+    definition: Consulting stakeholders means seeking the views of the people affected and their representatives
+      during an assessment.
+    source: book:DG:10.3.5
+    areas:
+    - data
   consumer-driven-contract:
     term: Consumer-driven contract
     definition: A contract written by a consumer of an interface, stating what it needs, and verified against
@@ -4292,6 +4564,13 @@ terms:
     - recovery
     note: Stops harm first; it can be silent and partial while scoping continues.
     reviewed: 2026-12-29
+  content-classifiers:
+    term: Content Classifiers
+    definition: A content classifier is a rule or model that detects a type of sensitive information in
+      data.
+    source: book:DG:6.3.1
+    areas:
+    - data
   content-credentials:
     term: Content Credentials
     definition: Signed metadata under the C2PA specification that records who made a content and with which
@@ -4497,6 +4776,8 @@ terms:
     note: Tests the whole population instead of a sample.
     reviewed: 2026-12-29
     book_definitions:
+      DG: Continuous control monitoring is the automated, frequent testing of controls through data from systems,
+        rather than periodic manual samples.
       SSD: Automated testing of controls over complete populations on an ongoing basis.
   continuous-deployment:
     term: Continuous deployment
@@ -4511,6 +4792,12 @@ terms:
     not_confused_with:
     - cd
     reviewed: 2026-12-29
+  continuous-measurement:
+    term: Continuous Measurement
+    definition: Continuous measurement checks data quality automatically each time data is loaded or changed.
+    source: book:DG:7.3.1
+    areas:
+    - data
   contract-at-the-edge-of-the-model:
     term: Contract at the edge of the model
     definition: The form and properties that an output must have before the system may use it.
@@ -4572,6 +4859,8 @@ terms:
     - guardrail
     reviewed: 2026-12-28
     book_definitions:
+      DG: A control is a measure that ensures a requirement is met, by preventing, detecting or correcting departures
+        from it.
       SEC: A safeguard with a testable statement that treats one or more risks.
   control-layer-for-agents:
     term: Control layer for agents
@@ -4611,6 +4900,13 @@ terms:
     source: book:AIG:12.4.4
     areas:
     - governance-compliance
+  control-testing:
+    term: Control Testing
+    definition: Control testing is the evaluation of whether a control is designed correctly and operates
+      effectively over a period.
+    source: book:DG:21.2.1
+    areas:
+    - data
   converged-infrastructure:
     term: Converged infrastructure
     definition: A pre-validated combination of servers, storage and network, sold and supported as one system.
@@ -4770,6 +5066,13 @@ terms:
         9 abuse patterns with five quality levels.
     note: Counts only validated detections, not rules that claim a technique.
     reviewed: 2026-12-29
+  coverage-indicators:
+    term: Coverage Indicators
+    definition: Coverage indicators show what share of the data estate falls under governance rules, such
+      as ownership, classification and retention.
+    source: book:DG:22.1.3
+    areas:
+    - data
   cpu:
     term: CPU
     definition: 'Central processing unit: the compute resource whose saturation is one capacity signal.'
@@ -4827,6 +5130,13 @@ terms:
     - security
     note: Detected by sign-in failure rates and bot scores rather than by single accounts.
     reviewed: 2026-12-29
+  criminal-offence-data:
+    term: Criminal Offence Data
+    definition: Criminal offence data is personal data about criminal convictions, offences or related
+      security measures.
+    source: book:DG:10.5.6
+    areas:
+    - data
   crisis-management-team:
     term: Crisis management team
     definition: The executive team that manages the business consequences of a severe incident, separate
@@ -4868,6 +5178,9 @@ terms:
     note: The few data items whose errors would harm reporting, operations or customers; quality targets
       are set for them first.
     reviewed: 2026-12-29
+    book_definitions:
+      DG: A critical data element is a data element whose quality or definition has a large impact on important
+        decisions, processes or obligations.
   crown-jewel:
     term: Crown jewel
     definition: An asset whose compromise would cause the greatest harm to the organization.
@@ -4899,8 +5212,17 @@ terms:
     - data
     note: Deletes by destroying keys, which reaches copies in streams and backups that cannot be edited.
     book_definitions:
+      DG: Crypto-shredding is the deliberate destruction of the keys that protect a data set, so that every
+        copy encrypted with them becomes unreadable.
       SA: Making data unreadable by destroying the encryption key used only for that data, so deletion reaches
         every copy.
+  cryptographic-agility:
+    term: Cryptographic Agility
+    definition: Cryptographic agility is the ability to replace algorithms, key lengths and protocols
+      without redesigning the systems that use them.
+    source: book:DG:12.2.5
+    areas:
+    - data
   cryptographic-inventory:
     term: Cryptographic inventory
     definition: The record of where algorithms, keys, certificates and libraries are used, with owners and
@@ -5025,6 +5347,12 @@ terms:
         whose p99 is 1.8 seconds and a weekly manual reconciliation.
     note: Measured before targets are set, so requirements state a change from something real.
     reviewed: 2026-12-29
+  customer-master-data:
+    term: Customer Master Data
+    definition: Customer master data describes the people and organizations that buy from the enterprise.
+    source: book:DG:8.1.3
+    areas:
+    - data
   cut-over:
     term: Cut-over
     definition: The moment and procedure by which an application switches from its old place to its new one.
@@ -5130,6 +5458,12 @@ terms:
         one generator.
     note: Standardized as ECMA-424; one of the two common SBOM formats beside SPDX.
     reviewed: 2026-12-29
+  dama-acronym:
+    term: DAMA
+    definition: Data Management Association International
+    full_name: Data Management Association International
+    areas:
+    - data
   dama-dmbok:
     term: DAMA-DMBOK
     definition: The Data Management Body of Knowledge published by DAMA International.
@@ -5139,6 +5473,20 @@ terms:
     note: The DAMA body of knowledge for data management; the book uses it for data governance and architecture
       vocabulary.
     reviewed: 2026-12-29
+  dark-data:
+    term: Dark Data
+    definition: Dark data is data that an enterprise stores but does not use, does not know about or cannot
+      interpret.
+    source: book:DG:18.5.2
+    areas:
+    - data
+  dark-patterns:
+    term: Dark Patterns
+    definition: Dark patterns, or deceptive design patterns, are interface designs that push people into
+      choices they would not otherwise make about their data or purchases.
+    source: book:DG:14.3.3
+    areas:
+    - data
   dast:
     term: Dynamic testing (DAST)
     definition: Testing a running application from outside by sending requests and analysing responses.
@@ -5156,6 +5504,34 @@ terms:
       SW: Testing a running application by sending it crafted requests, ideally authenticated, to find exploitable
         weaknesses.
       SA: 'Dynamic application security testing: testing a running application from the outside.'
+  data-access-monitoring:
+    term: Data Access Monitoring
+    definition: Data access monitoring records and analyses who reads, changes or exports sensitive data,
+      and alerts when behaviour departs from policy or habit.
+    source: book:DG:12.5.1
+    areas:
+    - data
+  data-access-policy:
+    term: Data Access Policy
+    definition: A data access policy states who may access which classes of data, for what purposes, under
+      what conditions and with whose approval.
+    source: book:DG:12.4.1
+    areas:
+    - data
+  data-act-duties:
+    term: Data Act Duties
+    definition: The Data Act's duties are the obligations it places on manufacturers, data holders and
+      providers of data processing services.
+    source: book:DG:20.2.1
+    areas:
+    - data
+  data-ambition:
+    term: Data Ambition
+    definition: Data ambition is the level of capability the enterprise wants to reach with data, relative
+      to its competitors and its obligations.
+    source: book:DG:2.1.4
+    areas:
+    - data
   data-artifact:
     term: Data artifact
     definition: The models, dictionaries, data contracts, lineage maps, classification matrices and retention
@@ -5165,6 +5541,13 @@ terms:
     - architecture
     note: Makes data meaning and lifecycle reviewable; owned with the data owners and stewards.
     reviewed: 2026-12-29
+  data-asset:
+    term: Data Asset
+    definition: A data asset is a body of data that the enterprise manages as a unit. Examples are a table,
+      a file collection or a report.
+    source: book:DG:5.1.1
+    areas:
+    - data
   data-auditing:
     term: Data auditing
     definition: The record of who read or changed sensitive data, kept as evidence for access review and
@@ -5182,12 +5565,26 @@ terms:
     areas:
     - cloud-infrastructure
     - governance-compliance
+  data-catalog:
+    term: Data Catalog
+    definition: A data catalog is a tool that holds metadata about the enterprise's data assets and lets
+      people search, understand and request them.
+    source: book:DG:5.4.1
+    areas:
+    - data
   data-centre-exit:
     term: Data centre exit
     definition: Emptying a facility of all workloads and hardware, then handing back or selling the building.
     source: book:ECS:6.1.4
     areas:
     - cloud-infrastructure
+  data-classification:
+    term: Data Classification
+    definition: Data classification is the assignment of data to classes according to the harm its disclosure,
+      change or loss could cause.
+    source: book:DG:6.1.1
+    areas:
+    - data
   data-clean-room:
     term: Clean room (data)
     definition: An environment in which parties analyse combined data under agreed rules without seeing
@@ -5204,6 +5601,20 @@ terms:
     - clean-recovery-room
     note: A privacy-enhancing technique for partner analysis.
     reviewed: 2026-12-29
+  data-clean-rooms:
+    term: Data Clean Rooms
+    definition: A data clean room is a controlled environment where two or more parties combine data for
+      agreed analyses without seeing each other's raw records.
+    source: book:DG:11.5.2
+    areas:
+    - data
+  data-cleansing:
+    term: Data Cleansing
+    definition: Data cleansing is the correction or removal of inaccurate, incomplete or duplicate data
+      in bulk.
+    source: book:DG:7.4.4
+    areas:
+    - data
   data-contract:
     term: Data contract
     definition: An agreement between a data producer and its consumers on meaning, quality, freshness
@@ -5216,6 +5627,27 @@ terms:
         freshness, permitted use and compatibility.
       AIS: An agreement between a source owner and an AI team on content, quality, timing, changes and permitted
         use.
+  data-custodian:
+    term: Data Custodian
+    definition: A data custodian is the person or team that runs the systems holding a data set and implements
+      its technical controls.
+    source: book:DG:3.2.4
+    areas:
+    - data
+  data-debt:
+    term: Data Debt
+    definition: Data debt is the accumulated cost of past shortcuts in how data was defined, captured,
+      integrated and kept.
+    source: book:DG:1.2.5
+    areas:
+    - data
+  data-disposal:
+    term: Data Disposal
+    definition: 'Data disposal is the final step of the lifecycle: deletion, anonymization, return or
+      transfer of data whose retention has ended.'
+    source: book:DG:15.4.1
+    areas:
+    - data
   data-domain:
     term: Data domain
     definition: A data domain groups facts that share business meaning, rules and accountability — for example
@@ -5228,6 +5660,27 @@ terms:
     reviewed: 2026-12-29
     book_definitions:
       EA: A grouping of related data with a single accountable owner, usually aligned with a business domain.
+  data-duplication:
+    term: Data Duplication
+    definition: Data duplication is the existence of multiple copies of the same data beyond those needed
+      for availability, recovery or performance.
+    source: book:DG:18.5.1
+    areas:
+    - data
+  data-encryption-policy:
+    term: Data Encryption Policy
+    definition: A data encryption policy states which data is encrypted, in which states, with which algorithms
+      and keys, and under whose accountability.
+    source: book:DG:12.2.1
+    areas:
+    - data
+  data-ethics:
+    term: Data Ethics
+    definition: Data ethics is the evaluation of whether the collection, use and sharing of data respects
+      the interests, rights and dignity of the people concerned.
+    source: book:DG:14.1.1
+    areas:
+    - data
   data-flow:
     term: Data flow
     definition: A trace of each fact from the producer that creates it, through validation, transformation
@@ -5260,6 +5713,16 @@ terms:
     - data
     note: Allocates decision rights; tooling enforces them but does not replace them.
     reviewed: 2026-12-29
+    book_definitions:
+      DG: Data governance is the exercise of authority, control and shared decision-making over the management
+        of data assets.
+  data-governance-principles:
+    term: Data Governance Principles
+    definition: A data governance principle is a general rule, agreed by the leadership, that guides decisions
+      about data across the enterprise.
+    source: book:DG:1.4.1
+    areas:
+    - data
   data-gravity:
     term: 'Data gravity'
     definition: 'The tendency of large datasets to attract the applications and services that use them, because moving the data is slow and costly.'
@@ -5282,6 +5745,13 @@ terms:
     - siem
     note: Cheap long retention for hunting and investigation; the SIEM keeps the detection-relevant data.
     reviewed: 2026-12-29
+  data-lakes-and-hadoop-platforms:
+    term: Data Lakes and Hadoop Platforms
+    definition: A data lake stores raw and processed data as files on distributed or object storage, read
+      by many engines.
+    source: book:DG:18.2.5
+    areas:
+    - data
   data-lifecycle:
     term: Data lifecycle
     definition: The lifecycle of data from collection through use, sharing and archival to deletion.
@@ -5295,6 +5765,9 @@ terms:
         lifecycle rules.
     note: Ends in deletion that reaches every copy, including backups by retention.
     reviewed: 2026-12-29
+    book_definitions:
+      DG: The data lifecycle is the sequence of stages that data passes through, from creation or collection
+        to final disposal.
   data-lineage:
     term: Data lineage
     definition: Lineage records how data moves and transforms from source to consumer, including jobs, versions
@@ -5305,6 +5778,28 @@ terms:
     - data
     note: Shows how values were derived; history shows what they were.
     reviewed: 2026-12-29
+    book_definitions:
+      DG: Data lineage is a record of how data moves from its sources through transformations to its destinations.
+  data-literacy:
+    term: Data Literacy
+    definition: Data literacy is the ability to read, work with, analyse and argue with data.
+    source: book:DG:3.5.1
+    areas:
+    - data
+  data-localization:
+    term: Data Localization
+    definition: Data localization is a legal or contractual requirement that certain data stay within
+      a specified country or region.
+    source: book:DG:13.1.2
+    areas:
+    - data
+  data-loss-notification:
+    term: Data Loss Notification
+    definition: Data loss notification is the duty to inform regulators, customers or partners when an
+      incident makes data unavailable, lost or corrupted.
+    source: book:DG:17.5.4
+    areas:
+    - data
   data-loss-prevention:
     term: Data loss prevention (DLP)
     definition: Controls that detect and block the movement of sensitive data to unapproved destinations.
@@ -5318,6 +5813,16 @@ terms:
         SaaS.
     note: Starts in monitoring mode to learn real flows before blocking.
     reviewed: 2026-12-29
+    book_definitions:
+      DG: Data loss prevention detects and blocks sensitive data leaving approved places through e-mail, web,
+        endpoints, cloud services or AI prompts.
+  data-management:
+    term: Data Management
+    definition: Data management is the development, execution and supervision of plans, policies, programmes
+      and practices that deliver, control, protect and enhance the value of data.
+    source: book:DG:1.3.1
+    areas:
+    - data
   data-mapper:
     term: Data mapper
     definition: A data source pattern that moves data between objects and a database while keeping them
@@ -5333,6 +5838,12 @@ terms:
     not_confused_with:
     - active-record
     reviewed: 2026-12-29
+  data-masking:
+    term: Data Masking
+    definition: Data masking replaces sensitive values with realistic but fictitious values.
+    source: book:DG:11.1.4
+    areas:
+    - data
   data-mesh:
     term: Data mesh
     definition: An approach to analytical data based on domain ownership, data as a product, a self-serve
@@ -5374,6 +5885,20 @@ terms:
       text: The customer record has 140 fields, and "Where is my parcel?" needs three.
     note: Use reference numbers in place of names where the answer allows it.
     reviewed: 2026-12-29
+  data-monetization:
+    term: Data Monetization
+    definition: Data monetization is the creation of measurable economic benefit from data, directly by
+      selling or licensing it, or indirectly by improving products and operations.
+    source: book:DG:2.3.1
+    areas:
+    - data
+  data-owner:
+    term: Data Owner
+    definition: A data owner is accountable for a data set or domain and for decisions about its definition,
+      quality, access, protection and lifecycle.
+    source: book:DG:3.2.1
+    areas:
+    - data
   data-ownership:
     term: Data ownership
     definition: The assignment of one accountable authority for the meaning and mutation of each business
@@ -5405,6 +5930,13 @@ terms:
     - data
     note: Serves analytical work alongside operational stores; it does not become a second system of record.
     reviewed: 2026-12-29
+  data-policy:
+    term: Data Policy
+    definition: A data policy is a short, approved statement of the enterprise's intent and rules for
+      managing data, and of who is accountable.
+    source: book:DG:4.1.1
+    areas:
+    - data
   data-principle:
     term: Data principle
     definition: The small set of enforceable rules that decide who may create a fact, who may read it, how
@@ -5428,6 +5960,20 @@ terms:
     book_definitions:
       EA: A data set published by a domain for others to use, with an owner, a contract, documentation and service
         levels.
+  data-product-owner:
+    term: Data Product Owner
+    definition: 'A data product owner is the person accountable for a data product: its consumers, its
+      interface, its quality promises and its roadmap.'
+    source: book:DG:3.3.4
+    areas:
+    - data
+  data-provenance:
+    term: Data Provenance
+    definition: Data provenance is a record of the origin of data and of the processes and parties that
+      created or changed it.
+    source: book:DG:9.3.1
+    areas:
+    - data
   data-quality:
     term: Data quality
     definition: The degree to which data is fit for the decisions and processes that consume it, measured
@@ -5439,6 +5985,23 @@ terms:
     note: Measured against stated dimensions such as completeness, validity and freshness, with thresholds
       that stop publication.
     reviewed: 2026-12-29
+    book_definitions:
+      DG: Data quality is the degree to which data is fit for its intended uses in operations, decisions and
+        planning.
+  data-quality-issues:
+    term: Data Quality Issues
+    definition: A data quality issue is a recorded problem with data that breaches a rule, a threshold
+      or a user's reasonable expectation.
+    source: book:DG:7.4.1
+    areas:
+    - data
+  data-quality-metrics:
+    term: Data Quality Metrics
+    definition: Data quality metrics measure how well data meets its agreed rules, along dimensions such
+      as completeness, validity, accuracy, timeliness and consistency.
+    source: book:DG:22.2.1
+    areas:
+    - data
   data-reconciliation:
     term: Reconciliation
     definition: The process that detects and closes divergence between an authority and its copies.
@@ -5456,6 +6019,36 @@ terms:
     - security
     note: Covers backups, telemetry and support access as well as primary storage.
     reviewed: 2026-12-29
+    book_definitions:
+      DG: Data residency is the physical or geographic location where data is stored and processed.
+  data-risk:
+    term: Data Risk
+    definition: A data risk is the possibility that an event involving data causes harm to the enterprise,
+      to people or to third parties.
+    source: book:DG:21.1.1
+    areas:
+    - data
+  data-risk-appetite:
+    term: Data Risk Appetite
+    definition: Data risk appetite is the amount and kind of data risk that the board is willing to accept
+      in pursuit of its objectives.
+    source: book:DG:21.1.3
+    areas:
+    - data
+  data-risk-indicators:
+    term: Data Risk Indicators
+    definition: A data risk indicator is a measure that signals a change in the likelihood or impact of
+      a data risk before harm occurs.
+    source: book:DG:21.1.4
+    areas:
+    - data
+  data-roadmap:
+    term: Data Roadmap
+    definition: A data roadmap is a time-ordered plan of the use cases, foundations and obligations that
+      implement the data strategy.
+    source: book:DG:2.5.1
+    areas:
+    - data
   data-security-posture-management:
     term: Data security posture management
     definition: Discovery and classification of data stores and their exposure across clouds and SaaS.
@@ -5471,6 +6064,20 @@ terms:
     not_confused_with:
     - data-loss-prevention
     reviewed: 2026-12-29
+  data-sharing:
+    term: Data Sharing
+    definition: Data sharing is the provision of data by one organization to another for a defined use,
+      under agreed terms.
+    source: book:DG:13.3.1
+    areas:
+    - data
+  data-sharing-agreement:
+    term: Data Sharing Agreement
+    definition: A data sharing agreement is a contract that sets the purpose, scope, conditions, duration
+      and end of a data exchange between parties.
+    source: book:DG:13.3.2
+    areas:
+    - data
   data-sovereignty:
     term: Data sovereignty
     definition: Control over where data is stored and processed, and who may access it.
@@ -5478,6 +6085,9 @@ terms:
     areas:
     - governance-compliance
     - cloud-infrastructure
+    book_definitions:
+      DG: Data sovereignty is the principle that data is subject to the laws and control of the jurisdictions
+        that can reach it.
   data-space:
     term: Data space
     definition: An arrangement in which independent organizations share data under common rules, identities
@@ -5490,6 +6100,23 @@ terms:
       text: A logistics data space asked the retailer to share delivery forecasts with carriers.
     note: Sharing under common rules and connectors while each party keeps control of its data.
     reviewed: 2026-12-29
+    book_definitions:
+      DG: A data space is a federated arrangement for sharing data under common rules and standards, in which
+        each participant keeps control.
+  data-standard:
+    term: Standards
+    definition: A data standard is a mandatory, measurable requirement that implements the data policy
+      in a specific area.
+    source: book:DG:4.1.2
+    areas:
+    - data
+  data-steward:
+    term: Data Steward
+    definition: A data steward looks after a data set on behalf of its owner, through definitions, quality
+      monitoring, issue resolution and user support.
+    source: book:DG:3.2.2
+    areas:
+    - data
   data-store:
     term: Data store
     definition: The persistence technology chosen for a defined set of access patterns, consistency requirements
@@ -5500,6 +6127,13 @@ terms:
     - data
     note: Chosen per access pattern; one database for everything is a decision, not a default.
     reviewed: 2026-12-29
+  data-strategy:
+    term: Data Strategy
+    definition: A data strategy is a statement of how an enterprise will use, protect and develop its
+      data to achieve its business strategy.
+    source: book:DG:2.1.1
+    areas:
+    - data
   data-subject-rights:
     term: Data-subject rights
     definition: The access, correction, deletion, restriction and portability rights that a privacy regime
@@ -5509,6 +6143,8 @@ terms:
     - security
     note: Designed into data flows; finding every copy is the hard part.
     reviewed: 2026-12-29
+    book_definitions:
+      DG: Data subject rights are the rights that privacy laws give people over their personal data.
   data-transfer-charge:
     term: 'Data transfer charge'
     definition: 'A fee for moving data between zones, regions, providers or the internet.'
@@ -5527,12 +6163,45 @@ terms:
       text: GET /orders/{id} returns an OrderView transfer object with lines and status in one call.
     note: Carries data across a process boundary; it has no behaviour and is not the domain object.
     reviewed: 2026-12-29
+  data-use-case:
+    term: Data Use Case
+    definition: A data use case is a specific business activity that would improve if certain data were
+      available, trusted and used.
+    source: book:DG:2.2.1
+    areas:
+    - data
+  data-value:
+    term: Data Value
+    definition: Data value is the economic benefit an enterprise gains from using data, through better
+      operations, decisions, products or partnerships.
+    source: book:DG:22.3.1
+    areas:
+    - data
   database-operator:
     term: 'Database operator'
     definition: 'Kubernetes controller that runs a database, handling deployment, replication, backup and failover.'
     source: book:INE:12.2.2
     areas:
     - cloud-infrastructure
+    - data
+  day-one-data-rules:
+    term: Day-One Data Rules
+    definition: Day-one data rules are the governance decisions that must hold from the first day of a
+      merger, sale or new system, before full integration.
+    source: book:DG:23.3.5
+    areas:
+    - data
+  dcam-acronym:
+    term: DCAM
+    definition: Data Management Capability Assessment Model
+    full_name: Data Management Capability Assessment Model
+    areas:
+    - data
+  dcat-acronym:
+    term: DCAT
+    definition: Data Catalog Vocabulary
+    full_name: Data Catalog Vocabulary
+    areas:
     - data
   ddd:
     term: DDD
@@ -5543,6 +6212,13 @@ terms:
     - architecture
     note: Its strategic patterns, bounded contexts and context maps, matter most to solution architecture.
     reviewed: 2026-12-29
+  de-identification:
+    term: De-identification
+    definition: De-identification is the general term for techniques that remove or hide the link between
+      data and the people it describes.
+    source: book:DG:11.1.1
+    areas:
+    - data
   dead-letter-channel:
     term: Dead-letter channel
     definition: A channel to which messages that cannot be processed are moved for later inspection and
@@ -5588,6 +6264,13 @@ terms:
         on store servers and seeded customer records.'
     note: Legitimate users never touch the decoys, so any use is a strong signal.
     reviewed: 2026-12-29
+  decision-indicators:
+    term: Decision Indicators
+    definition: Decision indicators measure how well governance makes its decisions, such as the time
+      taken, the share escalated and the share reversed.
+    source: book:DG:22.1.4
+    areas:
+    - data
   decision-list:
     term: Decision list
     definition: A list of recurring decisions with one decider, the roles to be heard, a maximum time
@@ -5646,6 +6329,16 @@ terms:
       text: A decision rights matrix with 14 decision types was published in the architecture portal.
     note: States for each decision type who decides, who is consulted and who is informed.
     reviewed: 2026-12-29
+    book_definitions:
+      DG: A decision rights matrix records which role or body may make each type of decision about data, and
+        which must be consulted.
+  decisions-about-data:
+    term: Decisions about Data
+    definition: A decision about data is a choice that changes how a data set is defined, captured, used,
+      protected, kept or deleted.
+    source: book:DG:1.1.2
+    areas:
+    - data
   declarative-infrastructure-code:
     term: 'Declarative infrastructure code'
     definition: 'Infrastructure code that describes the desired end state of resources and leaves the tool to work out the changes needed to reach it.'
@@ -5732,6 +6425,13 @@ terms:
     not_confused_with:
     - assume-breach
     reviewed: 2026-12-29
+  defensible-deletion:
+    term: Defensible Deletion
+    definition: Defensible deletion is disposal under a documented, consistently applied policy that the
+      enterprise can justify to courts and regulators.
+    source: book:DG:15.4.2
+    areas:
+    - data
   definition-of-done:
     term: Definition of done
     definition: The conditions under which a change counts as complete, for people and agents alike.
@@ -5776,6 +6476,13 @@ terms:
     - identity-propagation
     - least-privilege
     reviewed: 2026-12-29
+  delegation-criteria:
+    term: Delegation Criteria
+    definition: Delegation criteria define when a domain may take a governance decision alone and when
+      the decision goes to the centre or the forum.
+    source: book:DG:23.1.2
+    areas:
+    - data
   delegation-mode:
     term: Delegation (mode)
     definition: Handing over a complete task whose result is checked afterwards.
@@ -5802,6 +6509,20 @@ terms:
     - data
     note: Reaches every copy; crypto-shredding helps where copies cannot be found or rewritten.
     reviewed: 2026-12-29
+  deletion-evidence:
+    term: Deletion Evidence
+    definition: Deletion evidence is the record that shows which data was disposed of, when, under which
+      rule, by whom and with what result.
+    source: book:DG:15.4.4
+    areas:
+    - data
+  deletion-reports:
+    term: Deletion Reports
+    definition: A deletion report records what each disposal run deleted, under which rule, with counts,
+      exceptions and failures.
+    source: book:DG:16.5.1
+    areas:
+    - data
   delivery-gate:
     term: Gate
     definition: A check that blocks a change from progressing until a condition is met.
@@ -6121,6 +6842,9 @@ terms:
     not_confused_with:
     - pseudonymization
     reviewed: 2026-12-29
+    book_definitions:
+      DG: Differential privacy is a mathematical guarantee that the output of an analysis reveals little about
+        any single person in the data.
   digital-forensics:
     term: Digital forensics
     definition: The identification, preservation, collection, analysis and reporting of digital evidence.
@@ -6152,6 +6876,13 @@ terms:
     areas:
     - cloud-infrastructure
     - governance-compliance
+  dimensions-beyond-sensitivity:
+    term: Dimensions beyond Sensitivity
+    definition: Dimensions beyond sensitivity are additional attributes that, together with the class,
+      determine how data is handled.
+    source: book:DG:6.1.4
+    areas:
+    - data
   disaster-recovery:
     term: Disaster recovery
     definition: The capability to restore service and data after a loss that exceeds the fault domains of
@@ -6191,6 +6922,13 @@ terms:
     - tuning
     note: Trained only on cases in which the large model was verified to be right.
     reviewed: 2026-12-29
+  distributed-and-multi-region-databases:
+    term: Distributed and Multi-Region Databases
+    definition: A distributed database stores one logical database across several nodes, zones or regions,
+      with replication and partitioning.
+    source: book:DG:18.2.1
+    areas:
+    - data
   distributed-monolith:
     term: Distributed monolith
     definition: A set of services that must be changed and deployed together, combining the costs of distribution
@@ -6235,6 +6973,12 @@ terms:
     - security
     note: Stops spoofing of the organization's own domains; it does not stop lookalike domains.
     reviewed: 2026-12-29
+  dmbok-acronym:
+    term: DMBOK
+    definition: Data Management Body of Knowledge
+    full_name: Data Management Body of Knowledge
+    areas:
+    - data
   dmn-acronym:
     term: DMN
     definition: Decision Model and Notation
@@ -6251,6 +6995,20 @@ terms:
     - architecture
     note: Documentation reviewed and built with the code, so checks can catch drift.
     reviewed: 2026-12-29
+  document-exposure:
+    term: Document Exposure
+    definition: Document exposure is the set of documents an AI assistant can retrieve and show, as determined
+      by its indexes and permission checks.
+    source: book:DG:19.2.1
+    areas:
+    - data
+  document-key-value-and-wide-column-stores:
+    term: Document, Key-Value and Wide-Column Stores
+    definition: Document, key-value and wide-column stores are non-relational databases that hold data
+      without a fixed table schema.
+    source: book:DG:18.2.2
+    areas:
+    - data
   documentation-debt:
     term: Documentation debt
     definition: The gap between an architecture description and the system or decisions in force.
@@ -6286,6 +7044,13 @@ terms:
     - governance-compliance
     note: Takes domain decisions and tier 2 reviews within limits delegated by the design authority.
     reviewed: 2026-12-29
+  domain-data-councils:
+    term: Domain Data Councils
+    definition: A domain data council is a body within a business domain that decides about the domain's
+      data under enterprise rules.
+    source: book:DG:3.1.4
+    areas:
+    - data
   domain-event:
     term: Domain event
     definition: A record of a business fact that happened in the domain, named in the past tense.
@@ -6335,6 +7100,7 @@ terms:
     - security
     - governance-compliance
     book_definitions:
+      DG: Digital Operational Resilience Act
       SA: 'Digital Operational Resilience Act (EU Regulation 2022/2554): ICT risk and resilience obligations
         for financial entities.'
       DIR: EU Regulation 2022/2554 on digital operational resilience for financial entities; not applicable
@@ -6363,6 +7129,12 @@ terms:
         data.'
       SEC: 'Data protection impact assessment: the GDPR assessment required before processing likely to result
         in high risk.'
+  dpo-acronym:
+    term: DPO
+    definition: Data protection officer
+    full_name: Data protection officer
+    areas:
+    - data
   dpop:
     term: DPoP
     definition: 'Demonstrating proof of possession: an OAuth mechanism that binds tokens to a key held by
@@ -6599,6 +7371,12 @@ terms:
     - xdr
     note: Coverage must be checked against inventories and sensor health, not taken from the console.
     reviewed: 2026-12-29
+  eea-acronym:
+    term: EEA
+    definition: European Economic Area
+    full_name: European Economic Area
+    areas:
+    - data
   effective-challenge:
     term: Effective challenge
     definition: Critical examination by people with the competence, independence and standing to change
@@ -6640,6 +7418,13 @@ terms:
     reviewed: 2026-12-29
     book_definitions:
       DIR: Restricting and monitoring outbound connections from systems to approved destinations.
+  electronic-discovery:
+    term: Electronic Discovery
+    definition: Electronic discovery is the identification, preservation, collection, processing, review
+      and production of electronically stored information for legal matters.
+    source: book:DG:16.3.4
+    areas:
+    - data
   embedded-ai:
     term: Embedded AI
     definition: AI functions inside a purchased product, often activated by an update.
@@ -6663,6 +7448,12 @@ terms:
     reviewed: 2026-12-29
     book_definitions:
       SA: The vector representation of content that makes semantic search possible.
+  employee-data:
+    term: Employee Data
+    definition: Employee data is personal data about staff, applicants and contractors.
+    source: book:DG:10.5.4
+    areas:
+    - data
   enabling-team:
     term: Enabling team
     definition: A team that helps stream-aligned teams acquire missing capabilities, then steps back.
@@ -6735,6 +7526,13 @@ terms:
     note: Spans the whole enterprise and its change over time; solution and software architecture work inside
       it.
     reviewed: 2026-12-29
+  enterprise-identifiers:
+    term: Enterprise Identifiers
+    definition: An enterprise identifier is a persistent identifier assigned to each master entity across
+      the enterprise.
+    source: book:DG:8.5.2
+    areas:
+    - data
   enterprise-information-model:
     term: Enterprise information model
     definition: A conceptual model of the main business concepts of the enterprise, their definitions and
@@ -6843,6 +7641,12 @@ terms:
     note: Each change is sensible on its own; fitness functions and metric gates make the loss visible.
     not_confused_with:
     - configuration-drift
+  erp-acronym:
+    term: ERP
+    definition: Enterprise resource planning
+    full_name: Enterprise resource planning
+    areas:
+    - data
   error-amplification:
     term: Error amplification
     definition: The growth of an error as it passes through several agents that each trust the previous
@@ -6901,6 +7705,13 @@ terms:
     - security
     note: Needs a tested route and an acknowledgement time, not a mailbox.
     reviewed: 2026-12-29
+  escalation-paths:
+    term: Escalation Paths
+    definition: An escalation path is the defined route by which an undecided or disputed data question
+      moves to a higher authority.
+    source: book:DG:3.4.2
+    areas:
+    - data
   escape-hatch:
     term: Escape hatch
     definition: A documented way to use the layer below a platform abstraction, with the responsibilities
@@ -6932,6 +7743,13 @@ terms:
     reviewed: 2026-12-29
     book_definitions:
       SW: Complexity inherent in the problem being solved.
+  ethics-review:
+    term: Ethics Review
+    definition: An ethics review is a structured evaluation of a proposed data use against the enterprise's
+      ethics principles, leading to a recorded decision.
+    source: book:DG:14.5.1
+    areas:
+    - data
   etsi-acronym:
     term: ETSI
     definition: European Telecommunications Standards Institute
@@ -7008,6 +7826,13 @@ terms:
     - ai
     note: Includes hard negatives and is versioned; it must not leak into training or prompts.
     reviewed: 2026-12-29
+  evaluation-data-governance:
+    term: Evaluation Data Governance
+    definition: Evaluation data governance sets rules for the test questions, expected answers and labelled
+      examples used to measure AI systems.
+    source: book:DG:19.4.4
+    areas:
+    - data
   evaluation-gate:
     term: Evaluation gate
     definition: A rule in the pipeline that blocks a change when evaluation results fall below thresholds.
@@ -7203,6 +8028,13 @@ terms:
     - record
     note: Claims first, each with reasoning and a reference to its proof, for a given version.
     reviewed: 2026-12-29
+  evidence-management:
+    term: Evidence Management
+    definition: Evidence management is the systematic collection, storage and retrieval of the records
+      that prove controls operate.
+    source: book:DG:21.3.5
+    areas:
+    - data
   evidence-register:
     term: Evidence register
     definition: The list of evidence items in an investigation, with their source, hash, location and custody.
@@ -7397,6 +8229,25 @@ terms:
     areas:
     - architecture
     - ai
+  external-code-lists:
+    term: External Code Lists
+    definition: External code lists are reference data defined and maintained by standards bodies or authorities.
+    source: book:DG:8.4.2
+    areas:
+    - data
+  external-data-sources:
+    term: External Data Sources
+    definition: External data sources are suppliers of data from outside the enterprise.
+    source: book:DG:9.3.2
+    areas:
+    - data
+  external-identifiers:
+    term: External Identifiers
+    definition: External identifiers are identifiers issued by bodies outside the enterprise and used
+      by many organizations.
+    source: book:DG:8.5.3
+    areas:
+    - data
   extreme-programming-xp:
     term: Extreme Programming (XP)
     definition: An agile method that combines short iterations with engineering practices such as pair programming,
@@ -7444,6 +8295,12 @@ terms:
       text: Cart.checkout() is a factory method that creates an Order in state ACCEPTED and emits OrderAccepted.
     note: Encapsulates creation of a complex object or aggregate so that it is valid from the start.
     reviewed: 2026-12-29
+  fadp-acronym:
+    term: FADP
+    definition: Swiss Federal Act on Data Protection
+    full_name: Swiss Federal Act on Data Protection
+    areas:
+    - data
   fail-closed:
     term: Fail closed
     definition: A design in which an error or missing decision results in denial rather than access.
@@ -7508,6 +8365,13 @@ terms:
         annual loss.
     note: Expresses risk as loss frequency and magnitude in money, with calibrated ranges.
     reviewed: 2026-12-29
+  fairness-requirements:
+    term: Fairness Requirements
+    definition: A fairness requirement is a stated, testable condition on how outcomes based on data may
+      differ across groups.
+    source: book:DG:14.2.5
+    areas:
+    - data
   fake:
     term: Fake
     definition: A test double with a working but simplified implementation, such as an in-memory repository.
@@ -7696,6 +8560,27 @@ terms:
     not_confused_with:
     - vector-store
     reviewed: 2026-12-29
+  federated-governance:
+    term: Federated Governance
+    definition: Federated governance divides decision rights between a central function, which sets common
+      rules, and domains, which decide within them.
+    source: book:DG:23.1.1
+    areas:
+    - data
+  federated-learning:
+    term: Federated Learning
+    definition: Federated learning trains a model across several data holders without moving the raw data
+      to one place.
+    source: book:DG:11.5.4
+    areas:
+    - data
+  federated-model:
+    term: Federated Model
+    definition: In a federated model, a central office sets enterprise rules and standards, and domains
+      make and carry out decisions about their own data.
+    source: book:DG:3.3.2
+    areas:
+    - data
   federated-practice:
     term: Federated practice
     definition: An operating model of the EA function in which a small core team sets shared methods and
@@ -7732,6 +8617,9 @@ terms:
         empty shelves.
     note: The system shapes the data from which it later learns or by which it is judged.
     reviewed: 2026-12-29
+    book_definitions:
+      DG: A feedback loop occurs when decisions based on data change the behaviour that produces the next data,
+        so that a bias reinforces itself.
   fencing-token:
     term: Fencing token
     definition: A monotonically increasing number that lets a resource reject requests from a former leader.
@@ -7744,6 +8632,27 @@ terms:
         after losing the lease.
     note: A number that increases with each lease; the resource rejects requests with an older token.
     reviewed: 2026-12-29
+  field-level-ownership:
+    term: Field-Level Ownership
+    definition: Field-level ownership assigns the right to create and change each attribute of a master
+      entity to one system or role.
+    source: book:DG:8.3.4
+    areas:
+    - data
+  finding-hot-spots:
+    term: Finding Hot Spots
+    definition: Hot spots are folders or collections with a high concentration of sensitive data or with
+      excessive access.
+    source: book:DG:6.5.3
+    areas:
+    - data
+  finding-personal-data:
+    term: Finding Personal Data
+    definition: Finding personal data means locating every record about a person across systems, copies
+      and archives.
+    source: book:DG:10.4.3
+    areas:
+    - data
   findings-baseline:
     term: Baseline (findings)
     definition: The set of existing findings recorded when a check is introduced, so that only new findings
@@ -8092,6 +9001,13 @@ terms:
         by software agents.
       SSD: A deployment model in which an in-cluster agent applies the desired state from a version-controlled
         repository.
+  glossary-workflow:
+    term: Glossary Workflow
+    definition: The glossary workflow is the process by which terms are proposed, reviewed, approved,
+      changed and deprecated.
+    source: book:DG:5.2.5
+    areas:
+    - data
   goal-for-an-agent:
     term: Goal (for an agent)
     definition: A condition with evidence and limits, towards which an agent continues to work without a
@@ -8123,6 +9039,13 @@ terms:
       SA: A supported, opinionated route for a common task that produces a result conforming to the organization’s
         standards by default.
       SSD: See paved road.
+  golden-record:
+    term: Golden Record
+    definition: A golden record is the best available version of a master data entity, assembled from
+      all matched source records.
+    source: book:DG:8.2.2
+    areas:
+    - data
   goodhart-s-law:
     term: Goodhart's law
     definition: A measure that becomes a target ceases to be a good measure.
@@ -8142,6 +9065,20 @@ terms:
     - architecture
     note: Separates laws, policies, standards, principles and guidelines, each with its own authority.
     reviewed: 2026-12-29
+  governance-versus-management:
+    term: Governance versus Management
+    definition: The difference between governance and management is the difference between deciding what
+      should happen and making it happen.
+    source: book:DG:1.3.2
+    areas:
+    - data
+  governing-privacy-enhancing-technologies:
+    term: Governing Privacy-Enhancing Technologies
+    definition: Governing privacy-enhancing technologies means applying privacy rules, assessments and
+      controls to their use.
+    source: book:DG:11.5.6
+    areas:
+    - data
   gpai-acronym:
     term: GPAI
     definition: General-purpose artificial intelligence
@@ -8159,6 +9096,13 @@ terms:
     reviewed: 2026-12-29
     book_definitions:
       SW: Continuing to provide the core function with reduced capability when a part fails.
+  graph-and-object-databases:
+    term: Graph and Object Databases
+    definition: Graph and object databases store data as nodes, links or programming-language objects
+      rather than as rows in tables.
+    source: book:DG:18.2.3
+    areas:
+    - data
   graph-engineering:
     term: Graph engineering
     definition: Designing an agentic system as nodes, routes and checkpoints fixed in advance, so that the
@@ -8209,6 +9153,13 @@ terms:
     not_confused_with:
     - grounded-answer
     reviewed: 2026-12-29
+  grounding-data:
+    term: Grounding Data
+    definition: Grounding data is content retrieved at question time and given to a model so that its
+      answer rests on that content.
+    source: book:DG:19.1.2
+    areas:
+    - data
   grpc:
     term: gRPC
     definition: A remote procedure call framework that uses HTTP/2 and Protocol Buffers.
@@ -8256,6 +9207,19 @@ terms:
     not_confused_with:
     - fallback
     reviewed: 2026-12-28
+  handling-breaches:
+    term: Handling Breaches
+    definition: Handling breaches is the process followed when data fails its quality service level.
+    source: book:DG:7.5.4
+    areas:
+    - data
+  handling-rules:
+    term: Handling Rules
+    definition: Handling rules are the requirements that apply to data of a given class during its creation,
+      storage, use, transfer and disposal.
+    source: book:DG:6.4.1
+    areas:
+    - data
   handover-package:
     term: Handover package
     definition: Everything that a receiving person needs in order to continue a case without asking again.
@@ -8350,6 +9314,13 @@ terms:
     source: book:CNA:2.2.4
     areas:
     - cloud-infrastructure
+  health-data-rules:
+    term: Health Data Rules
+    definition: Health data rules govern data concerning a person's physical or mental health, including
+      data revealing it indirectly.
+    source: book:DG:20.3.2
+    areas:
+    - data
   hermetic-build:
     term: Hermetic build
     definition: A build whose inputs are all declared and fetched before the build, which then runs without
@@ -8483,6 +9454,9 @@ terms:
     source: book:AIG:23.1
     areas:
     - governance-compliance
+    book_definitions:
+      DG: Horizon scanning watches law, technology and practice for changes that will affect data governance,
+        and decides when to act on each.
   horizontal-pod-autoscaling:
     term: 'Horizontal pod autoscaling'
     definition: 'Kubernetes feature that changes the number of replicas of a workload based on observed metrics.'
@@ -8520,6 +9494,8 @@ terms:
         signing keys and the tokenization keys.
     note: Reserved for the keys whose loss would compromise everything below them.
     reviewed: 2026-12-29
+    book_definitions:
+      DG: Hardware security module
   http:
     term: HTTP
     definition: 'Hypertext Transfer Protocol: the application protocol most synchronous APIs use.'
@@ -8731,6 +9707,25 @@ terms:
     note: Processing a message twice has the same effect as once, usually through a record of processed
       identifiers.
     reviewed: 2026-12-29
+  identifier-governance:
+    term: Identifier Governance
+    definition: Identifier governance sets the rules for assigning, using, mapping and retiring identifiers.
+    source: book:DG:8.5.4
+    areas:
+    - data
+  identifier-resolution-services:
+    term: Identifier Resolution Services
+    definition: An identifier resolution service translates between enterprise, system and external identifiers
+      on request.
+    source: book:DG:8.5.6
+    areas:
+    - data
+  identifiers:
+    term: Identifiers
+    definition: An identifier is a value that distinguishes one entity from all others within a scope.
+    source: book:DG:8.5.1
+    areas:
+    - data
   identity:
     term: Identity
     definition: A durable representation of a person, workload or external party that a system can authenticate
@@ -8886,6 +9881,9 @@ terms:
     not_confused_with:
     - recovery-vault
     reviewed: 2026-12-29
+    book_definitions:
+      DG: An immutable backup is a copy that cannot be modified or deleted by anyone, including administrators,
+        until its retention period ends.
   immutable-copy:
     term: Immutable copy
     definition: A backup that cannot be changed or deleted for a retention period, even by administrators.
@@ -8910,6 +9908,13 @@ terms:
       text: Immutable archive storage only for audit logs that PCI DSS or other obligations require.
     note: Protects logs as evidence from an adversary with administrative rights.
     reviewed: 2026-12-29
+  impact-analysis:
+    term: Impact Analysis
+    definition: Impact analysis is the assessment of which downstream data, reports, products and processes
+      a proposed change will affect.
+    source: book:DG:9.4.1
+    areas:
+    - data
   impact-assessment:
     term: Impact assessment
     definition: An examination of the effects of an AI system on individuals, groups and society.
@@ -9094,6 +10099,13 @@ terms:
         an incident commander and routes the status update to support.
     note: Classified by business impact, which decides who is engaged and with what authority.
     reviewed: 2026-12-29
+  independent-assessment:
+    term: Independent Assessment
+    definition: An independent assessment is a maturity or control assessment performed by people outside
+      the governance programme, such as internal audit or an external assessor.
+    source: book:DG:22.5.5
+    areas:
+    - data
   index-version:
     term: Index version
     definition: A build of the search collection with fixed sources, method of division, vector model and
@@ -9154,6 +10166,13 @@ terms:
     areas:
     - ai
     - cloud-infrastructure
+  inferred-sensitive-data:
+    term: Inferred Sensitive Data
+    definition: Inferred sensitive data is special category information derived from other data, such
+      as health conditions inferred from purchases.
+    source: book:DG:10.5.2
+    areas:
+    - data
   information-flow-control:
     term: Information flow control
     definition: The recording of where each value comes from, and a rule on which actions may use it.
@@ -9287,6 +10306,13 @@ terms:
     - architecture
     note: OpenTelemetry semantic conventions are the usual basis.
     reviewed: 2026-12-29
+  integrating-acquired-data:
+    term: Integrating Acquired Data
+    definition: Integrating acquired data brings the data of an acquired business under the enterprise's
+      governance, systems and legal bases.
+    source: book:DG:23.3.2
+    areas:
+    - data
   integration-by-contract:
     term: Integration by contract
     definition: Two components interact only through an interface whose behavior, failure modes and compatibility
@@ -9378,6 +10404,12 @@ terms:
     broader:
     - solid
     reviewed: 2026-12-29
+  internal-code-lists:
+    term: Internal Code Lists
+    definition: Internal code lists are reference data defined by the enterprise for its own classifications.
+    source: book:DG:8.4.3
+    areas:
+    - data
   internal-platform:
     term: Internal platform
     definition: A curated set of capabilities offered to the teams that build and run solutions through
@@ -9411,6 +10443,9 @@ terms:
     - security
     note: Includes remote access from another country, not only copying data there.
     reviewed: 2026-12-29
+    book_definitions:
+      DG: International transfers are movements of personal data to countries outside the legal area where it
+        was collected.
   internationalization:
     term: Internationalization
     definition: Preparing a solution to support several languages, regions and formats without code changes.
@@ -9542,6 +10577,13 @@ terms:
     book_definitions:
       EA: 'The international standard for architecture description: stakeholders, concerns, viewpoints, views
         and correspondences.'
+  isolated-recovery-copies:
+    term: Isolated Recovery Copies
+    definition: An isolated recovery copy is a backup held in an environment separated from production
+      by identity, network and administration.
+    source: book:DG:17.3.2
+    areas:
+    - data
   isolated-recovery-environment:
     term: Isolated recovery environment
     definition: A separate domain, with its own identity and network, where clean copies are kept and services can be rebuilt after an attack.
@@ -9638,6 +10680,13 @@ terms:
     not_confused_with:
     - scrum
     reviewed: 2026-12-29
+  keeping-records-current:
+    term: Keeping Records Current
+    definition: Keeping records current means updating processing records when systems, purposes or processors
+      change.
+    source: book:DG:10.2.3
+    areas:
+    - data
   kev:
     term: KEV
     definition: 'Known Exploited Vulnerabilities catalogue: CISA''s list of vulnerabilities with evidence
@@ -9650,6 +10699,20 @@ terms:
     - epss
     book_definitions:
       SA: 'Known Exploited Vulnerabilities: the CISA catalog of vulnerabilities exploited in the wild.'
+  key-custody-models:
+    term: Key Custody Models
+    definition: 'A key custody model defines who generates, stores and controls the keys: the service
+      provider, the customer through the provider''s service or the customer outside the provider.'
+    source: book:DG:12.3.2
+    areas:
+    - data
+  key-lifecycle-governance:
+    term: Key Lifecycle Governance
+    definition: Key lifecycle governance is the set of rules for creating, activating, rotating, suspending,
+      revoking and destroying keys over their life.
+    source: book:DG:12.3.5
+    areas:
+    - data
   key-management:
     term: Key management
     definition: The set of controls that govern how cryptographic keys are generated, stored, used, rotated,
@@ -9659,6 +10722,13 @@ terms:
     - security
     note: Separates duties so the team operating a service cannot export or destroy its keys alone.
     reviewed: 2026-12-29
+  key-ownership:
+    term: Key Ownership
+    definition: 'Key ownership is the accountability for decisions about the cryptographic keys that protect
+      a data set: their type, their location, who may use them, their rotation and their destruction.'
+    source: book:DG:12.3.1
+    areas:
+    - data
   key-risk-indicator:
     term: Key risk indicator (KRI)
     definition: A measure that signals a change in the level of a risk, reported to executives and the board.
@@ -9754,6 +10824,12 @@ terms:
     source: book:INE:13.1.2
     areas:
     - cloud-infrastructure
+  labelling-structured-data:
+    term: Labelling Structured Data
+    definition: Labelling structured data means attaching classes and tags to databases, tables and columns.
+    source: book:DG:6.3.3
+    areas:
+    - data
   lack-of-cohesion-in-methods-lcom:
     term: Lack of cohesion in methods (LCOM)
     definition: A class-level metric of how far the methods of a class use different data.
@@ -9953,6 +11029,15 @@ terms:
       text: Triggered by counsel through a documented procedure.
     note: Suspends deletion for the data in scope; retention rules must allow it.
     reviewed: 2026-12-29
+    book_definitions:
+      DG: A legal hold is an instruction to preserve data that may be relevant to litigation, an investigation
+        or an audit, suspending normal deletion.
+  lei-acronym:
+    term: LEI
+    definition: Legal Entity Identifier
+    full_name: Legal Entity Identifier
+    areas:
+    - data
   lessons-learned:
     term: Lessons learned
     definition: Findings from an incident or exercise that are turned into owned, tracked actions.
@@ -9980,12 +11065,40 @@ terms:
     source: book:ECS:4.4.1
     areas:
     - governance-compliance
+  lifecycle-automation:
+    term: Lifecycle Automation
+    definition: Lifecycle automation is the use of storage rules that move or delete data automatically
+      by age, access or tags.
+    source: book:DG:18.3.3
+    areas:
+    - data
+  lifecycle-metadata:
+    term: Lifecycle Metadata
+    definition: Lifecycle metadata is the set of attributes that records where a data set or record stands
+      in its lifecycle and which rules apply.
+    source: book:DG:15.1.4
+    areas:
+    - data
+  lifecycle-ownership:
+    term: Lifecycle Ownership
+    definition: Lifecycle ownership assigns to the data owner the accountability for decisions at every
+      stage of a data set's life, including its end.
+    source: book:DG:15.1.3
+    areas:
+    - data
   lifecycle-state:
     term: Lifecycle state
     definition: 'The status of a technology in the standards catalogue: emerging, preferred, allowed, contained or retired.'
     source: book:ECS:20.1.2
     areas:
     - cloud-infrastructure
+  lifecycle-transitions:
+    term: Lifecycle Transitions
+    definition: A lifecycle transition moves data from one stage to the next, triggered by an event or
+      a time and governed by a rule.
+    source: book:DG:15.1.2
+    areas:
+    - data
   linddun:
     term: LINDDUN
     definition: A privacy threat modelling method covering linking, identifying, non-repudiation, detecting,
@@ -10016,6 +11129,31 @@ terms:
     - action-provenance
     - trace
     reviewed: 2026-12-29
+  lineage-capture-methods:
+    term: Lineage Capture Methods
+    definition: Lineage capture methods are the techniques used to collect lineage from systems and processes.
+    source: book:DG:9.2.1
+    areas:
+    - data
+  lineage-completeness:
+    term: Lineage Completeness
+    definition: Lineage completeness is the extent to which the lineage graph covers the actual flows
+      of data.
+    source: book:DG:9.2.4
+    areas:
+    - data
+  lineage-granularity:
+    term: Lineage Granularity
+    definition: Lineage granularity is the level of detail at which lineage is captured and shown.
+    source: book:DG:9.1.4
+    areas:
+    - data
+  lineage-history:
+    term: Lineage History
+    definition: Lineage history is the record of how lineage changed over time.
+    source: book:DG:9.5.3
+    areas:
+    - data
   liskov-substitution-principle:
     term: Liskov substitution principle
     definition: Subtypes must be usable wherever their base type is expected without altering correctness.
@@ -10161,6 +11299,13 @@ terms:
     - internationalization
     note: Includes legal text and data rules for the region, not only translation.
     reviewed: 2026-12-29
+  location-data:
+    term: Location Data
+    definition: Location data shows the position of a person or device, directly or through signals such
+      as Wi-Fi, Bluetooth, GPS or cell towers.
+    source: book:DG:14.4.3
+    areas:
+    - data
   lock-file:
     term: Lock file
     definition: A file recording the exact resolved versions and hashes of all dependencies.
@@ -10280,6 +11425,13 @@ terms:
     - architecture
     note: Measured by the cost and lead time of a correct change.
     reviewed: 2026-12-29
+  maintaining-standards:
+    term: Maintaining Standards
+    definition: Maintaining standards means reviewing, updating and retiring them as the enterprise, technology
+      and regulation change.
+    source: book:DG:4.3.5
+    areas:
+    - data
   managed-detection-and-response-mdr:
     term: Managed detection and response (MDR)
     definition: A service in which a provider monitors, investigates and responds to threats on the customer's
@@ -10340,12 +11492,47 @@ terms:
     full_name: Multi-Agent System Failure Taxonomy
     areas:
     - ai
+  master-data:
+    term: Master Data
+    definition: Master data is data about the core entities of the enterprise that many processes share
+      and that changes relatively slowly.
+    source: book:DG:8.1.1
+    areas:
+    - data
+  matching:
+    term: Matching
+    definition: Matching is the process of finding records in one or more systems that represent the same
+      real-world entity.
+    source: book:DG:8.2.1
+    areas:
+    - data
   maturity-level:
     term: Maturity level
     definition: A state of a capability that an assessor can confirm or reject by looking at evidence.
     source: book:AIG:3.2.1
     areas:
     - governance-compliance
+  maturity-models:
+    term: Maturity Models
+    definition: A data management maturity model describes stages of capability in governance and data
+      management, from ad hoc to optimized.
+    source: book:DG:1.5.1
+    areas:
+    - data
+  maturity-re-assessment:
+    term: Maturity Re-assessment
+    definition: Maturity re-assessment measures data governance capabilities again against the same model
+      used for the baseline, with evidence.
+    source: book:DG:22.5.1
+    areas:
+    - data
+  maximum-tolerable-downtime:
+    term: Maximum Tolerable Downtime
+    definition: Maximum tolerable downtime is the longest period that a business service can be unavailable
+      before the damage becomes unacceptable.
+    source: book:DG:17.1.3
+    areas:
+    - data
   mcp-acronym:
     term: MCP
     definition: Model Context Protocol
@@ -10364,8 +11551,16 @@ terms:
     note: Resolves identity across systems; it does not make the hub authoritative for every attribute.
     reviewed: 2026-12-29
     book_definitions:
+      DG: Master data management
       EA: "Master data management: the disciplines and tools that keep shared business entities, such as product, customer and location,
         consistent across systems."
+  mdm-implementation-styles:
+    term: MDM Implementation Styles
+    definition: MDM implementation styles are architectural patterns that differ in where master data
+      is authored, stored and distributed.
+    source: book:DG:8.3.1
+    areas:
+    - data
   mean-time-to-contain:
     term: Mean time to contain
     definition: The average time from detection to containment; percentiles by severity are more informative.
@@ -10375,6 +11570,33 @@ terms:
     note: Its definition matters; marking cases contained at the first host isolation understated it by
       more than half.
     reviewed: 2026-12-29
+  measuring-data-governance:
+    term: Measuring Data Governance
+    definition: Measuring data governance means collecting a small set of indicators that show whether
+      governance decisions are made, rules hold and outcomes improve.
+    source: book:DG:22.1.1
+    areas:
+    - data
+  measuring-progress:
+    term: Measuring Progress
+    definition: Measuring progress means tracking whether governance changes the data and the decisions,
+      not only whether its activities take place.
+    source: book:DG:1.5.5
+    areas:
+    - data
+  measuring-realized-value:
+    term: Measuring Realized Value
+    definition: Measuring realized value means comparing the actual benefit of a delivered use case with
+      its value hypothesis.
+    source: book:DG:2.2.4
+    areas:
+    - data
+  measuring-rights-fulfilment:
+    term: Measuring Rights Fulfilment
+    definition: Measuring rights fulfilment tracks how well and how fast requests are answered.
+    source: book:DG:10.4.6
+    areas:
+    - data
   media-handling:
     term: Media handling
     definition: Controls on data through storage, transport and destruction of physical and removable media.
@@ -10383,6 +11605,13 @@ terms:
     - security
     note: Covers destruction and reuse of storage, including cloud volumes and devices returned to suppliers.
     reviewed: 2026-12-29
+  media-sanitization:
+    term: Media Sanitization
+    definition: Media sanitization is the process of making data on storage media unrecoverable before
+      the media is reused, returned or destroyed.
+    source: book:DG:15.4.5
+    areas:
+    - data
   mediation-topology:
     term: Mediation topology
     definition: The arrangement of connections and intermediaries through which systems exchange data.
@@ -10485,6 +11714,13 @@ terms:
     - architecture
     note: Provides durable asynchronous transport; business logic stays out of it.
     reviewed: 2026-12-29
+  metadata-standards:
+    term: Metadata Standards
+    definition: Metadata standards define common structures and vocabularies for describing data, so that
+      metadata can be exchanged between tools and organizations.
+    source: book:DG:5.3.5
+    areas:
+    - data
   metamodel:
     term: Metamodel
     definition: The elements of a practice and the relations between them.
@@ -10667,6 +11903,13 @@ terms:
       SEC: The smallest set of services, data and people the organization needs to keep operating after
         a severe attack.
     abbreviation: MVC
+  minimum-viable-governance:
+    term: Minimum Viable Governance
+    definition: Minimum viable governance is the smallest set of roles, rules and tools that lets an enterprise
+      make and enforce its most important data decisions.
+    source: book:DG:1.5.4
+    areas:
+    - data
   ml-acronym:
     term: ML
     definition: Machine learning
@@ -11066,6 +12309,13 @@ terms:
     source: book:ECS:12.4.3
     areas:
     - networking
+  multiple-jurisdictions:
+    term: Multiple Jurisdictions
+    definition: Multi-jurisdiction retention is the handling of records that fall under the retention
+      laws of more than one country.
+    source: book:DG:16.1.3
+    areas:
+    - data
   mutation-testing:
     term: Mutation testing
     definition: Introducing small errors into code to see whether the tests notice them.
@@ -11134,6 +12384,13 @@ terms:
     - governance-compliance
     book_definitions:
       DIR: An event that could have become an incident but did not, recorded for learning.
+  neighbouring-disciplines:
+    term: Neighbouring Disciplines
+    definition: 'Neighbouring disciplines are functions that govern aspects of data under their own mandates:
+      information security, privacy, records management, risk and compliance.'
+    source: book:DG:1.3.4
+    areas:
+    - data
   network-address-translation:
     term: 'Network address translation'
     definition: 'Rewriting of packet addresses and ports as they cross a device, with state kept for each flow.'
@@ -11204,6 +12461,7 @@ terms:
     note: Its significance test is separate from the GDPR test; both are assessed for each incident.
     reviewed: 2026-12-29
     book_definitions:
+      DG: Directive (EU) 2022/2555 on network and information security
       SA: 'Directive (EU) 2022/2555: the EU directive on a high common level of cybersecurity across the Union.'
   nist-acronym:
     term: NIST
@@ -11213,6 +12471,7 @@ terms:
     - governance-compliance
     full_name: National Institute of Standards and Technology
     book_definitions:
+      DG: National Institute of Standards and Technology
       SA: 'National Institute of Standards and Technology: the US body whose frameworks and special publications
         the book cites.'
   noisy-neighbor:
@@ -11236,6 +12495,13 @@ terms:
     not_confused_with:
     - hard-limit
     reviewed: 2026-12-29
+  non-human-access:
+    term: Non-Human Access
+    definition: Non-human access is access to data by service accounts, pipelines, applications and AI
+      agents instead of by people.
+    source: book:DG:12.4.5
+    areas:
+    - data
   non-human-identity:
     term: Non-human identity (NHI)
     definition: 'An identity used by software rather than a person: service accounts, workload identities,
@@ -11285,6 +12551,13 @@ terms:
         template.
     note: Each regime starts its clock at a different moment; the case records when awareness began.
     reviewed: 2026-12-29
+  notification-decisions:
+    term: Notification Decisions
+    definition: A notification decision is the documented choice whether, when and to whom a breach is
+      notified, based on an assessment of risk to people.
+    source: book:DG:21.4.3
+    areas:
+    - data
   notification-obligation:
     term: Notification obligation
     definition: The incident notices a customer or regulator requires, with their own deadlines, recipients
@@ -11302,6 +12575,12 @@ terms:
     source: book:AIG:21.2.2
     areas:
     - governance-compliance
+  oais-acronym:
+    term: OAIS
+    definition: Open Archival Information System
+    full_name: Open Archival Information System
+    areas:
+    - data
   oauth-2-0:
     term: OAuth 2.0
     definition: An authorization framework that delegates access to a token, with a flow that decides which
@@ -11434,6 +12713,13 @@ terms:
     - offline-evaluation
     note: Catches drift and real-world failure that a golden set cannot.
     reviewed: 2026-12-29
+  online-marketplace-rules:
+    term: Online Marketplace Rules
+    definition: Online marketplace rules govern the data duties of platforms that let third-party traders
+      sell to consumers.
+    source: book:DG:20.3.5
+    areas:
+    - data
   open-closed-principle:
     term: Open–closed principle
     definition: Software entities should be open for extension but closed for modification.
@@ -11491,6 +12777,13 @@ terms:
     - architecture
     note: Owned by operations and linked from the architecture; the architecture does not copy them.
     reviewed: 2026-12-29
+  operational-metadata:
+    term: Operational Metadata
+    definition: 'Operational metadata describes what happens to data: pipeline runs, load times, freshness,
+      volumes, errors and quality results.'
+    source: book:DG:5.3.3
+    areas:
+    - data
   operational-readiness:
     term: Operational readiness
     definition: The state in which a named team can detect, diagnose, restore and verify a service without
@@ -11659,6 +12952,13 @@ terms:
         and guides.'
       SA: 'Open Worldwide Application Security Project: the community that publishes the Top 10, ASVS, WSTG
         and related guidance.'
+  owner-self-assessment:
+    term: Owner Self-Assessment
+    definition: Owner self-assessment is a periodic review by data owners of the controls over their data
+      sets, with evidence and declared gaps.
+    source: book:DG:21.2.3
+    areas:
+    - data
   p2pe:
     term: P2PE
     definition: 'Point-to-point encryption: card data encrypted in a validated terminal and decrypted only
@@ -11902,6 +13202,13 @@ terms:
     broader:
     - privilege-tiering
     reviewed: 2026-12-29
+  payment-card-data:
+    term: Payment Card Data
+    definition: Payment card data is the cardholder data and sensitive authentication data protected by
+      the Payment Card Industry Data Security Standard.
+    source: book:DG:6.2.3
+    areas:
+    - data
   payment-card-industry-forensic-investigator-pfi:
     term: Payment card industry forensic investigator (PFI)
     definition: An investigator approved by the PCI Security Standards Council to investigate payment card
@@ -11912,6 +13219,13 @@ terms:
     note: Required by card brands after a suspected card data compromise; confirm the retainer includes
       one.
     reviewed: 2026-12-29
+  payment-data-rules:
+    term: Payment Data Rules
+    definition: Payment data rules govern how payment card and account data is collected, stored, transmitted
+      and shared.
+    source: book:DG:20.3.1
+    areas:
+    - data
   pci-dss:
     term: PCI DSS
     definition: 'Payment Card Industry Data Security Standard: the standard for organizations that store,
@@ -11921,6 +13235,8 @@ terms:
     - security
     note: Version 4.0.1 is current; tokenization and segmentation reduce the scope it applies to.
     reviewed: 2026-12-29
+    book_definitions:
+      DG: Payment Card Industry Data Security Standard
   pdp-and-pep:
     term: PDP and PEP
     definition: 'Policy decision point and policy enforcement point: the components that decide and enforce
@@ -11975,6 +13291,13 @@ terms:
     - architecture
     note: Load, stress and soak tests answer different questions.
     reviewed: 2026-12-29
+  permission-aware-retrieval:
+    term: Permission-Aware Retrieval
+    definition: Permission-aware retrieval returns to each user only the documents and passages that the
+      user is entitled to see in the source.
+    source: book:DG:19.2.3
+    areas:
+    - data
   permitted-act:
     term: Permitted act
     definition: 'What may be done with a source: read, search, summarize or quote.'
@@ -11990,6 +13313,19 @@ terms:
     - security
     note: Hunted for before integration and after eradication.
     reviewed: 2026-12-29
+  personal-data:
+    term: Personal Data
+    definition: Personal data is any information relating to an identified or identifiable natural person.
+    source: book:DG:6.2.1
+    areas:
+    - data
+  personal-data-breach:
+    term: Personal Data Breach
+    definition: A personal data breach is a security breach that leads to destruction, loss, alteration,
+      disclosure of or access to personal data.
+    source: book:DG:21.4.1
+    areas:
+    - data
   phishing-resistant-authentication:
     term: Phishing-resistant authentication
     definition: Authentication that cannot be relayed by a fake site, such as passkeys or certificate-based
@@ -12013,6 +13349,12 @@ terms:
     note: Mostly inherited from providers in the cloud, but still a control for offices, edge sites and
       devices.
     reviewed: 2026-12-29
+  pii-acronym:
+    term: PII
+    definition: Personally identifiable information
+    full_name: Personally identifiable information
+    areas:
+    - data
   pinned-version:
     term: Pinned version
     definition: An exact version of a model or tool that changes only by a deliberate decision.
@@ -12094,6 +13436,9 @@ terms:
     areas:
     - cloud-infrastructure
     - architecture
+    book_definitions:
+      DG: A placement policy is a set of rules that assigns data sets to tiers by their access pattern, recovery
+        objectives, retention and classification.
   plan-based-check:
     term: Plan-based check
     definition: A policy check run against the planned changes of an infrastructure tool before they are
@@ -12301,6 +13646,13 @@ terms:
     - cloud-infrastructure
     book_definitions:
       SA: The degree to which a solution can move between providers or platforms without redesign.
+  portfolio-review:
+    term: Portfolio Review
+    definition: A storage portfolio review is a periodic assessment of platforms, tiers, costs, copies
+      and exit readiness, leading to decisions.
+    source: book:DG:18.6.4
+    areas:
+    - data
   post-incident-review:
     term: Post-incident review
     definition: A structured, blameless analysis of an incident to understand contributing factors and agree
@@ -12334,6 +13686,9 @@ terms:
     areas:
     - security
     note: Replaces public-key algorithms; symmetric encryption mostly needs longer keys only.
+    book_definitions:
+      DG: Post-quantum cryptography uses algorithms designed to resist attacks by future quantum computers,
+        replacing algorithms such as RSA and elliptic curves.
   postmortem:
     term: Postmortem
     definition: A blameless written account of an incident that ends in owned, dated changes to the system.
@@ -12459,6 +13814,13 @@ terms:
     - architecture
     note: Resolved by a recorded decision for the case at hand, not by ranking principles once for all cases.
     reviewed: 2026-12-29
+  prioritizing-use-cases:
+    term: Prioritizing Use Cases
+    definition: Prioritizing use cases means ranking them by value, feasibility and risk to decide which
+      to fund first.
+    source: book:DG:2.2.3
+    areas:
+    - data
   privacy:
     term: Privacy
     definition: The quality attribute that keeps personal data limited to the purpose for which it was collected
@@ -12488,6 +13850,13 @@ terms:
     - architecture
     note: A design constraint across the data lifecycle; GDPR Article 25 makes it an obligation.
     reviewed: 2026-12-29
+  privacy-enhancing-technologies:
+    term: Privacy-Enhancing Technologies
+    definition: Privacy-enhancing technologies are methods that allow data to be used while limiting what
+      is revealed about individuals.
+    source: book:DG:11.5.1
+    areas:
+    - data
   privacy-evidence:
     term: Privacy evidence
     definition: The set of records that shows the processing was designed, approved and operated within
@@ -12498,6 +13867,33 @@ terms:
     note: Records of processing, assessments, approvals and deletion results that show the design was operated
       as stated.
     reviewed: 2026-12-29
+  privacy-management-tools:
+    term: Privacy Management Tools
+    definition: Privacy management tools are software that supports records of processing, assessments,
+      consent and data subject requests.
+    source: book:DG:10.2.6
+    areas:
+    - data
+  privacy-metrics:
+    term: Privacy Metrics
+    definition: Privacy metrics measure how well the enterprise meets its duties for personal data, including
+      rights, records, assessments and breaches.
+    source: book:DG:22.2.2
+    areas:
+    - data
+  privacy-models:
+    term: Privacy Models
+    definition: Privacy models are formal criteria that measure how well data protects against re-identification.
+    source: book:DG:11.3.3
+    areas:
+    - data
+  privacy-principles:
+    term: Privacy Principles
+    definition: Privacy principles are the basic rules for processing personal data set out in privacy
+      laws.
+    source: book:DG:10.1.2
+    areas:
+    - data
   privacy-risk-assessment:
     term: Privacy risk assessment
     definition: An analysis of how a processing activity could harm individuals and which controls reduce
@@ -12507,6 +13903,12 @@ terms:
     - security
     note: Focuses on harm to individuals; a DPIA is the GDPR form for high-risk processing.
     reviewed: 2026-12-29
+  privacy-roles:
+    term: Privacy Roles
+    definition: Privacy roles are the positions responsible for privacy compliance and advice.
+    source: book:DG:10.1.6
+    areas:
+    - data
   private-cellular-network:
     term: Private cellular network
     definition: 'A 4G or 5G network dedicated to one enterprise''s site, with its own radio units, core functions and devices.'
@@ -12621,6 +14023,13 @@ terms:
         correction.
     note: Discovers and checks real process flows from event logs.
     reviewed: 2026-12-29
+  processor-governance:
+    term: Processor Governance
+    definition: Processor governance is the selection, contracting, review and exit of third parties that
+      process data on the enterprise's behalf.
+    source: book:DG:13.5.1
+    areas:
+    - data
   product-liability:
     term: Product liability
     definition: No-fault liability of a manufacturer for damage caused by a defective product, which under
@@ -12634,6 +14043,12 @@ terms:
       text: Retention of release evidence for two products was extended from three years to eleven.
     note: No-fault liability, so evidence of how a release was made matters years later.
     reviewed: 2026-12-29
+  product-master-data:
+    term: Product Master Data
+    definition: Product master data describes the goods and services the enterprise sells or buys.
+    source: book:DG:8.1.4
+    areas:
+    - data
   product-orientation:
     term: Product orientation
     definition: Organizing and funding work around persistent products and teams rather than temporary projects.
@@ -12830,6 +14245,13 @@ terms:
     reviewed: 2026-12-29
     book_definitions:
       SW: Testing that a stated property holds for many generated inputs, shrinking failures to minimal counterexamples.
+  proportionality-assessment:
+    term: Proportionality Assessment
+    definition: A proportionality assessment weighs the benefit of a data use against its intrusion and
+      looks for less intrusive means.
+    source: book:DG:14.4.4
+    areas:
+    - data
   protect-surface:
     term: Protect surface
     definition: In zero trust, a small set of critical data, applications, assets and services around which
@@ -12844,6 +14266,13 @@ terms:
         customer data product and the ERP.'
     note: Small and critical by design; zero trust starts there rather than with the whole network.
     reviewed: 2026-12-29
+  protection-requirements:
+    term: Protection Requirements
+    definition: A protection requirement is a mandatory control objective for all data of one class, wherever
+      it is stored, processed or sent.
+    source: book:DG:12.1.1
+    areas:
+    - data
   protective-dns:
     term: Protective DNS
     definition: Name resolution that blocks known malicious domains and logs queries for security monitoring.
@@ -12939,6 +14368,8 @@ terms:
     - tokenization
     - differential-privacy
     book_definitions:
+      DG: Pseudonymization is the processing of personal data so that it can no longer be attributed to a person
+        without additional information kept separately.
       SA: The replacement of identifiers with tokens so records can be linked without exposing identity.
   psirt:
     term: PSIRT
@@ -12981,6 +14412,20 @@ terms:
     reviewed: 2026-12-29
     book_definitions:
       DIR: Red and blue teams working together, technique by technique, to improve detection and response.
+  purpose-based-selection:
+    term: Purpose-Based Selection
+    definition: Purpose-based selection chooses the de-identification technique that removes as much identity
+      as the purpose allows.
+    source: book:DG:11.2.1
+    areas:
+    - data
+  purpose-specification:
+    term: Purpose Specification
+    definition: Purpose specification is the statement, before collection, of the specific purposes for
+      which data will be used.
+    source: book:DG:15.2.1
+    areas:
+    - data
   pyramid-of-pain:
     term: Pyramid of pain
     definition: A model ranking indicators by how costly it is for an adversary to change them, from hashes
@@ -13017,6 +14462,13 @@ terms:
     areas:
     - governance-compliance
     full_name: Quality management system
+  quality-dashboards:
+    term: Quality Dashboards
+    definition: A quality dashboard shows quality scores, trends and open issues to the people responsible
+      for acting on them.
+    source: book:DG:7.3.3
+    areas:
+    - data
   quality-gate:
     term: Quality gate
     definition: A point in the delivery process at which a change only continues if defined evaluation results
@@ -13048,6 +14500,12 @@ terms:
         the baseline when it falls.
     note: Allows no regression while the baseline improves; becomes an absolute rule at zero.
     reviewed: 2026-12-29
+  quality-rules:
+    term: Quality Rules
+    definition: A data quality rule is a testable condition that data must satisfy for a stated use.
+    source: book:DG:7.2.1
+    areas:
+    - data
   quality-scenario:
     term: Quality scenario
     definition: A requirement stated as source, stimulus, conditions, part concerned, reaction and measure.
@@ -13062,6 +14520,32 @@ terms:
     book_definitions:
       SW: 'A structured statement of a quality requirement: source, stimulus, environment, artifact, response
         and measure.'
+  quality-scores:
+    term: Quality Scores
+    definition: A quality score summarizes how well data meets its rules, for a rule, an element, a data
+      set or a domain.
+    source: book:DG:7.3.2
+    areas:
+    - data
+  quality-service-level:
+    term: Quality Service Level
+    definition: A quality service level is a producer's commitment to meet stated quality thresholds for
+      a data set, with consequences if it fails.
+    source: book:DG:7.5.1
+    areas:
+    - data
+  quality-threshold:
+    term: Thresholds
+    definition: A threshold is the minimum score at which data is considered fit for a use.
+    source: book:DG:7.2.2
+    areas:
+    - data
+  quasi-identifiers:
+    term: Quasi-identifiers
+    definition: Quasi-identifiers are attributes that do not identify a person alone but do in combination.
+    source: book:DG:11.3.2
+    areas:
+    - data
   quota:
     term: Quota
     definition: A limit set by a provider for requests and tokens per unit of time.
@@ -13093,6 +14577,7 @@ terms:
     - data
     full_name: Retrieval-augmented generation
     book_definitions:
+      DG: Retrieval-augmented generation
       SW: Supplying a model with information retrieved at request time so that its answers are grounded in the
         system's own data.
       SEC: Supplying an AI model with documents retrieved at query time, which makes retrieval a security boundary.
@@ -13129,6 +14614,19 @@ terms:
     areas:
     - ai
     - governance-compliance
+  re-identification:
+    term: Re-identification
+    definition: Re-identification is the process of linking de-identified data back to the people it describes.
+    source: book:DG:11.3.1
+    areas:
+    - data
+  re-identification-risk-assessment:
+    term: Re-identification Risk Assessment
+    definition: A re-identification risk assessment estimates the likelihood that de-identified data can
+      be linked to people in its release context.
+    source: book:DG:11.3.4
+    areas:
+    - data
   reachability-analysis:
     term: Reachability analysis
     definition: Determining whether application code can call a vulnerable function in a dependency.
@@ -13244,6 +14742,20 @@ terms:
     source: book:ECS:18.5.3
     areas:
     - cloud-infrastructure
+  recipient-based-controls:
+    term: Recipient-Based Controls
+    definition: Recipient-based controls adjust de-identification and safeguards to the trust and environment
+      of the recipient.
+    source: book:DG:11.2.2
+    areas:
+    - data
+  reclassification:
+    term: Reclassification
+    definition: Reclassification is the change of a data set's class when its content, context or sensitivity
+      changes.
+    source: book:DG:6.4.5
+    areas:
+    - data
   reconciliation:
     term: Reconciliation
     definition: The regular comparison of the inventory with what discovery finds, with the differences resolved by owners.
@@ -13270,6 +14782,13 @@ terms:
     - configuration-record
     note: Smaller and stricter than the trace, kept for proof with a fixed period and purpose.
     reviewed: 2026-12-29
+  recording-ethical-decisions:
+    term: Recording Ethical Decisions
+    definition: Recording ethical decisions means documenting each review's proposal, considerations,
+      decision, conditions and review date.
+    source: book:DG:14.5.4
+    areas:
+    - data
   recoverability:
     term: Recoverability
     definition: How service and data are restored after a disruptive event.
@@ -13289,12 +14808,43 @@ terms:
     - eradication
     note: Ends with verification and heightened monitoring, not with a restore alone.
     reviewed: 2026-12-29
+  recovery-exercises:
+    term: Recovery Exercises
+    definition: A recovery exercise is a planned simulation of a major incident in which teams recover
+      several data sets and services together under realistic conditions.
+    source: book:DG:17.4.3
+    areas:
+    - data
+  recovery-point-decisions:
+    term: Recovery Point Decisions
+    definition: A recovery point decision chooses which copy to restore, weighing data loss against the
+      risk of restoring corruption or an attacker.
+    source: book:DG:17.5.3
+    areas:
+    - data
   recovery-point-objective:
     term: 'Recovery point objective'
     definition: 'The maximum data loss, expressed as a time, that a service or data store may suffer in a disaster (RPO).'
     source: book:CNA:2.1.3
     areas:
     - cloud-infrastructure
+    - data
+    book_definitions:
+      DG: A recovery point objective is the maximum amount of data, measured in time, that may be lost when
+        a data set is recovered.
+  recovery-priorities:
+    term: Recovery Priorities
+    definition: Recovery priorities are the agreed order in which data sets and services are restored
+      after a major incident.
+    source: book:DG:17.5.2
+    areas:
+    - data
+  recovery-tiers:
+    term: Recovery Tiers
+    definition: A recovery tier is a class of data sets that share the same recovery objectives and the
+      same backup and testing requirements.
+    source: book:DG:17.1.4
+    areas:
     - data
   recovery-time-objective:
     term: 'Recovery time objective'
@@ -13303,6 +14853,9 @@ terms:
     areas:
     - cloud-infrastructure
     - data
+    book_definitions:
+      DG: A recovery time objective is the maximum time within which a data set must be restored to a usable
+        state after an incident.
   recovery-vault:
     term: Recovery vault
     definition: An isolated environment, with its own identity, that holds immutable copies of the data
@@ -13384,6 +14937,19 @@ terms:
     - pattern
     - transition-architecture
     reviewed: 2026-12-28
+  reference-data:
+    term: Reference Data
+    definition: Reference data is a set of permissible values used to classify or categorize other data.
+    source: book:DG:8.4.1
+    areas:
+    - data
+  reference-data-management:
+    term: Reference Data Management
+    definition: Reference data management is the set of processes and tools that maintain reference data
+      and distribute it to systems.
+    source: book:DG:8.4.5
+    areas:
+    - data
   reference-design:
     term: Reference design
     definition: The standard design for a type of site or environment, reused for every instance of it.
@@ -13472,6 +15038,27 @@ terms:
         team's preference, settles the decision.
     note: Entered in the constraint register with its authority and review date.
     reviewed: 2026-12-29
+  regulatory-horizon-scanning:
+    term: Regulatory Horizon Scanning
+    definition: Regulatory horizon scanning is the systematic watch of proposed and adopted laws, guidance
+      and court decisions that may affect the enterprise's data.
+    source: book:DG:20.5.1
+    areas:
+    - data
+  regulatory-inspections:
+    term: Regulatory Inspections
+    definition: A regulatory inspection is an examination by a supervisory authority of the enterprise's
+      compliance with data laws, on site or by written requests.
+    source: book:DG:21.3.3
+    areas:
+    - data
+  regulatory-relationships:
+    term: Regulatory Relationships
+    definition: Regulatory relationships are the enterprise's ongoing contacts with supervisory authorities
+      and regulators about data.
+    source: book:DG:20.5.4
+    areas:
+    - data
   regulatory-sandbox:
     term: Regulatory sandbox
     definition: An environment in which an authority supervises the test of an AI system before it reaches
@@ -13538,6 +15125,12 @@ terms:
       text: High-risk changes needed an approval on the release record from a service owner.
     note: Generated by the pipeline, not written by hand; it is the evidence an auditor samples.
     reviewed: 2026-12-29
+  release-review:
+    term: Release Review
+    definition: A release review is the decision process that approves de-identified data for use or sharing.
+    source: book:DG:11.3.5
+    areas:
+    - data
   reliability:
     term: Reliability
     definition: The ability to perform intended functions correctly and consistently over time, including
@@ -13567,6 +15160,15 @@ terms:
     note: Has an objective by priority; when it cannot be done, a time-bound exception with a compensating
       control replaces it.
     reviewed: 2026-12-29
+    book_definitions:
+      DG: Remediation is the set of actions taken on hot spots to reduce risk.
+  remediation-options:
+    term: Remediation Options
+    definition: Remediation options are the ways to deal with a quality issue, from correcting data to
+      changing processes.
+    source: book:DG:7.4.3
+    areas:
+    - data
   remediation-target:
     term: Remediation target
     definition: The maximum time allowed to fix or mitigate a finding of a given class.
@@ -13656,6 +15258,13 @@ terms:
     areas:
     - data
     - cloud-infrastructure
+  reporting-recovery-readiness:
+    term: Reporting Recovery Readiness
+    definition: Recovery readiness reporting summarizes, for owners and leadership, whether critical data
+      sets can be recovered within their objectives.
+    source: book:DG:17.4.4
+    areas:
+    - data
   repository:
     term: Repository
     definition: A collection-like interface for loading and saving whole aggregates.
@@ -13667,6 +15276,13 @@ terms:
       text: OrderRepository loads and saves whole orders with an optimistic version check.
     note: One per aggregate, collection-like, defined in the domain and implemented in an adapter.
     reviewed: 2026-12-29
+  representativeness:
+    term: Representativeness
+    definition: Representativeness is the degree to which a data set reflects the population and conditions
+      in which its results will be used.
+    source: book:DG:14.2.2
+    areas:
+    - data
   reproducible-build:
     term: Reproducible build
     definition: A build that produces bit-for-bit identical output from the same inputs, allowing independent
@@ -13740,6 +15356,20 @@ terms:
     note: Resources, HTTP methods and status codes used consistently; many APIs called REST are only JSON
       over HTTP.
     reviewed: 2026-12-29
+  restore-test-scope:
+    term: Restore Test Scope
+    definition: Restore test scope defines what a test must cover to count as proof for a data set or
+      service.
+    source: book:DG:17.4.2
+    areas:
+    - data
+  restore-testing:
+    term: Restore Testing
+    definition: Restore testing is the regular recovery of data from backups to prove that copies are
+      usable and that recovery objectives can be met.
+    source: book:DG:17.4.1
+    areas:
+    - data
   retainer-incident-response:
     term: Retainer (incident response)
     definition: A contract with an external incident response provider for guaranteed response times and
@@ -13764,6 +15394,34 @@ terms:
         obligations require it.
     note: Set by how long intrusions go unnoticed and by legal duties, per tier and source.
     reviewed: 2026-12-29
+  retention-compliance-measures:
+    term: Retention Compliance Measures
+    definition: Retention compliance measures quantify how far the enterprise holds data beyond its retention
+      period.
+    source: book:DG:16.5.3
+    areas:
+    - data
+  retention-exceptions:
+    term: Retention Exceptions
+    definition: A retention exception is an approved, dated departure from the schedule for a specific
+      data set, such as a system that cannot yet delete.
+    source: book:DG:16.4.4
+    areas:
+    - data
+  retention-metrics:
+    term: Retention Metrics
+    definition: Retention metrics measure whether data is kept for as long as rules require and deleted
+      when they end.
+    source: book:DG:22.2.3
+    areas:
+    - data
+  retention-requirement:
+    term: Retention Requirement
+    definition: A retention requirement is a duty or need to keep a record for a minimum period, or to
+      dispose of it after a maximum.
+    source: book:DG:16.1.1
+    areas:
+    - data
   retention-schedule:
     term: Retention schedule
     definition: The table that states for each kind of stored content how long it is kept and what triggers
@@ -13777,6 +15435,16 @@ terms:
       text: '"We keep it for the time being" is a decision to keep it forever.'
     note: One line per storage place; deletion is done by the system.
     reviewed: 2026-12-29
+    book_definitions:
+      DG: A retention schedule is an approved list of record classes, each with a retention period, a trigger
+        event and a disposal action.
+  retention-testing:
+    term: Retention Testing
+    definition: Retention testing checks, on samples, that records beyond their retention period no longer
+      exist in any copy.
+    source: book:DG:16.5.2
+    areas:
+    - data
   retrieval:
     term: Retrieval
     definition: The search for relevant passages in approved sources, which are given to a model as context.
@@ -13836,6 +15504,13 @@ terms:
     note: Terminates client connections and hides the servers behind it; an API gateway adds per-consumer
       management.
     reviewed: 2026-12-29
+  review-cadence:
+    term: Review Cadence
+    definition: Review cadence sets how often each audience reviews governance indicators and what decisions
+      it takes at each review.
+    source: book:DG:22.4.3
+    areas:
+    - data
   rework:
     term: Rework
     definition: The share of code that is changed again shortly after it was written.
@@ -13908,6 +15583,13 @@ terms:
     book_definitions:
       EA: The amount and type of risk an organization is willing to pursue or retain to achieve its objectives.
       SEC: The amount and type of risk an organization is willing to take, expressed in terms that guide design.
+  risk-based-approval-levels:
+    term: Risk-Based Approval Levels
+    definition: Risk-based approval levels assign the authority to approve an exception according to the
+      size of the risk it creates.
+    source: book:DG:4.5.2
+    areas:
+    - data
   risk-based-prioritization:
     term: Risk-based prioritization
     definition: Prioritizing vulnerabilities by combining technical severity with exploitation likelihood,
@@ -13962,6 +15644,13 @@ terms:
     not_confused_with:
     - high-risk
     reviewed: 2026-12-28
+  role-based-training:
+    term: Role-Based Training
+    definition: Role-based training gives each data role the specific knowledge it needs to perform its
+      duties.
+    source: book:DG:3.5.2
+    areas:
+    - data
   rollback:
     term: Rollback
     definition: The replacement of the current release bundle by the previous one, with all of its parts.
@@ -13986,6 +15675,13 @@ terms:
     - contributing-factor
     note: Fixed before recovery is declared complete.
     reviewed: 2026-12-29
+  root-cause-analysis:
+    term: Root Cause Analysis
+    definition: Root cause analysis identifies the underlying reason why data is wrong, beyond the immediate
+      error.
+    source: book:DG:7.4.2
+    areas:
+    - data
   routing:
     term: Routing
     definition: The assignment of each input to one of several paths or models.
@@ -14030,6 +15726,8 @@ terms:
     - rto
     note: Set from business impact; replication and backup frequency follow from it.
     reviewed: 2026-12-29
+    book_definitions:
+      DG: Recovery point objective
   rto:
     term: RTO
     definition: 'Recovery time objective: the maximum acceptable time to restore service.'
@@ -14044,6 +15742,8 @@ terms:
     - rpo
     note: Must be shorter than the maximum tolerable period of disruption.
     reviewed: 2026-12-29
+    book_definitions:
+      DG: Recovery time objective
   rule-of-three:
     term: Rule of three
     definition: The heuristic to tolerate a second copy of similar code and abstract on the third, when
@@ -15065,6 +16765,20 @@ terms:
     - security
     note: Lets identity providers and applications share session revocation and risk events.
     reviewed: 2026-12-29
+  sharing-decision-criteria:
+    term: Sharing Decision Criteria
+    definition: Sharing decision criteria are the questions a data owner answers before approving a data
+      exchange.
+    source: book:DG:13.3.3
+    areas:
+    - data
+  sharing-inventory:
+    term: Sharing Inventory
+    definition: A sharing inventory lists every active data exchange with external parties, with agreement,
+      owner and end date.
+    source: book:DG:13.3.4
+    areas:
+    - data
   shift-left:
     term: Shift left
     definition: Moving security activities earlier in delivery, where feedback is cheaper.
@@ -15337,6 +17051,13 @@ terms:
     - architecture
     note: Separates request, approval and verification; automation can provide it where people are few.
     reviewed: 2026-12-29
+  software-as-a-service-data:
+    term: Software-as-a-Service Data
+    definition: Software-as-a-service data is enterprise data held in applications run by providers, such
+      as collaboration suites, CRM or HR systems.
+    source: book:DG:17.2.3
+    areas:
+    - data
   software-carbon-intensity:
     term: 'Software carbon intensity'
     definition: 'The emissions of software expressed per unit of work, such as per order or per request (SCI).'
@@ -15416,6 +17137,13 @@ terms:
     areas:
     - cloud-infrastructure
     - governance-compliance
+  sovereignty-requirements:
+    term: Sovereignty Requirements
+    definition: A sovereignty requirement is a stated level of control that the enterprise demands over
+      a data set's location, operation, keys and legal exposure.
+    source: book:DG:13.1.4
+    areas:
+    - data
   space-acronym:
     term: SPACE
     definition: Satisfaction, performance, activity, communication and collaboration, efficiency
@@ -15509,6 +17237,12 @@ terms:
     not_confused_with:
     - spec-anchored
     reviewed: 2026-12-29
+  special-category-data:
+    term: Special Category Data
+    definition: Special category data is personal data that privacy laws treat as particularly sensitive.
+    source: book:DG:10.5.1
+    areas:
+    - data
   specialized-gpu-cloud:
     term: Specialized GPU cloud
     definition: A provider focused on renting accelerators, often with newer hardware or lower prices than general clouds.
@@ -15844,6 +17578,13 @@ terms:
     - degradation-level
     note: Several switches, usable at any hour by named persons without approval.
     reviewed: 2026-12-29
+  stopping-initiatives:
+    term: Stopping Initiatives
+    definition: Stopping an initiative is the deliberate decision to end data work whose value hypothesis
+      has failed or whose priority has fallen.
+    source: book:DG:2.4.4
+    areas:
+    - data
   stopping-point:
     term: Stopping point
     definition: A situation, named in the task, in which an agent returns with a question.
@@ -15854,6 +17595,34 @@ terms:
       source: book:AIE:11.3.3
       text: Without a limit, an agent tidies up, renames and improves wherever it goes.
     reviewed: 2026-12-29
+  storage-consolidation:
+    term: Storage Consolidation
+    definition: Storage consolidation is the reduction of the number of storage platforms, products and
+      locations that hold enterprise data.
+    source: book:DG:18.6.1
+    areas:
+    - data
+  storage-growth:
+    term: Storage Growth
+    definition: Storage growth is the rate at which consumed storage increases, broken down by drivers
+      such as new data, new copies and retained old data.
+    source: book:DG:18.1.6
+    areas:
+    - data
+  storage-portfolio:
+    term: Storage Portfolio
+    definition: A storage portfolio is the full set of storage services and systems that hold enterprise
+      data, with their capacity, cost, location and owners.
+    source: book:DG:18.1.1
+    areas:
+    - data
+  storage-tiers:
+    term: Storage Tiers
+    definition: A storage tier is a class of storage with a defined level of performance, availability,
+      retrieval time and cost.
+    source: book:DG:18.3.1
+    areas:
+    - data
   strangler-fig:
     term: Strangler Fig
     definition: The Strangler Fig pattern places a routing façade in front of the legacy system and moves
@@ -15868,6 +17637,13 @@ terms:
       EA: Replacing a system incrementally by routing functions to new components until the old system can be
         switched off.
       SW: Replacing a system incrementally by routing functionality to a new implementation piece by piece.
+  strategic-data-questions:
+    term: Strategic Data Questions
+    definition: Strategic data questions are the few questions about data whose answers would most change
+      the enterprise's ability to achieve its business strategy.
+    source: book:DG:2.1.3
+    areas:
+    - data
   stream-aligned-team:
     term: Stream-aligned team
     definition: A team that owns the end-to-end flow of change for a product, journey or capability.
@@ -15953,6 +17729,13 @@ terms:
     - mock
     - fake
     reviewed: 2026-12-29
+  sub-processor-control:
+    term: Sub-processor Control
+    definition: Sub-processor control is the enterprise's oversight of the parties to whom its processors
+      delegate processing.
+    source: book:DG:13.5.2
+    areas:
+    - data
   subdomain:
     term: Subdomain
     definition: A part of the business domain with its own concerns and rules.
@@ -15979,6 +17762,13 @@ terms:
       text: Without a change plan, the system is either frozen or assessed as it was last year.
     note: Changes planned and described from the outset do not count as substantial.
     reviewed: 2026-12-29
+  supplementary-measures:
+    term: Supplementary Measures
+    definition: Supplementary measures are technical, contractual or organizational controls that close
+      gaps found by a transfer impact assessment.
+    source: book:DG:13.2.4
+    areas:
+    - data
   supply-chain-attack:
     term: Supply chain attack
     definition: An attack that compromises software through its sources, dependencies, build or distribution.
@@ -16029,6 +17819,13 @@ terms:
     broader:
     - subdomain
     reviewed: 2026-12-29
+  survivorship-rules:
+    term: Survivorship Rules
+    definition: Survivorship rules decide which value of an attribute survives into the golden record
+      when sources disagree.
+    source: book:DG:8.2.3
+    areas:
+    - data
   sustainability:
     term: Sustainability
     definition: The environmental cost of running the solution, reasoned about alongside efficiency.
@@ -16037,6 +17834,20 @@ terms:
     - architecture
     note: Reasoned about with efficiency; idle capacity and unnecessary data copies are the usual levers.
     reviewed: 2026-12-29
+  sustainability-data-lineage:
+    term: Sustainability Data Lineage
+    definition: Sustainability data lineage traces the data behind sustainability reports, such as energy
+      use and emissions.
+    source: book:DG:9.5.5
+    areas:
+    - data
+  sustainability-reporting-data:
+    term: Sustainability Reporting Data
+    definition: Sustainability reporting data is the data an enterprise collects to report on environmental,
+      social and governance matters under law.
+    source: book:DG:20.3.4
+    areas:
+    - data
   swimlane-diagram:
     term: Swimlane diagram
     definition: An activity diagram partitioned into lanes by role or system, with events, gateways, hand-offs
@@ -16093,6 +17904,9 @@ terms:
       text: Four staging databases refreshed from production, one with two million customers' data, were
         replaced with synthetic data.
     reviewed: 2026-12-29
+    book_definitions:
+      DG: Synthetic data is artificially generated data that reproduces statistical properties of real data
+        without containing real records.
   synthetic-event:
     term: Synthetic event
     definition: A known, harmless event generated on purpose to check that telemetry flows and detections
@@ -16280,6 +18094,27 @@ terms:
     book_definitions:
       EA: The future cost created by choices that speed delivery now but make later change harder.
       SW: The future cost of change caused by design or code choices that were expedient at the time.
+  technical-lineage:
+    term: Technical Lineage
+    definition: 'Technical lineage is lineage at the level of physical objects: tables, columns, files,
+      jobs and queries.'
+    source: book:DG:9.1.2
+    areas:
+    - data
+  technical-metadata:
+    term: Technical Metadata
+    definition: 'Technical metadata describes the structure and location of data: schemas, tables, columns,
+      data types, keys, formats and storage locations.'
+    source: book:DG:5.3.2
+    areas:
+    - data
+  technical-steward:
+    term: Technical Steward
+    definition: 'A technical steward is an engineer or analyst who maintains the technical side of a data
+      set: models, pipelines, metadata and quality rules in code.'
+    source: book:DG:3.2.3
+    areas:
+    - data
   technological-sovereignty:
     term: Technological sovereignty
     definition: The ability to replace a technology or provider within an acceptable time and cost.
@@ -16412,6 +18247,13 @@ terms:
     - architecture
     note: Synthetic or masked; production personal data in tests is itself a privacy incident.
     reviewed: 2026-12-29
+  test-data-copies:
+    term: Test Data Copies
+    definition: Test data copies are copies of production data used in development, testing and training
+      environments.
+    source: book:DG:18.5.3
+    areas:
+    - data
   test-double:
     term: Test double
     definition: Any object that stands in for a real collaborator in a test.
@@ -16492,6 +18334,13 @@ terms:
       text: Adding the order-history endpoint changed the strategy by two rows rather than two pages.
     note: Short and living; it changes with each priority scenario.
     reviewed: 2026-12-29
+  testable-requirements:
+    term: Testable Requirements
+    definition: A testable requirement is a rule written so that an independent reviewer can decide whether
+      it is met.
+    source: book:DG:4.2.1
+    areas:
+    - data
   thinnest-viable-platform:
     term: Thinnest viable platform
     definition: The smallest set of conventions, templates and services that meets the current demand of
@@ -16652,6 +18501,8 @@ terms:
     - security
     note: Version 1.2 as a minimum and 1.3 preferred; where it terminates is a design decision.
     reviewed: 2026-12-29
+    book_definitions:
+      DG: Transport Layer Security
   togaf-acronym:
     term: TOGAF
     definition: The Open Group Architecture Framework
@@ -16710,6 +18561,8 @@ terms:
     - p2pe
     reviewed: 2026-12-29
     book_definitions:
+      DG: Tokenization replaces a sensitive value with a token that has no meaning outside a protected mapping
+        service.
       DIR: Replacing payment card numbers with tokens so that systems outside the payment provider never hold
         card data.
   tool:
@@ -16834,6 +18687,13 @@ terms:
     note: Each layer at the entry must have a distinct responsibility; every hop adds latency and a failure
       domain.
     reviewed: 2026-12-29
+  training-data:
+    term: Training Data
+    definition: Training data is the data used to build, tune or evaluate a model, which shapes the model's
+      parameters and therefore its behaviour.
+    source: book:DG:19.1.1
+    areas:
+    - data
   transaction-isolation:
     term: Transaction isolation
     definition: Isolation levels define which anomalies concurrent transactions can observe within a single
@@ -16867,6 +18727,27 @@ terms:
     reviewed: 2026-12-29
     book_definitions:
       SW: See outbox.
+  transfer-impact-assessment:
+    term: Transfer Impact Assessment
+    definition: A transfer impact assessment evaluates whether the law and practice of the destination
+      country undermine the safeguards of the transfer mechanism.
+    source: book:DG:13.2.3
+    areas:
+    - data
+  transfer-mechanisms:
+    term: Transfer Mechanisms
+    definition: A transfer mechanism is the legal basis under which personal data may be sent to a third
+      country.
+    source: book:DG:13.2.2
+    areas:
+    - data
+  transfer-register:
+    term: Transfer Register
+    definition: A transfer register is the inventory of all international transfers of personal data,
+      with mechanism, assessment and measures for each.
+    source: book:DG:13.2.5
+    areas:
+    - data
   transit-hub:
     term: Transit hub
     definition: A central routing service in a cloud region that connects workload networks, shared services and external links.
@@ -16882,6 +18763,13 @@ terms:
     - architecture
     book_definitions:
       EA: A stable, valuable intermediate state between baseline and target architectures.
+  transparency:
+    term: Transparency
+    definition: Transparency is the provision of clear, accessible information about how data is collected,
+      used, shared and kept.
+    source: book:DG:14.3.2
+    areas:
+    - data
   transparency-log:
     term: Transparency log
     definition: An append-only public or private log of signatures or certificates that can be audited.
@@ -16897,6 +18785,13 @@ terms:
     - governance-compliance
     book_definitions:
       SSD: The initial assessment of a finding to confirm validity, applicability and class.
+  triage-questions:
+    term: Triage Questions
+    definition: Triage questions are short screening questions that decide which data proposals need a
+      full ethics review.
+    source: book:DG:14.5.2
+    areas:
+    - data
   trigger:
     term: Trigger
     definition: An observable event that reopens a decision and belongs to a role.
@@ -16911,6 +18806,13 @@ terms:
     not_confused_with:
     - stop-criterion
     reviewed: 2026-12-28
+  trigger-events:
+    term: Trigger Events
+    definition: A trigger event starts the retention clock for a record, such as a transaction date, a
+      contract end or an account closure.
+    source: book:DG:16.2.3
+    areas:
+    - data
   trigger-question:
     term: Trigger question
     definition: A question whose yes answer means a change needs a threat model.
@@ -16991,6 +18893,8 @@ terms:
     note: Transition service agreement; the seller runs services for a carved-out business for a limited
       period.
     reviewed: 2026-12-29
+    book_definitions:
+      DG: Transitional service agreement
   tuning:
     term: Tuning
     definition: The change of the parameters of a model with the enterprise's own examples.
@@ -17094,6 +18998,13 @@ terms:
       source: book:AIE:18.2.3
       text: Code that runs once a year looks dead for 364 days.
     reviewed: 2026-12-29
+  unstructured-data:
+    term: Unstructured Data
+    definition: Unstructured data is data without a predefined model, such as documents, e-mails, presentations,
+      images, audio and video.
+    source: book:DG:6.5.1
+    areas:
+    - data
   uplift-model:
     term: Uplift model
     definition: A model that estimates how much a measure changes the behaviour of a person.
@@ -17105,6 +19016,12 @@ terms:
       text: 9,000 of the 10,000 customers called would have bought anyway.
     note: Answers "who buys because of the measure?", not "who will buy?".
     reviewed: 2026-12-29
+  upstream-analysis:
+    term: Upstream Analysis
+    definition: Upstream analysis follows lineage backwards from a figure to its sources.
+    source: book:DG:9.4.2
+    areas:
+    - data
   usability:
     term: Usability
     definition: How effectively a target user completes a defined task.
@@ -17113,6 +19030,26 @@ terms:
     - architecture
     note: Measured with target users on defined tasks; accessibility is part of it.
     reviewed: 2026-12-29
+  usage-control:
+    term: Usage Control
+    definition: Usage control is the enforcement of conditions on how data may be used after it has been
+      shared.
+    source: book:DG:13.4.4
+    areas:
+    - data
+  usage-data:
+    term: Usage Data
+    definition: Usage data records who reads which data, how often and through which tools.
+    source: book:DG:9.4.6
+    areas:
+    - data
+  usage-metadata:
+    term: Usage Metadata
+    definition: 'Usage metadata records how data is used: who queries it, how often, from which tools
+      and for which reports.'
+    source: book:DG:5.3.4
+    areas:
+    - data
   use:
     term: Use
     definition: An AI system with a purpose, a context and a business owner; the unit of governance in
@@ -17151,6 +19088,13 @@ terms:
     - security
     note: Expresses what to detect in business terms, mapped to techniques and data.
     reviewed: 2026-12-29
+  using-external-standards:
+    term: Using External Standards
+    definition: Using external standards means adopting or referencing published standards and frameworks
+      instead of writing every requirement from scratch.
+    source: book:DG:4.3.2
+    areas:
+    - data
   utility-tree:
     term: Utility tree
     definition: A hierarchy of quality attributes refined into scenarios, each rated by business importance
@@ -17225,6 +19169,13 @@ terms:
     areas:
     - cloud-infrastructure
     full_name: Virtual desktop infrastructure
+  vector-databases:
+    term: Vector Databases
+    definition: A vector database stores embeddings, numeric representations of content, and finds the
+      nearest ones to a query.
+    source: book:DG:18.2.4
+    areas:
+    - data
   vector-search:
     term: Vector search
     definition: Retrieval that uses embeddings to find semantically similar content.
@@ -17487,6 +19438,13 @@ terms:
     areas:
     - cloud-infrastructure
     - architecture
+  warn-then-enforce:
+    term: Warn, Then Enforce
+    definition: Warn-then-enforce is a rollout pattern in which a new rule first reports violations without
+      blocking, and blocks only after a set period.
+    source: book:DG:4.4.6
+    areas:
+    - data
   wave:
     term: Wave
     definition: A group of teams or repositories that changes at the same time, after conditions are met.
@@ -17619,6 +19577,13 @@ terms:
     - security
     note: Role changes are a higher-risk moment than joining; access is reviewed when someone moves teams.
     reviewed: 2026-12-29
+  working-groups:
+    term: Working Groups
+    definition: A working group is a time-limited team that prepares a decision or delivers a governance
+      artefact.
+    source: book:DG:3.1.5
+    areas:
+    - data
   workload-identity:
     term: Workload identity
     definition: An identity given to an application or automation so that it can authenticate to services without stored secrets.
@@ -17652,6 +19617,13 @@ terms:
     areas:
     - cloud-infrastructure
     - architecture
+  workplace-monitoring:
+    term: Workplace Monitoring
+    definition: Workplace monitoring is the systematic observation of employees' activities, communications,
+      performance or location through technology.
+    source: book:DG:14.4.2
+    areas:
+    - data
   worm:
     term: WORM
     definition: 'Write once, read many: storage that prevents modification or deletion for a retention period.'
@@ -17685,6 +19657,13 @@ terms:
     - architecture
     note: Keeps cache and store consistent at the cost of write latency.
     reviewed: 2026-12-29
+  writing-good-definitions:
+    term: Writing Good Definitions
+    definition: A good definition states what a term means precisely enough that two people would classify
+      the same case in the same way.
+    source: book:DG:5.2.2
+    areas:
+    - data
   xdr:
     term: XDR
     definition: 'Extended detection and response: a platform that combines telemetry and response across
