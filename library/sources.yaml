@@ -1,5 +1,22 @@
 schema_version: '1.0'
 sources:
+  abreu-2025-moving-faster-reducing:
+    kind: article
+    citation: 'Abreu, R. et al. "Moving Faster and Reducing Risk: Using LLMs in Release Deployment". *ICSE-SEIP*,
+      2025.'
+    year: 2025
+    title: 'Moving Faster and Reducing Risk: Using LLMs in Release Deployment'
+  acp-2026-agentic-commerce-map:
+    kind: article
+    citation: 'Agentic Commerce Protocol information site. "Agentic Commerce: A Map of Protocols, 2024-2026".
+      2026.'
+    year: 2026
+    title: 'Agentic Commerce: A Map of Protocols, 2024-2026'
+  adzic-2011-specification-example:
+    kind: book
+    citation: Adzic, G. *Specification by Example*. Manning, 2011.
+    year: 2011
+    title: Specification by Example
   agache-2020-firecracker:
     kind: article
     citation: 'Alexandru Agache, Marc Brooker, Andreea Florescu, Alexandra Iordache, Anthony Liguori, Rolf Neugebauer, Phil Piwonka and Diana-Maria Popa. "Firecracker: Lightweight Virtualization for Serverless Applications". *17th USENIX Symposium on Networked Systems Design and Implementation (NSDI 20)*, 2020.'
@@ -7,16 +24,58 @@ sources:
     year: 2020
     title: '17th USENIX Symposium on Networked Systems Design and Implementation (NSDI 20)'
     url: https://www.usenix.org/conference/nsdi20/presentation/agache
+  agarwal-2026-ai-ides-or:
+    kind: article
+    citation: Agarwal, S., He, H. and Vasilescu, B. "AI IDEs or Autonomous Agents? Measuring the Impact
+      of Coding Agents on Software Development". *MSR*, 2026.
+    year: 2026
+    title: AI IDEs or Autonomous Agents? Measuring the Impact of Coding Agents on Software Development
+  agent-client-protocol-2026-introduction-specification:
+    kind: specification
+    citation: Agent Client Protocol. *Introduction and Specification*. agentclientprotocol.com, consulted
+      December 2026.
+    year: 2026
+    title: Introduction and Specification
+    label: Agent Client Protocol
+  agent-payments-protocol-ap2:
+    kind: specification
+    citation: Agent Payments Protocol (AP2). Specification, FIDO Alliance (from Google).
+    label: Agent Payments Protocol (AP2)
+    aliases:
+    - AP2
+  agent-skills-2026-specification:
+    kind: specification
+    citation: Agent Skills. *Specification*. agentskills.io, consulted December 2026.
+    year: 2026
+    title: Specification
+    label: Agent Skills specification
   agentic-ai-foundation-2026-agent2agent-a2a-protocol:
-    kind: web
+    kind: specification
     citation: Agentic AI Foundation. *Agent2Agent (A2A) Protocol*, version 1.0. 2026.
     year: 2026
     title: Agent2Agent (A2A) Protocol
+    label: Agent2Agent (A2A) Protocol
+    aliases:
+    - Agent2Agent
+    - A2A protocol
+    - Agent2Agent Protocol
   agentic-ai-foundation-2026-model-context-protocol:
-    kind: framework
+    kind: specification
     citation: Agentic AI Foundation. *Model Context Protocol Specification*, version 2026-07-28.
     year: 2026
     title: Model Context Protocol Specification
+    label: Model Context Protocol
+    aliases:
+    - MCP specification
+  agentic-ai-foundation-agents-md:
+    kind: specification
+    citation: Agentic AI Foundation. *AGENTS.md*, open format. agents.md.
+    title: AGENTS.md
+    label: AGENTS.md
+  agentic-commerce-protocol:
+    kind: specification
+    citation: Agentic Commerce Protocol. Specification, OpenAI and Stripe.
+    label: Agentic Commerce Protocol
   agrawal-2018-prediction-machines-simple:
     kind: book
     citation: 'Agrawal, A., Gans, J. and Goldfarb, A. *Prediction Machines: The Simple Economics of Artificial
@@ -52,21 +111,73 @@ sources:
     year: 2022
     title: Trust Services Criteria for Security, Availability, Processing Integrity, Confidentiality,
       and Privacy
+  aics-1999-software-engineering-code:
+    kind: guideline
+    citation: ACM and IEEE Computer Society. *Software Engineering Code of Ethics and Professional Practice*.
+      1999.
+    year: 1999
+    title: Software Engineering Code of Ethics and Professional Practice
+    label: Software Engineering Code of Ethics and Professional Practice
+  alammar-2024-hands-large-language:
+    kind: book
+    citation: 'Alammar, J. and Grootendorst, M. *Hands-On Large Language Models: Language Understanding
+      and Generation*. O''Reilly Media, 2024.'
+    year: 2024
+    title: 'Hands-On Large Language Models: Language Understanding and Generation'
+  albada-2025-building-applications-ai:
+    kind: book
+    citation: Albada, M. *Building Applications with AI Agents*. O'Reilly Media, 2025.
+    year: 2025
+    title: Building Applications with AI Agents
   amazon-web-services-2025-aws-well-architected:
     kind: framework
     citation: 'Amazon Web Services. *AWS Well-Architected Framework: Generative AI Lens*. 2025.'
     year: 2025
     title: 'AWS Well-Architected Framework: Generative AI Lens'
+    label: AWS Well-Architected Generative AI Lens
+    aliases:
+    - Generative AI Lens
   amazon-web-services-2026-aws-agent-registry:
     kind: article
     citation: 'Amazon Web Services. "AWS Agent Registry: Discover and manage agents, tools, and resources".
       Developer guide, consulted December 2026.'
     year: 2026
     title: 'AWS Agent Registry: Discover and manage agents, tools, and resources'
+  amazon-web-services-2026-customize-model-reinforcement:
+    kind: documentation
+    citation: Amazon Web Services. "Customize a model with reinforcement fine-tuning in Amazon Bedrock".
+      Documentation, 2026.
+    year: 2026
+    title: Customize a model with reinforcement fine-tuning in Amazon Bedrock
+  amazon-web-services-2026-well-architected-framework:
+    kind: framework
+    citation: 'Amazon Web Services. *Well-Architected Framework: Agentic AI Lens*, practice AGENTPERF03-BP05.
+      2026.'
+    year: 2026
+    title: 'Well-Architected Framework: Agentic AI Lens'
+    label: AWS Well-Architected Agentic AI Lens
   amazon-web-services-aws-well-architected:
     kind: framework
     citation: 'Amazon Web Services. *AWS Well-Architected Framework: Machine Learning Lens*.'
     title: 'AWS Well-Architected Framework: Machine Learning Lens'
+  amershi-2019-guidelines-human-ai:
+    kind: article
+    citation: Amershi, S. et al. "Guidelines for Human-AI Interaction". *CHI Conference on Human Factors
+      in Computing Systems*, 2019.
+    year: 2019
+    title: Guidelines for Human-AI Interaction
+  amershi-2019-software-engineering-machine:
+    kind: article
+    citation: 'Amershi, S. et al. "Software Engineering for Machine Learning: A Case Study". *ICSE-SEIP*,
+      2019.'
+    year: 2019
+    title: 'Software Engineering for Machine Learning: A Case Study'
+  ansari-2024-chronos-learning-language:
+    kind: article
+    citation: 'Ansari, A. F. et al. "Chronos: Learning the Language of Time Series". *Transactions on
+      Machine Learning Research*, 2024.'
+    year: 2024
+    title: 'Chronos: Learning the Language of Time Series'
   ansi-tia-942:
     kind: standard
     citation: 'Telecommunications Industry Association. ANSI/TIA-942-C, *Telecommunications Infrastructure Standard for Data Centers*. 2024.'
@@ -74,6 +185,99 @@ sources:
     year: 2024
     title: Telecommunications Infrastructure Standard for Data Centers
     url: https://tiaonline.org/products-and-services/tia942certification/
+  anthropic-2024-building-effective-agents:
+    kind: article
+    citation: Anthropic. "Building Effective Agents". Anthropic Engineering, December 2024.
+    year: 2024
+    title: Building Effective Agents
+  anthropic-2024-introducing-contextual-retrieval:
+    kind: article
+    citation: Anthropic. "Introducing Contextual Retrieval". 2024.
+    year: 2024
+    title: Introducing Contextual Retrieval
+  anthropic-2025-effective-context-engineering:
+    kind: article
+    citation: Anthropic. "Effective Context Engineering for AI Agents". 2025.
+    year: 2025
+    title: Effective Context Engineering for AI Agents
+  anthropic-2025-how-we-built:
+    kind: article
+    citation: Anthropic. "How We Built Our Multi-Agent Research System". 2025.
+    year: 2025
+    title: How We Built Our Multi-Agent Research System
+  anthropic-2025-introducing-advanced-tool:
+    kind: article
+    citation: Anthropic. "Introducing Advanced Tool Use on the Claude Developer Platform". 2025.
+    year: 2025
+    title: Introducing Advanced Tool Use on the Claude Developer Platform
+  anthropic-2025-postmortem-three-recent:
+    kind: article
+    citation: Anthropic. "A Postmortem of Three Recent Issues". September 2025.
+    year: 2025
+    title: A Postmortem of Three Recent Issues
+  anthropic-2025-writing-effective-tools:
+    kind: article
+    citation: Anthropic. "Writing Effective Tools for Agents — with Agents". 2025.
+    year: 2025
+    title: Writing Effective Tools for Agents — with Agents
+  anthropic-2026-claude-code-auto:
+    kind: article
+    citation: Anthropic. "Claude Code Auto Mode". March 2026.
+    year: 2026
+    title: Claude Code Auto Mode
+  anthropic-2026-computer-use-tool:
+    kind: article
+    citation: Anthropic. "Computer use tool". Claude documentation, consulted December 2026.
+    year: 2026
+    title: Computer use tool
+  anthropic-2026-demystifying-evals-ai:
+    kind: article
+    citation: Anthropic. "Demystifying Evals for AI Agents". January 2026.
+    year: 2026
+    title: Demystifying Evals for AI Agents
+  anthropic-2026-hooks-reference:
+    kind: article
+    citation: Anthropic. "Hooks reference". Claude Code documentation, consulted December 2026.
+    year: 2026
+    title: Hooks reference
+  anthropic-2026-keep-claude-working:
+    kind: article
+    citation: Anthropic. "Keep Claude working toward a goal". Claude Code documentation, consulted December
+      2026.
+    year: 2026
+    title: Keep Claude working toward a goal
+  anthropic-2026-plugin-manifest-reference:
+    kind: article
+    citation: Anthropic. "Plugin manifest reference". Claude Code documentation, consulted December 2026.
+    year: 2026
+    title: Plugin manifest reference
+  anthropic-2026-programmatic-tool-calling:
+    kind: article
+    citation: Anthropic. "Programmatic tool calling". Claude Platform documentation, 2026.
+    year: 2026
+    title: Programmatic tool calling
+  assistants-over-documents:
+    kind: documentation
+    citation: 'Assistants over documents, from their documentation: AnythingLLM, Glean, Khoj, NotebookLM
+      Enterprise, Open WebUI, RAGFlow; LanceDB for vector search.'
+  athey-2024-machine-learning-who:
+    kind: article
+    citation: 'Athey, S., Keleher, N. and Spiess, J. "Machine Learning Who to Nudge: Causal vs Predictive
+      Targeting in a Field Experiment on Student Financial Aid Renewal". arXiv 2310.08672, 2024.'
+    year: 2024
+    title: 'Machine Learning Who to Nudge: Causal vs Predictive Targeting in a Field Experiment on Student
+      Financial Aid Renewal'
+  atlow-2026-automated-diagnosis-repair:
+    kind: article
+    citation: 'Atlow, M. et al. "Automated Diagnosis and Repair of Failing Tests in Continuous Integration:
+      A Production System". arXiv 2612.14604, 2026.'
+    year: 2026
+    title: 'Automated Diagnosis and Repair of Failing Tests in Continuous Integration: A Production System'
+  austin-1996-measuring-managing-performance:
+    kind: book
+    citation: Austin, R. D. *Measuring and Managing Performance in Organizations*. Dorset House, 1996.
+    year: 1996
+    title: Measuring and Managing Performance in Organizations
   aws-cloud-adoption-framework:
     kind: framework
     citation: 'Amazon Web Services. *AWS Cloud Adoption Framework (AWS CAF)*. Consulted December 2026.'
@@ -104,11 +308,23 @@ sources:
     year: 2026
     title: 'Azure Well-Architected Framework'
     url: https://learn.microsoft.com/azure/well-architected/
+  bacchelli-2013-expectations-outcomes-challenges:
+    kind: article
+    citation: Bacchelli, A. and Bird, C. "Expectations, Outcomes, and Challenges of Modern Code Review".
+      *ICSE*, 2013.
+    year: 2013
+    title: Expectations, Outcomes, and Challenges of Modern Code Review
   bainbridge-1983-ironies-automation:
     kind: article
     citation: Bainbridge, L. "Ironies of Automation". *Automatica*, 19(6), 1983.
     year: 1983
     title: Ironies of Automation
+  barke-2023-grounded-copilot-how:
+    kind: article
+    citation: 'Barke, S., James, M. B. and Polikarpova, N. "Grounded Copilot: How Programmers Interact
+      with Code-Generating Models". *Proceedings of the ACM on Programming Languages (OOPSLA)*, 2023.'
+    year: 2023
+    title: 'Grounded Copilot: How Programmers Interact with Code-Generating Models'
   barocas-2023-fairness-machine-learning:
     kind: book
     citation: 'Barocas, S., Hardt, M. and Narayanan, A. *Fairness and Machine Learning: Limitations and
@@ -120,11 +336,62 @@ sources:
     citation: Barrett, D. J. *Responsible Software Engineering*. O'Reilly Media, 2025.
     year: 2025
     title: Responsible Software Engineering
+  basili-1994-goal-question-metric:
+    kind: article
+    citation: Basili, V. R., Caldiera, G. and Rombach, H. D. "The Goal Question Metric Approach". *Encyclopedia
+      of Software Engineering*. Wiley, 1994.
+    year: 1994
+    title: The Goal Question Metric Approach
+  bass-2021-software-architecture-practice:
+    kind: book
+    citation: Bass, L., Clements, P. and Kazman, R. *Software Architecture in Practice*, 4th ed. Addison-Wesley,
+      2021.
+    year: 2021
+    title: Software Architecture in Practice
+  bass-2025-engineering-ai-systems:
+    kind: book
+    citation: 'Bass, L., Lu, Q., Weber, I. and Zhu, L. *Engineering AI Systems: Architecture and DevOps
+      Essentials*. Addison-Wesley, 2025.'
+    year: 2025
+    title: 'Engineering AI Systems: Architecture and DevOps Essentials'
+  beck-2002-test-driven-development:
+    kind: book
+    citation: 'Beck, K. *Test-Driven Development: By Example*. Addison-Wesley, 2002.'
+    year: 2002
+    title: 'Test-Driven Development: By Example'
+  becker-2025-measuring-impact-early:
+    kind: article
+    citation: Becker, J. et al. "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer
+      Productivity". METR, 2025.
+    year: 2025
+    title: Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity
+  begimher-2026-balancing-speed-safety:
+    kind: article
+    citation: 'Begimher, D. and Cortegaca, D. "Balancing Speed and Safety: A Control Framework for AI
+      Coding Agents". AWS Security Blog, 30 July 2026.'
+    year: 2026
+    title: 'Balancing Speed and Safety: A Control Framework for AI Coding Agents'
+  bellotti-2021-kill-it-fire:
+    kind: book
+    citation: 'Bellotti, M. *Kill It with Fire: Manage Aging Computer Systems*. No Starch Press, 2021.'
+    year: 2021
+    title: 'Kill It with Fire: Manage Aging Computer Systems'
   bengio-2026-international-ai-safety:
     kind: web
     citation: Bengio, Y. et al. *International AI Safety Report 2026*. February 2026.
     year: 2026
     title: International AI Safety Report 2026
+  berryman-2025-prompt-engineering-llms:
+    kind: book
+    citation: Berryman, J. and Ziegler, A. *Prompt Engineering for LLMs*. O'Reilly Media, 2025.
+    year: 2025
+    title: Prompt Engineering for LLMs
+  beurer-kellner-2025-design-patterns-securing:
+    kind: article
+    citation: Beurer-Kellner, L. et al. "Design Patterns for Securing LLM Agents against Prompt Injections".
+      arXiv 2506.08837, 2025.
+    year: 2025
+    title: Design Patterns for Securing LLM Agents against Prompt Injections
   beyer-2016-site-reliability-engineering:
     kind: book
     citation: 'Betsy Beyer, Chris Jones, Jennifer Petoff and Niall Richard Murphy (eds.). *Site Reliability Engineering: How Google Runs Production Systems*. O''Reilly Media, 2016.'
@@ -134,11 +401,38 @@ sources:
     url: https://sre.google/sre-book/table-of-contents/
     aliases:
     - 'Site Reliability Engineering'
+  beyer-2018-site-reliability-workbook:
+    kind: book
+    citation: Beyer, B. et al. *The Site Reliability Workbook*. O'Reilly Media, 2018.
+    year: 2018
+    title: The Site Reliability Workbook
+  beyer-2026-site-reliability-engineering:
+    kind: book
+    citation: Beyer, B. et al. *Site Reliability Engineering*, 2nd ed. O'Reilly, 2026.
+    year: 2026
+    title: Site Reliability Engineering
   blackman-2022-ethical-machines:
     kind: book
     citation: Blackman, R. *Ethical Machines*. Harvard Business Review Press, 2022.
     year: 2022
     title: Ethical Machines
+  bockeler-2025-understanding-spec-driven:
+    kind: article
+    citation: 'Böckeler, B. "Understanding Spec-Driven-Development: Kiro, spec-kit, and Tessl". martinfowler.com,
+      2025.'
+    year: 2025
+    title: 'Understanding Spec-Driven-Development: Kiro, spec-kit, and Tessl'
+  bockeler-2026-harness-engineering-coding:
+    kind: article
+    citation: Böckeler, B. "Harness Engineering for Coding Agent Users". martinfowler.com, April 2026.
+    year: 2026
+    title: Harness Engineering for Coding Agent Users
+  bockeler-2026-harness-engineering-first:
+    kind: article
+    citation: Böckeler, B. "Harness Engineering — First Thoughts". *Exploring Generative AI*, martinfowler.com,
+      17 February 2026.
+    year: 2026
+    title: Harness Engineering — First Thoughts
   boyens-2022-cybersecurity-supply-chain:
     kind: report
     citation: Boyens, J. et al. *Cybersecurity Supply Chain Risk Management Practices for Systems and
@@ -149,6 +443,12 @@ sources:
     kind: book
     citation: Bozdag, E. and Bennati, S. *AI Governance Engineering*. Manning, early access.
     title: AI Governance Engineering
+  breck-2017-ml-test-score:
+    kind: article
+    citation: 'Breck, E. et al. "The ML Test Score: A Rubric for ML Production Readiness and Technical
+      Debt Reduction". *IEEE International Conference on Big Data*, 2017.'
+    year: 2017
+    title: 'The ML Test Score: A Rubric for ML Production Readiness and Technical Debt Reduction'
   bresnahan-1995-general-purpose-technologies:
     kind: article
     citation: 'Bresnahan, T. F. and Trajtenberg, M. "General purpose technologies: ''Engines of growth''?"
@@ -164,6 +464,26 @@ sources:
     title: Enterprise Cloud Strategy
     aliases:
     - '*Enterprise Cloud Strategy*'
+  brooker-timeouts-retries-backoff:
+    kind: article
+    citation: Brooker, M. "Timeouts, Retries, and Backoff with Jitter". Amazon Builders' Library.
+    title: Timeouts, Retries, and Backoff with Jitter
+  brooks-1995-mythical-man-month:
+    kind: book
+    citation: Brooks, F. P. *The Mythical Man-Month*, anniversary ed. Addison-Wesley, 1995.
+    year: 1995
+    title: The Mythical Man-Month
+  brooks-1995-no-silver-bullet:
+    kind: article
+    citation: 'Brooks, F. P. "No Silver Bullet: Essence and Accidents of Software Engineering". 1986.
+      Reprinted in *The Mythical Man-Month*, anniversary ed. Addison-Wesley, 1995.'
+    year: 1995
+    title: 'No Silver Bullet: Essence and Accidents of Software Engineering'
+  brown-2020-language-models-are:
+    kind: article
+    citation: Brown, T. B. et al. "Language Models Are Few-Shot Learners". *NeurIPS*, 2020.
+    year: 2020
+    title: Language Models Are Few-Shot Learners
   brown-c4-model-visualising:
     kind: framework
     citation: Brown, S. *The C4 Model for Visualising Software Architecture*. c4model.com.
@@ -182,6 +502,20 @@ sources:
       of Economics*, 140(2), 2025.
     year: 2025
     title: Generative AI at Work
+  brynjolfsson-2026-canaries-coal-mine:
+    kind: article
+    citation: Brynjolfsson, E., Chandar, B. and Chen, R. "Canaries in the Coal Mine? Six Facts about the
+      Recent Employment Effects of Artificial Intelligence". Stanford Digital Economy Lab, revised 2026.
+    year: 2026
+    title: Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence
+  bu-inca-2021-trust-or-think:
+    kind: article
+    citation: 'Buçinca, Z., Malaya, M. B. and Gajos, K. Z. "To Trust or to Think: Cognitive Forcing Functions
+      Can Reduce Overreliance on AI in AI-assisted Decision-making". *Proceedings of the ACM on Human-Computer
+      Interaction*, 5(CSCW1), 2021.'
+    year: 2021
+    title: 'To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI in AI-assisted
+      Decision-making'
   budzyn-2025-endoscopist-deskilling-risk:
     kind: article
     citation: 'Budzyń, K. et al. "Endoscopist Deskilling Risk after Exposure to Artificial Intelligence
@@ -190,6 +524,12 @@ sources:
     year: 2025
     title: 'Endoscopist Deskilling Risk after Exposure to Artificial Intelligence in Colonoscopy: A Multicentre,
       Observational Study'
+  bursuc-2025-benchmark-vericoding-formally:
+    kind: article
+    citation: 'Bursuc, S. et al. "A benchmark for vericoding: formally verified program synthesis". arXiv
+      2509.22908, 2025.'
+    year: 2025
+    title: 'A benchmark for vericoding: formally verified program synthesis'
   business-architecture-guild-business-architecture-body:
     kind: web
     citation: Business Architecture Guild. *A Guide to the Business Architecture Body of Knowledge (BIZBOK
@@ -202,6 +542,79 @@ sources:
     year: 2025
     title: 'Ballot SC-081v3: Introduce Schedule of Reducing Validity and Data Reuse Periods'
     url: https://cabforum.org/2025/04/11/ballot-sc081v3-introduce-schedule-of-reducing-validity-and-data-reuse-periods/
+  caelen-2023-developing-apps-gpt:
+    kind: book
+    citation: Caelen, O. and Blete, M.-A. *Developing Apps with GPT-4 and ChatGPT*. O'Reilly Media, 2023.
+    year: 2023
+    title: Developing Apps with GPT-4 and ChatGPT
+  ccpa-2026-c2pa-technical-specification:
+    kind: specification
+    citation: Coalition for Content Provenance and Authenticity. *C2PA Technical Specification*, version
+      2.5. October 2026.
+    year: 2026
+    title: C2PA Technical Specification
+    label: C2PA Technical Specification
+    aliases:
+    - C2PA
+  cemri-2025-why-do-multi:
+    kind: article
+    citation: Cemri, M. et al. "Why Do Multi-Agent LLM Systems Fail?". *Advances in Neural Information
+      Processing Systems 38*, 2025.
+    year: 2025
+    title: Why Do Multi-Agent LLM Systems Fail?
+  chang-2024-leveling-up-fuzzing:
+    kind: article
+    citation: 'Chang, O., Liu, D. and Metzman, J. "Leveling Up Fuzzing: Finding more vulnerabilities with
+      AI". Google Security Blog, 20 November 2024.'
+    year: 2024
+    title: 'Leveling Up Fuzzing: Finding more vulnerabilities with AI'
+  chatlatanagulchai-2025-agent-readmes-empirical:
+    kind: article
+    citation: 'Chatlatanagulchai, W. et al. "Agent READMEs: An Empirical Study of Context Files for Agentic
+      Coding". 2025.'
+    year: 2025
+    title: 'Agent READMEs: An Empirical Study of Context Files for Agentic Coding'
+  chen-2018-metamorphic-testing-review:
+    kind: article
+    citation: 'Chen, T. Y. et al. "Metamorphic Testing: A Review of Challenges and Opportunities". *ACM
+      Computing Surveys*, 2018.'
+    year: 2018
+    title: 'Metamorphic Testing: A Review of Challenges and Opportunities'
+  chen-2021-evaluating-large-language:
+    kind: article
+    citation: Chen, M. et al. "Evaluating Large Language Models Trained on Code". 2021.
+    year: 2021
+    title: Evaluating Large Language Models Trained on Code
+  chen-2023-frugalgpt-how-use:
+    kind: article
+    citation: 'Chen, L., Zaharia, M. and Zou, J. "FrugalGPT: How to Use Large Language Models While Reducing
+      Cost and Improving Performance". arXiv 2305.05176, 2023.'
+    year: 2023
+    title: 'FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance'
+  chen-2023-how-is-chatgpt:
+    kind: article
+    citation: Chen, L., Zaharia, M. and Zou, J. "How Is ChatGPT's Behavior Changing over Time?". arXiv
+      2307.09009, 2023.
+    year: 2023
+    title: How Is ChatGPT's Behavior Changing over Time?
+  chen-2024-automatic-root-cause:
+    kind: article
+    citation: Chen, Y. et al. "Automatic Root Cause Analysis via Large Language Models for Cloud Incidents".
+      *EuroSys*, 2024.
+    year: 2024
+    title: Automatic Root Cause Analysis via Large Language Models for Cloud Incidents
+  churilov-2026-range-shrinks-threat:
+    kind: article
+    citation: 'Churilov, A. "The Range Shrinks, the Threat Remains: Re-evaluating LLM Package Hallucinations
+      on the 2026 Frontier-Model Cohort". arXiv 2605.17062, 2026.'
+    year: 2026
+    title: 'The Range Shrinks, the Threat Remains: Re-evaluating LLM Package Hallucinations on the 2026
+      Frontier-Model Cohort'
+  cihan-2024-automated-code-review:
+    kind: article
+    citation: Cihan, U. et al. "Automated Code Review in Practice". arXiv 2412.18531, 2024.
+    year: 2024
+    title: Automated Code Review in Practice
   cirnar-2024:
     kind: web
     citation: Commission Implementing Regulation (EU) 2026/2487 of 10 November 2026 on AI regulatory sandboxes
@@ -232,6 +645,12 @@ sources:
       Opinion of the Advocate General, 3 November 2026.
     year: 2026
     title: Case C-250/25, Like Company v Google Ireland
+  claessen-2000-quickcheck-lightweight-tool:
+    kind: article
+    citation: 'Claessen, K. and Hughes, J. "QuickCheck: A Lightweight Tool for Random Testing of Haskell
+      Programs". *ICFP*, 2000.'
+    year: 2000
+    title: 'QuickCheck: A Lightweight Tool for Random Testing of Haskell Programs'
   cloud-security-alliance-2026-ai-controls-matrix:
     kind: web
     citation: Cloud Security Alliance. *AI Controls Matrix*, version 1.1. 2026.
@@ -245,6 +664,11 @@ sources:
     aliases:
     - 'Cloud Controls Matrix'
     - 'CCM'
+  cloudevents-cloudevents-specification:
+    kind: specification
+    citation: CloudEvents. *CloudEvents Specification*, version 1.0. Cloud Native Computing Foundation.
+    title: CloudEvents Specification
+    label: CloudEvents
   cni-specification:
     kind: standard
     citation: 'Container Network Interface project (CNCF). *Container Network Interface (CNI) Specification*. Consulted December 2026.'
@@ -252,12 +676,59 @@ sources:
     year: 2026
     title: 'Container Network Interface (CNI) Specification'
     url: https://www.cni.dev/docs/spec/
+  cockburn-2005-hexagonal-architecture:
+    kind: article
+    citation: Cockburn, A. "Hexagonal Architecture". 2005.
+    year: 2005
+    title: Hexagonal Architecture
+  cohn-2009-succeeding-agile:
+    kind: book
+    citation: Cohn, M. *Succeeding with Agile*. Addison-Wesley, 2009.
+    year: 2009
+    title: Succeeding with Agile
+  coinbase-2025-x402:
+    kind: specification
+    citation: Coinbase. *x402* specification. 2025.
+    year: 2025
+    title: x402
+    label: x402
+  composio-2026-best-ai-software:
+    kind: article
+    citation: Composio. "Best AI Software Factories in 2026". 20 November 2026.
+    year: 2026
+    title: Best AI Software Factories in 2026
+  configuration-synchronizers:
+    kind: documentation
+    citation: 'Configuration synchronizers, from their documentation: Ruler, Rulesync, skills (Vercel
+      Labs).'
+  conventional-commits-conventional-commits-specification:
+    kind: specification
+    citation: Conventional Commits. *Conventional Commits Specification*, version 1.0.0.
+    title: Conventional Commits Specification
+    label: Conventional Commits
+  conway-1968-how-do-committees:
+    kind: article
+    citation: Conway, M. "How Do Committees Invent?". *Datamation*, 14(4), 1968.
+    year: 1968
+    title: How Do Committees Invent?
   cooper-2017-winning-new-products:
     kind: book
     citation: 'Cooper, R. G. *Winning at New Products: Creating Value Through Innovation*. Basic Books,
       5th edition, 2017.'
     year: 2017
     title: 'Winning at New Products: Creating Value Through Innovation'
+  cormack-2009-reciprocal-rank-fusion:
+    kind: article
+    citation: Cormack, G., Clarke, C. and Büttcher, S. "Reciprocal Rank Fusion Outperforms Condorcet and
+      Individual Rank Learning Methods". *ACM SIGIR Conference*, 2009.
+    year: 2009
+    title: Reciprocal Rank Fusion Outperforms Condorcet and Individual Rank Learning Methods
+  cottier-2025-llm-inference-prices:
+    kind: article
+    citation: Cottier, B. et al. "LLM Inference Prices Have Fallen Rapidly but Unequally Across Tasks".
+      Epoch AI, 2025.
+    year: 2025
+    title: LLM Inference Prices Have Fallen Rapidly but Unequally Across Tasks
   council-of-europe-2024-framework-convention-artificial:
     kind: framework
     citation: Council of Europe. *Framework Convention on Artificial Intelligence and Human Rights, Democracy
@@ -265,6 +736,18 @@ sources:
     year: 2024
     title: Framework Convention on Artificial Intelligence and Human Rights, Democracy and the Rule of
       Law
+  covington-2016-deep-neural-networks:
+    kind: article
+    citation: Covington, P., Adams, J. and Sargin, E. "Deep Neural Networks for YouTube Recommendations".
+      *ACM Conference on Recommender Systems*, 2016.
+    year: 2016
+    title: Deep Neural Networks for YouTube Recommendations
+  cox-2026-under-hood-security:
+    kind: article
+    citation: 'Cox, L. and Zhou, J. "Under the hood: Security architecture of GitHub Agentic Workflows".
+      GitHub Blog, 9 March 2026.'
+    year: 2026
+    title: 'Under the hood: Security architecture of GitHub Agentic Workflows'
   crtbc-2024-moffatt-v-air:
     kind: web
     citation: Civil Resolution Tribunal of British Columbia. *Moffatt v. Air Canada*, 2024 BCCRT 149.
@@ -282,6 +765,13 @@ sources:
       2023.
     year: 2023
     title: Platform Engineering Maturity Model
+  cui-2025-effects-generative-ai:
+    kind: article
+    citation: 'Cui, Z. K. et al. "The Effects of Generative AI on High-Skilled Work: Evidence from Three
+      Field Experiments with Software Developers". *Management Science*, 2025.'
+    year: 2025
+    title: 'The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with
+      Software Developers'
   cunningham-1992-wycash-portfolio-management:
     kind: article
     citation: Cunningham, W. "The WyCash Portfolio Management System". *OOPSLA '92 Experience Report*,
@@ -289,10 +779,13 @@ sources:
     year: 1992
     title: The WyCash Portfolio Management System
   cyclonedx-machine-learning-bill:
-    kind: web
+    kind: specification
     citation: CycloneDX. *Machine Learning Bill of Materials (ML-BOM)*. CycloneDX specification, version
       1.5 and later.
     title: Machine Learning Bill of Materials (ML-BOM)
+    label: CycloneDX ML-BOM
+    aliases:
+    - CycloneDX
   dahlquist-2022-principles-finance:
     kind: web
     citation: Dahlquist, J. and Knight, R. *Principles of Finance*. OpenStax, 2022.
@@ -304,12 +797,40 @@ sources:
       2nd edition, 2017.'
     year: 2017
     title: 'DAMA-DMBOK: Data Management Body of Knowledge'
+  daneshyan-2025-smartnote-llm-powered:
+    kind: article
+    citation: 'Daneshyan, F. et al. "SmartNote: An LLM-Powered, Personalised Release Note Generator That
+      Just Works". *FSE*, 2025.'
+    year: 2025
+    title: 'SmartNote: An LLM-Powered, Personalised Release Note Generator That Just Works'
+  datenschutzkonferenz-2025-orientierungshilfe-zu-datenschutzrechtlichen:
+    kind: guideline
+    citation: Datenschutzkonferenz. *Orientierungshilfe zu datenschutzrechtlichen Besonderheiten generativer
+      KI-Systeme mit RAG-Methode*. October 2025.
+    year: 2025
+    title: Orientierungshilfe zu datenschutzrechtlichen Besonderheiten generativer KI-Systeme mit RAG-Methode
   davenport-2023-all-ai-how:
     kind: book
     citation: 'Davenport, T. H. and Mittal, N. *All-in on AI: How Smart Companies Win Big with Artificial
       Intelligence*. Harvard Business Review Press, 2023.'
     year: 2023
     title: 'All-in on AI: How Smart Companies Win Big with Artificial Intelligence'
+  de-michele-2026-documentation-drift-ai:
+    kind: article
+    citation: De Michele, W. and Tantithamthavorn, K. "Documentation Drift in AI-Generated Pull Requests".
+      arXiv 2610.27381, 2026.
+    year: 2026
+    title: Documentation Drift in AI-Generated Pull Requests
+  dean-2013-tail-scale:
+    kind: article
+    citation: Dean, J. and Barroso, L. A. "The Tail at Scale". *Communications of the ACM*, 56(2), 2013.
+    year: 2013
+    title: The Tail at Scale
+  debenedetti-2025-defeating-prompt-injections:
+    kind: article
+    citation: Debenedetti, E. et al. "Defeating Prompt Injections by Design". arXiv 2503.18813, 2025.
+    year: 2025
+    title: Defeating Prompt Injections by Design
   dehghani-2022-data-mesh-delivering:
     kind: book
     citation: 'Dehghani, Z. *Data Mesh: Delivering Data-Driven Value at Scale*. O''Reilly Media, 2022.'
@@ -324,12 +845,54 @@ sources:
     year: 2023
     title: 'Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of
       Artificial Intelligence on Knowledge Worker Productivity and Quality'
+  dell-acqua-2023-navigating-jagged-technological-2:
+    kind: article
+    citation: Dell'Acqua, F. et al. "Navigating the Jagged Technological Frontier". Harvard Business School
+      working paper 24-013, 2023.
+    year: 2023
+    title: Navigating the Jagged Technological Frontier
   department-for-science-2024-frontier-ai-safety:
     kind: web
     citation: Department for Science, Innovation and Technology. *Frontier AI Safety Commitments, AI Seoul
       Summit 2024*. May 2024.
     year: 2024
     title: Frontier AI Safety Commitments, AI Seoul Summit 2024
+  dettmers-2023-qlora-efficient-finetuning:
+    kind: article
+    citation: 'Dettmers, T. et al. "QLoRA: Efficient Finetuning of Quantized LLMs". *Advances in Neural
+      Information Processing Systems 36*, 2023.'
+    year: 2023
+    title: 'QLoRA: Efficient Finetuning of Quantized LLMs'
+  dhar-2024-can-llms-generate:
+    kind: article
+    citation: Dhar, R., Vaidhyanathan, K. and Varma, V. "Can LLMs Generate Architectural Design Decisions?
+      An Exploratory Empirical Study". arXiv 2403.01709, 2024.
+    year: 2024
+    title: Can LLMs Generate Architectural Design Decisions? An Exploratory Empirical Study
+  dissanayake-2026-looks-fine-me:
+    kind: article
+    citation: 'Dissanayake, D. et al. "Looks Fine to Me: Understanding Oversight in Agentic Interactions".
+      arXiv 2610.27801, 2026.'
+    year: 2026
+    title: 'Looks Fine to Me: Understanding Oversight in Agentic Interactions'
+  documentation-aws-ai-services:
+    kind: documentation
+    citation: Amazon Web Services. Documentation of Amazon Bedrock, Amazon Bedrock AgentCore, Amazon Bedrock
+      Guardrails, Amazon OpenSearch Service and Amazon S3 Vectors.
+  documentation-google-ai-services:
+    kind: documentation
+    citation: Google. Documentation of Gemini Enterprise Agent Platform (formerly Vertex AI), Agent Development
+      Kit, Model Armor and SynthID.
+  documentation-microsoft-ai-services:
+    kind: documentation
+    citation: Microsoft. Documentation of Microsoft Foundry, Foundry Agent Service, Azure AI Content Safety,
+      Azure AI Search and Microsoft Agent Framework.
+  documentation-open-source-ai-projects:
+    kind: documentation
+    citation: 'Open-source projects, from their repositories: Arize Phoenix, CrewAI, DeepEval, Elasticsearch,
+      Langfuse, LangGraph, Llama Guard, Paperclip, LlamaIndex, Milvus, MLflow, NeMo Guardrails, Ollama,
+      OpenLIT, OpenSearch, pgvector, promptfoo, Qdrant, Ragas, Strands Agents, TrustMark, Vespa, vLLM,
+      Weaviate.'
   donenfeld-2017-wireguard:
     kind: article
     citation: 'Donenfeld, J. A. "WireGuard: Next Generation Kernel Network Tunnel". *Network and Distributed System Security Symposium (NDSS)*, 2017.'
@@ -337,6 +900,17 @@ sources:
     year: 2017
     title: 'Network and Distributed System Security Symposium (NDSS)'
     url: https://www.wireguard.com/papers/wireguard.pdf
+  dong-2025-memory-injection-attacks:
+    kind: article
+    citation: Dong, S. et al. "Memory Injection Attacks on LLM Agents via Query-Only Interaction". arXiv
+      2503.03704, 2025.
+    year: 2025
+    title: Memory Injection Attacks on LLM Agents via Query-Only Interaction
+  dora-2024-accelerate-state-devops:
+    kind: report
+    citation: DORA. *Accelerate State of DevOps Report*. Google Cloud, 2024.
+    year: 2024
+    title: Accelerate State of DevOps Report
   dora-2025-dora-ai-capabilities:
     kind: report
     citation: DORA. *DORA AI Capabilities Model*. Google Cloud, 2025.
@@ -363,6 +937,20 @@ sources:
     year: 2026
     title: 'What is eBPF?'
     url: https://ebpf.io/what-is-ebpf/
+  edge-2024-local-global-graph:
+    kind: article
+    citation: 'Edge, D. et al. "From Local to Global: A Graph RAG Approach to Query-Focused Summarization".
+      arXiv 2404.16130, 2024.'
+    year: 2024
+    title: 'From Local to Global: A Graph RAG Approach to Query-Focused Summarization'
+  editors:
+    kind: documentation
+    citation: 'Editors, agents and cloud agents, from their documentation: Aider, Amp, Anthropic Claude
+      Code (terminal and web), Cline, Codex CLI and Codex cloud (OpenAI), Continue, Cursor (editor, CLI,
+      background agents), Devin (Cognition), Factory, Gemini CLI, Google Antigravity and Antigravity CLI,
+      Google Jules, GitHub Copilot (editor extensions, CLI, cloud agent), Goose, Harness Cosmos, JetBrains
+      AI Assistant and Junie, Kiro and Kiro CLI, Mastra Factory, OpenCode, OpenHands, Paperclip, Roo Code,
+      Warp and Warp Factories, Windsurf, Zed.'
   edpb-2020-guidelines-05-2020:
     kind: guideline
     citation: European Data Protection Board. *Guidelines 05/2020 on Consent under Regulation 2016/679*.
@@ -377,12 +965,21 @@ sources:
     title: Opinion 28/2024 on Certain Data Protection Aspects Related to the Processing of Personal Data
       in the Context of AI Models
     url: https://www.edpb.europa.eu/our-work-tools/our-documents/opinion-board-art-64/opinion-282024-certain-data-protection-aspects_en
+    label: EDPB Opinion 28/2024
+    aliases:
+    - Opinion 28/2024
   eitel-porter-2025-governing-machine-how:
     kind: web
     citation: 'Eitel-Porter, R., Dongha, P. and Vogel, M. *Governing the Machine: How to Navigate the
       Risks of AI and Unlock Its True Potential*. Bloomsbury, 2025.'
     year: 2025
     title: 'Governing the Machine: How to Navigate the Risks of AI and Unlock Its True Potential'
+  elish-2019-moral-crumple-zones:
+    kind: article
+    citation: 'Elish, M. C. "Moral Crumple Zones: Cautionary Tales in Human-Robot Interaction". *Engaging
+      Science, Technology, and Society*, 5, 2019.'
+    year: 2019
+    title: 'Moral Crumple Zones: Cautionary Tales in Human-Robot Interaction'
   eloundou-2023-gpts-are-gpts:
     kind: article
     citation: 'Eloundou, T., Manning, S., Mishkin, P. and Rock, D. "GPTs are GPTs: An Early Look at the
@@ -391,6 +988,10 @@ sources:
     title: 'GPTs are GPTs: An Early Look at the Labor Market Impact Potential of Large Language Models'
     aliases:
     - '"GPTs are GPTs"'
+  embedding-models:
+    kind: documentation
+    citation: 'Embedding models, from their documentation and model cards: BGE-M3 (BAAI), Cohere Embed,
+      Gemini Embedding, Multilingual E5, Nomic Embed, OpenAI embeddings, Qwen3 Embedding, Voyage AI.'
   en-18286:
     kind: standard
     citation: EN 18286:2026. *Artificial Intelligence — Quality Management System for EU AI Act Regulatory
@@ -407,6 +1008,18 @@ sources:
     label: EN 50600
     title: Information Technology — Data Centre Facilities and Infrastructures
     url: https://www.cenelec.eu/
+  ericsson-1993-role-deliberate-practice:
+    kind: article
+    citation: Ericsson, K. A., Krampe, R. T. and Tesch-Römer, C. "The Role of Deliberate Practice in the
+      Acquisition of Expert Performance". *Psychological Review*, 1993.
+    year: 1993
+    title: The Role of Deliberate Practice in the Acquisition of Expert Performance
+  es-2024-ragas-automated-evaluation:
+    kind: article
+    citation: 'Es, S. et al. "RAGAs: Automated Evaluation of Retrieval Augmented Generation". *EACL System
+      Demonstrations*, 2024.'
+    year: 2024
+    title: 'RAGAs: Automated Evaluation of Retrieval Augmented Generation'
   etcd-documentation:
     kind: web
     citation: 'etcd project (CNCF). *etcd documentation*. Consulted December 2026.'
@@ -414,6 +1027,15 @@ sources:
     year: 2026
     title: 'etcd documentation'
     url: https://etcd.io/docs/
+  etsi-2026-en-301-549:
+    kind: standard
+    citation: 'ETSI, CEN and CENELEC. *EN 301 549 V4.1.1: Accessibility Requirements for ICT Products
+      and Services*. 2026.'
+    year: 2026
+    title: 'EN 301 549 V4.1.1: Accessibility Requirements for ICT Products and Services'
+    label: EN 301 549
+    aliases:
+    - EN 301 549 V4.1.1
   etsi-en-304-223:
     kind: standard
     citation: ETSI EN 304 223 V2.1.1. *Securing Artificial Intelligence (SAI); Baseline Cyber Security
@@ -438,6 +1060,8 @@ sources:
     label: Directive (EU) 2019/882
     year: 2019
     url: https://eur-lex.europa.eu/eli/dir/2019/882/oj
+    aliases:
+    - European Accessibility Act
   eu-directive-2022-2464:
     kind: law
     citation: Directive (EU) 2022/2464 of the European Parliament and of the Council of 14 December 2022 as regards corporate sustainability reporting (CSRD).
@@ -488,6 +1112,13 @@ sources:
     aliases:
     - 'Digital Operational Resilience Act'
     - 'DORA'
+  eu-regulation-2023-1230:
+    kind: law
+    citation: Regulation (EU) 2023/1230 on machinery. 2023.
+    label: Machinery Regulation
+    year: 2023
+    aliases:
+    - Regulation (EU) 2023/1230
   eu-regulation-2023-2854:
     kind: law
     citation: Regulation (EU) 2023/2854. *Data Act*. 2023.
@@ -497,6 +1128,13 @@ sources:
     url: https://eur-lex.europa.eu/eli/reg/2023/2854/oj
     aliases:
     - 'Data Act'
+  eu-regulation-2023-988:
+    kind: law
+    citation: Regulation (EU) 2023/988 on general product safety.
+    label: General Product Safety Regulation
+    year: 2023
+    aliases:
+    - Regulation (EU) 2023/988
   eu-regulation-2024-1364:
     kind: law
     citation: Commission Delegated Regulation (EU) 2024/1364 of 14 March 2024 on the first phase of the establishment of a common Union rating scheme for data centres.
@@ -606,6 +1244,38 @@ sources:
     title: Directive 2002/14/EC Establishing a General Framework for Informing and Consulting Employees
       in the European Community
     url: https://eur-lex.europa.eu/eli/dir/2002/14/oj
+  evaluation-tools:
+    kind: documentation
+    citation: 'Evaluation tools, from their documentation: Amazon Bedrock Evaluations, Arize Phoenix,
+      Braintrust, DeepEval, Gemini Enterprise Agent Platform evaluation service, Inspect (UK AI Security
+      Institute), LangSmith, Langfuse, Microsoft Foundry evaluations, MLflow, OpenAI Evals, promptfoo,
+      Ragas, Weights & Biases Weave.'
+  evans-2003-domain-driven-design:
+    kind: book
+    citation: 'Evans, E. *Domain-Driven Design: Tackling Complexity in the Heart of Software*. Addison-Wesley,
+      2003.'
+    year: 2003
+    title: 'Domain-Driven Design: Tackling Complexity in the Heart of Software'
+  extraction-of-documents:
+    kind: documentation
+    citation: 'Extraction of documents, from their documentation: Amazon Textract, Azure Document Intelligence,
+      Docling, Google Document AI, LlamaParse (LlamaIndex), Marker (Datalab), MinerU, Unstructured.'
+  fan-2023-large-language-models:
+    kind: article
+    citation: 'Fan, A. et al. "Large Language Models for Software Engineering: Survey and Open Problems".
+      *ICSE, Future of Software Engineering*, 2023.'
+    year: 2023
+    title: 'Large Language Models for Software Engineering: Survey and Open Problems'
+  farley-2022-modern-software-engineering:
+    kind: book
+    citation: Farley, D. *Modern Software Engineering*. Addison-Wesley, 2022.
+    year: 2022
+    title: Modern Software Engineering
+  feathers-2004-working-effectively-legacy:
+    kind: book
+    citation: Feathers, M. *Working Effectively with Legacy Code*. Prentice Hall, 2004.
+    year: 2004
+    title: Working Effectively with Legacy Code
   federal-reserve-2026-revised-guidance-model:
     kind: framework
     citation: Federal Reserve, OCC and FDIC. *Revised Guidance on Model Risk Management* (SR 26-2). April
@@ -660,6 +1330,12 @@ sources:
     year: 2026
     title: 'FinOps Open Cost and Usage Specification (FOCUS)'
     url: https://focus.finops.org/
+  ford-2021-software-architecture-hard:
+    kind: book
+    citation: 'Ford, N., Richards, M., Sadalage, P. and Dehghani, Z. *Software Architecture: The Hard
+      Parts*. O''Reilly Media, 2021.'
+    year: 2021
+    title: 'Software Architecture: The Hard Parts'
   ford-2022-building-evolutionary-architectures:
     kind: book
     citation: Ford, N., Parsons, R., Kua, P. and Sadalage, P. *Building Evolutionary Architectures*. O'Reilly
@@ -678,12 +1354,33 @@ sources:
       SPACE of Developer Productivity". *ACM Queue*, 19(1), 2021.
     year: 2021
     title: The SPACE of Developer Productivity
+  fournier-2024-platform-engineering:
+    kind: book
+    citation: Fournier, C. and Nowland, I. *Platform Engineering*. O'Reilly Media, 2024.
+    year: 2024
+    title: Platform Engineering
   fournier-2024-platform-engineering-technical:
     kind: book
     citation: 'Fournier, C. and Nowland, I. *Platform Engineering: A Guide for Technical, Product, and
       People Leaders*. O''Reilly Media, 2024.'
     year: 2024
     title: 'Platform Engineering: A Guide for Technical, Product, and People Leaders'
+  fowler-2018-refactoring:
+    kind: book
+    citation: Fowler, M. *Refactoring*, 2nd ed. Addison-Wesley, 2018.
+    year: 2018
+    title: Refactoring
+  fowler-2024-strangler-fig-application:
+    kind: article
+    citation: Fowler, M. "Strangler Fig Application". martinfowler.com, 2004, revised 2024.
+    year: 2024
+    title: Strangler Fig Application
+  freeman-2009-growing-object-oriented:
+    kind: book
+    citation: Freeman, S. and Pryce, N. *Growing Object-Oriented Software, Guided by Tests*. Addison-Wesley,
+      2009.
+    year: 2009
+    title: Growing Object-Oriented Software, Guided by Tests
   freund-2014-measuring-managing-information:
     kind: web
     citation: 'Freund, J. and Jones, J. *Measuring and Managing Information Risk: A FAIR Approach*. Butterworth-Heinemann,
@@ -696,11 +1393,38 @@ sources:
       Framework, Anthropic Responsible Scaling Policy, Google DeepMind Frontier Safety Framework, Meta
       Frontier AI Framework, Microsoft Frontier Governance Framework, OpenAI Preparedness Framework, xAI
       Risk Management Framework.'
+  gama-2014-survey-concept-drift:
+    kind: article
+    citation: Gama, J. et al. "A Survey on Concept Drift Adaptation". *ACM Computing Surveys*, 46(4),
+      2014.
+    year: 2014
+    title: A Survey on Concept Drift Adaptation
+  garcia-molina-1987-sagas:
+    kind: article
+    citation: Garcia-Molina, H. and Salem, K. "Sagas". *ACM SIGMOD*, 1987.
+    year: 1987
+    title: Sagas
   gebru-2021-datasheets-datasets:
     kind: article
     citation: Gebru, T. et al. "Datasheets for Datasets". *Communications of the ACM*, 64(12), 2021.
     year: 2021
     title: Datasheets for Datasets
+  geewax-2021-api-design-patterns:
+    kind: book
+    citation: Geewax, J. J. *API Design Patterns*. Manning, 2021.
+    year: 2021
+    title: API Design Patterns
+  gentle-2017-docs-like-code:
+    kind: book
+    citation: Gentle, A. *Docs Like Code*. Just Write Click, 2017.
+    year: 2017
+    title: Docs Like Code
+  ghaleb-2026-when-ai-agents:
+    kind: article
+    citation: 'Ghaleb, T. A. "When AI Agents Touch CI/CD Configurations: Frequency and Success". *MSR*,
+      2026.'
+    year: 2026
+    title: 'When AI Agents Touch CI/CD Configurations: Frequency and Success'
   ghg-protocol-corporate-standard:
     kind: standard
     citation: 'World Resources Institute and World Business Council for Sustainable Development. *The Greenhouse Gas Protocol: A Corporate Accounting and Reporting Standard*, revised edition. 2004.'
@@ -719,6 +1443,40 @@ sources:
     url: https://ghgprotocol.org/scope-2-guidance
     aliases:
     - 'Scope 2 Guidance'
+  ghimire-2026-does-agent-s:
+    kind: article
+    citation: Ghimire, B. and Damian, D. "Does the Agent's Map Match the Territory? Architectural Claims
+      in AI Agent Context Files and Their Fit with the Code". arXiv 2611.29916, 2026.
+    year: 2026
+    title: Does the Agent's Map Match the Territory? Architectural Claims in AI Agent Context Files and
+      Their Fit with the Code
+  gitclear-2026-maintainability-gap-ai:
+    kind: report
+    citation: 'GitClear. *The Maintainability Gap: AI Code Quality in 2026*. 2026.'
+    year: 2026
+    title: 'The Maintainability Gap: AI Code Quality in 2026'
+  github-2025-spec-driven-development:
+    kind: article
+    citation: 'GitHub. "Spec-driven development with AI: Get started with a new open source toolkit".
+      2025.'
+    year: 2025
+    title: 'Spec-driven development with AI: Get started with a new open source toolkit'
+  github-2026-about-third-party:
+    kind: article
+    citation: GitHub. "About third-party coding agents". GitHub Docs, consulted December 2026.
+    year: 2026
+    title: About third-party coding agents
+  gloaguen-2026-evaluating-agents-md:
+    kind: article
+    citation: 'Gloaguen, T. et al. "Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for
+      Coding Agents?" arXiv, 2026.'
+    year: 2026
+    title: 'Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents?'
+  google-cloud-2026-unit-economics-agentic:
+    kind: report
+    citation: Google Cloud. *The Unit Economics of Agentic AI*. 2026.
+    year: 2026
+    title: The Unit Economics of Agentic AI
   google-cloud-adoption-framework:
     kind: framework
     citation: 'Google Cloud. *Google Cloud Adoption Framework*. Consulted December 2026.'
@@ -738,12 +1496,23 @@ sources:
     kind: framework
     citation: 'Google Cloud. *Well-Architected Framework: AI and ML Perspective*. Google Cloud documentation.'
     title: 'Well-Architected Framework: AI and ML Perspective'
+  google-pair-people-ai-guidebook:
+    kind: guideline
+    citation: Google PAIR. *People + AI Guidebook*.
+    title: People + AI Guidebook
+    label: People + AI Guidebook
   green-2022-flaws-policies-requiring:
     kind: article
     citation: Green, B. "The Flaws of Policies Requiring Human Oversight of Government Algorithms". *Computer
       Law & Security Review*, 2022.
     year: 2022
     title: The Flaws of Policies Requiring Human Oversight of Government Algorithms
+  green-software-foundation-2026-sci-ai-specification:
+    kind: specification
+    citation: Green Software Foundation. *SCI for AI Specification*. 2026.
+    year: 2026
+    title: SCI for AI Specification
+    label: SCI for AI
   gregg-use-method:
     kind: web
     citation: 'Gregg, B. *The USE Method*. Consulted December 2026.'
@@ -751,18 +1520,62 @@ sources:
     year: 2026
     title: 'The USE Method'
     url: https://www.brendangregg.com/usemethod.html
+  greshake-2023-not-what-you:
+    kind: article
+    citation: 'Greshake, K. et al. "Not What You''ve Signed Up For: Compromising Real-World LLM-Integrated
+      Applications with Indirect Prompt Injection". *AISec*, 2023.'
+    year: 2023
+    title: 'Not What You''ve Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect
+      Prompt Injection'
+  gu-2025-auditing-prompt-caching:
+    kind: article
+    citation: Gu, C. et al. "Auditing Prompt Caching in Language Model APIs". arXiv 2502.07776, 2025.
+    year: 2025
+    title: Auditing Prompt Caching in Language Model APIs
   hammer-1990-reengineering-work-don:
     kind: article
     citation: 'Hammer, M. "Reengineering Work: Don''t Automate, Obliterate". *Harvard Business Review*,
       July–August 1990.'
     year: 1990
     title: 'Reengineering Work: Don''t Automate, Obliterate'
+  hashimoto-2026-my-ai-adoption:
+    kind: article
+    citation: Hashimoto, M. "My AI Adoption Journey". mitchellh.com, 5 February 2026.
+    year: 2026
+    title: My AI Adoption Journey
+  hassan-2025-agentic-software-engineering:
+    kind: article
+    citation: 'Hassan, A. E. et al. "Agentic Software Engineering: Foundational Pillars and a Research
+      Roadmap". arXiv 2509.06216, 2025.'
+    year: 2025
+    title: 'Agentic Software Engineering: Foundational Pillars and a Research Roadmap'
+  herdr-herdr-documentation:
+    kind: web
+    citation: Herdr. *Herdr Documentation*. herdr.dev.
+    title: Herdr Documentation
   hiatt-2006-adkar-model-change:
     kind: framework
     citation: 'Hiatt, J. *ADKAR: A Model for Change in Business, Government and Our Community*. Prosci,
       2006.'
     year: 2006
     title: 'ADKAR: A Model for Change in Business, Government and Our Community'
+  hinton-2015-distilling-knowledge-neural:
+    kind: article
+    citation: Hinton, G., Vinyals, O. and Dean, J. "Distilling the Knowledge in a Neural Network". arXiv
+      1503.02531, 2015.
+    year: 2015
+    title: Distilling the Knowledge in a Neural Network
+  hoang-2026-graph-engineering-ai:
+    kind: article
+    citation: 'Hoang, N. "Graph Engineering for AI Agents: From Prompts and Loops to Workflows". *Towards
+      Data Science*, 14 September 2026.'
+    year: 2026
+    title: 'Graph Engineering for AI Agents: From Prompts and Loops to Workflows'
+  hohpe-2003-enterprise-integration-patterns:
+    kind: book
+    citation: Hohpe, G. and Woolf, B. *Enterprise Integration Patterns*. Addison-Wesley, 2003.
+    year: 2003
+    title: Enterprise Integration Patterns
   hohpe-2020-software-architect-elevator:
     kind: book
     citation: Hohpe, G. *The Software Architect Elevator*. O'Reilly Media, 2020.
@@ -773,18 +1586,81 @@ sources:
     citation: 'Hohpe, G. *Platform Strategy: Innovation Through Harmonization*. Leanpub, 2024.'
     year: 2024
     title: 'Platform Strategy: Innovation Through Harmonization'
+  hong-2024-metagpt-meta-programming:
+    kind: article
+    citation: 'Hong, S. et al. "MetaGPT: Meta Programming for a Multi-Agent Collaborative Framework".
+      *ICLR*, 2024.'
+    year: 2024
+    title: 'MetaGPT: Meta Programming for a Multi-Agent Collaborative Framework'
+  hong-2025-context-rot-how:
+    kind: article
+    citation: 'Hong, K., Troynikov, A. and Huber, J. "Context Rot: How Increasing Input Tokens Impacts
+      LLM Performance". Chroma Technical Report, 2025.'
+    year: 2025
+    title: 'Context Rot: How Increasing Input Tokens Impacts LLM Performance'
+  hou-2024-large-language-models:
+    kind: article
+    citation: 'Hou, X. et al. "Large Language Models for Software Engineering: A Systematic Literature
+      Review". *ACM Transactions on Software Engineering and Methodology*, 2024.'
+    year: 2024
+    title: 'Large Language Models for Software Engineering: A Systematic Literature Review'
+  hsieh-2024-ruler-what-s:
+    kind: article
+    citation: 'Hsieh, C.-P. et al. "RULER: What''s the Real Context Size of Your Long-Context Language
+      Models?". *Conference on Language Modeling*, 2024.'
+    year: 2024
+    title: 'RULER: What''s the Real Context Size of Your Long-Context Language Models?'
+  hu-2022-lora-low-rank:
+    kind: article
+    citation: 'Hu, E. et al. "LoRA: Low-Rank Adaptation of Large Language Models". *International Conference
+      on Learning Representations (ICLR)*, 2022.'
+    year: 2022
+    title: 'LoRA: Low-Rank Adaptation of Large Language Models'
+  huang-2024-large-language-models:
+    kind: article
+    citation: Huang, J. et al. "Large Language Models Cannot Self-Correct Reasoning Yet". *ICLR*, 2024.
+    year: 2024
+    title: Large Language Models Cannot Self-Correct Reasoning Yet
+  hulten-2018-building-intelligent-systems:
+    kind: book
+    citation: 'Hulten, G. *Building Intelligent Systems: A Guide to Machine Learning Engineering*. Apress,
+      2018.'
+    year: 2018
+    title: 'Building Intelligent Systems: A Guide to Machine Learning Engineering'
+  humble-2010-continuous-delivery:
+    kind: book
+    citation: Humble, J. and Farley, D. *Continuous Delivery*. Addison-Wesley, 2010.
+    year: 2010
+    title: Continuous Delivery
   humlum-2025-still-waters-rapid:
     kind: web
     citation: 'Humlum, A. and Vestergaard, E. *Still Waters, Rapid Currents: Early Labor Market Transformation
       under Generative AI*. NBER Working Paper 33777, 2025.'
     year: 2025
     title: 'Still Waters, Rapid Currents: Early Labor Market Transformation under Generative AI'
+  husain-2026-loop-engineering-is:
+    kind: article
+    citation: Husain, H. "Loop Engineering Is Dead. Enter Graph Engineering". Article on X, September
+      2026.
+    year: 2026
+    title: Loop Engineering Is Dead. Enter Graph Engineering
+  huyen-2022-designing-machine-learning:
+    kind: book
+    citation: Huyen, C. *Designing Machine Learning Systems*. O'Reilly Media, 2022.
+    year: 2022
+    title: Designing Machine Learning Systems
   huyen-2025-ai-engineering-building:
     kind: book
     citation: 'Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O''Reilly Media,
       2025.'
     year: 2025
     title: 'AI Engineering: Building Applications with Foundation Models'
+  hyndman-2021-forecasting-principles-practice:
+    kind: book
+    citation: 'Hyndman, R. and Athanasopoulos, G. *Forecasting: Principles and Practice*, 3rd ed. OTexts,
+      2021.'
+    year: 2021
+    title: 'Forecasting: Principles and Practice'
   iansiti-2020-competing-age-ai:
     kind: book
     citation: Iansiti, M. and Lakhani, K. R. *Competing in the Age of AI*. Harvard Business Review Press,
@@ -798,6 +1674,41 @@ sources:
     citation: IMDA and AI Verify Foundation. *Model AI Governance Framework for Generative AI*. 2024.
     year: 2024
     title: Model AI Governance Framework for Generative AI
+  iec-61508:
+    kind: standard
+    citation: IEC 61508:2010. *Functional safety of electrical/electronic/programmable electronic safety-related
+      systems*, edition 2.0.
+    label: IEC 61508:2010
+    edition: '2010'
+    year: 2010
+    title: Functional safety of electrical/electronic/programmable electronic safety-related systems
+    aliases:
+    - IEC 61508
+  ietf-2012-rfc-6749-oauth:
+    kind: standard
+    citation: 'IETF. *RFC 6749: The OAuth 2.0 Authorization Framework*. 2012.'
+    year: 2012
+    title: 'RFC 6749: The OAuth 2.0 Authorization Framework'
+    label: RFC 6749
+    aliases:
+    - OAuth 2.0
+  ietf-2020-rfc-8693-oauth:
+    kind: standard
+    citation: 'IETF. *RFC 8693: OAuth 2.0 Token Exchange*. 2020.'
+    year: 2020
+    title: 'RFC 8693: OAuth 2.0 Token Exchange'
+    label: RFC 8693
+    aliases:
+    - OAuth 2.0 Token Exchange
+  ii-2025-robotics-safety-requirements:
+    kind: standard
+    citation: ISO 10218-1:2025 and ISO 10218-2:2025. *Robotics — Safety requirements — Industrial robots*
+      and *Industrial robot applications and robot cells*.
+    year: 2025
+    title: Robotics — Safety requirements — Industrial robots
+    label: ISO 10218-1 and ISO 10218-2
+    aliases:
+    - ISO 10218
   iia-2020-iia-s-three:
     kind: framework
     citation: 'Institute of Internal Auditors. *The IIA''s Three Lines Model: An Update of the Three Lines
@@ -819,6 +1730,16 @@ sources:
     label: Model AI Governance Framework for Agentic AI
     aliases:
     - '*Model AI Governance Framework for Agentic AI*'
+  info-tech-research-group-2026-overlapping-ai-outages:
+    kind: article
+    citation: Info-Tech Research Group. "Overlapping AI Outages Expose an Enterprise Resilience Gap".
+      September 2026.
+    year: 2026
+    title: Overlapping AI Outages Expose an Enterprise Resilience Gap
+  iptc-digital-source-type:
+    kind: documentation
+    citation: IPTC. *Digital Source Type* vocabulary.
+    title: Digital Source Type
   isaca-2018-cobit-2019-framework:
     kind: framework
     citation: 'ISACA. *COBIT 2019 Framework: Governance and Management Objectives*. 2018.'
@@ -829,6 +1750,12 @@ sources:
     citation: ISACA. *Artificial Intelligence Audit Toolkit*. 2024.
     year: 2024
     title: Artificial Intelligence Audit Toolkit
+  isbarov-2026-gitinject-real-world:
+    kind: article
+    citation: 'Isbarov, J. et al. "GitInject: Real-World Prompt Injection Attacks in AI-Powered CI/CD
+      Pipelines". arXiv 2606.09935, 2026.'
+    year: 2026
+    title: 'GitInject: Real-World Prompt Injection Attacks in AI-Powered CI/CD Pipelines'
   iso-22301:
     kind: standard
     citation: ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*.
@@ -854,6 +1781,27 @@ sources:
     year: 2018
     title: Risk Management — Guidelines
     url: https://www.iso.org/standard/31000
+  iso-3691-4:
+    kind: standard
+    citation: 'ISO 3691-4:2023. *Industrial trucks — Safety requirements and verification — Part 4: Driverless
+      industrial trucks and their systems*.'
+    label: ISO 3691-4:2023
+    edition: '2023'
+    year: 2023
+    title: 'Industrial trucks — Safety requirements and verification — Part 4: Driverless industrial trucks
+      and their systems'
+    aliases:
+    - ISO 3691-4
+  iso-9241-210:
+    kind: standard
+    citation: ISO 9241-210:2019. *Ergonomics of human-system interaction — Part 210 — Human-centred design
+      for interactive systems*.
+    label: ISO 9241-210:2019
+    edition: '2019'
+    year: 2019
+    title: Ergonomics of human-system interaction — Part 210 — Human-centred design for interactive systems
+    aliases:
+    - ISO 9241-210
   iso-iec-19086-1:
     kind: standard
     citation: 'ISO/IEC 19086-1:2016. *Information Technology — Cloud Computing — Service Level Agreement (SLA) Framework — Part 1: Overview and Concepts*.'
@@ -886,11 +1834,13 @@ sources:
     url: https://www.iso.org/standard/70636.html
   iso-iec-21031:
     kind: standard
-    citation: 'ISO/IEC 21031:2024. *Information Technology — Software Carbon Intensity (SCI) Specification*.'
-    label: 'ISO/IEC 21031:2024'
+    citation: ISO/IEC 21031:2024. *Information Technology — Software Carbon Intensity (SCI) Specification*.
+    label: ISO/IEC 21031:2024
     year: 2024
     title: Information Technology — Software Carbon Intensity (SCI) Specification
     url: https://www.iso.org/standard/86612.html
+    aliases:
+    - ISO/IEC 21031
   iso-iec-22123-1:
     kind: standard
     citation: 'ISO/IEC 22123-1:2023. *Information Technology — Cloud Computing — Part 1: Vocabulary*.'
@@ -909,6 +1859,16 @@ sources:
     aliases:
     - ISO/IEC 22989
     url: https://www.iso.org/standard/74296.html
+  iso-iec-23053:
+    kind: standard
+    citation: ISO/IEC 23053:2022. *Framework for Artificial Intelligence (AI) Systems Using Machine Learning
+      (ML)*.
+    label: ISO/IEC 23053:2022
+    edition: '2022'
+    year: 2022
+    title: Framework for Artificial Intelligence (AI) Systems Using Machine Learning (ML)
+    aliases:
+    - ISO/IEC 23053
   iso-iec-23894:
     kind: standard
     citation: ISO/IEC 23894:2023. *Information Technology — Artificial Intelligence — Guidance on Risk
@@ -919,13 +1879,36 @@ sources:
     title: Information Technology — Artificial Intelligence — Guidance on Risk Management
     aliases:
     - ISO/IEC 23894
+  iso-iec-24970:
+    kind: standard
+    citation: ISO/IEC 24970. *Artificial Intelligence — AI System Logging*. Approved, under publication
+      in December 2026.
+    label: ISO/IEC 24970
+    year: 2026
+    title: Artificial Intelligence — AI System Logging
+    status: draft
   iso-iec-25010:
     kind: standard
-    citation: 'ISO/IEC 25010:2023. *Systems and Software Engineering — Systems and Software Quality Requirements and Evaluation (SQuaRE) — Product Quality Model*.'
-    label: 'ISO/IEC 25010:2023'
+    citation: ISO/IEC 25010:2023. *Systems and Software Engineering — Systems and Software Quality Requirements
+      and Evaluation (SQuaRE) — Product Quality Model*.
+    label: ISO/IEC 25010:2023
     year: 2023
-    title: 'Systems and Software Engineering — Systems and Software Quality Requirements and Evaluation (SQuaRE) — Product Quality Model'
+    title: Systems and Software Engineering — Systems and Software Quality Requirements and Evaluation (SQuaRE)
+      — Product Quality Model
     url: https://www.iso.org/standard/78176.html
+    aliases:
+    - ISO/IEC 25010
+  iso-iec-25059:
+    kind: standard
+    citation: ISO/IEC 25059:2023, *Software engineering — Systems and software Quality Requirements and
+      Evaluation (SQuaRE) — Quality model for AI systems*.
+    label: ISO/IEC 25059:2023
+    edition: '2023'
+    year: 2023
+    title: Software engineering — Systems and software Quality Requirements and Evaluation (SQuaRE) — Quality
+      model for AI systems
+    aliases:
+    - ISO/IEC 25059
   iso-iec-27001:
     kind: standard
     citation: ISO/IEC 27001:2022. *Information Security, Cybersecurity and Privacy Protection — Information
@@ -1062,13 +2045,51 @@ sources:
     title: Information technology — Artificial intelligence — AI system life cycle processes
     aliases:
     - ISO/IEC 5338
+  iso-iec-ieee-12207-2026-2026-systems-software-engineering:
+    kind: standard
+    citation: 'ISO/IEC/IEEE 12207:2026. *Systems and software engineering: Software life cycle processes*.
+      2026.'
+    year: 2026
+    title: 'Systems and software engineering: Software life cycle processes'
+    label: ISO/IEC/IEEE 12207:2026
+    aliases:
+    - ISO/IEC/IEEE 12207
+  iso-iec-ieee-29119-software-systems-engineering:
+    kind: standard
+    citation: ISO/IEC/IEEE 29119. *Software and systems engineering — Software testing*, several parts.
+    title: Software and systems engineering — Software testing
+    label: ISO/IEC/IEEE 29119
+    aliases:
+    - ISO 29119
+  iso-iec-ieee-29148-2018-2018-systems-software-engineering:
+    kind: standard
+    citation: ISO/IEC/IEEE 29148:2018. *Systems and software engineering — Life cycle processes — Requirements
+      engineering*.
+    year: 2018
+    title: Systems and software engineering — Life cycle processes — Requirements engineering
+    label: ISO/IEC/IEEE 29148:2018
+    aliases:
+    - ISO/IEC/IEEE 29148
   iso-iec-ieee-42010:
     kind: standard
-    citation: 'ISO/IEC/IEEE 42010:2022. *Software, Systems and Enterprise — Architecture Description*.'
-    label: 'ISO/IEC/IEEE 42010'
+    citation: ISO/IEC/IEEE 42010:2022. *Software, Systems and Enterprise — Architecture Description*.
+    label: ISO/IEC/IEEE 42010
     year: 2010
-    title: 'Software, Systems and Enterprise — Architecture Description'
+    title: Software, Systems and Enterprise — Architecture Description
     url: https://www.iso.org/standard/74393.html
+    aliases:
+    - ISO/IEC/IEEE 42010:2022
+  iso-iec-tr-20226:
+    kind: standard
+    citation: ISO/IEC TR 20226:2025. *Information technology — Artificial intelligence — Environmental sustainability
+      aspects of AI systems*.
+    label: ISO/IEC TR 20226:2025
+    edition: '2025'
+    year: 2025
+    title: Information technology — Artificial intelligence — Environmental sustainability aspects of AI
+      systems
+    aliases:
+    - ISO/IEC TR 20226
   iso-iec-tr-24028:
     kind: standard
     citation: ISO/IEC TR 24028:2020. *Information technology — Artificial intelligence — Overview of trustworthiness
@@ -1092,28 +2113,154 @@ sources:
     aliases:
     - ISO/IEC TS 12791
     url: https://www.iso.org/standard/84110.html
+  iso-iec-ts-42119-2:
+    kind: standard
+    citation: ISO/IEC TS 42119-2:2025. *Artificial intelligence — Testing of AI — Part 2 — Overview of testing
+      AI systems*.
+    label: ISO/IEC TS 42119-2:2025
+    edition: '2025'
+    year: 2025
+    title: Artificial intelligence — Testing of AI — Part 2 — Overview of testing AI systems
+    aliases:
+    - ISO/IEC TS 42119-2
+  iso-iec-ts-4213:
+    kind: standard
+    citation: ISO/IEC TS 4213:2022. *Information technology — Artificial intelligence — Assessment of machine
+      learning classification performance*.
+    label: ISO/IEC TS 4213:2022
+    edition: '2022'
+    year: 2022
+    title: Information technology — Artificial intelligence — Assessment of machine learning classification
+      performance
+    aliases:
+    - ISO/IEC TS 4213
+  isolation:
+    kind: documentation
+    citation: 'Isolation and terminals, from their documentation: Daytona, Development Containers specification,
+      Docker and Docker Sandboxes, E2B, Firecracker, GitHub Codespaces, gVisor, Herdr, Kata Containers,
+      Modal Sandboxes, Podman, tmux, Zellij.'
+  jia-2011-analysis-survey-development:
+    kind: article
+    citation: Jia, Y. and Harman, M. "An Analysis and Survey of the Development of Mutation Testing".
+      *IEEE Transactions on Software Engineering*, 2011.
+    year: 2011
+    title: An Analysis and Survey of the Development of Mutation Testing
+  jimenez-2024-swe-bench-can:
+    kind: article
+    citation: 'Jimenez, C. E. et al. "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?".
+      *ICLR*, 2024.'
+    year: 2024
+    title: 'SWE-bench: Can Language Models Resolve Real-World GitHub Issues?'
   jones-2020-oauth-2-0:
     kind: web
     citation: Jones, M., Nadalin, A., Campbell, B., Bradley, J. and Mortimore, C. *OAuth 2.0 Token Exchange*.
       IETF RFC 8693, 2020.
     year: 2020
     title: OAuth 2.0 Token Exchange
+  jones-2025-code-execution-mcp:
+    kind: article
+    citation: 'Jones, A. and Kelly, C. "Code Execution with MCP: Building More Efficient Agents". Anthropic
+      Engineering, 4 November 2025.'
+    year: 2025
+    title: 'Code Execution with MCP: Building More Efficient Agents'
   jones-2026-how-does-agentic:
     kind: article
     citation: Jones, A. "How Does Agentic Commerce Work?". Agentic AI Foundation, 2026.
     year: 2026
     title: How Does Agentic Commerce Work?
+  json-schema-2020-json-schema-media:
+    kind: book
+    citation: 'JSON Schema. *JSON Schema: A Media Type for Describing JSON Documents*, Draft 2020-12.'
+    year: 2020
+    title: 'JSON Schema: A Media Type for Describing JSON Documents'
+  json-schema-2020-json-schema-specification:
+    kind: specification
+    citation: JSON Schema. *JSON Schema Specification*, Draft 2020-12.
+    year: 2020
+    title: JSON Schema Specification
+    label: JSON Schema
   kaplan-1996-balanced-scorecard-translating:
     kind: book
     citation: 'Kaplan, R. S. and Norton, D. P. *The Balanced Scorecard: Translating Strategy into Action*.
       Harvard Business School Press, 1996.'
     year: 1996
     title: 'The Balanced Scorecard: Translating Strategy into Action'
+  kapoor-2024-ai-agents-that:
+    kind: article
+    citation: Kapoor, S. et al. "AI Agents That Matter". arXiv 2407.01502, 2024.
+    year: 2024
+    title: AI Agents That Matter
+  kapoor-2026-holistic-agent-leaderboard:
+    kind: article
+    citation: 'Kapoor, S. et al. "Holistic Agent Leaderboard: The Missing Infrastructure for AI Agent
+      Evaluation". *ICLR*, 2026.'
+    year: 2026
+    title: 'Holistic Agent Leaderboard: The Missing Infrastructure for AI Agent Evaluation'
+  karpathy-2017-software-2-0:
+    kind: article
+    citation: Karpathy, A. "Software 2.0". 2017.
+    year: 2017
+    title: Software 2.0
+  karpukhin-2020-dense-passage-retrieval:
+    kind: article
+    citation: Karpukhin, V. et al. "Dense Passage Retrieval for Open-Domain Question Answering". *Conference
+      on Empirical Methods in Natural Language Processing*, 2020.
+    year: 2020
+    title: Dense Passage Retrieval for Open-Domain Question Answering
+  kastner-2025-machine-learning-production:
+    kind: book
+    citation: 'Kästner, C. *Machine Learning in Production: From Models to Products*. MIT Press, 2025.'
+    year: 2025
+    title: 'Machine Learning in Production: From Models to Products'
+  keeling-2017-design-it-programmer:
+    kind: book
+    citation: Keeling, M. *Design It! From Programmer to Software Architect*. Pragmatic Bookshelf, 2017.
+    year: 2017
+    title: Design It! From Programmer to Software Architect
   kersten-2018-project-product:
     kind: book
     citation: Kersten, M. *Project to Product*. IT Revolution, 2018.
     year: 2018
     title: Project to Product
+  khattab-2024-dspy-compiling-declarative:
+    kind: article
+    citation: 'Khattab, O. et al. "DSPy: Compiling Declarative Language Model Calls into State-of-the-Art
+      Pipelines". *ICLR*, 2024.'
+    year: 2024
+    title: 'DSPy: Compiling Declarative Language Model Calls into State-of-the-Art Pipelines'
+  khorikov-2020-unit-testing-principles:
+    kind: book
+    citation: Khorikov, V. *Unit Testing Principles, Practices, and Patterns*. Manning, 2020.
+    year: 2020
+    title: Unit Testing Principles, Practices, and Patterns
+  kim-2025-towards-science-scaling:
+    kind: article
+    citation: Kim, Y. et al. "Towards a Science of Scaling Agent Systems". arXiv 2512.08296, 2025.
+    year: 2025
+    title: Towards a Science of Scaling Agent Systems
+  kim-2025-vibe-coding:
+    kind: book
+    citation: Kim, G. and Yegge, S. *Vibe Coding*. IT Revolution, 2025.
+    year: 2025
+    title: Vibe Coding
+  kim-2026-when-model-retires:
+    kind: article
+    citation: 'Kim, H. L. "When the Model Retires: An Empirical Study of LLM Migration in Open-Source
+      Applications". arXiv 2609.31288, 2026.'
+    year: 2026
+    title: 'When the Model Retires: An Empirical Study of LLM Migration in Open-Source Applications'
+  kleppmann-2026-designing-data-intensive:
+    kind: book
+    citation: Kleppmann, M. and Riccomini, C. *Designing Data-Intensive Applications*, 2nd ed. O'Reilly
+      Media, 2026.
+    year: 2026
+    title: Designing Data-Intensive Applications
+  kohavi-2020-trustworthy-online-controlled:
+    kind: book
+    citation: Kohavi, R., Tang, D. and Xu, Y. *Trustworthy Online Controlled Experiments*. Cambridge University
+      Press, 2020.
+    year: 2020
+    title: Trustworthy Online Controlled Experiments
   kotter-1996-leading-change:
     kind: book
     citation: Kotter, J. P. *Leading Change*. Harvard Business School Press, 1996.
@@ -1125,6 +2272,12 @@ sources:
       IT Alignment*. SK Publishing, 2nd edition, 2021.'
     year: 2021
     title: 'The Practice of Enterprise Architecture: A Modern Approach to Business and IT Alignment'
+  kreuzberger-2023-machine-learning-operations:
+    kind: article
+    citation: 'Kreuzberger, D., Kühl, N. and Hirschl, S. "Machine Learning Operations (MLOps): Overview,
+      Definition, and Architecture". *IEEE Access*, 2023.'
+    year: 2023
+    title: 'Machine Learning Operations (MLOps): Overview, Definition, and Architecture'
   kubernetes-documentation:
     kind: web
     citation: 'The Kubernetes Authors. *Kubernetes Documentation*. kubernetes.io, consulted December 2026.'
@@ -1139,18 +2292,99 @@ sources:
     year: 2026
     title: 'Gateway API'
     url: https://gateway-api.sigs.k8s.io/
+  kuntz-2025-os-harm-benchmark:
+    kind: article
+    citation: 'Kuntz, T. et al. "OS-Harm: A Benchmark for Measuring Safety of Computer Use Agents". arXiv
+      2506.14866, 2025.'
+    year: 2025
+    title: 'OS-Harm: A Benchmark for Measuring Safety of Computer Use Agents'
+  kwa-2025-measuring-ai-ability:
+    kind: article
+    citation: Kwa, T. et al. "Measuring AI Ability to Complete Long Tasks". METR, 2025.
+    year: 2025
+    title: Measuring AI Ability to Complete Long Tasks
+  kwon-2023-efficient-memory-management:
+    kind: article
+    citation: Kwon, W. et al. "Efficient Memory Management for Large Language Model Serving with PagedAttention".
+      *SOSP*, 2023.
+    year: 2023
+    title: Efficient Memory Management for Large Language Model Serving with PagedAttention
+  ladisa-2023-sok-taxonomy-attacks:
+    kind: article
+    citation: 'Ladisa, P. et al. "SoK: Taxonomy of Attacks on Open-Source Software Supply Chains". *IEEE
+      Symposium on Security and Privacy*, 2023.'
+    year: 2023
+    title: 'SoK: Taxonomy of Attacks on Open-Source Software Supply Chains'
+  lakshmanan-2020-machine-learning-design:
+    kind: book
+    citation: Lakshmanan, V., Robinson, S. and Munn, M. *Machine Learning Design Patterns*. O'Reilly Media,
+      2020.
+    year: 2020
+    title: Machine Learning Design Patterns
+  lakshmanan-2025-generative-ai-design:
+    kind: book
+    citation: Lakshmanan, V. and Hapke, H. *Generative AI Design Patterns*. O'Reilly Media, 2025.
+    year: 2025
+    title: Generative AI Design Patterns
   lankhorst-2017-enterprise-architecture-work:
     kind: book
     citation: 'Lankhorst, M. et al. *Enterprise Architecture at Work: Modelling, Communication and Analysis*.
       Springer, 4th edition, 2017.'
     year: 2017
     title: 'Enterprise Architecture at Work: Modelling, Communication and Analysis'
+  laouali-abdou-2026-guardrails-ai-agents:
+    kind: article
+    citation: 'Laouali Abdou, I., Biswas, O. and Surani, M. "Guardrails for AI Agents: AWS Managed Proactive
+      Controls in CloudFormation and CDK". AWS DevOps Blog, 9 December 2026.'
+    year: 2026
+    title: 'Guardrails for AI Agents: AWS Managed Proactive Controls in CloudFormation and CDK'
+  lee-2004-trust-automation-designing:
+    kind: article
+    citation: 'Lee, J. D. and See, K. A. "Trust in Automation: Designing for Appropriate Reliance". *Human
+      Factors*, 46(1), 2004.'
+    year: 2004
+    title: 'Trust in Automation: Designing for Appropriate Reliance'
+  lehman-1980-programs-life-cycles:
+    kind: article
+    citation: Lehman, M. M. "Programs, Life Cycles, and Laws of Software Evolution". *Proceedings of the
+      IEEE*, 1980.
+    year: 1980
+    title: Programs, Life Cycles, and Laws of Software Evolution
+  leveson-2011-engineering-safer-world:
+    kind: book
+    citation: 'Leveson, N. *Engineering a Safer World: Systems Thinking Applied to Safety*. MIT Press,
+      2011.'
+    year: 2011
+    title: 'Engineering a Safer World: Systems Thinking Applied to Safety'
+  leviathan-2023-fast-inference-transformers:
+    kind: article
+    citation: Leviathan, Y., Kalman, M. and Matias, Y. "Fast Inference from Transformers via Speculative
+      Decoding". *ICML*, 2023.
+    year: 2023
+    title: Fast Inference from Transformers via Speculative Decoding
   lewis-2020-retrieval-augmented-generation:
     kind: article
     citation: Lewis, P. et al. "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks". *Advances
       in Neural Information Processing Systems 33*, 2020.
     year: 2020
     title: Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks
+  li-2026-decomposing-measuring-evaluation:
+    kind: article
+    citation: Li, C. et al. "Decomposing and Measuring Evaluation Awareness". arXiv 2605.23055, 2026.
+    year: 2026
+    title: Decomposing and Measuring Evaluation Awareness
+  liang-2023-holistic-evaluation-language:
+    kind: article
+    citation: Liang, P. et al. "Holistic Evaluation of Language Models". *Transactions on Machine Learning
+      Research*, 2023.
+    year: 2023
+    title: Holistic Evaluation of Language Models
+  liang-2024-large-scale-survey:
+    kind: article
+    citation: 'Liang, J. T., Yang, C. and Myers, B. A. "A Large-Scale Survey on the Usability of AI Programming
+      Assistants: Successes and Challenges". *ICSE*, 2024.'
+    year: 2024
+    title: 'A Large-Scale Survey on the Usability of AI Programming Assistants: Successes and Challenges'
   linux-kvm:
     kind: web
     citation: 'KVM project. *Kernel Virtual Machine*, documentation. Consulted December 2026.'
@@ -1158,18 +2392,60 @@ sources:
     year: 2026
     title: 'Kernel Virtual Machine'
     url: https://linux-kvm.org/
+  liu-2023-is-your-code:
+    kind: article
+    citation: Liu, J. et al. "Is Your Code Generated by ChatGPT Really Correct? Rigorous Evaluation of
+      Large Language Models for Code Generation". *NeurIPS*, 2023.
+    year: 2023
+    title: Is Your Code Generated by ChatGPT Really Correct? Rigorous Evaluation of Large Language Models
+      for Code Generation
+  liu-2024-lost-middle-how:
+    kind: article
+    citation: 'Liu, N. F. et al. "Lost in the Middle: How Language Models Use Long Contexts". *Transactions
+      of the Association for Computational Linguistics*, 12, 2024.'
+    year: 2024
+    title: 'Lost in the Middle: How Language Models Use Long Contexts'
+  liu-2025-large-language-model:
+    kind: article
+    citation: 'Liu, J. et al. "Large Language Model-Based Agents for Software Engineering: A Survey".
+      arXiv 2409.02977, 2024, revised 2025.'
+    year: 2025
+    title: 'Large Language Model-Based Agents for Software Engineering: A Survey'
   liu-2026-agent-skills-wild:
     kind: article
     citation: 'Liu, Y. et al. "Agent Skills in the Wild: An Empirical Study of Security Vulnerabilities
       at Scale". arXiv 2601.10338, 2026.'
     year: 2026
     title: 'Agent Skills in the Wild: An Empirical Study of Security Vulnerabilities at Scale'
+  lopopolo-2026-harness-engineering-leveraging:
+    kind: article
+    citation: 'Lopopolo, R. "Harness Engineering: Leveraging Codex in an Agent-First World". OpenAI, 11
+      February 2026.'
+    year: 2026
+    title: 'Harness Engineering: Leveraging Codex in an Agent-First World'
   lu-2023-responsible-ai-best:
     kind: book
     citation: 'Lu, Q., Zhu, L., Whittle, J. and Xu, X. *Responsible AI: Best Practices for Creating Trustworthy
       AI Systems*. Addison-Wesley, 2023.'
     year: 2023
     title: 'Responsible AI: Best Practices for Creating Trustworthy AI Systems'
+  lundberg-2017-unified-approach-interpreting:
+    kind: article
+    citation: Lundberg, S. and Lee, S.-I. "A Unified Approach to Interpreting Model Predictions". *Advances
+      in Neural Information Processing Systems 30*, 2017.
+    year: 2017
+    title: A Unified Approach to Interpreting Model Predictions
+  luo-2014-empirical-analysis-flaky:
+    kind: article
+    citation: Luo, Q. et al. "An Empirical Analysis of Flaky Tests". *FSE*, 2014.
+    year: 2014
+    title: An Empirical Analysis of Flaky Tests
+  luo-2021-characteristics-challenges-low:
+    kind: article
+    citation: 'Luo, Y. et al. "Characteristics and Challenges of Low-Code Development: The Practitioners''
+      Perspective". *ESEM*, 2021.'
+    year: 2021
+    title: 'Characteristics and Challenges of Low-Code Development: The Practitioners'' Perspective'
   lyons-2026-arising-out-ai:
     kind: article
     citation: Lyons, A. "Arising Out of AI? New AI Exclusions and the Coming Coverage Fights". *Insurance
@@ -1181,21 +2457,160 @@ sources:
     citation: 'Model services and platforms, from their documentation: Amazon Bedrock, Anthropic API,
       Cohere, Gemini Enterprise Agent Platform and Google Gemini API, Hugging Face Hub, IBM watsonx.ai,
       Microsoft Foundry Models, Mistral AI, OpenAI API, Oracle Cloud Infrastructure Generative AI.'
+  ma-2026-demystifying-lifecycle-failures:
+    kind: article
+    citation: Ma, X. et al. "Demystifying the Lifecycle of Failures in Platform-Orchestrated Agentic Workflows".
+      arXiv 2509.23735, 2026.
+    year: 2026
+    title: Demystifying the Lifecycle of Failures in Platform-Orchestrated Agentic Workflows
+  maciver-2019-hypothesis-new-approach:
+    kind: article
+    citation: 'MacIver, D. R. et al. "Hypothesis: A New Approach to Property-Based Testing". *Journal
+      of Open Source Software*, 2019.'
+    year: 2019
+    title: 'Hypothesis: A New Approach to Property-Based Testing'
   madr-contributors-markdown-architectural-decision:
     kind: web
     citation: MADR contributors. *Markdown Architectural Decision Records (MADR)*, version 4.0.0.
     title: Markdown Architectural Decision Records (MADR)
+  majors-2026-observability-engineering:
+    kind: book
+    citation: Majors, C. et al. *Observability Engineering*, 2nd ed. O'Reilly, 2026.
+    year: 2026
+    title: Observability Engineering
+  makridakis-2022-m5-accuracy-competition:
+    kind: article
+    citation: 'Makridakis, S., Spiliotis, E. and Assimakopoulos, V. "M5 Accuracy Competition: Results,
+      Findings, and Conclusions". *International Journal of Forecasting*, 38(4), 2022.'
+    year: 2022
+    title: 'M5 Accuracy Competition: Results, Findings, and Conclusions'
+  malkov-2020-efficient-robust-approximate:
+    kind: article
+    citation: Malkov, Y. and Yashunin, D. "Efficient and Robust Approximate Nearest Neighbor Search Using
+      Hierarchical Navigable Small World Graphs". *IEEE Transactions on Pattern Analysis and Machine Intelligence*,
+      42(4), 2020.
+    year: 2020
+    title: Efficient and Robust Approximate Nearest Neighbor Search Using Hierarchical Navigable Small
+      World Graphs
+  market-agent-applications:
+    kind: documentation
+    citation: 'Applications for agents of several makers, from their documentation: Conductor (conductor.build),
+      Emdash (General Action), Orca (Stably AI), Paradev, formerly Superset.'
+  market-coding-agent-layers:
+    kind: documentation
+    citation: 'Layers over coding agents, from their documentation: Agent OS (Builder Methods), ECC and
+      AgentShield (ecc.tools), Gentle AI (Gentleman Programming), gstack, SuperClaude Framework, Superpowers.'
+  market-model-application-libraries:
+    kind: documentation
+    citation: 'Libraries for applications with models, from their documentation: Haystack (deepset), LangChain
+      and LangGraph, LangChain4j, LlamaIndex, Pydantic AI, smolagents (Hugging Face), Spring AI, Vercel
+      AI SDK.'
+  market-model-serving-software:
+    kind: documentation
+    citation: 'Serving software for models, from their documentation: Docker Model Runner, KServe, llama.cpp,
+      LM Studio, Ollama, RamaLama, SGLang, TensorRT-LLM (NVIDIA), vLLM.'
+  market-visual-flow-agent-platforms:
+    kind: documentation
+    citation: 'Visual platforms for flows and agents, from their documentation: Boomi, Copilot Studio
+      (Microsoft), Dify (LangGenius), Langflow, Make, MuleSoft Anypoint Platform (Salesforce), n8n, Power
+      Automate (Microsoft), Workato, Zapier.'
+  market-web-crawling-extraction:
+    kind: documentation
+    citation: 'Web crawling and extraction, from their documentation: Crawl4AI, Crawlee (Apify), Firecrawl,
+      Scrapy, Trafilatura.'
   martin-2013-value-stream-mapping:
     kind: web
     citation: Martin, K. and Osterling, M. *Value Stream Mapping*. McGraw-Hill, 2013.
     year: 2013
     title: Value Stream Mapping
+  martin-2017-clean-architecture:
+    kind: book
+    citation: Martin, R. C. *Clean Architecture*. Prentice Hall, 2017.
+    year: 2017
+    title: Clean Architecture
+  martin-2026-crap-metric-coding-agents:
+    kind: web
+    citation: Martin, R. C. Short talk on the CRAP metric and coding agents. X, 24 April 2026. Transcript
+      in the repository osolmaz/slophammer, GitHub.
+    year: 2026
+  martraire-2019-living-documentation:
+    kind: book
+    citation: Martraire, C. *Living Documentation*. Addison-Wesley, 2019.
+    year: 2019
+    title: Living Documentation
+  mastercard-2025-agent-pay:
+    kind: documentation
+    citation: Mastercard. *Agent Pay*. 2025.
+    year: 2025
+    title: Agent Pay
+  mathews-2024-test-driven-development:
+    kind: article
+    citation: Mathews, N. S. and Nagappan, M. "Test-Driven Development for Code Generation". arXiv 2402.13521,
+      2024.
+    year: 2024
+    title: Test-Driven Development for Code Generation
+  mavin-2009-easy-approach-requirements:
+    kind: article
+    citation: Mavin, A. et al. "Easy Approach to Requirements Syntax (EARS)". *IEEE International Requirements
+      Engineering Conference*, 2009.
+    year: 2009
+    title: Easy Approach to Requirements Syntax (EARS)
+  mccain-2026-measuring-ai-agent:
+    kind: article
+    citation: McCain, M. et al. "Measuring AI Agent Autonomy in Practice". Anthropic, 2026.
+    year: 2026
+    title: Measuring AI Agent Autonomy in Practice
+  mcintosh-2014-impact-code-review:
+    kind: article
+    citation: McIntosh, S. et al. "The Impact of Code Review Coverage and Code Review Participation on
+      Software Quality". *MSR*, 2014.
+    year: 2014
+    title: The Impact of Code Review Coverage and Code Review Participation on Software Quality
+  memory-for-agents:
+    kind: documentation
+    citation: 'Memory for agents, from their documentation: Cognee, Graphiti and Zep, Letta, Mem0.'
+  meszaros-2007-xunit-test-patterns:
+    kind: book
+    citation: 'Meszaros, G. *xUnit Test Patterns: Refactoring Test Code*. Addison-Wesley, 2007.'
+    year: 2007
+    title: 'xUnit Test Patterns: Refactoring Test Code'
+  meta-2024-video-seal:
+    kind: documentation
+    citation: Meta. *Video Seal* (open source). 2024.
+    year: 2024
+    title: Video Seal
+  meta-2025-agents-rule-two:
+    kind: article
+    citation: 'Meta. "Agents Rule of Two: A Practical Approach to AI Agent Security". October 2025.'
+    year: 2025
+    title: 'Agents Rule of Two: A Practical Approach to AI Agent Security'
   metr-2025-common-elements-frontier:
     kind: article
     citation: METR. "Common Elements of Frontier AI Safety Policies (December 2025 Update)". 9 December
       2025.
     year: 2025
     title: Common Elements of Frontier AI Safety Policies (December 2025 Update)
+  metr-2026-ai-r-d:
+    kind: article
+    citation: METR. "AI R&D-Relevant Model Capabilities Are Improving Rapidly and Are Getting Harder to
+      Measure". 20 November 2026.
+    year: 2026
+    title: AI R&D-Relevant Model Capabilities Are Improving Rapidly and Are Getting Harder to Measure
+  metr-2026-we-are-changing:
+    kind: article
+    citation: METR. "We Are Changing Our Developer Productivity Experiment Design". February 2026.
+    year: 2026
+    title: We Are Changing Our Developer Productivity Experiment Design
+  meyer-1992-applying-design-contract:
+    kind: article
+    citation: Meyer, B. "Applying Design by Contract". *IEEE Computer*, 1992.
+    year: 1992
+    title: Applying Design by Contract
+  microsoft-2026-agentic-retrieval-azure:
+    kind: article
+    citation: Microsoft. "Agentic retrieval in Azure AI Search". Microsoft Learn, 2026.
+    year: 2026
+    title: Agentic retrieval in Azure AI Search
   microsoft-2026-cloud-adoption-framework:
     kind: documentation
     citation: 'Microsoft. *Cloud Adoption Framework*: AI strategy guidance. Microsoft Learn, consulted
@@ -1226,16 +2641,39 @@ sources:
     url: https://learn.microsoft.com/azure/cloud-adoption-framework/
     aliases:
     - 'Microsoft Cloud Adoption Framework'
+  miller-2024-adding-error-bars:
+    kind: article
+    citation: 'Miller, E. "Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations".
+      arXiv 2411.00640, 2024.'
+    year: 2024
+    title: 'Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations'
   mitchell-2019-model-cards-model:
     kind: article
     citation: Mitchell, M. et al. "Model Cards for Model Reporting". *Proceedings of the Conference on
       Fairness, Accountability, and Transparency (FAT\*)*, 2019.
     year: 2019
     title: Model Cards for Model Reporting
+  mitre-atlas-adversarial-threat:
+    kind: framework
+    citation: 'MITRE. *ATLAS: Adversarial Threat Landscape for Artificial-Intelligence Systems*.'
+    title: 'ATLAS: Adversarial Threat Landscape for Artificial-Intelligence Systems'
+    label: MITRE ATLAS
+    aliases:
+    - ATLAS
+  model-context-protocol-2026-mcp-apps:
+    kind: specification
+    citation: Model Context Protocol. "MCP Apps". Extension documentation, 2026.
+    year: 2026
+    title: MCP Apps
+    label: MCP Apps
   model-gateways:
     kind: documentation
     citation: 'Model gateways, from their documentation: Cloudflare AI Gateway, Kong AI Gateway, LiteLLM,
       OpenRouter, Portkey Gateway, Vercel AI Gateway.'
+  model-interfaces:
+    kind: documentation
+    citation: 'Model interfaces, from their documentation: Anthropic Claude API, Google Gemini API, OpenAI
+      API.'
   mokander-2023-auditing-large-language:
     kind: article
     citation: 'Mökander, J., Schuett, J., Kirk, H. R. and Floridi, L. "Auditing Large Language Models:
@@ -1247,6 +2685,11 @@ sources:
     citation: 'Mollick, E. *Co-Intelligence: Living and Working with AI*. Portfolio, 2024.'
     year: 2024
     title: 'Co-Intelligence: Living and Working with AI'
+  morris-2023-text-embeddings-reveal:
+    kind: article
+    citation: Morris, J. X. et al. "Text Embeddings Reveal (Almost) As Much As Text". *EMNLP*, 2023.
+    year: 2023
+    title: Text Embeddings Reveal (Almost) As Much As Text
   morris-infrastructure-as-code:
     kind: book
     citation: 'Kief Morris. *Infrastructure as Code: Designing and Delivering Dynamic Systems for the Cloud Age*, 3rd edition. O''Reilly Media, 2025.'
@@ -1254,18 +2697,59 @@ sources:
     year: 2025
     title: 'Infrastructure as Code: Designing and Delivering Dynamic Systems for the Cloud Age'
     url: https://www.thoughtworks.com/insights/books/infrastructure-as-code-3rd-ed
+  murphy-hill-2026-adoption-impact-command:
+    kind: article
+    citation: 'Murphy-Hill, E., Butler, J. and Savelieva, A. "Adoption and Impact of Command-Line AI Coding
+      Agents: A Study of Microsoft''s Early 2026 Rollout". arXiv 2607.01418, 2026.'
+    year: 2026
+    title: 'Adoption and Impact of Command-Line AI Coding Agents: A Study of Microsoft''s Early 2026 Rollout'
+  nagappan-2025-diff-risk-score:
+    kind: article
+    citation: 'Nagappan, N. "Diff Risk Score: AI-driven risk-aware software development". Engineering
+      at Meta, 6 August 2025.'
+    year: 2025
+    title: 'Diff Risk Score: AI-driven risk-aware software development'
   nagji-2012-managing-your-innovation:
     kind: article
     citation: Nagji, B. and Tuff, G. "Managing Your Innovation Portfolio". *Harvard Business Review*,
       May 2012.
     year: 2012
     title: Managing Your Innovation Portfolio
+  nahar-2022-collaboration-challenges-building:
+    kind: article
+    citation: 'Nahar, N. et al. "Collaboration Challenges in Building ML-Enabled Systems: Communication,
+      Documentation, Engineering, and Process". *ICSE*, 2022.'
+    year: 2022
+    title: 'Collaboration Challenges in Building ML-Enabled Systems: Communication, Documentation, Engineering,
+      and Process'
   narayanan-2024-ai-snake-oil:
     kind: book
     citation: 'Narayanan, A. and Kapoor, S. *AI Snake Oil: What Artificial Intelligence Can Do, What It
       Can''t, and How to Tell the Difference*. Princeton University Press, 2024.'
     year: 2024
     title: 'AI Snake Oil: What Artificial Intelligence Can Do, What It Can''t, and How to Tell the Difference'
+  nasr-2025-attacker-moves-second:
+    kind: article
+    citation: 'Nasr, M. et al. "The Attacker Moves Second: Stronger Adaptive Attacks Bypass Defenses Against
+      LLM Jailbreaks and Prompt Injections". arXiv 2510.09023, 2025.'
+    year: 2025
+    title: 'The Attacker Moves Second: Stronger Adaptive Attacks Bypass Defenses Against LLM Jailbreaks
+      and Prompt Injections'
+  naur-1985-programming-as-theory:
+    kind: article
+    citation: Naur, P. "Programming as Theory Building". *Microprocessing and Microprogramming*, 1985.
+    year: 1985
+    title: Programming as Theory Building
+  newman-2019-monolith-microservices:
+    kind: book
+    citation: Newman, S. *Monolith to Microservices*. O'Reilly Media, 2019.
+    year: 2019
+    title: Monolith to Microservices
+  newman-2021-building-microservices:
+    kind: book
+    citation: Newman, S. *Building Microservices*, 2nd ed. O'Reilly Media, 2021.
+    year: 2021
+    title: Building Microservices
   nftables-wiki:
     kind: web
     citation: 'Netfilter project. *nftables wiki*. Consulted December 2026.'
@@ -1273,6 +2757,21 @@ sources:
     year: 2026
     title: 'nftables wiki'
     url: https://wiki.nftables.org/
+  nielsen-1993-usability-engineering:
+    kind: book
+    citation: Nielsen, J. *Usability Engineering*. Morgan Kaufmann, 1993.
+    year: 1993
+    title: Usability Engineering
+  nist-2022-secure-software-development:
+    kind: framework
+    citation: National Institute of Standards and Technology. *Secure Software Development Framework (SSDF)
+      Version 1.1*, SP 800-218. 2022.
+    year: 2022
+    title: Secure Software Development Framework (SSDF) Version 1.1
+    label: Secure Software Development Framework
+    aliases:
+    - SSDF
+    - NIST SP 800-218
   nist-2023-artificial-intelligence-risk:
     kind: framework
     citation: National Institute of Standards and Technology. *Artificial Intelligence Risk Management
@@ -1286,41 +2785,68 @@ sources:
     - AI RMF 1.0
     url: https://www.nist.gov/itl/ai-risk-management-framework
   nist-2024-artificial-intelligence-risk:
-    kind: report
+    kind: framework
     label: NIST AI 600-1
     citation: 'National Institute of Standards and Technology. *Artificial Intelligence Risk Management
       Framework: Generative Artificial Intelligence Profile*. NIST AI 600-1, 2024.'
     year: 2024
     title: 'Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile'
+    aliases:
+    - Generative AI Profile
   nist-2024-measurement-information-security:
     kind: report
     citation: 'National Institute of Standards and Technology. *Measurement Guide for Information Security,
       Volume 1: Identifying and Selecting Measures*. NIST SP 800-55 Volume 1, 2024.'
     year: 2024
     title: 'Measurement Guide for Information Security, Volume 1: Identifying and Selecting Measures'
+  nist-2024-secure-software-development:
+    kind: guideline
+    citation: 'National Institute of Standards and Technology. *Secure Software Development Practices
+      for Generative AI and Dual-Use Foundation Models: An SSDF Community Profile*, SP 800-218A. 2024.'
+    year: 2024
+    title: 'Secure Software Development Practices for Generative AI and Dual-Use Foundation Models: An
+      SSDF Community Profile'
+    label: NIST SP 800-218A
+    aliases:
+    - SP 800-218A
   nist-2025-cybersecurity-framework-profile:
     kind: report
     citation: National Institute of Standards and Technology. *Cybersecurity Framework Profile for Artificial
       Intelligence (Cyber AI Profile)*. NIST IR 8596, preliminary draft, 2025.
     year: 2025
     title: Cybersecurity Framework Profile for Artificial Intelligence (Cyber AI Profile)
+  nist-2025-national-vulnerability-database:
+    kind: dataset
+    citation: National Institute of Standards and Technology. *National Vulnerability Database*, CVE-2025-68613.
+      2025.
+    year: 2025
+    title: National Vulnerability Database
   nist-2026-accelerating-adoption-software:
     kind: web
     citation: National Institute of Standards and Technology, NCCoE. *Accelerating the Adoption of Software
       and AI Agent Identity and Authorization*. Concept paper, February 2026.
     year: 2026
     title: Accelerating the Adoption of Software and AI Agent Identity and Authorization
+  nist-2026-design-tenets-agent:
+    kind: article
+    citation: National Institute of Standards and Technology. "Design Tenets for Agent Identity Management
+      Systems". *Cybersecurity Insights*, October 2026.
+    year: 2026
+    title: Design Tenets for Agent Identity Management Systems
   nist-2026-nist-privacy-framework:
     kind: framework
     citation: National Institute of Standards and Technology. *NIST Privacy Framework*, version 1.1. 2026.
     year: 2026
     title: NIST Privacy Framework
   nist-2026-si-rmf-2:
-    kind: report
-    citation: National Institute of Standards and Technology. *SI RMF 2.0*. NIST SP 2400-101, initial
-      public draft, December 2026.
+    kind: framework
+    citation: National Institute of Standards and Technology. *SI RMF 2.0*. NIST SP 2400-101, initial public
+      draft, December 2026.
     year: 2026
     title: SI RMF 2.0
+    label: SI RMF 2.0
+    aliases:
+    - SI RMF
   nist-sp-800-123:
     kind: guideline
     citation: 'NIST SP 800-123. *Guide to General Server Security*. National Institute of Standards and Technology, 2008.'
@@ -1377,6 +2903,11 @@ sources:
     year: 2020
     title: 'NIST SP 800-57 Part 1 Rev. 5: Recommendation for Key Management: Part 1 – General'
     url: https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final
+  noda-2023-devex-what-actually:
+    kind: article
+    citation: 'Noda, A. et al. "DevEx: What Actually Drives Productivity". *ACM Queue*, 2023.'
+    year: 2023
+    title: 'DevEx: What Actually Drives Productivity'
   nygard-2011-documenting-architecture-decisions:
     kind: article
     citation: Nygard, M. "Documenting Architecture Decisions". Cognitect blog, 2011.
@@ -1388,6 +2919,14 @@ sources:
       2nd edition, 2018.
     year: 2018
     title: Release It! Design and Deploy Production-Ready Software
+  o-2026-get-started-next:
+    kind: article
+    citation: 'Operating systems prepared for agents, from their documentation: Apple, "Get started with
+      the next generation of Apple Intelligence" (14 December 2026); Bluefin, "Bluefin Spring 2026" (12
+      May 2026); deepin 25 release notes; Microsoft, "Experimental agentic features" in Windows 11; Omarchy
+      (omarchy.org); Shadowfetch Linux (shadowfetch.com).'
+    year: 2026
+    title: Get started with the next generation of Apple Intelligence
   object-management-group-business-motivation-model:
     kind: framework
     citation: Object Management Group. *Business Motivation Model (BMM)*.
@@ -1424,19 +2963,70 @@ sources:
     aliases:
     - OECD
   ogsp-2025-owasp-top-10:
-    kind: web
+    kind: guideline
     citation: OWASP GenAI Security Project. *OWASP Top 10 for Agentic Applications for 2026*. 2025.
     year: 2025
     title: OWASP Top 10 for Agentic Applications for 2026
+    label: OWASP Top 10 for Agentic Applications
+    aliases:
+    - Top 10 for Agentic Applications
+  ogsp-2026-agent-control-standard:
+    kind: framework
+    citation: OWASP GenAI Security Project. *Agent Control Standard*. 2026.
+    year: 2026
+    title: Agent Control Standard
+    label: Agent Control Standard
   ogsp-2026-owasp-top-10:
-    kind: web
+    kind: guideline
     citation: OWASP GenAI Security Project. *OWASP Top 10 for LLM Applications 2026*. 2026.
     year: 2026
     title: OWASP Top 10 for LLM Applications 2026
+    label: OWASP Top 10 for LLM Applications
+    aliases:
+    - Top 10 for LLM Applications
+  olewicki-2024-impact-llm-based:
+    kind: article
+    citation: 'Olewicki, D. et al. "Impact of LLM-based Review Comment Generation in Practice: A Mixed
+      Open-/Closed-source User Study". arXiv 2411.07091, 2024.'
+    year: 2024
+    title: 'Impact of LLM-based Review Comment Generation in Practice: A Mixed Open-/Closed-source User
+      Study'
+  ong-2024-routellm-learning-route:
+    kind: article
+    citation: 'Ong, I. et al. "RouteLLM: Learning to Route LLMs with Preference Data". arXiv 2406.18665,
+      2024.'
+    year: 2024
+    title: 'RouteLLM: Learning to Route LLMs with Preference Data'
   open-weight-model-families:
     kind: documentation
     citation: 'Open-weight model families, from their model cards and licences: Gemma (Google), gpt-oss
       (OpenAI), Llama (Meta), Mistral (Mistral AI), Qwen (Alibaba Cloud).'
+  openai-2026-separating-signal-noise:
+    kind: article
+    citation: OpenAI. "Separating Signal from Noise in Coding Evaluations". July 2026.
+    year: 2026
+    title: Separating Signal from Noise in Coding Evaluations
+  openai-2026-voice-agents:
+    kind: article
+    citation: OpenAI. "Voice agents". API documentation, consulted December 2026.
+    year: 2026
+    title: Voice agents
+  openai-2026-why-we-no:
+    kind: article
+    citation: OpenAI. "Why We No Longer Evaluate SWE-bench Verified". February 2026.
+    year: 2026
+    title: Why We No Longer Evaluate SWE-bench Verified
+  openai-agents-sdk:
+    kind: documentation
+    citation: OpenAI. *Agents SDK* documentation.
+    title: Agents SDK
+  openapi-initiative-openapi-specification:
+    kind: specification
+    citation: OpenAPI Initiative. *OpenAPI Specification*, version 3.1.
+    title: OpenAPI Specification
+    label: OpenAPI Specification
+    aliases:
+    - OpenAPI
   openconfig:
     kind: web
     citation: 'OpenConfig working group. *OpenConfig* (data models and gNMI specification). Consulted December 2026.'
@@ -1451,11 +3041,23 @@ sources:
     year: 2021
     title: 'GitOps Principles'
     url: https://opengitops.dev/
+  openssf-2025-security-focused-ai:
+    kind: guideline
+    citation: OpenSSF. *Security-Focused Guide for AI Code Assistant Instructions*. 2025.
+    year: 2025
+    title: Security-Focused Guide for AI Code Assistant Instructions
+  opentelemetry-2026-semantic-conventions-genai:
+    kind: article
+    citation: OpenTelemetry. "Semantic Conventions for GenAI agent and framework spans". Consulted December
+      2026.
+    year: 2026
+    title: Semantic Conventions for GenAI agent and framework spans
   opentelemetry-semantic-conventions-generative:
-    kind: web
-    citation: OpenTelemetry. *Semantic Conventions for Generative AI Systems*. Cloud Native Computing
-      Foundation, in development.
+    kind: specification
+    citation: OpenTelemetry. *Semantic Conventions for Generative AI Systems*. Cloud Native Computing Foundation,
+      in development.
     title: Semantic Conventions for Generative AI Systems
+    label: OpenTelemetry semantic conventions for generative AI
   opentelemetry-specification:
     kind: standard
     citation: 'OpenTelemetry Authors. *OpenTelemetry Specification*. Cloud Native Computing Foundation.'
@@ -1464,11 +3066,37 @@ sources:
     url: https://opentelemetry.io/docs/specs/otel/
     aliases:
     - 'OpenTelemetry'
+  osmani-2025-beyond-vibe-coding:
+    kind: book
+    citation: Osmani, A. *Beyond Vibe Coding*. O'Reilly Media, 2025.
+    year: 2025
+    title: Beyond Vibe Coding
   osterwalder-2010-business-model-generation:
     kind: book
     citation: Osterwalder, A. and Pigneur, Y. *Business Model Generation*. Wiley, 2010.
     year: 2010
     title: Business Model Generation
+  ousterhout-2021-philosophy-software-design:
+    kind: book
+    citation: Ousterhout, J. *A Philosophy of Software Design*, 2nd ed. Yaknyam Press, 2021.
+    year: 2021
+    title: A Philosophy of Software Design
+  owasp-2025-ai-testing:
+    kind: guideline
+    citation: OWASP. *AI Testing Guide*, version 1. November 2025.
+    year: 2025
+    title: AI Testing Guide
+    label: OWASP AI Testing Guide
+    aliases:
+    - AI Testing Guide
+  owasp-2025-application-security-verification:
+    kind: standard
+    citation: OWASP. *Application Security Verification Standard*, version 5.0. 2025.
+    year: 2025
+    title: Application Security Verification Standard
+    label: Application Security Verification Standard
+    aliases:
+    - ASVS
   owasp-foundation-2025-agentic-ai-threats:
     kind: web
     citation: 'OWASP Foundation. *Agentic AI: Threats and Mitigations*. OWASP GenAI Security Project,
@@ -1480,10 +3108,45 @@ sources:
     citation: OWASP Foundation. *Citizen Development Top 10*. Consulted December 2026.
     year: 2026
     title: Citizen Development Top 10
+  owasp-foundation-cyclonedx-bill-materials:
+    kind: specification
+    citation: OWASP Foundation. *CycloneDX Bill of Materials Specification*.
+    title: CycloneDX Bill of Materials Specification
+    label: CycloneDX
   owasp-foundation-owasp-ai-exchange:
-    kind: web
+    kind: guideline
     citation: OWASP Foundation. *OWASP AI Exchange*. Current edition.
     title: OWASP AI Exchange
+    label: OWASP AI Exchange
+    aliases:
+    - AI Exchange
+  ozkaya-2020-what-is-really:
+    kind: article
+    citation: Ozkaya, I. "What Is Really Different in Engineering AI-Enabled Systems?". *IEEE Software*,
+      2020.
+    year: 2020
+    title: What Is Really Different in Engineering AI-Enabled Systems?
+  packer-2023-memgpt-towards-llms:
+    kind: article
+    citation: 'Packer, C. et al. "MemGPT: Towards LLMs as Operating Systems". arXiv 2310.08560, 2023.'
+    year: 2023
+    title: 'MemGPT: Towards LLMs as Operating Systems'
+  papapanagiotou-2026-ai-sre-how:
+    kind: article
+    citation: 'Papapanagiotou, I. et al. "AI in SRE: How Google is Engineering the Future of Reliable
+      Operations". Google SRE, accessed December 2026.'
+    year: 2026
+    title: 'AI in SRE: How Google is Engineering the Future of Reliable Operations'
+  paperclip-paperclip-readme:
+    kind: web
+    citation: Paperclip. *Paperclip README*. GitHub, paperclipai/paperclip.
+    title: Paperclip README
+  parasuraman-1997-humans-automation-use:
+    kind: article
+    citation: 'Parasuraman, R. and Riley, V. "Humans and Automation: Use, Misuse, Disuse, Abuse". *Human
+      Factors*, 39(2), 1997.'
+    year: 1997
+    title: 'Humans and Automation: Use, Misuse, Disuse, Abuse'
   parasuraman-2000-model-types-levels:
     kind: article
     citation: Parasuraman, R., Sheridan, T. B. and Wickens, C. D. "A Model for Types and Levels of Human
@@ -1491,12 +3154,135 @@ sources:
       2000.
     year: 2000
     title: A Model for Types and Levels of Human Interaction with Automation
+  parasuraman-2010-complacency-bias-human:
+    kind: article
+    citation: 'Parasuraman, R. and Manzey, D. H. "Complacency and Bias in Human Use of Automation: An
+      Attentional Integration". *Human Factors*, 2010.'
+    year: 2010
+    title: 'Complacency and Bias in Human Use of Automation: An Attentional Integration'
+  park-2023-generative-agents-interactive:
+    kind: article
+    citation: 'Park, J. S. et al. "Generative Agents: Interactive Simulacra of Human Behavior". *ACM Symposium
+      on User Interface Software and Technology*, 2023.'
+    year: 2023
+    title: 'Generative Agents: Interactive Simulacra of Human Behavior'
+  parnas-1972-criteria-be-used:
+    kind: article
+    citation: Parnas, D. L. "On the Criteria To Be Used in Decomposing Systems into Modules". *Communications
+      of the ACM*, 1972.
+    year: 1972
+    title: On the Criteria To Be Used in Decomposing Systems into Modules
+  parnas-1986-rational-design-process:
+    kind: article
+    citation: 'Parnas, D. L. and Clements, P. C. "A Rational Design Process: How and Why to Fake It".
+      *IEEE Transactions on Software Engineering*, 1986.'
+    year: 1986
+    title: 'A Rational Design Process: How and Why to Fake It'
+  parnin-2025-building-your-own:
+    kind: article
+    citation: 'Parnin, C. et al. "Building Your Own Product Copilot: Challenges, Opportunities, and Needs".
+      *SANER*, 2025.'
+    year: 2025
+    title: 'Building Your Own Product Copilot: Challenges, Opportunities, and Needs'
+  passi-2026-oversight-fallacy-why:
+    kind: report
+    citation: 'Passi, S. and Singh, R. *The Oversight Fallacy: Why AI Agents Require More than Humans-in-the-Loop*.
+      Data & Society, 2026.'
+    year: 2026
+    title: 'The Oversight Fallacy: Why AI Agents Require More than Humans-in-the-Loop'
+  pathak-2026-using-goals-codex:
+    kind: article
+    citation: 'Pathak, R. and Fabbri, S. "Using Goals in Codex: Persistent Objectives for Long-Running
+      Work". OpenAI Cookbook, 2026.'
+    year: 2026
+    title: 'Using Goals in Codex: Persistent Objectives for Long-Running Work'
+  pearce-2022-asleep-keyboard-assessing:
+    kind: article
+    citation: Pearce, H. et al. "Asleep at the Keyboard? Assessing the Security of GitHub Copilot's Code
+      Contributions". *IEEE Symposium on Security and Privacy*, 2022.
+    year: 2022
+    title: Asleep at the Keyboard? Assessing the Security of GitHub Copilot's Code Contributions
+  peng-2023-impact-ai-developer:
+    kind: article
+    citation: 'Peng, S. et al. "The Impact of AI on Developer Productivity: Evidence from GitHub Copilot".
+      arXiv 2302.06590, 2023.'
+    year: 2023
+    title: 'The Impact of AI on Developer Productivity: Evidence from GitHub Copilot'
+  perry-1992-foundations-study-software:
+    kind: article
+    citation: Perry, D. E. and Wolf, A. L. "Foundations for the Study of Software Architecture". *ACM
+      SIGSOFT Software Engineering Notes*, 1992.
+    year: 1992
+    title: Foundations for the Study of Software Architecture
+  perry-2023-do-users-write:
+    kind: article
+    citation: Perry, N. et al. "Do Users Write More Insecure Code with AI Assistants?". *ACM CCS*, 2023.
+    year: 2023
+    title: Do Users Write More Insecure Code with AI Assistants?
+  petrov-2023-language-model-tokenizers:
+    kind: article
+    citation: Petrov, A. et al. "Language Model Tokenizers Introduce Unfairness Between Languages". *Advances
+      in Neural Information Processing Systems 36*, 2023.
+    year: 2023
+    title: Language Model Tokenizers Introduce Unfairness Between Languages
+  petrovi-2018-state-mutation-testing:
+    kind: article
+    citation: Petrović, G. and Ivanković, M. "State of Mutation Testing at Google". *ICSE-SEIP*, 2018.
+    year: 2018
+    title: State of Mutation Testing at Google
+  piskala-2026-spec-driven-development:
+    kind: article
+    citation: 'Piskala, D. B. "Spec-Driven Development: From Code to Contract in the Age of AI Coding
+      Assistants". arXiv 2602.00180, 2026.'
+    year: 2026
+    title: 'Spec-Driven Development: From Code to Contract in the Age of AI Coding Assistants'
+  popescu-2026-investigating-autonomous-agent:
+    kind: article
+    citation: 'Popescu, R. M. et al. "Investigating Autonomous Agent Contributions in the Wild: Activity
+      Patterns and Code Change over Time". 2026.'
+    year: 2026
+    title: 'Investigating Autonomous Agent Contributions in the Wild: Activity Patterns and Code Change
+      over Time'
+  popoca-moran-2026-latency-speech-recognition:
+    kind: article
+    citation: Popoca Moran, J. et al. "Latency, Speech Recognition and Turn-Taking in Voice Agents for
+      Spanish Phone Negotiation". arXiv 2611.19118, 2026.
+    year: 2026
+    title: Latency, Speech Recognition and Turn-Taking in Voice Agents for Spanish Phone Negotiation
+  prather-2024-widening-gap-benefits:
+    kind: article
+    citation: 'Prather, J. et al. "The Widening Gap: The Benefits and Harms of Generative AI for Novice
+      Programmers". *ICER*, ACM, 2024.'
+    year: 2024
+    title: 'The Widening Gap: The Benefits and Harms of Generative AI for Novice Programmers'
+  preston-werner-semantic-versioning:
+    kind: specification
+    citation: Preston-Werner, T. *Semantic Versioning*, version 2.0.0.
+    title: Semantic Versioning
+    label: Semantic Versioning
   public-buyers-community-2025-eu-model-contractual:
     kind: framework
     citation: Public Buyers Community. *EU Model Contractual Clauses for the Procurement of AI*, updated
       version. 2025.
     year: 2025
     title: EU Model Contractual Clauses for the Procurement of AI
+  qian-2024-chatdev-communicative-agents:
+    kind: article
+    citation: 'Qian, C. et al. "ChatDev: Communicative Agents for Software Development". *ACL*, 2024.'
+    year: 2024
+    title: 'ChatDev: Communicative Agents for Software Development'
+  radhakrishna-2026-uncle-bob-vs:
+    kind: article
+    citation: 'Radhakrishna, M. V. "Uncle Bob vs. Grady Booch: Rethinking Code Reviews in the Age of AI".
+      Tech Tips, Tricks & Trivia, 15 April 2026.'
+    year: 2026
+    title: 'Uncle Bob vs. Grady Booch: Rethinking Code Reviews in the Age of AI'
+  raja-sp-2025-ai-driven-development:
+    kind: article
+    citation: 'Raja SP. "AI-Driven Development Life Cycle: Reimagining Software Engineering". AWS DevOps
+      Blog, 31 July 2025.'
+    year: 2025
+    title: 'AI-Driven Development Life Cycle: Reimagining Software Engineering'
   raji-2020-closing-ai-accountability:
     kind: article
     citation: 'Raji, I. D. et al. "Closing the AI Accountability Gap: Defining an End-to-End Framework
@@ -1510,6 +3296,28 @@ sources:
       *ACM Conference on Fairness, Accountability, and Transparency (FAccT)*, 2022.
     year: 2022
     title: The Fallacy of AI Functionality
+  reason-2000-human-error-models:
+    kind: article
+    citation: 'Reason, J. "Human Error: Models and Management". *BMJ*, 320, 2000.'
+    year: 2000
+    title: 'Human Error: Models and Management'
+  rebedea-2023-nemo-guardrails-toolkit:
+    kind: article
+    citation: 'Rebedea, T. et al. "NeMo Guardrails: A Toolkit for Controllable and Safe LLM Applications
+      with Programmable Rails". *EMNLP: System Demonstrations*, 2023.'
+    year: 2023
+    title: 'NeMo Guardrails: A Toolkit for Controllable and Safe LLM Applications with Programmable Rails'
+  reddy-2025-echoleak-first-real:
+    kind: article
+    citation: 'Reddy, P. and Gujral, A. S. "EchoLeak: The First Real-World Zero-Click Prompt Injection
+      Exploit in a Production LLM System". arXiv 2509.10540, 2025.'
+    year: 2025
+    title: 'EchoLeak: The First Real-World Zero-Click Prompt Injection Exploit in a Production LLM System'
+  reilly-2022-staff-engineer-s:
+    kind: book
+    citation: Reilly, T. *The Staff Engineer's Path*. O'Reilly Media, 2022.
+    year: 2022
+    title: The Staff Engineer's Path
   reinertsen-2009-principles-product-development:
     kind: book
     citation: 'Reinertsen, D. G. *The Principles of Product Development Flow: Second Generation Lean Product
@@ -1521,6 +3329,11 @@ sources:
     citation: Reis, J. and Housley, M. *Fundamentals of Data Engineering*. O'Reilly Media, 2022.
     year: 2022
     title: Fundamentals of Data Engineering
+  repository-context:
+    kind: documentation
+    citation: 'Repository context, diagrams and documentation, from their documentation: Aider (repository
+      map), Archify, Code Wiki (Google), DeepWiki (Cognition), DeepWiki-Open, draw.io MCP server (JGraph),
+      Fern, GitBook, Gitingest, Mintlify, ReadMe, Repomix.'
   republic-of-korea-2026-framework-act-development:
     kind: framework
     citation: Republic of Korea. *Framework Act on the Development of Artificial Intelligence and Establishment
@@ -1716,6 +3529,28 @@ sources:
     year: 2023
     title: 'DNS Security Extensions (DNSSEC)'
     url: https://www.rfc-editor.org/rfc/rfc9364
+  ribeiro-2020-beyond-accuracy-behavioral:
+    kind: article
+    citation: 'Ribeiro, M. T. et al. "Beyond Accuracy: Behavioral Testing of NLP Models with CheckList".
+      *ACL*, 2020.'
+    year: 2020
+    title: 'Beyond Accuracy: Behavioral Testing of NLP Models with CheckList'
+  richards-2025-fundamentals-software-architecture:
+    kind: book
+    citation: Richards, M. and Ford, N. *Fundamentals of Software Architecture*, 2nd ed. O'Reilly Media,
+      2025.
+    year: 2025
+    title: Fundamentals of Software Architecture
+  richardson-2019-microservices-patterns:
+    kind: book
+    citation: Richardson, C. *Microservices Patterns*. Manning, 2019.
+    year: 2019
+    title: Microservices Patterns
+  rogers-2003-diffusion-innovations:
+    kind: book
+    citation: Rogers, E. M. *Diffusion of Innovations*, 5th ed. Free Press, 2003.
+    year: 2003
+    title: Diffusion of Innovations
   rosenthal-2020-chaos-engineering-system:
     kind: book
     citation: 'Rosenthal, C. and Jones, N. *Chaos Engineering: System Resiliency in Practice*. O''Reilly
@@ -1728,6 +3563,12 @@ sources:
       Business School Press, 2006.
     year: 2006
     title: Enterprise Architecture as Strategy
+  rottger-2024-xstest-test-suite:
+    kind: article
+    citation: 'Röttger, P. et al. "XSTest: A Test Suite for Identifying Exaggerated Safety Behaviours
+      in Large Language Models". *NAACL*, 2024.'
+    year: 2024
+    title: 'XSTest: A Test Suite for Identifying Exaggerated Safety Behaviours in Large Language Models'
   rumelt-2011-good-strategy-bad:
     kind: web
     citation: 'Rumelt, R. *Good Strategy/Bad Strategy: The Difference and Why It Matters*. Crown Business,
@@ -1736,12 +3577,79 @@ sources:
     title: 'Good Strategy/Bad Strategy: The Difference and Why It Matters'
     aliases:
     - Richard Rumelt's
+  sadowski-2018-modern-code-review:
+    kind: article
+    citation: 'Sadowski, C. et al. "Modern Code Review: A Case Study at Google". *ICSE-SEIP*, 2018.'
+    year: 2018
+    title: 'Modern Code Review: A Case Study at Google'
+  sadowski-2019-rethinking-productivity-software:
+    kind: book
+    citation: Sadowski, C. and Zimmermann, T. (eds.) *Rethinking Productivity in Software Engineering*.
+      Apress, 2019.
+    year: 2019
+    title: Rethinking Productivity in Software Engineering
+  sahoo-2024-systematic-survey-prompt:
+    kind: article
+    citation: 'Sahoo, P. et al. "A Systematic Survey of Prompt Engineering in Large Language Models: Techniques
+      and Applications". arXiv 2402.07927, 2024.'
+    year: 2024
+    title: 'A Systematic Survey of Prompt Engineering in Large Language Models: Techniques and Applications'
+  saltzer-1975-protection-information-computer:
+    kind: article
+    citation: Saltzer, J. H. and Schroeder, M. D. "The Protection of Information in Computer Systems".
+      *Proceedings of the IEEE*, 1975.
+    year: 1975
+    title: The Protection of Information in Computer Systems
+  sambasivan-2021-everyone-wants-do:
+    kind: article
+    citation: 'Sambasivan, N. et al. "''Everyone Wants to Do the Model Work, Not the Data Work'': Data
+      Cascades in High-Stakes AI". *CHI Conference on Human Factors in Computing Systems*, 2021.'
+    year: 2021
+    title: '''Everyone Wants to Do the Model Work, Not the Data Work'': Data Cascades in High-Stakes AI'
+  savoia-2007-crap-metric-crap4j:
+    kind: web
+    citation: Savoia, A. and Evans, B. *CRAP metric and Crap4j*. 2007.
+    year: 2007
+    title: CRAP metric and Crap4j
+  schick-2023-toolformer-language-models:
+    kind: article
+    citation: 'Schick, T. et al. "Toolformer: Language Models Can Teach Themselves to Use Tools". *Advances
+      in Neural Information Processing Systems 36*, 2023.'
+    year: 2023
+    title: 'Toolformer: Language Models Can Teach Themselves to Use Tools'
+  schroeder-2025-vcache-verified-semantic:
+    kind: article
+    citation: 'Schroeder, L. G. et al. "vCache: Verified Semantic Prompt Caching". arXiv 2502.03771, 2025.'
+    year: 2025
+    title: 'vCache: Verified Semantic Prompt Caching'
   sculley-2015-hidden-technical-debt:
     kind: article
     citation: Sculley, D. et al. "Hidden Technical Debt in Machine Learning Systems". *Advances in Neural
       Information Processing Systems* 28, 2015.
     year: 2015
     title: Hidden Technical Debt in Machine Learning Systems
+  sekaran-2026-why-microvms-architecture:
+    kind: article
+    citation: 'Sekaran, S. and Gumbley, C. "Why MicroVMs: The Architecture Behind Docker Sandboxes". Docker
+      blog, 16 April 2026.'
+    year: 2026
+    title: 'Why MicroVMs: The Architecture Behind Docker Sandboxes'
+  shankar-2022-operationalizing-machine-learning:
+    kind: article
+    citation: 'Shankar, S. et al. "Operationalizing Machine Learning: An Interview Study". 2022.'
+    year: 2022
+    title: 'Operationalizing Machine Learning: An Interview Study'
+  shankar-2024-who-validates-validators:
+    kind: article
+    citation: Shankar, S. et al. "Who Validates the Validators? Aligning LLM-Assisted Evaluation of LLM
+      Outputs with Human Preferences". *UIST*, 2024.
+    year: 2024
+    title: Who Validates the Validators? Aligning LLM-Assisted Evaluation of LLM Outputs with Human Preferences
+  shen-2026-how-ai-impacts:
+    kind: article
+    citation: Shen, J. H. and Tamkin, A. "How AI Impacts Skill Formation". arXiv 2601.20245, 2026.
+    year: 2026
+    title: How AI Impacts Skill Formation
   sigstore:
     kind: web
     citation: 'Sigstore project (OpenSSF). *Sigstore documentation*. Consulted December 2026.'
@@ -1764,6 +3672,12 @@ sources:
       Fast Flow*, 2nd ed. IT Revolution, 2025.'
     year: 2025
     title: 'Team Topologies: Organizing Business and Technology Teams for Fast Flow'
+  slater-2025-quantitative-analysis-technical:
+    kind: article
+    citation: Slater, T. "Quantitative Analysis of Technical Debt and Pattern Violation in Large Language
+      Model Architectures". arXiv 2512.04273, 2025.
+    year: 2025
+    title: Quantitative Analysis of Technical Debt and Pattern Violation in Large Language Model Architectures
   slattery-2024-ai-risk-repository:
     kind: web
     citation: 'Slattery, P. et al. *The AI Risk Repository: A Comprehensive Meta-Review, Database, and
@@ -1778,6 +3692,31 @@ sources:
     year: 2025
     title: 'Supply-chain Levels for Software Artifacts (SLSA) Specification'
     url: https://slsa.dev/spec/v1.2/
+  solovyeva-2025-leveraging-llms-automated:
+    kind: article
+    citation: 'Solovyeva, L. et al. "Leveraging LLMs for Automated Translation of Legacy Code: A Case
+      Study on PL/SQL to Java Transformation". arXiv 2508.19663, 2025.'
+    year: 2025
+    title: 'Leveraging LLMs for Automated Translation of Legacy Code: A Case Study on PL/SQL to Java Transformation'
+  soualhi-2026-co-modifying-application:
+    kind: article
+    citation: 'Soualhi, M. W. and Suleiman, B. "Co-Modifying Application Code and Deployment Infrastructure:
+      A Causal Study of AI Agent Pull Requests". arXiv 2610.12849, 2026.'
+    year: 2026
+    title: 'Co-Modifying Application Code and Deployment Infrastructure: A Causal Study of AI Agent Pull
+      Requests'
+  spdx-2024-spdx-specification-3:
+    kind: specification
+    citation: SPDX. *SPDX Specification 3.0*, AI and Dataset profiles. 2024.
+    year: 2024
+    title: SPDX Specification 3.0
+    label: SPDX 3.0
+    aliases:
+    - SPDX
+  specification-tools:
+    kind: documentation
+    citation: 'Specification tools, from their documentation: BMad Method, Kiro (Amazon Web Services),
+      OpenSpec (Fission AI), Spec Kit (GitHub), Tessl Framework and Spec Registry.'
   spiffe:
     kind: web
     citation: 'SPIFFE project. *Secure Production Identity Framework for Everyone (SPIFFE)*. Consulted December 2026.'
@@ -1785,6 +3724,18 @@ sources:
     year: 2026
     title: 'Secure Production Identity Framework for Everyone (SPIFFE)'
     url: https://spiffe.io/docs/latest/spiffe-about/overview/
+  spracklen-2025-we-have-package:
+    kind: article
+    citation: Spracklen, J. et al. "We Have a Package for You! A Comprehensive Analysis of Package Hallucinations
+      by Code Generating LLMs". *USENIX Security Symposium*, 2025.
+    year: 2025
+    title: We Have a Package for You! A Comprehensive Analysis of Package Hallucinations by Code Generating
+      LLMs
+  stack-overflow-2026-developer-survey:
+    kind: report
+    citation: Stack Overflow. *Developer Survey*, 2025 and 2026.
+    year: 2026
+    title: Developer Survey
   state-of-california-2026-transparency-frontier-artificial:
     kind: law
     citation: State of California. *Transparency in Frontier Artificial Intelligence Act* (SB 53). Signed
@@ -1802,6 +3753,18 @@ sources:
       of Action". *Organizational Behavior and Human Performance*, 16(1), 1976.'
     year: 1976
     title: 'Knee-Deep in the Big Muddy: A Study of Escalating Commitment to a Chosen Course of Action'
+  steinberger-2026-are-we-still:
+    kind: article
+    citation: Steinberger, P. "Are we still talking loops or did we shift to graphs yet?" Post on X, September
+      2026.
+    year: 2026
+    title: Are we still talking loops or did we shift to graphs yet?
+  stivers-2009-universals-cultural-variation:
+    kind: article
+    citation: Stivers, T. et al. "Universals and Cultural Variation in Turn-Taking in Conversation". *PNAS*
+      106(26), 2009.
+    year: 2009
+    title: Universals and Cultural Variation in Turn-Taking in Conversation
   storment-2023-cloud-finops:
     kind: book
     citation: Storment, J.R. and Fuller, M. *Cloud FinOps*. O'Reilly Media, 2nd edition, 2023.
@@ -1827,6 +3790,37 @@ sources:
     year: 2026
     title: 'systemd System and Service Manager'
     url: https://systemd.io/
+  tafreshipour-2025-prompting-wild-empirical:
+    kind: article
+    citation: 'Tafreshipour, M. et al. "Prompting in the Wild: An Empirical Study of Prompt Evolution
+      in Software Repositories". *MSR*, 2025.'
+    year: 2025
+    title: 'Prompting in the Wild: An Empirical Study of Prompt Evolution in Software Repositories'
+  tam-2024-let-me-speak:
+    kind: article
+    citation: Tam, Z. R. et al. "Let Me Speak Freely? A Study on the Impact of Format Restrictions on
+      Performance of Large Language Models". *EMNLP Industry Track*, 2024.
+    year: 2024
+    title: Let Me Speak Freely? A Study on the Impact of Format Restrictions on Performance of Large Language
+      Models
+  tang-2026-characterizing-large-language:
+    kind: article
+    citation: 'Tang, Y., Zhou, Y. and Chen, H. "Characterizing Large Language Model Agentic Workflows:
+      A Study on N8n Ecosystem". arXiv 2606.29116, 2026.'
+    year: 2026
+    title: 'Characterizing Large Language Model Agentic Workflows: A Study on N8n Ecosystem'
+  tempo-2026-machine-payments-protocol:
+    kind: specification
+    citation: Tempo and Stripe. *Machine Payments Protocol*. 2026.
+    year: 2026
+    title: Machine Payments Protocol
+    label: Machine Payments Protocol
+  thakur-2021-beir-heterogeneous-benchmark:
+    kind: article
+    citation: 'Thakur, N. et al. "BEIR: A Heterogeneous Benchmark for Zero-shot Evaluation of Information
+      Retrieval Models". *NeurIPS Datasets and Benchmarks Track*, 2021.'
+    year: 2021
+    title: 'BEIR: A Heterogeneous Benchmark for Zero-shot Evaluation of Information Retrieval Models'
   the-mitre-corporation-2023-mitre-ai-maturity:
     kind: framework
     citation: The MITRE Corporation. *The MITRE AI Maturity Model and Organizational Assessment Tool Guide*.
@@ -1835,6 +3829,12 @@ sources:
     title: The MITRE AI Maturity Model and Organizational Assessment Tool Guide
     aliases:
     - MITRE AI Maturity Model
+  the-next-web-2026-antigravity-turns-into:
+    kind: article
+    citation: The Next Web. "Antigravity Turns Into a Full Agentic Development Platform with Desktop App,
+      CLI, and SDK". 19 May 2026.
+    year: 2026
+    title: Antigravity Turns Into a Full Agentic Development Platform with Desktop App, CLI, and SDK
   the-open-group-2022-togaf-standard-10th:
     kind: framework
     citation: The Open Group. *The TOGAF Standard, 10th Edition*. 2022.
@@ -1853,18 +3853,45 @@ sources:
     kind: web
     citation: 'The Open Group. *TOGAF Series Guide: Value Streams*. The TOGAF Standard, 10th Edition.'
     title: 'TOGAF Series Guide: Value Streams'
+  thomas-2019-pragmatic-programmer:
+    kind: book
+    citation: Thomas, D. and Hunt, A. *The Pragmatic Programmer*, 20th anniversary ed. Addison-Wesley,
+      2019.
+    year: 2019
+    title: The Pragmatic Programmer
+  thoughtworks-2026-technology-radar:
+    kind: web
+    citation: Thoughtworks. *Technology Radar*, Volume 34. April 2026.
+    year: 2026
+    title: Technology Radar
   tiia-2024-artificial-intelligence-auditing:
     kind: framework
     citation: The Institute of Internal Auditors. *Artificial Intelligence Auditing Framework*. Updated
       September 2024.
     year: 2024
     title: Artificial Intelligence Auditing Framework
+  tornhill-2024-your-code-as:
+    kind: book
+    citation: Tornhill, A. *Your Code as a Crime Scene*, 2nd ed. Pragmatic Bookshelf, 2024.
+    year: 2024
+    title: Your Code as a Crime Scene
+  trail-of-bits-2025-weaponizing-image-scaling:
+    kind: article
+    citation: Trail of Bits. "Weaponizing Image Scaling Against Production AI Systems". August 2025.
+    year: 2025
+    title: Weaponizing Image Scaling Against Production AI Systems
   tranquillin-2023-architecting-data-machine:
     kind: book
     citation: Tranquillin, M., Lakshmanan, V. and Tekiner, F. *Architecting Data and Machine Learning
       Platforms*. O'Reilly Media, 2023.
     year: 2023
     title: Architecting Data and Machine Learning Platforms
+  tyree-2005-architecture-decisions-demystifying:
+    kind: article
+    citation: 'Tyree, J. and Akerman, A. "Architecture Decisions: Demystifying Architecture". *IEEE Software*,
+      2005.'
+    year: 2005
+    title: 'Architecture Decisions: Demystifying Architecture'
   uds-2025-code-practice-cyber:
     kind: guideline
     citation: UK Department for Science, Innovation and Technology. *Code of Practice for the Cyber Security
@@ -1876,6 +3903,11 @@ sources:
     citation: UNESCO. *Recommendation on the Ethics of Artificial Intelligence*. 2021.
     year: 2021
     title: Recommendation on the Ethics of Artificial Intelligence
+  universal-commerce-protocol-2026:
+    kind: specification
+    citation: Universal Commerce Protocol. Specification, Google and partners. 2026.
+    year: 2026
+    label: Universal Commerce Protocol
   usec-2024-sec-charges-two:
     kind: book
     citation: US Securities and Exchange Commission. *SEC Charges Two Investment Advisers with Making
@@ -1897,16 +3929,66 @@ sources:
       and Mitigations*. NIST SP 2400-102, initial public draft, November 2026.'
     year: 2026
     title: 'Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations'
+  vaswani-2017-attention-is-all:
+    kind: article
+    citation: Vaswani, A. et al. "Attention Is All You Need". *Advances in Neural Information Processing
+      Systems 30*, 2017.
+    year: 2017
+    title: Attention Is All You Need
+  vendors-of-services:
+    kind: documentation
+    citation: 'Vendors of services, from their documentation: Datadog LLM Observability, LangSmith, MongoDB
+      Atlas Vector Search, Oracle AI Vector Search, Pinecone, Weights & Biases Weave.'
+  vernon-2013-implementing-domain-driven:
+    kind: book
+    citation: Vernon, V. *Implementing Domain-Driven Design*. Addison-Wesley, 2013.
+    year: 2013
+    title: Implementing Domain-Driven Design
+  visa-2025-trusted-agent-protocol:
+    kind: specification
+    citation: Visa. *Trusted Agent Protocol*. 2025.
+    year: 2025
+    title: Trusted Agent Protocol
+    label: Trusted Agent Protocol
+  von-arx-2025-recent-frontier-models:
+    kind: article
+    citation: Von Arx, S., Chan, L. and Barnes, B. "Recent Frontier Models Are Reward Hacking". METR,
+      2025.
+    year: 2025
+    title: Recent Frontier Models Are Reward Hacking
+  w3c-2021-trace-context:
+    kind: standard
+    citation: W3C. *Trace Context*. W3C Recommendation, 2021.
+    year: 2021
+    title: Trace Context
+    label: W3C Trace Context
+    aliases:
+    - Trace Context
   w3c-2023-web-content-accessibility:
     kind: guideline
     citation: W3C. *Web Content Accessibility Guidelines (WCAG) 2.2*. 2023.
     year: 2023
     title: Web Content Accessibility Guidelines (WCAG) 2.2
     url: https://www.w3.org/TR/WCAG22/
+    label: WCAG 2.2
+    aliases:
+    - WCAG
+    - Web Content Accessibility Guidelines
   wardley-wardley-maps:
     kind: web
     citation: Wardley, S. *Wardley Maps*. Published online under a Creative Commons licence.
     title: Wardley Maps
+  warp-2026-warp-open-sources:
+    kind: article
+    citation: Warp. "Warp Open-Sources Its Agentic Development Environment". Press release, 28 April 2026.
+    year: 2026
+    title: Warp Open-Sources Its Agentic Development Environment
+  washizaki-2022-software-engineering-design:
+    kind: article
+    citation: Washizaki, H. et al. "Software-Engineering Design Patterns for Machine Learning Applications".
+      *IEEE Computer*, 2022.
+    year: 2022
+    title: Software-Engineering Design Patterns for Machine Learning Applications
   weill-2024-building-enterprise-ai:
     kind: report
     citation: Weill, P., Woerner, S. L. and Sebastian, I. M. "Building Enterprise AI Maturity". MIT CISR
@@ -1915,6 +3997,40 @@ sources:
     title: Building Enterprise AI Maturity
     aliases:
     - MIT CISR briefing of 2024
+  wenger-2002-cultivating-communities-practice:
+    kind: book
+    citation: Wenger, E., McDermott, R. and Snyder, W. M. *Cultivating Communities of Practice*. Harvard
+      Business School Press, 2002.
+    year: 2002
+    title: Cultivating Communities of Practice
+  white-2023-prompt-pattern-catalog:
+    kind: article
+    citation: White, J. et al. "A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT".
+      arXiv 2302.11382, 2023.
+    year: 2023
+    title: A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT
+  wiegers-2013-software-requirements:
+    kind: book
+    citation: Wiegers, K. and Beatty, J. *Software Requirements*, 3rd ed. Microsoft Press, 2013.
+    year: 2013
+    title: Software Requirements
+  willison-2025-lethal-trifecta-ai:
+    kind: article
+    citation: Willison, S. "The Lethal Trifecta for AI Agents". June 2025.
+    year: 2025
+    title: The Lethal Trifecta for AI Agents
+  winters-2020-software-engineering-google:
+    kind: book
+    citation: Winters, T., Manshreck, T. and Wright, H. *Software Engineering at Google*. O'Reilly Media,
+      2020.
+    year: 2020
+    title: Software Engineering at Google
+  wmlcg-2026-webmcp:
+    kind: specification
+    citation: Web Machine Learning Community Group. *WebMCP*. Draft Community Group Report, December 2026.
+    year: 2026
+    title: WebMCP
+    label: WebMCP
   woerner-2025-grow-enterprise-ai:
     kind: report
     citation: Woerner, S. L., Sebastian, I. M., Weill, P. and Káganer, E. "Grow Enterprise AI Maturity
@@ -1923,6 +4039,110 @@ sources:
     title: Grow Enterprise AI Maturity for Bottom-Line Impact
     aliases:
     - update in 2025
+  wooldridge-2009-introduction-multiagent-systems:
+    kind: book
+    citation: Wooldridge, M. *An Introduction to MultiAgent Systems*, 2nd ed. Wiley, 2009.
+    year: 2009
+    title: An Introduction to MultiAgent Systems
+  wu-2023-autogen-enabling-next:
+    kind: article
+    citation: 'Wu, Q. et al. "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation".
+      arXiv 2308.08155, 2023.'
+    year: 2023
+    title: 'AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation'
+  wu-2025-longmemeval-benchmarking-chat:
+    kind: article
+    citation: 'Wu, D. et al. "LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory".
+      *International Conference on Learning Representations*, 2025.'
+    year: 2025
+    title: 'LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory'
+  wynter-2026-fixed-or-deleted:
+    kind: article
+    citation: Wynter, L. "Fixed or Deleted? External Feedback Lets Cheaper AI Coding Agents Repair Rule
+      Violations". arXiv 2611.29162, 2026.
+    year: 2026
+    title: Fixed or Deleted? External Feedback Lets Cheaper AI Coding Agents Repair Rule Violations
+  xia-2026-passes-alone-fails:
+    kind: article
+    citation: 'Xia, H., Wu, E. and Park, Y. "Passes Alone, Fails Together: Benchmarking Semantic Coordination
+      in Parallel LLM-Agent Development". arXiv 2609.25396, 2026.'
+    year: 2026
+    title: 'Passes Alone, Fails Together: Benchmarking Semantic Coordination in Parallel LLM-Agent Development'
+  xu-2025-openrca-can-large:
+    kind: article
+    citation: 'Xu, J. et al. "OpenRCA: Can Large Language Models Locate the Root Cause of Software Failures?"
+      *ICLR*, 2025.'
+    year: 2025
+    title: 'OpenRCA: Can Large Language Models Locate the Root Cause of Software Failures?'
+  yamasaki-2026-who-writes-docs:
+    kind: article
+    citation: Yamasaki, K. et al. "Who Writes the Docs in SE 3.0? Agent vs. Human Documentation Pull Requests".
+      *MSR*, 2026.
+    year: 2026
+    title: Who Writes the Docs in SE 3.0? Agent vs. Human Documentation Pull Requests
+  yan-2024-what-we-learned:
+    kind: article
+    citation: Yan, E. et al. *What We Learned from a Year of Building with LLMs*. O'Reilly Radar, 2024.
+    year: 2024
+    title: What We Learned from a Year of Building with LLMs
+  yang-2024-swe-agent-agent:
+    kind: article
+    citation: 'Yang, J. et al. "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering".
+      *NeurIPS*, 2024.'
+    year: 2024
+    title: 'SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering'
+  yao-2023-react-synergizing-reasoning:
+    kind: article
+    citation: 'Yao, S. et al. "ReAct: Synergizing Reasoning and Acting in Language Models". *International
+      Conference on Learning Representations*, 2023.'
+    year: 2023
+    title: 'ReAct: Synergizing Reasoning and Acting in Language Models'
+  yao-2024-bench-benchmark-tool:
+    kind: article
+    citation: 'Yao, S. et al. "τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains".
+      arXiv 2406.12045, 2024.'
+    year: 2024
+    title: 'τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains'
+  young-2025-effective-harnesses-long:
+    kind: article
+    citation: Young, J. "Effective Harnesses for Long-Running Agents". Anthropic Engineering, 2025.
+    year: 2025
+    title: Effective Harnesses for Long-Running Agents
+  zamfirescu-pereira-2023-why-johnny-can:
+    kind: article
+    citation: 'Zamfirescu-Pereira, J. D., Wong, R. Y., Hartmann, B. and Yang, Q. "Why Johnny Can''t Prompt:
+      How Non-AI Experts Try (and Fail) to Design LLM Prompts". *CHI*, 2023.'
+    year: 2023
+    title: 'Why Johnny Can''t Prompt: How Non-AI Experts Try (and Fail) to Design LLM Prompts'
+  zetland-2025-microsoft-copilot-studio:
+    kind: article
+    citation: 'Zetland, G. and Katz, K. "Microsoft Copilot Studio Security Risk: How Simple Prompt Injection
+      Leaked Credit Cards and Booked a $0 Trip". Tenable, 11 December 2025.'
+    year: 2025
+    title: 'Microsoft Copilot Studio Security Risk: How Simple Prompt Injection Leaked Credit Cards and
+      Booked a $0 Trip'
+  zheng-2023-judging-llm-as:
+    kind: article
+    citation: Zheng, L. et al. "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena". *NeurIPS*, 2023.
+    year: 2023
+    title: Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena
+  zhu-2026-ai-generated-smells:
+    kind: article
+    citation: 'Zhu, Y. C., Tsantalis, N. and Rigby, P. C. "AI-Generated Smells: An Analysis of Code and
+      Architecture in LLM- and Agent-Driven Development". arXiv 2605.02741, 2026.'
+    year: 2026
+    title: 'AI-Generated Smells: An Analysis of Code and Architecture in LLM- and Agent-Driven Development'
+  ziegler-2022-productivity-assessment-neural:
+    kind: article
+    citation: Ziegler, A. et al. "Productivity Assessment of Neural Code Completion". *MAPS*, 2022.
+    year: 2022
+    title: Productivity Assessment of Neural Code Completion
+  ziftci-2025-migrating-code-scale:
+    kind: article
+    citation: Ziftci, C. et al. "Migrating Code At Scale With LLMs At Google". *Companion Proceedings
+      of FSE*, ACM, 2025.
+    year: 2025
+    title: Migrating Code At Scale With LLMs At Google
   zinkevich-rules-machine-learning:
     kind: web
     citation: 'Zinkevich, M. *Rules of Machine Learning: Best Practices for ML Engineering*. Google for
