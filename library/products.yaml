@@ -5067,7 +5067,7 @@ products:
     url: https://github.com/realm/realm-core
     category: local-first
     licence: Apache-2.0
-    status: active
+    status: archived
   sqlite:
     name: SQLite
     url: https://sqlite.org/

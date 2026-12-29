@@ -343,12 +343,12 @@ sources:
     citation: Anthropic. "Programmatic tool calling". Claude Platform documentation, 2026.
     year: 2026
     title: Programmatic tool calling
-  arazzo-1-0:
+  arazzo-1-1:
     kind: standard
-    citation: OpenAPI Initiative. *Arazzo Specification 1.0*. 2024.
-    year: 2024
-    title: Arazzo Specification 1.0
-    label: Arazzo 1.0
+    citation: OpenAPI Initiative. *Arazzo Specification 1.1.0*. 2026.
+    year: 2026
+    title: Arazzo Specification 1.1.0
+    label: Arazzo 1.1
     aliases:
     - Arazzo
   archimate-3-2:
