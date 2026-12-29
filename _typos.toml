@@ -17,6 +17,7 @@ skelton = "skelton"
 weill = "weill"
 aks = "aks"
 packt = "packt"
+technics = "technics"
 
 # Quoted owner messages in Spanish (decision history).
 versiones = "versiones"

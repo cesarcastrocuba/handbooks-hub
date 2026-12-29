@@ -1,0 +1,163 @@
+schema_version: "1.0"
+# One record per product named in a dated "Market examples" table (HF-DEC-022).
+# Fields: name, url (required); licence, status (active | archived | discontinued),
+# reviewed (YYYY-MM-DD), category, notes. A book cites one as [Name]{product=key}.
+products:
+  # Model gateways (AIG 16.3). Reviewed 2026-12-28 against each product's own documentation.
+  kong-ai-gateway:
+    name: Kong AI Gateway
+    url: https://konghq.com/products/kong-ai-gateway
+    category: model-gateway
+    licence: Apache-2.0 core (Kong Gateway); hosted and enterprise editions are commercial
+    status: active
+    reviewed: 2026-12-28
+  litellm:
+    name: LiteLLM
+    url: https://docs.litellm.ai/
+    category: model-gateway
+    licence: MIT, except the enterprise directory
+    status: active
+    reviewed: 2026-12-28
+  portkey-gateway:
+    name: Portkey Gateway
+    url: https://portkey.ai/docs
+    category: model-gateway
+    licence: MIT (open-source gateway); hosted service is commercial
+    status: active
+    reviewed: 2026-12-28
+  cloudflare-ai-gateway:
+    name: Cloudflare AI Gateway
+    url: https://developers.cloudflare.com/ai-gateway/
+    category: model-gateway
+    licence: commercial service
+    status: active
+    reviewed: 2026-12-28
+  openrouter:
+    name: OpenRouter
+    url: https://openrouter.ai/docs
+    category: model-gateway
+    licence: commercial service
+    status: active
+    reviewed: 2026-12-28
+  vercel-ai-gateway:
+    name: Vercel AI Gateway
+    url: https://vercel.com/docs/ai-gateway
+    category: model-gateway
+    licence: commercial service
+    status: active
+    reviewed: 2026-12-28
+  # Model services of the developers (AIG 18.2).
+  anthropic-api:
+    name: Anthropic API
+    url: https://platform.claude.com/docs/en/api/overview
+    category: model-service
+    licence: commercial service
+    status: active
+    reviewed: 2026-12-28
+  cohere:
+    name: Cohere
+    url: https://docs.cohere.com/
+    category: model-service
+    licence: commercial service
+    status: active
+    reviewed: 2026-12-28
+  google-gemini-api:
+    name: Google Gemini API
+    url: https://ai.google.dev/gemini-api/docs
+    category: model-service
+    licence: commercial service
+    status: active
+    reviewed: 2026-12-28
+  mistral-ai:
+    name: Mistral AI
+    url: https://docs.mistral.ai/
+    category: model-service
+    licence: commercial service
+    status: active
+    reviewed: 2026-12-28
+  openai-api:
+    name: OpenAI API
+    url: https://platform.openai.com/docs
+    category: model-service
+    licence: commercial service
+    status: active
+    reviewed: 2026-12-28
+  # Model catalogues of cloud platforms (AIG 18.2).
+  amazon-bedrock:
+    name: Amazon Bedrock
+    url: https://aws.amazon.com/bedrock/
+    category: model-catalogue
+    licence: commercial service
+    status: active
+    reviewed: 2026-12-28
+  gemini-enterprise-agent-platform:
+    name: Gemini Enterprise Agent Platform
+    url: https://cloud.google.com/products/gemini-enterprise-agent-platform
+    category: model-catalogue
+    licence: commercial service
+    status: active
+    reviewed: 2026-12-28
+    notes: Formerly Vertex AI.
+  ibm-watsonx-ai:
+    name: IBM watsonx.ai
+    url: https://www.ibm.com/products/watsonx-ai
+    category: model-catalogue
+    licence: commercial service
+    status: active
+    reviewed: 2026-12-28
+  microsoft-foundry-models:
+    name: Microsoft Foundry Models
+    url: https://learn.microsoft.com/azure/ai-foundry/concepts/foundry-models-overview
+    category: model-catalogue
+    licence: commercial service
+    status: active
+    reviewed: 2026-12-28
+  oci-generative-ai:
+    name: Oracle Cloud Infrastructure Generative AI
+    url: https://docs.oracle.com/iaas/Content/generative-ai/overview.htm
+    category: model-catalogue
+    licence: commercial service
+    status: active
+    reviewed: 2026-12-28
+  # Open-weight model families and their hub (AIG 18.2). Licences differ per model: read the model card.
+  hugging-face-hub:
+    name: Hugging Face
+    url: https://huggingface.co/docs/hub/index
+    category: model-hub
+    status: active
+    reviewed: 2026-12-28
+  gemma:
+    name: Gemma
+    url: https://huggingface.co/google
+    category: open-weight-models
+    licence: Gemma terms of use
+    status: active
+    reviewed: 2026-12-28
+  gpt-oss:
+    name: gpt-oss
+    url: https://huggingface.co/openai
+    category: open-weight-models
+    licence: Apache-2.0
+    status: active
+    reviewed: 2026-12-28
+  llama:
+    name: Llama
+    url: https://huggingface.co/meta-llama
+    category: open-weight-models
+    licence: Llama community licence of each version
+    status: active
+    reviewed: 2026-12-28
+  mistral-open-weights:
+    name: Mistral
+    url: https://huggingface.co/mistralai
+    category: open-weight-models
+    licence: differs per model (several Apache-2.0)
+    status: active
+    reviewed: 2026-12-28
+  qwen:
+    name: Qwen
+    url: https://huggingface.co/Qwen
+    category: open-weight-models
+    licence: differs per model (many Apache-2.0)
+    status: active
+    reviewed: 2026-12-28
