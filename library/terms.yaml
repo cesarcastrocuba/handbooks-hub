@@ -4561,8 +4561,6 @@ terms:
     not_confused_with:
     - memory
     reviewed: 2026-12-29
-    book_definitions:
-      DA: Rewriting many small files or segments into fewer large ones.
   compatibility:
     term: Compatibility
     definition: The property that an existing consumer continues to work unchanged after a producer changes
@@ -6945,6 +6943,16 @@ terms:
       source: book:DA:11.1
       text: The retailer's warehouse, built nineteen years earlier in the Inmon style, had a normalized
         core of 600 tables and 40 departmental marts.
+    reviewed: 2026-12-29
+  database-normalization:
+    term: Normalization (database)
+    definition: Organizing tables so that each fact is stored once.
+    source: book:DA:2.2
+    areas:
+    - data
+    note: Protects writes from update anomalies; analytical models denormalize again for reading.
+    not_confused_with:
+    - normalization
     reviewed: 2026-12-29
   database-operator:
     term: 'Database operator'
@@ -9654,6 +9662,16 @@ terms:
     areas:
     - data
     note: Prevents two systems from overwriting each other's changes to the same attribute.
+    reviewed: 2026-12-29
+  file-compaction:
+    term: Compaction (files)
+    definition: Rewriting many small files or segments into fewer large ones.
+    source: book:DA:13.6
+    areas:
+    - data
+    note: Needed after streaming or frequent small writes; also merges delete files and old row versions.
+    not_confused_with:
+    - compaction
     reviewed: 2026-12-29
   file-storage:
     term: File storage
@@ -14091,8 +14109,6 @@ terms:
     broader:
     - parsing
     reviewed: 2026-12-29
-    book_definitions:
-      DA: Organizing tables so that each fact is stored once.
   nosql-acronym:
     term: NoSQL
     definition: Non-relational databases, "not only SQL"
