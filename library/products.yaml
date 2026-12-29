@@ -161,3 +161,1517 @@ products:
     licence: differs per model (many Apache-2.0)
     status: active
     reviewed: 2026-12-28
+  # Cloud, infrastructure and network examples (Enterprise Cloud Strategy Handbook, December 2026).
+  # Not yet reviewed one by one against each product site: no reviewed date.
+  alkira:
+    name: Alkira
+    url: https://www.alkira.com/
+    category: multicloud-network-platforms
+    licence: proprietary service
+    status: active
+  amazon-vpc-ipam:
+    name: Amazon VPC IP Address Manager
+    url: https://docs.aws.amazon.com/vpc/latest/ipam/
+    category: cloud-provider-address-management
+    licence: proprietary service
+    status: active
+  amazon-workspaces:
+    name: Amazon WorkSpaces
+    url: https://aws.amazon.com/workspaces/
+    category: desktop-as-a-service-from-cloud-providers
+    licence: proprietary service
+    status: active
+  ansible:
+    name: Ansible
+    url: https://www.ansible.com/
+    category: fleet-gitops-and-configuration
+    licence: GPL-3.0
+    status: active
+  aviatrix:
+    name: Aviatrix
+    url: https://aviatrix.com/
+    category: multicloud-network-platforms
+    licence: proprietary
+    status: active
+  aws:
+    name: Amazon Web Services
+    url: https://aws.amazon.com/
+    category: global-hyperscalers
+    licence: proprietary service
+    status: active
+  aws-application-migration-service:
+    name: AWS Application Migration Service
+    url: https://aws.amazon.com/application-migration-service/
+    category: provider-migration-services
+    licence: proprietary service
+    status: active
+  aws-config:
+    name: AWS Config
+    url: https://aws.amazon.com/config/
+    category: cloud-native-inventories
+    licence: proprietary service
+    status: active
+  aws-control-tower:
+    name: AWS Control Tower
+    url: https://aws.amazon.com/controltower/
+    category: provider-landing-zone-services-and-accelerators
+    licence: proprietary service
+    status: active
+  aws-customer-carbon-footprint-tool:
+    name: AWS Customer Carbon Footprint Tool
+    url: https://aws.amazon.com/aws-cost-management/aws-customer-carbon-footprint-tool/
+    category: provider-carbon-reporting-tools
+    licence: proprietary service
+    status: active
+  aws-database-migration-service:
+    name: AWS Database Migration Service
+    url: https://aws.amazon.com/dms/
+    category: database-migration-services
+    licence: proprietary service
+    status: active
+  aws-direct-connect:
+    name: AWS Direct Connect
+    url: https://aws.amazon.com/directconnect/
+    category: provider-dedicated-interconnects
+    licence: proprietary service
+    status: active
+  aws-european-sovereign-cloud:
+    name: AWS European Sovereign Cloud
+    url: https://aws.amazon.com/compliance/europe-digital-sovereignty/
+    category: sovereign-offerings-with-hyperscaler-technology
+    licence: proprietary service (GA Jan 2026)
+    status: active
+  aws-outposts:
+    name: AWS Outposts
+    url: https://aws.amazon.com/outposts/
+    category: provider-stacks-on-premises
+    licence: proprietary service
+    status: active
+  aws-trainium:
+    name: AWS Trainium
+    url: https://aws.amazon.com/ai/machine-learning/trainium/
+    category: accelerators-in-hyperscaler-clouds
+    licence: proprietary
+    status: active
+  azure-arc:
+    name: Azure Arc
+    url: https://azure.microsoft.com/products/azure-arc
+    category: edge-platforms-from-vendors-and-providers
+    licence: proprietary service
+    status: active
+  azure-database-migration-service:
+    name: Azure Database Migration Service
+    url: https://azure.microsoft.com/products/database-migration
+    category: database-migration-services
+    licence: proprietary service
+    status: active
+  azure-expressroute:
+    name: Azure ExpressRoute
+    url: https://azure.microsoft.com/products/expressroute
+    category: provider-dedicated-interconnects
+    licence: proprietary service
+    status: active
+  azure-landing-zones:
+    name: Azure Landing Zones
+    url: https://learn.microsoft.com/azure/cloud-adoption-framework/ready/landing-zone/
+    category: provider-landing-zone-services-and-accelerators
+    licence: MIT (reference code) / guidance
+    status: active
+  azure-local:
+    name: Azure Local
+    url: https://azure.microsoft.com/products/local
+    category: provider-stacks-on-premises
+    licence: proprietary service
+    status: active
+  azure-migrate:
+    name: Azure Migrate
+    url: https://azure.microsoft.com/products/azure-migrate
+    category: provider-migration-services
+    licence: proprietary service
+    status: active
+  azure-resource-graph:
+    name: Azure Resource Graph
+    url: https://learn.microsoft.com/azure/governance/resource-graph/
+    category: cloud-native-inventories
+    licence: proprietary service
+    status: active
+  azure-virtual-desktop:
+    name: Azure Virtual Desktop
+    url: https://azure.microsoft.com/products/virtual-desktop
+    category: desktop-as-a-service-from-cloud-providers
+    licence: proprietary service
+    status: active
+  azure-virtual-network-manager:
+    name: Azure Virtual Network Manager
+    url: https://learn.microsoft.com/azure/virtual-network-manager/
+    category: cloud-provider-address-management
+    licence: proprietary service
+    status: active
+  bleu:
+    name: Bleu
+    url: https://www.bleucloud.fr/
+    category: sovereign-offerings-with-hyperscaler-technology
+    licence: proprietary service
+    status: active
+  bluecat:
+    name: BlueCat
+    url: https://bluecatnetworks.com/
+    category: dns-dhcp-and-ip-address-management-suites
+    licence: proprietary
+    status: active
+  celona:
+    name: Celona
+    url: https://www.celona.io/
+    category: private-cellular-platforms
+    licence: proprietary
+    status: active
+  chainguard-containers:
+    name: Chainguard Containers
+    url: https://www.chainguard.dev/containers
+    category: hardened-and-minimal-container-images
+    licence: proprietary subscription
+    status: active
+  cisco-catalyst-sd-wan:
+    name: Cisco Catalyst SD-WAN
+    url: https://www.cisco.com/site/us/en/solutions/networking/sdwan/index.html
+    category: sd-wan-platforms
+    licence: proprietary
+    status: active
+  cisco-meraki:
+    name: Cisco Meraki
+    url: https://meraki.cisco.com/
+    category: cloud-managed-network-platforms-offered-as-a-service
+    licence: proprietary service
+    status: active
+  citrix-daas:
+    name: Citrix DaaS
+    url: https://www.citrix.com/products/citrix-daas/
+    category: virtual-desktop-platforms
+    licence: proprietary service
+    status: active
+  cloud-carbon-footprint:
+    name: Cloud Carbon Footprint
+    url: https://www.cloudcarbonfootprint.org/
+    category: open-source-estimators
+    licence: Apache-2.0
+    status: active
+  cloud-custodian:
+    name: Cloud Custodian
+    url: https://cloudcustodian.io/
+    category: open-source-policy-engines-for-guardrails
+    licence: Apache-2.0
+    status: active
+  cloudflare-one:
+    name: Cloudflare One
+    url: https://www.cloudflare.com/zero-trust/
+    category: security-service-edge-and-sase-platforms
+    licence: proprietary service
+    status: active
+  console-connect:
+    name: Console Connect
+    url: https://www.consoleconnect.com/
+    category: cloud-exchanges-and-naas-interconnection
+    licence: proprietary service
+    status: active
+  coreweave:
+    name: CoreWeave
+    url: https://www.coreweave.com/
+    category: specialized-gpu-clouds
+    licence: proprietary service
+    status: active
+  data4:
+    name: Data4
+    url: https://www.data4group.com/
+    category: european-colocation-operators
+    licence: proprietary service
+    status: active
+  debian:
+    name: Debian
+    url: https://www.debian.org/
+    category: enterprise-linux-distributions
+    licence: open source (DFSG)
+    status: active
+  delos-cloud:
+    name: Delos Cloud
+    url: https://www.deloscloud.de/
+    category: sovereign-offerings-with-hyperscaler-technology
+    licence: proprietary service
+    status: active
+  digital-realty:
+    name: Digital Realty
+    url: https://www.digitalrealty.com/
+    category: global-colocation-and-interconnection
+    licence: proprietary service
+    status: active
+  distroless:
+    name: Distroless
+    url: https://github.com/GoogleContainerTools/distroless
+    category: open-source-minimal-images
+    licence: Apache-2.0
+    status: active
+  docker-hardened-images:
+    name: Docker Hardened Images
+    url: https://www.docker.com/products/hardened-images/
+    category: hardened-and-minimal-container-images
+    licence: proprietary (verify licence terms)
+    status: active
+  efficientip:
+    name: EfficientIP
+    url: https://efficientip.com/
+    category: dns-dhcp-and-ip-address-management-suites
+    licence: proprietary
+    status: active
+  equinix:
+    name: Equinix
+    url: https://www.equinix.com/
+    category: global-colocation-and-interconnection
+    licence: proprietary service
+    status: active
+  equinix-fabric:
+    name: Equinix Fabric
+    url: https://www.equinix.com/products/digital-infrastructure-services/equinix-fabric
+    category: cloud-exchanges-and-naas-interconnection
+    licence: proprietary service
+    status: active
+  ericsson-private-5g:
+    name: Ericsson Private 5G
+    url: https://www.ericsson.com/en/enterprise/private-5g
+    category: private-cellular-platforms
+    licence: proprietary
+    status: active
+  flexera-one:
+    name: Flexera One
+    url: https://www.flexera.com/flexera-one
+    category: it-asset-and-discovery-suites
+    licence: proprietary
+    status: active
+  flux:
+    name: Flux
+    url: https://fluxcd.io/
+    category: fleet-gitops-and-configuration
+    licence: Apache-2.0
+    status: active
+  fortinet-secure-sd-wan:
+    name: Fortinet Secure SD-WAN
+    url: https://www.fortinet.com/products/sd-wan
+    category: sd-wan-platforms
+    licence: proprietary
+    status: active
+  free5gc:
+    name: free5GC
+    url: https://free5gc.org/
+    category: open-source-cellular-cores
+    licence: Apache-2.0
+    status: active
+  glpi:
+    name: GLPI
+    url: https://glpi-project.org/
+    category: open-source-asset-and-infrastructure-records
+    licence: GPL-3.0
+    status: active
+  google-cloud:
+    name: Google Cloud
+    url: https://cloud.google.com/
+    category: global-hyperscalers
+    licence: proprietary service
+    status: active
+  google-cloud-asset-inventory:
+    name: Google Cloud Asset Inventory
+    url: https://cloud.google.com/asset-inventory/docs/overview
+    category: cloud-native-inventories
+    licence: proprietary service
+    status: active
+  google-cloud-carbon-footprint:
+    name: Google Cloud Carbon Footprint
+    url: https://cloud.google.com/carbon-footprint
+    category: provider-carbon-reporting-tools
+    licence: proprietary service
+    status: active
+  google-cloud-database-migration-service:
+    name: Google Cloud Database Migration Service
+    url: https://cloud.google.com/database-migration
+    category: database-migration-services
+    licence: proprietary service
+    status: active
+  google-cloud-foundation-fabric:
+    name: Google Cloud Foundation Fabric
+    url: https://github.com/GoogleCloudPlatform/cloud-foundation-fabric
+    category: provider-landing-zone-services-and-accelerators
+    licence: Apache-2.0
+    status: active
+  google-cloud-interconnect:
+    name: Google Cloud Interconnect
+    url: https://cloud.google.com/network-connectivity/docs/interconnect
+    category: provider-dedicated-interconnects
+    licence: proprietary service
+    status: active
+  google-cloud-migration-center:
+    name: Google Cloud Migration Center
+    url: https://cloud.google.com/migration-center/docs
+    category: provider-migration-services
+    licence: proprietary service
+    status: active
+  google-cloud-tpu:
+    name: Google Cloud TPU
+    url: https://cloud.google.com/tpu
+    category: accelerators-in-hyperscaler-clouds
+    licence: proprietary service
+    status: active
+  google-cross-cloud-interconnect:
+    name: Google Cross-Cloud Interconnect
+    url: https://cloud.google.com/network-connectivity/docs/interconnect/concepts/cci-overview
+    category: provider-cross-cloud-interconnects
+    licence: proprietary service
+    status: active
+  google-distributed-cloud:
+    name: Google Distributed Cloud
+    url: https://cloud.google.com/distributed-cloud
+    category: provider-stacks-on-premises
+    licence: proprietary service
+    status: active
+  hpe-aruba-central:
+    name: HPE Aruba Networking Central
+    url: https://www.hpe.com/us/en/aruba-central.html
+    category: cloud-managed-network-platforms-offered-as-a-service
+    licence: proprietary service
+    status: active
+  hpe-aruba-edgeconnect:
+    name: HPE Aruba Networking EdgeConnect
+    url: https://www.hpe.com/us/en/aruba-edgeconnect-sd-wan.html
+    category: sd-wan-platforms
+    licence: proprietary
+    status: active
+  infoblox:
+    name: Infoblox
+    url: https://www.infoblox.com/
+    category: dns-dhcp-and-ip-address-management-suites
+    licence: proprietary
+    status: active
+  ionos-cloud:
+    name: IONOS Cloud
+    url: https://cloud.ionos.com/
+    category: regional-and-european-providers
+    licence: proprietary service
+    status: active
+  iron-mountain-data-centers:
+    name: Iron Mountain Data Centers
+    url: https://www.ironmountain.com/data-centers
+    category: european-colocation-operators
+    licence: proprietary service
+    status: active
+  jamf-pro:
+    name: Jamf Pro
+    url: https://www.jamf.com/products/jamf-pro/
+    category: endpoint-management
+    licence: proprietary service
+    status: active
+  juniper-mist:
+    name: Juniper Mist
+    url: https://www.juniper.net/us/en/products/mist-ai.html
+    category: cloud-managed-network-platforms-offered-as-a-service
+    licence: proprietary service (verify brand after HPE acquisition)
+    status: active
+  k0s:
+    name: k0s
+    url: https://k0sproject.io/
+    category: lightweight-kubernetes-for-the-edge
+    licence: Apache-2.0
+    status: active
+  k3s:
+    name: K3s
+    url: https://k3s.io/
+    category: lightweight-kubernetes-for-the-edge
+    licence: Apache-2.0
+    status: active
+  kepler:
+    name: Kepler
+    url: https://sustainable-computing.io/
+    category: open-source-estimators
+    licence: Apache-2.0
+    status: active
+  kubevirt:
+    name: KubeVirt
+    url: https://kubevirt.io/
+    category: virtual-machines-on-kubernetes
+    licence: Apache-2.0
+    status: active
+  lambda-cloud:
+    name: Lambda
+    url: https://lambda.ai/
+    category: specialized-gpu-clouds
+    licence: proprietary service
+    status: active
+  lansweeper:
+    name: Lansweeper
+    url: https://www.lansweeper.com/
+    category: it-asset-and-discovery-suites
+    licence: proprietary
+    status: active
+  megaport:
+    name: Megaport
+    url: https://www.megaport.com/
+    category: cloud-exchanges-and-naas-interconnection
+    licence: proprietary service
+    status: active
+  microk8s:
+    name: MicroK8s
+    url: https://microk8s.io/
+    category: lightweight-kubernetes-for-the-edge
+    licence: Apache-2.0
+    status: active
+  microsoft-azure:
+    name: Microsoft Azure
+    url: https://azure.microsoft.com/
+    category: global-hyperscalers
+    licence: proprietary service
+    status: active
+  microsoft-emissions-impact-dashboard:
+    name: Microsoft Emissions Impact Dashboard
+    url: https://www.microsoft.com/sustainability/emissions-impact-dashboard
+    category: provider-carbon-reporting-tools
+    licence: proprietary service
+    status: active
+  microsoft-hyper-v:
+    name: Microsoft Hyper-V
+    url: https://learn.microsoft.com/windows-server/virtualization/hyper-v/
+    category: commercial-virtualization-platforms
+    licence: proprietary
+    status: active
+  microsoft-intune:
+    name: Microsoft Intune
+    url: https://www.microsoft.com/security/business/endpoint-management/microsoft-intune
+    category: endpoint-management
+    licence: proprietary service
+    status: active
+  nebius:
+    name: Nebius
+    url: https://nebius.com/
+    category: specialized-gpu-clouds
+    licence: proprietary service
+    status: active
+  netbox:
+    name: NetBox
+    url: https://github.com/netbox-community/netbox
+    category: open-source-asset-and-infrastructure-records
+    licence: Apache-2.0
+    status: active
+  netskope-one:
+    name: Netskope One
+    url: https://www.netskope.com/netskope-one
+    category: security-service-edge-and-sase-platforms
+    licence: proprietary service
+    status: active
+  nokia-dac:
+    name: Nokia Digital Automation Cloud
+    url: https://www.nokia.com/private-wireless/
+    category: private-cellular-platforms
+    licence: proprietary
+    status: active
+  ntt-global-data-centers:
+    name: NTT Global Data Centers
+    url: https://services.global.ntt/en-us/services-and-products/global-data-centers
+    category: global-colocation-and-interconnection
+    licence: proprietary service
+    status: active
+  nutanix-ahv:
+    name: Nutanix AHV
+    url: https://www.nutanix.com/products/ahv
+    category: commercial-virtualization-platforms
+    licence: proprietary
+    status: active
+  nvidia-data-center-gpus:
+    name: NVIDIA data centre GPUs
+    url: https://www.nvidia.com/en-us/data-center/
+    category: accelerators-in-hyperscaler-clouds
+    licence: proprietary hardware
+    status: active
+  oci-fastconnect:
+    name: Oracle Cloud Infrastructure FastConnect
+    url: https://www.oracle.com/cloud/networking/fastconnect/
+    category: provider-dedicated-interconnects
+    licence: proprietary service
+    status: active
+  oci-landing-zones:
+    name: OCI Landing Zones
+    url: https://github.com/oci-landing-zones
+    category: provider-landing-zone-services-and-accelerators
+    licence: UPL-1.0
+    status: active
+  omnissa-horizon:
+    name: Omnissa Horizon
+    url: https://www.omnissa.com/products/horizon-8/
+    category: virtual-desktop-platforms
+    licence: proprietary
+    status: active
+  omnissa-workspace-one:
+    name: Omnissa Workspace ONE
+    url: https://www.omnissa.com/products/workspace-one-uem/
+    category: endpoint-management
+    licence: proprietary service
+    status: active
+  open-policy-agent:
+    name: Open Policy Agent
+    url: https://www.openpolicyagent.org/
+    category: open-source-policy-engines-for-guardrails
+    licence: Apache-2.0
+    status: active
+  open5gs:
+    name: Open5GS
+    url: https://open5gs.org/
+    category: open-source-cellular-cores
+    licence: AGPL-3.0
+    status: active
+  openshift-virtualization:
+    name: Red Hat OpenShift Virtualization
+    url: https://www.redhat.com/en/technologies/cloud-computing/openshift/virtualization
+    category: virtual-machines-on-kubernetes
+    licence: proprietary subscription
+    status: active
+  openstack:
+    name: OpenStack
+    url: https://www.openstack.org/
+    category: open-source-virtualization
+    licence: Apache-2.0
+    status: active
+  oracle-cloud-at-customer:
+    name: 'Oracle Cloud@Customer'
+    url: https://www.oracle.com/cloud/cloud-at-customer/
+    category: provider-stacks-on-premises
+    licence: proprietary service
+    status: active
+  oracle-cloud-infrastructure:
+    name: Oracle Cloud Infrastructure
+    url: https://www.oracle.com/cloud/
+    category: global-hyperscalers
+    licence: proprietary service
+    status: active
+  ovhcloud:
+    name: OVHcloud
+    url: https://www.ovhcloud.com/
+    category: regional-and-european-providers
+    licence: proprietary service
+    status: active
+  packetfabric:
+    name: PacketFabric
+    url: https://packetfabric.com/
+    category: cloud-exchanges-and-naas-interconnection
+    licence: proprietary service
+    status: active
+  phpipam:
+    name: phpIPAM
+    url: https://phpipam.net/
+    category: open-source-source-of-truth-and-ipam
+    licence: GPL-3.0
+    status: active
+  prisma-sase:
+    name: Prisma SASE
+    url: https://www.paloaltonetworks.com/sase
+    category: security-service-edge-and-sase-platforms
+    licence: proprietary service
+    status: active
+  prisma-sd-wan:
+    name: Prisma SD-WAN
+    url: https://www.paloaltonetworks.com/sase/sd-wan
+    category: sd-wan-platforms
+    licence: proprietary
+    status: active
+  proxmox-ve:
+    name: Proxmox Virtual Environment
+    url: https://www.proxmox.com/en/products/proxmox-virtual-environment/overview
+    category: open-source-virtualization
+    licence: AGPL-3.0
+    status: active
+  rancher-fleet:
+    name: Fleet
+    url: https://fleet.rancher.io/
+    category: fleet-gitops-and-configuration
+    licence: Apache-2.0
+    status: active
+  red-hat-device-edge:
+    name: Red Hat Device Edge
+    url: https://www.redhat.com/en/technologies/device-edge
+    category: edge-platforms-from-vendors-and-providers
+    licence: proprietary subscription
+    status: active
+  red-hat-hardened-images:
+    name: Red Hat Hardened Images
+    url: https://www.redhat.com/en/blog/red-hat-hardened-images
+    category: hardened-and-minimal-container-images
+    licence: proprietary (Project Hummingbird)
+    status: active
+  rhel:
+    name: Red Hat Enterprise Linux
+    url: https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux
+    category: enterprise-linux-distributions
+    licence: proprietary subscription
+    status: active
+  s3ns:
+    name: S3NS
+    url: https://www.s3ns.io/
+    category: sovereign-offerings-with-hyperscaler-technology
+    licence: proprietary service
+    status: active
+  scaleway:
+    name: Scaleway
+    url: https://www.scaleway.com/
+    category: regional-and-european-providers
+    licence: proprietary service
+    status: active
+  servicenow-discovery:
+    name: ServiceNow Discovery
+    url: https://www.servicenow.com/products/discovery.html
+    category: it-asset-and-discovery-suites
+    licence: proprietary
+    status: active
+  sles:
+    name: SUSE Linux Enterprise Server
+    url: https://www.suse.com/products/server/
+    category: enterprise-linux-distributions
+    licence: proprietary subscription
+    status: active
+  sonic:
+    name: SONiC
+    url: https://sonicfoundation.dev/
+    category: open-source-network-operating-systems
+    licence: Apache-2.0
+    status: active
+  stackit:
+    name: STACKIT
+    url: https://www.stackit.de/en/
+    category: regional-and-european-providers
+    licence: proprietary service
+    status: active
+  suse-edge:
+    name: SUSE Edge
+    url: https://www.suse.com/solutions/edge/
+    category: edge-platforms-from-vendors-and-providers
+    licence: proprietary subscription (open-source components)
+    status: active
+  t-cloud-public:
+    name: T Cloud Public
+    url: https://www.t-cloud.com/
+    category: regional-and-european-providers
+    licence: 'proprietary service (verify name: formerly Open Telekom Cloud)'
+    status: active
+  telehouse:
+    name: Telehouse
+    url: https://www.telehouse.net/
+    category: european-colocation-operators
+    licence: proprietary service
+    status: active
+  ubuntu:
+    name: Ubuntu
+    url: https://ubuntu.com/
+    category: enterprise-linux-distributions
+    licence: open source (support by subscription)
+    status: active
+  velocloud-sd-wan:
+    name: VeloCloud SD-WAN
+    url: https://www.arista.com/en/products/velocloud-sd-wan
+    category: sd-wan-platforms
+    licence: proprietary (verify owner)
+    status: active
+  vmware-vsphere:
+    name: VMware vSphere
+    url: https://www.vmware.com/products/cloud-infrastructure/vsphere
+    category: commercial-virtualization-platforms
+    licence: proprietary
+    status: active
+  windows-365:
+    name: Windows 365
+    url: https://www.microsoft.com/windows-365
+    category: desktop-as-a-service-from-cloud-providers
+    licence: proprietary service
+    status: active
+  xcp-ng:
+    name: XCP-ng
+    url: https://xcp-ng.org/
+    category: open-source-virtualization
+    licence: GPL-2.0
+    status: active
+  zscaler-zero-trust-exchange:
+    name: Zscaler Zero Trust Exchange
+    url: https://www.zscaler.com/products-and-solutions/zero-trust-exchange-zte
+    category: security-service-edge-and-sase-platforms
+    licence: proprietary service
+    status: active
+  aws-interconnect-multicloud:
+    name: AWS Interconnect – multicloud
+    url: https://aws.amazon.com/interconnect/multicloud/
+    category: provider-cross-cloud-interconnects
+    licence: proprietary service
+    status: active
+  oracle-interconnect-azure:
+    name: Oracle Interconnect for Microsoft Azure
+    url: https://docs.oracle.com/en-us/iaas/Content/Network/Concepts/azure.htm
+    category: provider-cross-cloud-interconnects
+    licence: proprietary service
+    status: active
+  azure-container-apps:
+    name: 'Azure Container Apps'
+    url: https://learn.microsoft.com/azure/container-apps/
+    category: serverless-containers
+    licence: 'proprietary service'
+    status: active
+  google-cloud-run:
+    name: 'Google Cloud Run'
+    url: https://cloud.google.com/run
+    category: serverless-containers
+    licence: 'proprietary service'
+    status: active
+  knative:
+    name: 'Knative'
+    url: https://knative.dev/
+    category: serverless-containers
+    licence: 'Apache-2.0'
+    status: active
+  amazon-ecs:
+    name: 'Amazon ECS'
+    url: https://aws.amazon.com/ecs/
+    category: container-service
+    licence: 'proprietary service'
+    status: active
+  aws-fargate:
+    name: 'AWS Fargate'
+    url: https://aws.amazon.com/fargate/
+    category: container-service
+    licence: 'proprietary service'
+    status: active
+  azure-container-instances:
+    name: 'Azure Container Instances'
+    url: https://learn.microsoft.com/azure/container-instances/
+    category: container-service
+    licence: 'proprietary service'
+    status: active
+  cloud-hypervisor:
+    name: 'Cloud Hypervisor'
+    url: https://www.cloudhypervisor.org/
+    category: microvm
+    licence: 'Apache-2.0 or BSD-3-Clause'
+    status: active
+  firecracker:
+    name: 'Firecracker'
+    url: https://firecracker-microvm.github.io/
+    category: microvm
+    licence: 'Apache-2.0'
+    status: active
+  gvisor:
+    name: 'gVisor'
+    url: https://gvisor.dev/
+    category: sandboxed-runtime
+    licence: 'Apache-2.0'
+    status: active
+  kata-containers:
+    name: 'Kata Containers'
+    url: https://katacontainers.io/
+    category: sandboxed-runtime
+    licence: 'Apache-2.0'
+    status: active
+  spin:
+    name: 'Spin'
+    url: https://spinframework.dev/
+    category: webassembly
+    licence: 'Apache-2.0'
+    status: active
+  wasmedge:
+    name: 'WasmEdge'
+    url: https://wasmedge.org/
+    category: webassembly
+    licence: 'Apache-2.0'
+    status: active
+  wasmtime:
+    name: 'Wasmtime'
+    url: https://wasmtime.dev/
+    category: webassembly
+    licence: 'Apache-2.0 with LLVM exception'
+    status: active
+  azure-kubernetes-fleet-manager:
+    name: 'Azure Kubernetes Fleet Manager'
+    url: https://learn.microsoft.com/azure/kubernetes-fleet/
+    category: kubernetes-fleet
+    licence: 'proprietary service'
+    status: active
+  gke-fleet-management:
+    name: 'GKE fleet management'
+    url: https://cloud.google.com/kubernetes-engine/fleet-management/docs
+    category: kubernetes-fleet
+    licence: 'proprietary service'
+    status: active
+  open-cluster-management:
+    name: 'Open Cluster Management'
+    url: https://open-cluster-management.io/
+    category: kubernetes-fleet
+    licence: 'Apache-2.0'
+    status: active
+  rancher:
+    name: 'Rancher'
+    url: https://www.rancher.com/
+    category: kubernetes-fleet
+    licence: 'Apache-2.0; commercial support'
+    status: active
+  amazon-eks:
+    name: 'Amazon EKS'
+    url: https://aws.amazon.com/eks/
+    category: managed-kubernetes
+    licence: 'proprietary service'
+    status: active
+  azure-kubernetes-service:
+    name: 'Azure Kubernetes Service'
+    url: https://learn.microsoft.com/azure/aks/
+    category: managed-kubernetes
+    licence: 'proprietary service'
+    status: active
+  google-kubernetes-engine:
+    name: 'Google Kubernetes Engine'
+    url: https://cloud.google.com/kubernetes-engine
+    category: managed-kubernetes
+    licence: 'proprietary service'
+    status: active
+  oracle-kubernetes-engine:
+    name: 'Oracle Kubernetes Engine'
+    url: https://www.oracle.com/cloud/cloud-native/kubernetes-engine/
+    category: managed-kubernetes
+    licence: 'proprietary service'
+    status: active
+  canonical-kubernetes:
+    name: 'Canonical Kubernetes'
+    url: https://ubuntu.com/kubernetes
+    category: kubernetes-distribution
+    licence: 'GPL-3.0 and Apache-2.0 components; commercial support'
+    status: active
+  red-hat-openshift:
+    name: 'Red Hat OpenShift'
+    url: https://www.redhat.com/technologies/cloud-computing/openshift
+    category: kubernetes-distribution
+    licence: 'commercial subscription'
+    status: active
+  rke2:
+    name: 'RKE2'
+    url: https://docs.rke2.io/
+    category: kubernetes-distribution
+    licence: 'Apache-2.0'
+    status: active
+  longhorn:
+    name: 'Longhorn'
+    url: https://longhorn.io/
+    category: kubernetes-storage
+    licence: 'Apache-2.0'
+    status: active
+  openebs:
+    name: 'OpenEBS'
+    url: https://openebs.io/
+    category: kubernetes-storage
+    licence: 'Apache-2.0'
+    status: active
+  portworx:
+    name: 'Portworx'
+    url: https://portworx.com/
+    category: kubernetes-storage
+    licence: 'commercial'
+    status: active
+  rook:
+    name: 'Rook'
+    url: https://rook.io/
+    category: kubernetes-storage
+    licence: 'Apache-2.0'
+    status: active
+  cloudnativepg:
+    name: 'CloudNativePG'
+    url: https://cloudnative-pg.io/
+    category: database-operator
+    licence: 'Apache-2.0'
+    status: active
+  percona-operators:
+    name: 'Percona Operators'
+    url: https://www.percona.com/software/percona-operators
+    category: database-operator
+    licence: 'Apache-2.0'
+    status: active
+  vitess:
+    name: 'Vitess'
+    url: https://vitess.io/
+    category: database-operator
+    licence: 'Apache-2.0'
+    status: active
+  amd-instinct:
+    name: 'AMD Instinct'
+    url: https://www.amd.com/en/products/accelerators/instinct.html
+    category: accelerator
+    licence: 'proprietary hardware'
+    status: active
+  kserve:
+    name: 'KServe'
+    url: https://kserve.github.io/website/
+    category: model-server
+    licence: 'Apache-2.0'
+    status: active
+  sglang:
+    name: 'SGLang'
+    url: https://docs.sglang.ai/
+    category: model-server
+    licence: 'Apache-2.0'
+    status: active
+  vllm:
+    name: 'vLLM'
+    url: https://docs.vllm.ai/
+    category: model-server
+    licence: 'Apache-2.0'
+    status: active
+  amazon-bedrock-agentcore:
+    name: 'Amazon Bedrock AgentCore Runtime'
+    url: https://aws.amazon.com/bedrock/agentcore/
+    category: agent-runtime
+    licence: 'proprietary service'
+    status: active
+  azure-container-apps-dynamic-sessions:
+    name: 'Azure Container Apps dynamic sessions'
+    url: https://learn.microsoft.com/azure/container-apps/sessions
+    category: agent-runtime
+    licence: 'proprietary service'
+    status: active
+  microsoft-foundry-agent-service:
+    name: 'Microsoft Foundry Agent Service'
+    url: https://learn.microsoft.com/azure/ai-foundry/agents/overview
+    category: agent-runtime
+    licence: 'proprietary service'
+    status: active
+  daytona:
+    name: 'Daytona'
+    url: https://www.daytona.io/
+    category: agent-sandbox
+    licence: 'AGPL-3.0; hosted service commercial'
+    status: active
+  docker-sandboxes:
+    name: 'Docker Sandboxes'
+    url: https://docs.docker.com/ai/sandboxes/
+    category: agent-sandbox
+    licence: 'proprietary'
+    status: active
+  e2b:
+    name: 'E2B'
+    url: https://e2b.dev/
+    category: agent-sandbox
+    licence: 'Apache-2.0; hosted service commercial'
+    status: active
+  modal-sandboxes:
+    name: 'Modal Sandboxes'
+    url: https://modal.com/docs/guide/sandbox
+    category: agent-sandbox
+    licence: 'proprietary service'
+    status: active
+  litert:
+    name: 'LiteRT'
+    url: https://ai.google.dev/edge/litert
+    category: edge-inference
+    licence: 'Apache-2.0'
+    status: active
+  nvidia-tensorrt:
+    name: 'NVIDIA TensorRT'
+    url: https://developer.nvidia.com/tensorrt
+    category: edge-inference
+    licence: 'proprietary SDK; open-source parts Apache-2.0'
+    status: active
+  onnx-runtime:
+    name: 'ONNX Runtime'
+    url: https://onnxruntime.ai/
+    category: edge-inference
+    licence: 'MIT'
+    status: active
+  openvino:
+    name: 'OpenVINO'
+    url: https://docs.openvino.ai/
+    category: edge-inference
+    licence: 'Apache-2.0'
+    status: active
+  argo-cd:
+    name: 'Argo CD'
+    url: https://argo-cd.readthedocs.io/
+    category: gitops
+    licence: 'Apache-2.0'
+    status: active
+  kubeedge:
+    name: 'KubeEdge'
+    url: https://kubeedge.io/
+    category: edge-fleet
+    licence: 'Apache-2.0'
+    status: active
+  arista-eos:
+    name: 'Arista EOS'
+    url: https://www.arista.com/en/products/eos
+    category: fabric-os
+    licence: 'proprietary'
+    status: active
+  cisco-nx-os:
+    name: 'Cisco NX-OS'
+    url: https://www.cisco.com/site/us/en/products/networking/cloud-networking-switches/nx-os/index.html
+    category: fabric-os
+    licence: 'proprietary'
+    status: active
+  nokia-sr-linux:
+    name: 'Nokia SR Linux'
+    url: https://www.nokia.com/ip-networks/service-router-linux-NOS/
+    category: fabric-os
+    licence: 'proprietary'
+    status: active
+  arista-cloudvision:
+    name: 'Arista CloudVision'
+    url: https://www.arista.com/en/products/eos/eos-cloudvision
+    category: fabric-manager
+    licence: 'proprietary'
+    status: active
+  juniper-apstra:
+    name: 'Juniper Apstra'
+    url: https://www.juniper.net/us/en/products/network-automation/apstra.html
+    category: fabric-manager
+    licence: 'proprietary'
+    status: active
+  nokia-eda:
+    name: 'Nokia Event-Driven Automation'
+    url: https://www.nokia.com/data-center-networks/data-center-fabric/event-driven-automation/
+    category: fabric-manager
+    licence: 'proprietary'
+    status: active
+  aws-elastic-load-balancing:
+    name: 'Elastic Load Balancing'
+    url: https://aws.amazon.com/elasticloadbalancing/
+    category: load-balancer
+    licence: 'proprietary service'
+    status: active
+  azure-load-balancer:
+    name: 'Azure Load Balancer'
+    url: https://learn.microsoft.com/azure/load-balancer/
+    category: load-balancer
+    licence: 'proprietary service'
+    status: active
+  azure-application-gateway:
+    name: 'Azure Application Gateway'
+    url: https://learn.microsoft.com/azure/application-gateway/
+    category: load-balancer
+    licence: 'proprietary service'
+    status: active
+  google-cloud-load-balancing:
+    name: 'Cloud Load Balancing'
+    url: https://cloud.google.com/load-balancing
+    category: load-balancer
+    licence: 'proprietary service'
+    status: active
+  aws-global-accelerator:
+    name: 'AWS Global Accelerator'
+    url: https://aws.amazon.com/global-accelerator/
+    category: global-entry
+    licence: 'proprietary service'
+    status: active
+  azure-front-door:
+    name: 'Azure Front Door'
+    url: https://learn.microsoft.com/azure/frontdoor/
+    category: global-entry
+    licence: 'proprietary service'
+    status: active
+  envoy-gateway:
+    name: 'Envoy Gateway'
+    url: https://gateway.envoyproxy.io/
+    category: gateway-api
+    licence: 'Apache-2.0'
+    status: active
+  istio:
+    name: 'Istio'
+    url: https://istio.io/
+    category: service-mesh
+    licence: 'Apache-2.0'
+    status: active
+  nginx-gateway-fabric:
+    name: 'NGINX Gateway Fabric'
+    url: https://docs.nginx.com/nginx-gateway-fabric/
+    category: gateway-api
+    licence: 'Apache-2.0'
+    status: active
+  traefik:
+    name: 'Traefik Proxy'
+    url: https://doc.traefik.io/traefik/
+    category: gateway-api
+    licence: 'MIT'
+    status: active
+  amazon-api-gateway:
+    name: 'Amazon API Gateway'
+    url: https://aws.amazon.com/api-gateway/
+    category: api-gateway
+    licence: 'proprietary service'
+    status: active
+  apigee:
+    name: 'Apigee'
+    url: https://cloud.google.com/apigee
+    category: api-gateway
+    licence: 'proprietary service'
+    status: active
+  azure-api-management:
+    name: 'Azure API Management'
+    url: https://learn.microsoft.com/azure/api-management/
+    category: api-gateway
+    licence: 'proprietary service'
+    status: active
+  kong-gateway:
+    name: 'Kong Gateway'
+    url: https://developer.konghq.com/gateway/
+    category: api-gateway
+    licence: 'Apache-2.0 core; enterprise editions are commercial'
+    status: active
+  akamai-cdn:
+    name: 'Akamai'
+    url: https://www.akamai.com/solutions/content-delivery-network
+    category: cdn
+    licence: 'proprietary service'
+    status: active
+  amazon-cloudfront:
+    name: 'Amazon CloudFront'
+    url: https://aws.amazon.com/cloudfront/
+    category: cdn
+    licence: 'proprietary service'
+    status: active
+  google-cloud-cdn:
+    name: 'Cloud CDN'
+    url: https://cloud.google.com/cdn
+    category: cdn
+    licence: 'proprietary service'
+    status: active
+  cloudflare-application-services:
+    name: 'Cloudflare'
+    url: https://www.cloudflare.com/application-services/
+    category: cdn
+    licence: 'proprietary service'
+    status: active
+  fastly:
+    name: 'Fastly'
+    url: https://www.fastly.com/
+    category: cdn
+    licence: 'proprietary service'
+    status: active
+  amazon-route-53:
+    name: 'Amazon Route 53'
+    url: https://aws.amazon.com/route53/
+    category: dns
+    licence: 'proprietary service'
+    status: active
+  azure-dns:
+    name: 'Azure DNS'
+    url: https://learn.microsoft.com/azure/dns/
+    category: dns
+    licence: 'proprietary service'
+    status: active
+  google-cloud-dns:
+    name: 'Cloud DNS'
+    url: https://cloud.google.com/dns
+    category: dns
+    licence: 'proprietary service'
+    status: active
+  cloudflare-workers:
+    name: 'Cloudflare Workers'
+    url: https://developers.cloudflare.com/workers/
+    category: edge-compute
+    licence: 'proprietary service'
+    status: active
+  cloudfront-functions:
+    name: 'CloudFront Functions'
+    url: https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/cloudfront-functions.html
+    category: edge-compute
+    licence: 'proprietary service'
+    status: active
+  fastly-compute:
+    name: 'Fastly Compute'
+    url: https://www.fastly.com/products/edge-compute
+    category: edge-compute
+    licence: 'proprietary service'
+    status: active
+  consul:
+    name: 'Consul'
+    url: https://developer.hashicorp.com/consul
+    category: service-mesh
+    licence: 'BUSL-1.1; enterprise editions are commercial'
+    status: active
+  linkerd:
+    name: 'Linkerd'
+    url: https://linkerd.io/
+    category: service-mesh
+    licence: 'Apache-2.0; stable releases from Buoyant are commercial'
+    status: active
+  calico:
+    name: 'Calico'
+    url: https://docs.tigera.io/calico/latest/about/
+    category: network-plugin
+    licence: 'Apache-2.0; enterprise editions are commercial'
+    status: active
+  cilium:
+    name: 'Cilium'
+    url: https://cilium.io/
+    category: network-plugin
+    licence: 'Apache-2.0'
+    status: active
+  aws-fault-injection-service:
+    name: 'AWS Fault Injection Service'
+    url: https://aws.amazon.com/fis/
+    category: failure-injection
+    licence: 'proprietary service'
+    status: active
+  azure-chaos-studio:
+    name: 'Azure Chaos Studio'
+    url: https://learn.microsoft.com/azure/chaos-studio/
+    category: failure-injection
+    licence: 'proprietary service'
+    status: active
+  chaos-mesh:
+    name: 'Chaos Mesh'
+    url: https://chaos-mesh.org/
+    category: failure-injection
+    licence: 'Apache-2.0'
+    status: active
+  litmuschaos:
+    name: 'LitmusChaos'
+    url: https://litmuschaos.io/
+    category: failure-injection
+    licence: 'Apache-2.0'
+    status: active
+  aws-elastic-disaster-recovery:
+    name: 'AWS Elastic Disaster Recovery'
+    url: https://aws.amazon.com/disaster-recovery/
+    category: disaster-recovery
+    licence: 'proprietary service'
+    status: active
+  azure-site-recovery:
+    name: 'Azure Site Recovery'
+    url: https://learn.microsoft.com/azure/site-recovery/
+    category: disaster-recovery
+    licence: 'proprietary service'
+    status: active
+  google-backup-and-dr:
+    name: 'Backup and DR Service'
+    url: https://cloud.google.com/backup-disaster-recovery
+    category: disaster-recovery
+    licence: 'proprietary service'
+    status: active
+  velero:
+    name: 'Velero'
+    url: https://velero.io/
+    category: kubernetes-backup
+    licence: 'Apache-2.0'
+    status: active
+  veeam-kasten:
+    name: 'Veeam Kasten'
+    url: https://www.veeam.com/products/cloud/kubernetes-data-protection.html
+    category: kubernetes-backup
+    licence: 'proprietary; free edition with limits'
+    status: active
+  kubernetes-cluster-autoscaler:
+    name: 'Cluster Autoscaler'
+    url: https://github.com/kubernetes/autoscaler
+    category: autoscaling
+    licence: 'Apache-2.0'
+    status: active
+  karpenter:
+    name: 'Karpenter'
+    url: https://karpenter.sh/
+    category: autoscaling
+    licence: 'Apache-2.0'
+    status: active
+  keda:
+    name: 'KEDA'
+    url: https://keda.sh/
+    category: autoscaling
+    licence: 'Apache-2.0'
+    status: active
+  apache-jmeter:
+    name: 'Apache JMeter'
+    url: https://jmeter.apache.org/
+    category: load-testing
+    licence: 'Apache-2.0'
+    status: active
+  grafana-k6:
+    name: 'Grafana k6'
+    url: https://grafana.com/docs/k6/latest/
+    category: load-testing
+    licence: 'AGPL-3.0; cloud service is commercial'
+    status: active
+  locust:
+    name: 'Locust'
+    url: https://locust.io/
+    category: load-testing
+    licence: 'MIT'
+    status: active
+  opentelemetry-collector:
+    name: 'OpenTelemetry Collector'
+    url: https://opentelemetry.io/docs/collector/
+    category: telemetry
+    licence: 'Apache-2.0'
+    status: active
+  prometheus:
+    name: 'Prometheus'
+    url: https://prometheus.io/
+    category: telemetry
+    licence: 'Apache-2.0'
+    status: active
+  amazon-cloudwatch:
+    name: 'Amazon CloudWatch'
+    url: https://aws.amazon.com/cloudwatch/
+    category: observability
+    licence: 'proprietary service'
+    status: active
+  azure-monitor:
+    name: 'Azure Monitor'
+    url: https://learn.microsoft.com/azure/azure-monitor/
+    category: observability
+    licence: 'proprietary service'
+    status: active
+  datadog:
+    name: 'Datadog'
+    url: https://www.datadoghq.com/
+    category: observability
+    licence: 'proprietary service'
+    status: active
+  dynatrace:
+    name: 'Dynatrace'
+    url: https://www.dynatrace.com/
+    category: observability
+    licence: 'proprietary service'
+    status: active
+  google-cloud-observability:
+    name: 'Google Cloud Observability'
+    url: https://cloud.google.com/products/observability
+    category: observability
+    licence: 'proprietary service'
+    status: active
+  grafana-cloud:
+    name: 'Grafana Cloud'
+    url: https://grafana.com/products/cloud/
+    category: observability
+    licence: 'proprietary service; Grafana is AGPL-3.0'
+    status: active
+  aws-cost-explorer:
+    name: 'AWS Cost Explorer'
+    url: https://aws.amazon.com/aws-cost-management/aws-cost-explorer/
+    category: cost-management
+    licence: 'proprietary service'
+    status: active
+  microsoft-cost-management:
+    name: 'Microsoft Cost Management'
+    url: https://learn.microsoft.com/azure/cost-management-billing/
+    category: cost-management
+    licence: 'proprietary service'
+    status: active
+  google-cloud-billing:
+    name: 'Google Cloud Billing reports'
+    url: https://cloud.google.com/billing/docs/reports
+    category: cost-management
+    licence: 'proprietary service'
+    status: active
+  kubecost:
+    name: 'Kubecost'
+    url: https://www.ibm.com/products/kubecost
+    category: cost-management
+    licence: 'proprietary; free tier available'
+    status: active
+  opencost:
+    name: 'OpenCost'
+    url: https://opencost.io/
+    category: cost-management
+    licence: 'Apache-2.0'
+    status: active
+  infracost:
+    name: 'Infracost'
+    url: https://www.infracost.io/
+    category: cost-management
+    licence: 'Apache-2.0 CLI; cloud service is commercial'
+    status: active
+  aws-kms:
+    name: 'AWS Key Management Service'
+    url: https://aws.amazon.com/kms/
+    category: key-management
+    licence: 'proprietary service'
+    status: active
+  azure-key-vault:
+    name: 'Azure Key Vault'
+    url: https://learn.microsoft.com/azure/key-vault/
+    category: key-management
+    licence: 'proprietary service'
+    status: active
+  google-cloud-kms:
+    name: 'Cloud KMS'
+    url: https://cloud.google.com/kms/docs
+    category: key-management
+    licence: 'proprietary service'
+    status: active
+  aws-secrets-manager:
+    name: 'AWS Secrets Manager'
+    url: https://aws.amazon.com/secrets-manager/
+    category: secrets
+    licence: 'proprietary service'
+    status: active
+  hashicorp-vault:
+    name: 'HashiCorp Vault'
+    url: https://developer.hashicorp.com/vault
+    category: secrets
+    licence: 'BUSL-1.1; enterprise editions are commercial'
+    status: active
+  openbao:
+    name: 'OpenBao'
+    url: https://openbao.org/
+    category: secrets
+    licence: 'MPL-2.0'
+    status: active
+  google-secret-manager:
+    name: 'Secret Manager'
+    url: https://cloud.google.com/secret-manager
+    category: secrets
+    licence: 'proprietary service'
+    status: active
+  crossplane:
+    name: 'Crossplane'
+    url: https://www.crossplane.io/
+    category: infrastructure-code
+    licence: 'Apache-2.0'
+    status: active
+  opentofu:
+    name: 'OpenTofu'
+    url: https://opentofu.org/
+    category: infrastructure-code
+    licence: 'MPL-2.0'
+    status: active
+  pulumi:
+    name: 'Pulumi'
+    url: https://www.pulumi.com/
+    category: infrastructure-code
+    licence: 'Apache-2.0; cloud service is commercial'
+    status: active
+  terraform:
+    name: 'Terraform'
+    url: https://developer.hashicorp.com/terraform
+    category: infrastructure-code
+    licence: 'BUSL-1.1; cloud service is commercial'
+    status: active
+  apache-iceberg:
+    name: 'Apache Iceberg'
+    url: https://iceberg.apache.org/
+    category: table-format
+    licence: 'Apache-2.0'
+    status: active
+  delta-lake:
+    name: 'Delta Lake'
+    url: https://delta.io/
+    category: table-format
+    licence: 'Apache-2.0'
+    status: active
+  d2-lang:
+    name: 'D2'
+    url: https://d2lang.com/
+    category: diagrams-as-code
+    licence: 'MPL-2.0'
+    status: active
+  plantuml:
+    name: 'PlantUML'
+    url: https://plantuml.com/
+    category: diagrams-as-code
+    licence: 'GPL-3.0 (other licences available)'
+    status: active
+  structurizr:
+    name: 'Structurizr'
+    url: https://structurizr.com/
+    category: diagrams-as-code
+    licence: 'Apache-2.0 tooling; hosted service is commercial'
+    status: active
