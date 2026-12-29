@@ -10,18 +10,33 @@ terms:
     full_name: Agent2Agent Protocol
   abac:
     term: ABAC
-    definition: 'Attribute-based access control: authorization decided by policies over attributes of
-      the subject, resource, action and context.'
+    definition: 'Attribute-based access control: authorization decided by policies over attributes of the
+      subject, resource, action and context.'
     source: book:SEC:7.1.2
     areas:
     - security
+    example:
+      source: book:SEC:7.1.2
+      text: Coarse business roles such as store manager, with attributes for store, region and device posture
+        evaluated by policy.
+    note: Usually combined with a few coarse roles rather than replacing them.
+    not_confused_with:
+    - rebac
+    reviewed: 2026-12-29
   abuse-case:
     term: Abuse case
-    definition: A description of how a feature can be misused for gain or harm, used to design limits
-      and invariants.
+    definition: A description of how a feature can be misused for gain or harm, used to design limits and
+      invariants.
     source: book:SEC:17.5.2
     areas:
     - security
+    example:
+      source: book:SEC:17.5.2
+      text: Single-use promotion codes could be redeemed in parallel; redemption was made atomic.
+    note: Misuse of a feature that works as designed, not exploitation of a defect.
+    broader:
+    - threat-model
+    reviewed: 2026-12-29
   acceptance-of-risk:
     term: Acceptance (of risk)
     definition: A recorded decision by an authorized person to carry a residual risk, with conditions
@@ -50,11 +65,17 @@ terms:
     - cloud-infrastructure
   account-takeover:
     term: Account takeover (ATO)
-    definition: The use of a customer's or employee's account by an attacker, usually after credential
-      stuffing, phishing or recovery abuse.
+    definition: The use of a customer's or employee's account by an attacker, usually after credential stuffing,
+      phishing or recovery abuse.
     source: book:SEC:8.2.1
     areas:
     - security
+    example:
+      source: book:SEC:8.2.1
+      text: Bot detection, breached password screening and risk-based step-up cut successful account takeovers
+        by 87% in a year.
+    note: Measured in confirmed fraud cases, not in blocked sign-ins.
+    reviewed: 2026-12-29
   account-vending:
     term: Account vending
     definition: The creation of new cloud accounts from a request through an automated pipeline, with guardrails inherited.
@@ -133,6 +154,13 @@ terms:
     areas:
     - security
     - cloud-infrastructure
+    example:
+      source: book:SEC:13.2.3
+      text: Admission required signed images from the internal registry and the Restricted Pod Security
+        Standard in all application namespaces.
+    note: Enforces at deployment what the pipeline already checked, so a skipped pipeline does not reach
+      production.
+    reviewed: 2026-12-29
   adoption:
     term: Adoption
     definition: Regular use of an AI function in the work for which it was intended, with a better result
@@ -235,6 +263,10 @@ terms:
     areas:
     - security
     - ai
+    note: The agent keeps its tools and rights but serves the attacker's objective; injected content is
+      the usual route.
+    broader:
+    - agent
   agent-identity:
     term: Agent identity
     definition: A technical identity of an agent, separate from the person who commissioned the run.
@@ -280,12 +312,12 @@ terms:
     reviewed: 2026-12-29
   agent-payment-mandate:
     term: Mandate (agent payment)
-    definition: A signed statement of what an agent may buy for a customer, with limits and an expiry
-      date.
+    definition: A signed statement of what an agent may buy for a customer, with limits and an expiry date.
     source: book:SEC:8.2.6
     areas:
     - security
     - ai
+    note: Lets a merchant check what the customer actually authorized an agent to buy.
   agent-registry:
     term: Agent registry
     definition: The list of all agents with their owner, identity, mandate, tools and effects, connected
@@ -325,6 +357,9 @@ terms:
     areas:
     - security
     - ai
+    note: Bridges the separation between sites that browsers normally keep, with one memory across pages.
+    broader:
+    - agent
   agentic-retrieval:
     term: Agentic retrieval
     definition: Search in which a model plans several queries, judges the results and searches again if
@@ -446,6 +481,13 @@ terms:
     areas:
     - security
     - ai
+    example:
+      source: book:SEC:20.2.1
+      text: The fifth shared platform provided a model gateway with three approved models, evaluation services
+        and curated retrieval.
+    note: Gives AI use one controlled path; direct access to external AI services is routed through it or
+      blocked.
+    reviewed: 2026-12-29
   ai-portfolio:
     term: AI portfolio
     definition: The set of all AI uses, managed together according to value, risk, cost and dependencies.
@@ -696,6 +738,13 @@ terms:
     source: book:SEC:21.1.1
     areas:
     - security
+    example:
+      source: book:SEC:21.1.1
+      text: Identities with a path to domain administration fell from 2,140 to 37.
+    note: A design stance that limits what a compromised component reaches; not a claim that breach is certain.
+    not_confused_with:
+    - defence-in-depth
+    reviewed: 2026-12-29
   assumption-list:
     term: Assumption list
     definition: The statements an agent has added where its task was silent, handed in for approval.
@@ -726,12 +775,28 @@ terms:
     source: book:SEC:4.4.2
     areas:
     - security
+    example:
+      source: book:SEC:4.4.2
+      text: 2,140 identities had a path to domain administrator rights, mainly through administrators logging
+        on to ordinary machines.
+    note: Chains identities and permissions as well as hosts and weaknesses.
+    not_confused_with:
+    - attack-surface-management
+    reviewed: 2026-12-29
   attack-surface-management:
     term: Attack surface management
     definition: Continuous discovery and assessment of an organization's internet-facing assets and exposures.
     source: book:SEC:19.4.4
     areas:
     - security
+    example:
+      source: book:SEC:19.4.4
+      text: External attack surface monitoring covered the retailer's 60 critical suppliers.
+    note: Looks at what is exposed from outside; attack path analysis looks at what an intruder can reach
+      inside.
+    not_confused_with:
+    - attack-path
+    reviewed: 2026-12-29
   attestation:
     term: Attestation
     definition: Evidence, produced by hardware or a platform, that a workload or device is what it claims
@@ -739,6 +804,10 @@ terms:
     source: book:SEC:9.2.2
     areas:
     - security
+    note: Proves what is running and where, so that credentials are released only to the right workload
+      or device.
+    not_confused_with:
+    - non-human-identity
   authenticator-assurance-level:
     term: AAL
     definition: 'Authenticator assurance level: the NIST SP 800-63 measure of confidence that the person
@@ -746,6 +815,14 @@ terms:
     source: book:SEC:6.2.2
     areas:
     - security
+    example:
+      source: book:SEC:6.2.2
+      text: AAL3 for administrators and payment-environment access, with device-bound passkeys on security
+        keys; AAL2 with platform passkeys for office staff.
+    note: Measures the sign-in; how well the person was proven at enrolment is the identity assurance level.
+    not_confused_with:
+    - identity-assurance-level
+    reviewed: 2026-12-29
   authoritative-source:
     term: Authoritative source
     definition: The system or document whose statement counts if several sources contradict each other.
@@ -833,6 +910,11 @@ terms:
     source: book:SEC:6.4.5
     areas:
     - security
+    example:
+      source: book:SEC:6.4.5
+      text: A BFF for the web checkout and the store back-office web application.
+    note: A security pattern for browser applications; not only an API tailored to one client.
+    reviewed: 2026-12-29
   background-agent:
     term: Background agent
     definition: An agent that starts by schedule or event and works without a waiting person.
@@ -934,6 +1016,8 @@ terms:
     source: book:SEC:17.2.3
     areas:
     - security
+    note: The most common API flaw; fixed by authorization checks on each object in the service, not at
+      the gateway.
   bounded-authority:
     term: Bounded authority
     definition: Rights, amounts and quantities that are enforced by components which the model cannot influence.
@@ -957,11 +1041,14 @@ terms:
     - governance-compliance
   break-glass-access:
     term: Break-glass access
-    definition: Emergency access used when normal privileged access fails, with sealed credentials, a
-      two-person rule and alerting.
+    definition: Emergency access used when normal privileged access fails, with sealed credentials, a two-person
+      rule and alerting.
     source: book:SEC:7.4.5
     areas:
     - security
+    note: Tested regularly; an emergency path that nobody has used fails when it is needed.
+    broader:
+    - pam
   bring-your-own-licence:
     term: Bring your own licence
     definition: The use, on cloud infrastructure, of software licences the enterprise already owns.
@@ -1001,6 +1088,14 @@ terms:
     areas:
     - security
     - architecture
+    example:
+      source: book:SEC:1.3.5
+      text: 'Online ordering: available (impact tolerance of 4 hours), accurate (no order at a wrong price),
+        confidential, private, auditable and recoverable.'
+    note: Written in business language so that owners can rank them; controls are traced back to them.
+    not_confused_with:
+    - sabsa
+    reviewed: 2026-12-29
   byol-acronym:
     term: BYOL
     definition: Bring your own licence
@@ -1055,12 +1150,15 @@ terms:
     reviewed: 2026-12-29
   casb:
     term: CASB
-    definition: 'Cloud access security broker: a service that discovers and controls the use of cloud
-      applications, now usually part of a security service edge.'
+    definition: 'Cloud access security broker: a service that discovers and controls the use of cloud applications,
+      now usually part of a security service edge.'
     source: book:SEC:10.4.2
     areas:
     - security
     - cloud-infrastructure
+    note: Now usually delivered as part of a security service edge.
+    broader:
+    - sse-acronym
   cascade:
     term: Cascade
     definition: An arrangement in which a small model answers first and a larger one only if the result
@@ -1098,6 +1196,11 @@ terms:
     areas:
     - security
     - architecture
+    example:
+      source: book:SEC:21.1.3
+      text: Each store was treated as a cell able to trade offline for 4 hours.
+    note: Limits the reach of a failure or a compromise to one partition.
+    reviewed: 2026-12-29
   central-assumption:
     term: Central assumption
     definition: The sentence on which an approval rests, and which must therefore be measured from the
@@ -1188,6 +1291,14 @@ terms:
     source: book:SEC:8.1
     areas:
     - security
+    example:
+      source: book:SEC:8.1
+      text: Separate web, app and loyalty accounts were moved to one customer identity, linked to the customer
+        registry.
+    note: Serves millions of customers with consent and fraud controls; workforce identity serves employees.
+    not_confused_with:
+    - identity-provider
+    reviewed: 2026-12-29
   circuit-breaker:
     term: Circuit breaker
     definition: A switch that stops calls to a failing dependency for a while.
@@ -1236,18 +1347,23 @@ terms:
     reviewed: 2026-12-29
   clean-recovery-room:
     term: Clean room (recovery)
-    definition: An isolated recovery environment in which systems are rebuilt and checked before they
-      return to production.
+    definition: An isolated recovery environment in which systems are rebuilt and checked before they return
+      to production.
     source: book:SEC:21.2.4
     areas:
     - security
+    not_confused_with:
+    - data-clean-room
+    note: Systems are rebuilt and checked there before returning, so recovery does not restore the attacker
+      too.
   clickfix:
     term: ClickFix
-    definition: A lure that asks a user to paste and run a command to fix a fake error or pass a fake
-      check, so that the user runs the attacker's code.
+    definition: A lure that asks a user to paste and run a command to fix a fake error or pass a fake check,
+      so that the user runs the attacker's code.
     source: book:SEC:13.5.1
     areas:
     - security
+    note: The user runs the attacker's command, so controls that inspect downloads do not see it.
   closing-question:
     term: Closing question
     definition: A yes-or-no question that can end the assessment of a proposal at once.
@@ -1300,6 +1416,11 @@ terms:
     areas:
     - security
     - cloud-infrastructure
+    example:
+      source: book:SEC:12.4.4
+      text: Seven recurring finding classes became pipeline checks and three became organization-wide guardrails.
+    note: Combines posture management, workload protection and entitlement analysis in one platform.
+    reviewed: 2026-12-29
   cobit-acronym:
     term: COBIT
     definition: Governance framework of ISACA for information and technology
@@ -1350,6 +1471,12 @@ terms:
     areas:
     - security
     - governance-compliance
+    example:
+      source: book:SEC:5.3.2
+      text: ISO/IEC 27001 Annex A as structural anchor, NIST CSF 2.0 for reporting, and detail from NIST
+        SP 800-53 and the CIS Controls.
+    note: Held as data, so one piece of evidence serves several assessments.
+    reviewed: 2026-12-29
   common-deadline:
     term: Common deadline
     definition: One point in time for a whole operation, passed on through all layers.
@@ -1382,6 +1509,9 @@ terms:
     areas:
     - security
     - governance-compliance
+    note: Recorded with an exception and an expiry; it treats the risk, not the wording of the requirement.
+    broader:
+    - control
   compensation:
     term: Compensation
     definition: Opposite actions that reverse the completed steps of a process when a later step fails.
@@ -1426,12 +1556,19 @@ terms:
     reviewed: 2026-12-28
   conduit:
     term: Conduit
-    definition: In IEC 62443, the defined communication path between two zones, with its own security
-      requirements.
+    definition: In IEC 62443, the defined communication path between two zones, with its own security requirements.
     source: book:SEC:18.2.1
     areas:
     - security
     - networking
+    example:
+      source: book:SEC:18.2.1
+      text: A distribution centre template with six zones behind an OT DMZ, each connection between them
+        a conduit.
+    not_confused_with:
+    - security-zone
+    note: Carries its own security requirements, like the zones it connects.
+    reviewed: 2026-12-29
   confidential-computing:
     term: Confidential computing
     definition: Processing data inside hardware-based trusted execution environments that protect it from
@@ -1440,6 +1577,11 @@ terms:
     areas:
     - security
     - cloud-infrastructure
+    example:
+      source: book:SEC:13.4.1
+      text: Partner data was encrypted under keys released only to the attested analysis workload.
+    note: Protects data in use from the host; it does not replace protection at rest and in transit.
+    reviewed: 2026-12-29
   configuration-drift:
     term: Drift
     definition: A difference between the configuration intended in code and the configuration actually running.
@@ -1481,11 +1623,12 @@ terms:
     reviewed: 2026-12-29
   consent-phishing:
     term: Consent phishing
-    definition: Tricking a user into granting a malicious application access through a genuine consent
-      screen.
+    definition: Tricking a user into granting a malicious application access through a genuine consent screen.
     source: book:SEC:6.5.2
     areas:
     - security
+    note: The consent screen is genuine; the application behind it is not, so password and MFA controls
+      do not help.
   container-storage-interface:
     term: 'Container Storage Interface'
     definition: 'Standard API through which Kubernetes asks storage drivers to create, attach and snapshot volumes.'
@@ -1515,11 +1658,17 @@ terms:
     - cloud-infrastructure
   content-security-policy:
     term: CSP
-    definition: 'Content security policy: a browser mechanism that restricts which scripts, frames and
-      connections a page may use.'
+    definition: 'Content security policy: a browser mechanism that restricts which scripts, frames and connections
+      a page may use.'
     source: book:SEC:17.3.2
     areas:
     - security
+    example:
+      source: book:SEC:17.3.2
+      text: Nonce-based CSP ran in report-only mode across the shop and was then enforced on checkout, account
+        and payment pages.
+    note: In this book CSP is the browser policy, not a cloud service provider.
+    reviewed: 2026-12-29
   context:
     term: Context
     definition: The complete input of a model for one call, measured in tokens.
@@ -1660,6 +1809,12 @@ terms:
     areas:
     - security
     - governance-compliance
+    example:
+      source: book:SEC:5.4.3
+      text: Monitoring was automated first for the 64 controls on the paths of the top scenarios; a year
+        later 74% of controls had automated evidence.
+    note: Tests the whole population instead of a sample.
+    reviewed: 2026-12-29
   contract-at-the-edge-of-the-model:
     term: Contract at the edge of the model
     definition: The form and properties that an output must have before the system may use it.
@@ -1854,12 +2009,21 @@ terms:
     source: book:SEC:4.4.1
     areas:
     - security
+    example:
+      source: book:SEC:4.4.1
+      text: 19 crown jewels, including the payment tokenization interface, the ERP, the cloud management
+        plane and the backup system.
+    note: Chosen by the harm of compromise, not by the value of the hardware or the data volume.
+    reviewed: 2026-12-29
   crypto-agility:
     term: Crypto-agility
     definition: The ability to replace algorithms, parameters and keys without redesigning systems.
     source: book:SEC:15.1.4
     areas:
     - security
+    note: Depends on knowing where cryptography is used; the inventory comes first.
+    not_confused_with:
+    - cryptographic-inventory
   crypto-shredding:
     term: Crypto-shredding
     definition: Making data unreadable by destroying the keys that encrypt it, used for deletion in streams
@@ -1868,13 +2032,19 @@ terms:
     areas:
     - security
     - data
+    note: Deletes by destroying keys, which reaches copies in streams and backups that cannot be edited.
   cryptographic-inventory:
     term: Cryptographic inventory
-    definition: The record of where algorithms, keys, certificates and libraries are used, with owners
-      and expiry.
+    definition: The record of where algorithms, keys, certificates and libraries are used, with owners and
+      expiry.
     source: book:SEC:15.1.1
     areas:
     - security
+    example:
+      source: book:SEC:15.1.1
+      text: The first inventory found about 38,000 certificates and 1,260 keys in cloud key services.
+    note: Built from several sources; no single scan finds everything.
+    reviewed: 2026-12-29
   cspm:
     term: CSPM
     definition: 'Cloud security posture management: continuous checking of cloud configurations against
@@ -1883,6 +2053,15 @@ terms:
     areas:
     - security
     - cloud-infrastructure
+    example:
+      source: book:SEC:12.4.1
+      text: The first scan reported about 11,000 findings; 12 critical rules were driven to zero in eight
+        weeks.
+    broader:
+    - cnapp
+    note: Finds misconfigurations after the fact; recurring findings become pipeline checks or organization
+      policies.
+    reviewed: 2026-12-29
   cumulative-limit:
     term: Cumulative limit
     definition: A limit on the sum of actions over time, persons and cases, and not only on the single action.
@@ -1924,6 +2103,14 @@ terms:
     areas:
     - security
     - data
+    example:
+      source: book:SEC:13.4.1
+      text: A joint analysis of loyalty data with a grocery partner ran in a confidential virtual machine;
+        only aggregated results left.
+    not_confused_with:
+    - clean-recovery-room
+    note: A privacy-enhancing technique for partner analysis.
+    reviewed: 2026-12-29
   data-contract:
     term: Data contract
     definition: An agreement between a data producer and its consumers on meaning, quality, freshness
@@ -1948,6 +2135,12 @@ terms:
     areas:
     - security
     - data
+    example:
+      source: book:SEC:14.2.3
+      text: DLP started in monitoring mode on email, the security service edge and the main collaboration
+        SaaS.
+    note: Starts in monitoring mode to learn real flows before blocking.
+    reviewed: 2026-12-29
   data-minimization-for-prompts:
     term: Data minimization for prompts
     definition: The principle that only data needed for the present step reach the model.
@@ -1974,6 +2167,14 @@ terms:
     areas:
     - security
     - data
+    example:
+      source: book:SEC:14.1.3
+      text: About 2,300 data stores scanned; personal data in 410, of which 37 were unregistered copies
+        of customer data.
+    note: Finds where sensitive data lives; DLP watches where it moves.
+    not_confused_with:
+    - data-loss-prevention
+    reviewed: 2026-12-29
   data-sovereignty:
     term: Data sovereignty
     definition: Control over where data is stored and processed, and who may access it.
@@ -2040,6 +2241,13 @@ terms:
     source: book:SEC:5.2.3
     areas:
     - security
+    example:
+      source: book:SEC:5.2.3
+      text: Store ransomware had strong prevention, weak detection on store servers and no tested restore.
+    note: Layers must be independent; two controls that fail together count as one.
+    not_confused_with:
+    - assume-breach
+    reviewed: 2026-12-29
   definition-of-done:
     term: Definition of done
     definition: The conditions under which a change counts as complete, for people and agents alike.
@@ -2203,6 +2411,14 @@ terms:
     areas:
     - security
     - data
+    example:
+      source: book:SEC:16.2.2
+      text: A differentially private statistics service for published reports, one of five patterns in the
+        retailer's guide.
+    note: A mathematical guarantee on published statistics, not a masking technique.
+    not_confused_with:
+    - pseudonymization
+    reviewed: 2026-12-29
   digital-sovereignty:
     term: Digital sovereignty
     definition: The ability to decide independently on data, systems and suppliers, even under legal or
@@ -2275,11 +2491,16 @@ terms:
         in high risk.'
   dpop:
     term: DPoP
-    definition: 'Demonstrating proof of possession: an OAuth mechanism that binds tokens to a key held
-      by the client.'
+    definition: 'Demonstrating proof of possession: an OAuth mechanism that binds tokens to a key held by
+      the client.'
     source: book:SEC:6.4.4
     areas:
     - security
+    example:
+      source: book:SEC:6.4.4
+      text: DPoP for the mobile application's calls to order and payment APIs.
+    note: Makes a stolen token useless without the client's key.
+    reviewed: 2026-12-29
   drift:
     term: Drift
     definition: A gradual change in data, behaviour or context that makes an earlier evaluation less valid.
@@ -2420,6 +2641,7 @@ terms:
     areas:
     - security
     - networking
+    note: Keeps cached decisions, so a site can keep working when the central service is unreachable.
   endpoint-management:
     term: Endpoint management
     definition: Central configuration, updating and securing of user devices across their lifecycle.
@@ -2509,12 +2731,18 @@ terms:
     - governance-compliance
   european-digital-identity-wallet:
     term: European Digital Identity Wallet
-    definition: An application provided under the revised eIDAS Regulation in which a person holds and
-      presents identity credentials with selective disclosure.
+    definition: An application provided under the revised eIDAS Regulation in which a person holds and presents
+      identity credentials with selective disclosure.
     source: book:SEC:8.5.6
     areas:
     - security
     - governance-compliance
+    example:
+      source: book:SEC:8.5.6
+      text: Wallet acceptance planned for proof of age and financing checks, storing only the result, the
+        issuer and the time.
+    note: The relying party stores results, not the attributes presented.
+    reviewed: 2026-12-29
   evaluation:
     term: Evaluation
     definition: Systematic testing of outputs against defined expectations, before release and in operation.
@@ -2707,6 +2935,12 @@ terms:
     areas:
     - security
     - governance-compliance
+    example:
+      source: book:SEC:4.2.2
+      text: The eight highest-rated scenarios were quantified; two of them accounted for most of the expected
+        annual loss.
+    note: Expresses risk as loss frequency and magnitude in money, with calibrated ranges.
+    reviewed: 2026-12-29
   fallback:
     term: Fallback
     definition: The way in which work continues when an AI system is wrong, limited or absent.
@@ -2728,6 +2962,7 @@ terms:
     source: book:SEC:6.3.5
     areas:
     - security
+    note: A profile of OAuth and OpenID Connect for high-value APIs, used beyond finance.
   fast-path:
     term: Fast path
     definition: An automatic route to approval for minimal uses, with a declaration, checks and later
@@ -3147,6 +3382,11 @@ terms:
     source: book:SEC:15.4.1
     areas:
     - security
+    example:
+      source: book:SEC:15.4.1
+      text: Customer and order data kept up to 10 years made the exposure real today.
+    note: Drives the urgency for data with a long shelf life, not for short-lived sessions.
+    reviewed: 2026-12-29
   headroom:
     term: 'Headroom'
     definition: 'Spare capacity kept above the expected peak to absorb forecast errors, failures and sudden spikes.'
@@ -3230,6 +3470,12 @@ terms:
     source: book:SEC:15.2.2
     areas:
     - security
+    example:
+      source: book:SEC:15.2.2
+      text: A dedicated HSM cluster held the private certificate authority keys, the identity provider's
+        signing keys and the tokenization keys.
+    note: Reserved for the keys whose loss would compromise everything below them.
+    reviewed: 2026-12-29
   hub-and-spoke:
     term: 'Hub and spoke'
     definition: 'A network model that connects many spoke networks, one per account or solution, to a central hub that provides transit and shared services.'
@@ -3251,6 +3497,9 @@ terms:
     source: book:SEC:15.4.3
     areas:
     - security
+    note: Secure if either the classical or the post-quantum algorithm holds, which eases the transition.
+    broader:
+    - post-quantum-cryptography
   hybrid-search:
     term: Hybrid search
     definition: Search by several methods in parallel, with their lists of hits merged into one.
@@ -3330,6 +3579,9 @@ terms:
     source: book:SEC:6.2.2
     areas:
     - security
+    note: Measures identity proofing at enrolment, not the strength of each later sign-in.
+    not_confused_with:
+    - authenticator-assurance-level
   identity-propagation:
     term: Identity propagation
     definition: Passing on who is acting, through application, gateway and tool to the system.
@@ -3350,6 +3602,12 @@ terms:
     source: book:SEC:6.1.2
     areas:
     - security
+    example:
+      source: book:SEC:6.1.2
+      text: After the acquisition the retailer ran three workforce directories, two identity providers and
+        11 trust relationships.
+    note: Authenticates and issues tokens; the directory holds the identities.
+    reviewed: 2026-12-29
   iga:
     term: IGA
     definition: 'Identity governance and administration: joiner, mover and leaver processes, access requests,
@@ -3357,6 +3615,11 @@ terms:
     source: book:SEC:7.3
     areas:
     - security
+    example:
+      source: book:SEC:7.3
+      text: 96 applications connected to the governance system, 61 through SCIM.
+    note: Governs who should have access; access management enforces it at sign-in.
+    reviewed: 2026-12-29
   iia-acronym:
     term: IIA
     definition: Institute of Internal Auditors
@@ -3385,6 +3648,13 @@ terms:
     areas:
     - security
     - cloud-infrastructure
+    example:
+      source: book:SEC:21.2.2
+      text: Cloud backups with retention locks in compliance mode for 35 days.
+    note: Also called an immutable copy; useful only if it is also isolated and restorable.
+    not_confused_with:
+    - recovery-vault
+    reviewed: 2026-12-29
   immutable-copy:
     term: Immutable copy
     definition: A backup that cannot be changed or deleted for a retention period, even by administrators.
@@ -3430,6 +3700,7 @@ terms:
     areas:
     - security
     - governance-compliance
+    note: Each has an impact tolerance that recovery is designed and tested against.
   incident-ai:
     term: Incident (AI)
     definition: An event in which an AI system caused or nearly caused harm, or acted outside its limits.
@@ -3620,12 +3891,17 @@ terms:
     reviewed: 2026-12-29
   key-risk-indicator:
     term: Key risk indicator (KRI)
-    definition: A measure that signals a change in the level of a risk, reported to executives and the
-      board.
+    definition: A measure that signals a change in the level of a risk, reported to executives and the board.
     source: book:SEC:23.1.2
     areas:
     - security
     - governance-compliance
+    example:
+      source: book:SEC:23.1.2
+      text: Eight indicators for the board scorecard, including identities with paths to domain administration
+        and measured recovery time.
+    note: Signals a change in risk; a performance indicator reports activity.
+    reviewed: 2026-12-29
   knowledge-graph:
     term: Knowledge graph
     definition: A store of objects and their named relationships, such as product, ingredient, supplier
@@ -3736,6 +4012,13 @@ terms:
     source: book:SEC:16.1.2
     areas:
     - security
+    example:
+      source: book:SEC:16.1.2
+      text: LINDDUN categories were applied in the same session as the security categories.
+    note: Privacy threats beside security threats in one threat model.
+    broader:
+    - threat-model
+    reviewed: 2026-12-29
   lineage:
     term: Lineage
     definition: The record of the sources and steps from which a data set, an index, a model or an answer
@@ -3965,6 +4248,13 @@ terms:
     areas:
     - security
     - networking
+    example:
+      source: book:SEC:11.1.3
+      text: Applied first to the 19 crown jewels.
+    note: Started where the harm is greatest, not across the whole estate at once.
+    broader:
+    - security-zone
+    reviewed: 2026-12-29
   microvm:
     term: 'MicroVM'
     definition: 'A lightweight virtual machine with a minimal device model that starts in a fraction of a second and gives each workload its own kernel.'
@@ -3986,14 +4276,16 @@ terms:
     - cloud-infrastructure
   minimum-viable-company:
     term: Minimum viable company
-    definition: The smallest set of services and infrastructure the enterprise needs to keep trading after a destructive attack.
+    definition: The smallest set of services and infrastructure the enterprise needs to keep trading after
+      a destructive attack.
     source: book:ECS:19.3.4
     areas:
     - security
     - governance-compliance
     book_definitions:
-      SEC: The smallest set of services, data and people the organization needs to keep operating after a severe
-        attack.
+      SEC: The smallest set of services, data and people the organization needs to keep operating after
+        a severe attack.
+    abbreviation: MVC
   ml-acronym:
     term: ML
     definition: Machine learning
@@ -4076,6 +4368,7 @@ terms:
     areas:
     - security
     - ai
+    note: Steals what a model can do through its answers, without access to the weights.
   model-fallback:
     term: Model fallback
     definition: A different model that takes over the tasks of the first and has been tested for exactly
@@ -4117,6 +4410,11 @@ terms:
     areas:
     - security
     - ai
+    example:
+      source: book:SEC:20.2.1
+      text: Direct access to external AI services was routed through the gateway or blocked.
+    note: The single path for model calls, where authentication, guardrails, logging and quotas apply.
+    reviewed: 2026-12-29
   model-judge:
     term: Model judge
     definition: A language model that assesses the outputs of another system according to a written criterion.
@@ -4148,6 +4446,11 @@ terms:
     source: book:SEC:9.4.4
     areas:
     - security
+    example:
+      source: book:SEC:9.4.4
+      text: Workload certificates lived 24 hours and renewed at half their lifetime.
+    note: Authenticates both sides; short-lived certificates make it manageable at scale.
+    reviewed: 2026-12-29
   multi-cloud:
     term: Multi-cloud
     definition: The use of more than one cloud provider; in its active form, the same workload runs on several providers at once.
@@ -4179,6 +4482,7 @@ terms:
     areas:
     - security
     - networking
+    note: Admits devices to a segment by identity and posture, which matters where users share devices.
   near-miss:
     term: Near miss
     definition: An event that could have caused harm and did not, reported for the sake of learning.
@@ -4258,6 +4562,13 @@ terms:
     source: book:SEC:9.1.1
     areas:
     - security
+    example:
+      source: book:SEC:9.1.1
+      text: About 9,400 non-human identities; 31% had no identifiable owner.
+    note: Outnumber people; ownership is the first gap to close.
+    not_confused_with:
+    - workload-identity
+    reviewed: 2026-12-29
   notified-body:
     term: Notified body
     definition: An independent organization designated by a Member State to assess the conformity of certain
@@ -4309,11 +4620,16 @@ terms:
     - cloud-infrastructure
   operational-technology:
     term: OT
-    definition: 'Operational technology: systems that monitor and control physical processes, such as
-      warehouse automation and building management.'
+    definition: 'Operational technology: systems that monitor and control physical processes, such as warehouse
+      automation and building management.'
     source: book:SEC:18.1.2
     areas:
     - security
+    example:
+      source: book:SEC:18.1.2
+      text: About 1,150 devices per distribution centre beyond tills, terminals and handhelds.
+    note: Safety and availability come before confidentiality.
+    reviewed: 2026-12-29
   orchestrator:
     term: Orchestrator
     definition: A main agent that divides a task and combines the results of others.
@@ -4334,6 +4650,12 @@ terms:
     areas:
     - security
     - governance-compliance
+    example:
+      source: book:SEC:22.3.1
+      text: The control catalogue and baselines were expressed in OSCAL, and platforms published component
+        definitions.
+    note: Makes controls and evidence exchangeable as data.
+    reviewed: 2026-12-29
   outcome-indicator:
     term: Outcome indicator
     definition: A measure of a result that matters to the business, as distinct from an activity indicator that measures work done.
@@ -4364,11 +4686,18 @@ terms:
     full_name: Open Worldwide Application Security Project
   p2pe:
     term: P2PE
-    definition: 'Point-to-point encryption: card data encrypted in a validated terminal and decrypted
-      only by the payment provider.'
+    definition: 'Point-to-point encryption: card data encrypted in a validated terminal and decrypted only
+      by the payment provider.'
     source: book:SEC:18.3.2
     areas:
     - security
+    example:
+      source: book:SEC:18.3.2
+      text: About 1,600 PTS-approved terminals with a validated P2PE solution.
+    note: Keeps card data out of store systems, which narrows PCI DSS scope.
+    not_confused_with:
+    - tokenization
+    reviewed: 2026-12-29
   package-hallucination:
     term: Package hallucination
     definition: A dependency that a model invents and that an attacker may register.
@@ -4393,11 +4722,16 @@ terms:
     reviewed: 2026-12-29
   pam:
     term: PAM
-    definition: 'Privileged access management: vaulting, brokering, just-in-time elevation and session
-      control for privileged accounts.'
+    definition: 'Privileged access management: vaulting, brokering, just-in-time elevation and session control
+      for privileged accounts.'
     source: book:SEC:7.4.3
     areas:
     - security
+    example:
+      source: book:SEC:7.4.3
+      text: 1,900 privileged credentials vaulted after discovery found nearly three times the expected number.
+    note: Replaces standing rights with elevation just in time.
+    reviewed: 2026-12-29
   parallel-comparison:
     term: Parallel comparison
     definition: 'Shadow operation during a replacement: old and new run side by side, and their results
@@ -4420,12 +4754,16 @@ terms:
     source: book:SEC:6.2.3
     areas:
     - security
+    note: Bound to the site, so a fake site cannot relay it.
+    broader:
+    - phishing-resistant-authentication
   patch-wave:
     term: Patch wave
     definition: A period in which many urgent updates arrive at once.
     source: book:SEC:13.1.6
     areas:
     - security
+    note: Planned for with pre-approved emergency changes, not with ordinary patch service levels.
   path-diversity:
     term: Diversity
     definition: 'The property of a site''s links not sharing the same failure points, such as a cable route, exchange or provider.'
@@ -4457,18 +4795,30 @@ terms:
       AIS: A named structure of parts that solves a recurring task, with its conditions, weaknesses and checks.
   paved-road:
     term: Paved road
-    definition: A supported, secure-by-default way to build or run something, offered as a platform or
-      template.
+    definition: A supported, secure-by-default way to build or run something, offered as a platform or template.
     source: book:SEC:2.3.3
     areas:
     - security
     - architecture
+    example:
+      source: book:SEC:2.3.3
+      text: Tier 3 initiatives completed a checklist against the paved roads, with champions signing off.
+    note: Close to the golden path; this book stresses its secure defaults.
+    not_confused_with:
+    - golden-path
+    reviewed: 2026-12-29
   paw:
     term: PAW
     definition: 'Privileged access workstation: a dedicated, hardened device used only for administration.'
     source: book:SEC:7.4.2
     areas:
     - security
+    example:
+      source: book:SEC:7.4.2
+      text: All top-tier administration moved to 42 privileged access workstations.
+    broader:
+    - privilege-tiering
+    reviewed: 2026-12-29
   pdp-and-pep:
     term: PDP and PEP
     definition: 'Policy decision point and policy enforcement point: the components that decide and enforce
@@ -4476,6 +4826,11 @@ terms:
     source: book:SEC:7.2.1
     areas:
     - security
+    example:
+      source: book:SEC:7.2.1
+      text: The new refund policy ran in shadow mode for four weeks before enforcement.
+    note: Separates the decision from enforcement, so policy changes without code changes.
+    reviewed: 2026-12-29
   permitted-act:
     term: Permitted act
     definition: 'What may be done with a source: read, search, summarize or quote.'
@@ -4490,6 +4845,11 @@ terms:
     source: book:SEC:6.2.3
     areas:
     - security
+    example:
+      source: book:SEC:6.2.3
+      text: After 18 months, 93% of workforce sign-ins were phishing-resistant.
+    note: One-time codes and push approvals are not phishing-resistant.
+    reviewed: 2026-12-29
   pinned-version:
     term: Pinned version
     definition: An exact version of a model or tool that changes only by a deliberate decision.
@@ -4507,6 +4867,12 @@ terms:
     source: book:SEC:15.3
     areas:
     - security
+    example:
+      source: book:SEC:15.3
+      text: An offline root and three issuing authorities for workloads, devices and users, with keys in
+        HSMs.
+    note: A separately rooted hierarchy keeps code signing apart from everyday certificates.
+    reviewed: 2026-12-29
   placement-policy:
     term: Placement policy
     definition: 'The rules that decide where each type of workload runs: defaults, tests, exceptions and records.'
@@ -4587,17 +4953,21 @@ terms:
     - governance-compliance
   post-quantum-algorithms:
     term: ML-KEM, ML-DSA, SLH-DSA
-    definition: The post-quantum key encapsulation and signature algorithms standardized in FIPS 203,
-      204 and 205.
+    definition: The post-quantum key encapsulation and signature algorithms standardized in FIPS 203, 204
+      and 205.
     source: book:SEC:15.4.2
     areas:
     - security
+    broader:
+    - post-quantum-cryptography
+    note: Standardized by NIST in 2024 as FIPS 203, 204 and 205.
   post-quantum-cryptography:
     term: Post-quantum cryptography (PQC)
     definition: Public-key algorithms believed secure against quantum computers.
     source: book:SEC:15.4
     areas:
     - security
+    note: Replaces public-key algorithms; symmetric encryption mostly needs longer keys only.
   power-usage-effectiveness:
     term: Power usage effectiveness
     definition: 'The ratio of a data centre''s total energy use to the energy used by its IT equipment.'
@@ -4677,11 +5047,16 @@ terms:
     - cloud-infrastructure
   privilege-tiering:
     term: Tiering (privilege)
-    definition: Separating administrative identities and devices by the control planes they manage, so
-      that lower tiers cannot reach higher ones.
+    definition: Separating administrative identities and devices by the control planes they manage, so that
+      lower tiers cannot reach higher ones.
     source: book:SEC:7.4.1
     areas:
     - security
+    example:
+      source: book:SEC:7.4.1
+      text: Three privilege tiers, with top-tier activation approved by a second administrator.
+    note: Stops a compromised lower tier from reaching the control planes above it.
+    reviewed: 2026-12-29
   probabilistic-forecast:
     term: Probabilistic forecast
     definition: A forecast that gives a range or several quantiles instead of one value.
@@ -4806,12 +5181,18 @@ terms:
     reviewed: 2026-12-29
   protect-surface:
     term: Protect surface
-    definition: In zero trust, a small set of critical data, applications, assets and services around
-      which controls are designed first.
+    definition: In zero trust, a small set of critical data, applications, assets and services around which
+      controls are designed first.
     source: book:SEC:10.5.1
     areas:
     - security
     - networking
+    example:
+      source: book:SEC:10.5.1
+      text: 'Four protect surfaces in the first year: payment and refunds, privileged administration, the
+        customer data product and the ERP.'
+    note: Small and critical by design; zero trust starts there rather than with the whole network.
+    reviewed: 2026-12-29
   protective-dns:
     term: Protective DNS
     definition: Name resolution that blocks known malicious domains and logs queries for security monitoring.
@@ -4868,6 +5249,10 @@ terms:
     areas:
     - security
     - data
+    note: Pseudonymized data is still personal data under the GDPR.
+    not_confused_with:
+    - tokenization
+    - differential-privacy
   pue-acronym:
     term: PUE
     definition: Power usage effectiveness
@@ -4889,6 +5274,11 @@ terms:
     source: book:SEC:21.5.3
     areas:
     - security
+    example:
+      source: book:SEC:21.5.3
+      text: A yearly exercise emulated the ransomware chain from a supplier laptop.
+    note: Results update the ratings of controls directly.
+    reviewed: 2026-12-29
   qms-acronym:
     term: QMS
     definition: Quality management system
@@ -5002,6 +5392,14 @@ terms:
     source: book:SEC:7.1.3
     areas:
     - security
+    example:
+      source: book:SEC:7.1.3
+      text: Household accounts and shared shopping lists in the customer application were authorized by
+        relationships.
+    note: Fits objects shared between people, where roles and attributes cannot express who owns what.
+    not_confused_with:
+    - abac
+    reviewed: 2026-12-29
   rebuild-test:
     term: Service rebuild test
     definition: A test that redeploys an important service in an alternative environment and checks that it works.
@@ -5055,6 +5453,12 @@ terms:
     source: book:SEC:21.2.3
     areas:
     - security
+    example:
+      source: book:SEC:21.2.3
+      text: The minimum viable company's central systems were restored in about 22 hours using only vault
+        assets.
+    note: Holds what is needed to rebuild, under its own identity, not only data copies.
+    reviewed: 2026-12-29
   red-line:
     term: Red line
     definition: A use that the enterprise will not pursue, whatever its value.
@@ -5110,6 +5514,13 @@ terms:
     areas:
     - security
     - architecture
+    example:
+      source: book:SEC:3.5.1
+      text: Four initiative types accounted for 70% of tier 1 and tier 2 reviews; each received one reference
+        architecture.
+    broader:
+    - reference-architecture
+    reviewed: 2026-12-29
   refresh-cycle:
     term: Refresh cycle
     definition: The expected life of a hardware type before it is replaced.
@@ -5422,12 +5833,18 @@ terms:
     - harness
   sabsa:
     term: SABSA
-    definition: A business-driven method for security architecture that derives controls from business
-      attributes across layers.
+    definition: A business-driven method for security architecture that derives controls from business attributes
+      across layers.
     source: book:SEC:3.1
     areas:
     - security
     - architecture
+    example:
+      source: book:SEC:3.1
+      text: SABSA was used only for the six important business services, each with an attribute profile
+        of nine to thirteen attributes.
+    note: Can be applied to the services that matter most rather than to the whole estate.
+    reviewed: 2026-12-29
   safe-state:
     term: Safe state
     definition: The condition in which a system causes no harm, even if it no longer fulfils its task.
@@ -5477,6 +5894,8 @@ terms:
     source: book:SEC:19.1.5
     areas:
     - security
+    note: Requested from suppliers so that a new vulnerability can be traced to the products that contain
+      it.
   scim:
     term: SCIM
     definition: 'System for Cross-domain Identity Management: the standard API for provisioning and deprovisioning
@@ -5484,6 +5903,11 @@ terms:
     source: book:SEC:7.3.5
     areas:
     - security
+    example:
+      source: book:SEC:7.3.5
+      text: 61 of the 96 governed applications were provisioned and deprovisioned through SCIM.
+    note: Without it, leavers stay active in applications that keep their own accounts.
+    reviewed: 2026-12-29
   screen-operating-agent:
     term: Screen-operating agent
     definition: An agent that reads a user interface and acts through mouse, keyboard or browser.
@@ -5517,6 +5941,11 @@ terms:
     source: book:SEC:9.3.2
     areas:
     - security
+    example:
+      source: book:SEC:9.3.2
+      text: Secret scanning found 412 secrets in repositories and images, 37 of them valid production credentials.
+    note: The last step of the elimination hierarchy, after workload identity and dynamic credentials.
+    reviewed: 2026-12-29
   security-architecture:
     term: Security architecture
     definition: 'The design of the controls an organization relies on: which risks they treat, where they
@@ -5525,13 +5954,23 @@ terms:
     areas:
     - security
     - architecture
+    example:
+      source: book:SEC:1.1.1
+      text: Before the programme it was a list of 27 security products and no catalogue of security services.
+    note: A design of controls tied to risks, not a list of products.
+    reviewed: 2026-12-29
   security-champion:
     term: Security champion
-    definition: A member of a delivery team who spends part of their time on security and is the first
-      point of contact for the practice.
+    definition: A member of a delivery team who spends part of their time on security and is the first point
+      of contact for the practice.
     source: book:SEC:2.2.3
     areas:
     - security
+    example:
+      source: book:SEC:2.2.3
+      text: 22 champions spent 10% of their time on the role and handled 64% of design questions.
+    note: Part of a delivery team, not of the security team.
+    reviewed: 2026-12-29
   security-debt:
     term: Security debt
     definition: Known gaps between the security architecture as built and the target, recorded with risk,
@@ -5540,13 +5979,23 @@ terms:
     areas:
     - security
     - governance-compliance
+    example:
+      source: book:SEC:2.5.1
+      text: 63 items grouped into nine root causes; three of them accounted for 38 items.
+    note: Recorded with risk, interest and a repayment plan, and repaid best with change already planned.
+    reviewed: 2026-12-29
   security-level:
     term: Security level (SL)
-    definition: In IEC 62443, the target strength of protection of a zone or conduit against attackers
-      of increasing capability.
+    definition: In IEC 62443, the target strength of protection of a zone or conduit against attackers of
+      increasing capability.
     source: book:SEC:18.2.2
     areas:
     - security
+    example:
+      source: book:SEC:18.2.2
+      text: Target SL 2 and SL 3 for the control zones of automated sorting and storage.
+    note: Set per zone and conduit against attackers of increasing capability.
+    reviewed: 2026-12-29
   security-service:
     term: Security service
     definition: A reusable security capability, such as identity and access or key management, provided
@@ -5555,6 +6004,11 @@ terms:
     areas:
     - security
     - architecture
+    example:
+      source: book:SEC:1.4.4
+      text: A catalogue of eight shared security services, each with an owner and a service level.
+    note: Provided once and reused, instead of each system building its own.
+    reviewed: 2026-12-29
   security-zone:
     term: Zone
     definition: A group of systems with similar risk, function and trust, separated from others by enforcement
@@ -5563,6 +6017,14 @@ terms:
     areas:
     - security
     - networking
+    example:
+      source: book:SEC:11.1.1
+      text: Nine zones for data centres and clouds, and a site template with seven segments for stores and
+        distribution centres.
+    not_confused_with:
+    - availability-zone
+    note: A trust grouping; not a cloud availability zone.
+    reviewed: 2026-12-29
   segment:
     term: Segment
     definition: A group of cases with common properties, such as a topic, a language or a country, that
@@ -5581,6 +6043,7 @@ terms:
     source: book:SEC:7.3.4
     areas:
     - security
+    note: Checked when access is granted and in reviews, not only by role design.
   service-level:
     term: Service level
     definition: The share of requests that receive a usable result within the agreed time.
@@ -5643,6 +6106,12 @@ terms:
     areas:
     - security
     - cloud-infrastructure
+    example:
+      source: book:SEC:19.2.1
+      text: 'The first scan found 63 shadow SaaS services: 22 sanctioned, 29 replaced by approved services
+        and 12 blocked.'
+    note: Most of it is sanctioned or replaced once found; blocking is the smaller share.
+    reviewed: 2026-12-29
   shared-responsibility-model:
     term: 'Shared responsibility model'
     definition: 'The division of tasks between a cloud provider and its customer for each service, from facilities and platform to data, identity and configuration.'
@@ -5828,11 +6297,17 @@ terms:
     - cloud-infrastructure
   spiffe:
     term: SPIFFE
-    definition: 'Secure Production Identity Framework for Everyone: a standard for workload identities
-      across platforms.'
+    definition: 'Secure Production Identity Framework for Everyone: a standard for workload identities across
+      platforms.'
     source: book:SEC:9.2.4
     areas:
     - security
+    example:
+      source: book:SEC:9.2.4
+      text: A SPIFFE-based identity system across the container platform, the data centre and the store
+        enclave gateways.
+    note: One identity scheme for workloads across platforms.
+    reviewed: 2026-12-29
   spine-leaf:
     term: 'Spine-leaf'
     definition: 'A network topology in which every leaf switch connects to every spine switch, giving equal paths between any two servers.'
@@ -5873,6 +6348,14 @@ terms:
     areas:
     - security
     - cloud-infrastructure
+    example:
+      source: book:SEC:19.2.2
+      text: SSPM covered the 12 largest SaaS services.
+    note: Checks SaaS settings and connected applications; cloud posture management checks infrastructure
+      accounts.
+    not_confused_with:
+    - cspm
+    reviewed: 2026-12-29
   stage-gate:
     term: Stage gate
     definition: A moment at which a use continues, changes or stops, based on agreed evidence.
@@ -5946,19 +6429,23 @@ terms:
     reviewed: 2026-12-29
   statement-of-applicability:
     term: Statement of applicability
-    definition: The document that lists the chosen controls of a management system and justifies each
-      inclusion and exclusion.
+    definition: The document that lists the chosen controls of a management system and justifies each inclusion
+      and exclusion.
     source: book:AIG:10.3.2
     areas:
     - governance-compliance
     book_definitions:
       SEC: The ISO/IEC 27001 document that lists the Annex A controls, whether they apply and why.
+    abbreviation: SoA
   step-up-authentication:
     term: Step-up authentication
     definition: Requiring stronger or fresher authentication for a risky action.
     source: book:SEC:6.2.4
     areas:
     - security
+    note: Asks for stronger or fresher proof only where the action is risky.
+    not_confused_with:
+    - step-up-confirmation
   step-up-confirmation:
     term: Step-up confirmation
     definition: A renewed, independent proof from the person before a critical action.
@@ -6199,6 +6686,11 @@ terms:
     source: book:SEC:4.3
     areas:
     - security
+    example:
+      source: book:SEC:4.3
+      text: Threat models of six services were composed at 14 shared components into one estate map.
+    note: Composing models exposes assumptions that each one makes about the others.
+    reviewed: 2026-12-29
   three-lines-model:
     term: Three lines model
     definition: The distinction between managing risk, supporting and challenging it, and assuring independently.
@@ -6260,6 +6752,11 @@ terms:
     source: book:SEC:6.3.4
     areas:
     - security
+    example:
+      source: book:SEC:6.3.4
+      text: Token exchange for calls between order, payment and customer services.
+    note: Each hop gets a token for its own audience, recording on whose behalf it acts.
+    reviewed: 2026-12-29
   tokenization:
     term: Tokenization
     definition: Replacing a sensitive value with a token that has no exploitable meaning, with a controlled
@@ -6268,6 +6765,14 @@ terms:
     areas:
     - security
     - data
+    example:
+      source: book:SEC:14.4.1
+      text: Discovery still found card numbers in 9 places, including the contact centre's ticketing tool.
+    note: Recovering the value requires the controlled token service.
+    not_confused_with:
+    - pseudonymization
+    - p2pe
+    reviewed: 2026-12-29
   tool:
     term: Tool
     definition: A named function with parameters that a model can propose to call.
@@ -6370,6 +6875,11 @@ terms:
     areas:
     - security
     - networking
+    example:
+      source: book:SEC:4.3.1
+      text: Three service models assumed the integration platform authenticated every caller; it did not.
+    note: Where controls are placed; an unmarked boundary hides an assumption.
+    reviewed: 2026-12-29
   trust-zone:
     term: Trust zone
     definition: A class of content or components according to how far their origin can be trusted.
@@ -6535,6 +7045,12 @@ terms:
     areas:
     - security
     - networking
+    example:
+      source: book:SEC:11.3.2
+      text: API discovery found 63 exposed endpoints not in the API catalogue; 41 were retired.
+    note: Combines a web application firewall, API protection, bot management and DDoS mitigation at the
+      edge.
+    reviewed: 2026-12-29
   warm-alternative:
     term: Warm alternative
     definition: A second model that carries a small share of real traffic, so that a switch is possible
@@ -6623,6 +7139,13 @@ terms:
     areas:
     - security
     - networking
+    example:
+      source: book:SEC:10.1.1
+      text: One logical policy decision service for workforce access, fed by eight signals.
+    note: Decides each request on identity, device and context, not on network location.
+    not_confused_with:
+    - zero-trust-network-access
+    reviewed: 2026-12-29
   zero-trust-network-access:
     term: Zero trust network access
     definition: 'Access granted to specific applications, not to networks, after the user''s identity and device are verified.'
