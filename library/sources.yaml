@@ -60,6 +60,23 @@ sources:
     kind: framework
     citation: 'Amazon Web Services. *AWS Well-Architected Framework: Machine Learning Lens*.'
     title: 'AWS Well-Architected Framework: Machine Learning Lens'
+  ansi-tia-942:
+    kind: standard
+    citation: 'Telecommunications Industry Association. ANSI/TIA-942-C, *Telecommunications Infrastructure Standard for Data Centers*. 2024.'
+    year: 2024
+    title: Telecommunications Infrastructure Standard for Data Centers
+    url: https://tiaonline.org/products-and-services/tia942certification/
+  aws-cloud-adoption-framework:
+    kind: framework
+    citation: 'Amazon Web Services. *AWS Cloud Adoption Framework (AWS CAF)*. Consulted December 2026.'
+    year: 2026
+    title: AWS Cloud Adoption Framework (AWS CAF)
+    url: https://aws.amazon.com/cloud-adoption-framework/
+  axelos-itil-4:
+    kind: framework
+    citation: 'AXELOS. *ITIL 4: Foundation*, ITIL 4 edition. TSO, 2019.'
+    year: 2019
+    title: 'ITIL 4: Foundation'
   bainbridge-1983-ironies-automation:
     kind: article
     citation: Bainbridge, L. "Ironies of Automation". *Automatica*, 19(6), 1983.
@@ -104,6 +121,11 @@ sources:
     title: 'General purpose technologies: ''Engines of growth''?'
     aliases:
     - Timothy Bresnahan and Manuel Trajtenberg
+  briggs-2017-enterprise-cloud-strategy:
+    kind: book
+    citation: 'Briggs, B. and Kassner, E. *Enterprise Cloud Strategy*, 2nd edition. Microsoft Press, 2017.'
+    year: 2017
+    title: Enterprise Cloud Strategy
   brown-c4-model-visualising:
     kind: framework
     citation: Brown, S. *The C4 Model for Visualising Software Architecture*. c4model.com.
@@ -296,6 +318,11 @@ sources:
     title: Artificial Intelligence — Quality Management System for EU AI Act Regulatory Purposes
     aliases:
     - EN 18286
+  en-50600:
+    kind: standard
+    citation: 'CENELEC. EN 50600 series, *Information Technology — Data Centre Facilities and Infrastructures* (also ISO/IEC 22237 series).'
+    title: Information Technology — Data Centre Facilities and Infrastructures
+    url: https://www.cenelec.eu/
   etsi-en-304-223:
     kind: standard
     citation: ETSI EN 304 223 V2.1.1. *Securing Artificial Intelligence (SAI); Baseline Cyber Security
@@ -320,6 +347,11 @@ sources:
     label: Directive (EU) 2019/882
     year: 2019
     url: https://eur-lex.europa.eu/eli/dir/2019/882/oj
+  eu-directive-2022-2464:
+    kind: law
+    citation: Directive (EU) 2022/2464 of the European Parliament and of the Council of 14 December 2022 as regards corporate sustainability reporting (CSRD).
+    year: 2022
+    url: https://eur-lex.europa.eu/eli/dir/2022/2464/oj
   eu-directive-2022-2555:
     kind: law
     citation: Directive (EU) 2022/2555 on measures for a high common level of cybersecurity across the
@@ -327,6 +359,11 @@ sources:
     label: Directive (EU) 2022/2555
     year: 2022
     url: https://eur-lex.europa.eu/eli/dir/2022/2555/oj
+  eu-directive-2023-1791:
+    kind: law
+    citation: Directive (EU) 2023/1791 of the European Parliament and of the Council of 13 September 2023 on energy efficiency (Energy Efficiency Directive).
+    year: 2023
+    url: https://eur-lex.europa.eu/eli/dir/2023/1791/oj
   eu-directive-2024-2853:
     kind: law
     citation: Directive (EU) 2024/2853 on liability for defective products. 2024.
@@ -354,6 +391,11 @@ sources:
     year: 2023
     title: Data Act
     url: https://eur-lex.europa.eu/eli/reg/2023/2854/oj
+  eu-regulation-2024-1364:
+    kind: law
+    citation: Commission Delegated Regulation (EU) 2024/1364 of 14 March 2024 on the first phase of the establishment of a common Union rating scheme for data centres.
+    year: 2024
+    url: https://eur-lex.europa.eu/eli/reg_del/2024/1364/oj
   eu-regulation-2024-1689:
     kind: law
     citation: Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial
@@ -438,6 +480,12 @@ sources:
       2026.
     year: 2026
     title: Proposal for a Cloud and AI Development Act
+  european-commission-cloud-sovereignty-framework:
+    kind: framework
+    citation: 'European Commission. *Cloud Sovereignty Framework*. Directorate-General for Digital Services, 2025-2026 (used in the Cloud III dynamic purchasing system).'
+    year: 2025
+    title: Cloud Sovereignty Framework
+    url: https://commission.europa.eu/news-and-media/news/sovereign-cloud-framework-explained-2026-06-01_en
   european-union-2002-directive-2002-14:
     kind: framework
     citation: European Union. *Directive 2002/14/EC Establishing a General Framework for Informing and
@@ -520,6 +568,25 @@ sources:
     citation: Gebru, T. et al. "Datasheets for Datasets". *Communications of the ACM*, 64(12), 2021.
     year: 2021
     title: Datasheets for Datasets
+  ghg-protocol-corporate-standard:
+    kind: standard
+    citation: 'World Resources Institute and World Business Council for Sustainable Development. *The Greenhouse Gas Protocol: A Corporate Accounting and Reporting Standard*, revised edition. 2004.'
+    year: 2004
+    title: 'The Greenhouse Gas Protocol: A Corporate Accounting and Reporting Standard'
+    url: https://ghgprotocol.org/corporate-standard
+  ghg-protocol-scope-2-guidance:
+    kind: standard
+    citation: 'Sotos, M. *GHG Protocol Scope 2 Guidance*. World Resources Institute, 2015.'
+    label: Sotos, M
+    year: 2015
+    title: GHG Protocol Scope 2 Guidance
+    url: https://ghgprotocol.org/scope-2-guidance
+  google-cloud-adoption-framework:
+    kind: framework
+    citation: 'Google Cloud. *Google Cloud Adoption Framework*. Consulted December 2026.'
+    year: 2026
+    title: Google Cloud Adoption Framework
+    url: https://cloud.google.com/adoption-framework
   google-cloud-well-architected-framework:
     kind: framework
     citation: 'Google Cloud. *Well-Architected Framework: AI and ML Perspective*. Google Cloud documentation.'
@@ -631,6 +698,41 @@ sources:
     year: 2018
     title: Risk Management — Guidelines
     url: https://www.iso.org/standard/31000
+  iso-iec-19086-1:
+    kind: standard
+    citation: 'ISO/IEC 19086-1:2016. *Information Technology — Cloud Computing — Service Level Agreement (SLA) Framework — Part 1: Overview and Concepts*.'
+    label: 'ISO/IEC 19086-1:2016'
+    year: 2016
+    title: 'Information Technology — Cloud Computing — Service Level Agreement (SLA) Framework — Part 1: Overview and Concepts'
+    url: https://www.iso.org/standard/67545.html
+  iso-iec-19770-1:
+    kind: standard
+    citation: 'ISO/IEC 19770-1:2017. *Information Technology — IT Asset Management — Part 1: IT Asset Management Systems — Requirements*.'
+    label: 'ISO/IEC 19770-1:2017'
+    year: 2017
+    title: 'Information Technology — IT Asset Management — Part 1: IT Asset Management Systems — Requirements'
+    url: https://www.iso.org/standard/68531.html
+  iso-iec-20000-1:
+    kind: standard
+    citation: 'ISO/IEC 20000-1:2018. *Information Technology — Service Management — Part 1: Service Management System Requirements*.'
+    label: 'ISO/IEC 20000-1:2018'
+    year: 2018
+    title: 'Information Technology — Service Management — Part 1: Service Management System Requirements'
+    url: https://www.iso.org/standard/70636.html
+  iso-iec-21031:
+    kind: standard
+    citation: 'ISO/IEC 21031:2024. *Information Technology — Software Carbon Intensity (SCI) Specification*.'
+    label: 'ISO/IEC 21031:2024'
+    year: 2024
+    title: Information Technology — Software Carbon Intensity (SCI) Specification
+    url: https://www.iso.org/standard/86612.html
+  iso-iec-22123-1:
+    kind: standard
+    citation: 'ISO/IEC 22123-1:2023. *Information Technology — Cloud Computing — Part 1: Vocabulary*.'
+    label: 'ISO/IEC 22123-1:2023'
+    year: 2023
+    title: 'Information Technology — Cloud Computing — Part 1: Vocabulary'
+    url: https://www.iso.org/standard/80351.html
   iso-iec-22989:
     kind: standard
     citation: ISO/IEC 22989:2022. *Information technology — Artificial intelligence — Artificial intelligence
@@ -681,6 +783,20 @@ sources:
     year: 2022
     title: Guidance on Managing Information Security Risks
     url: https://www.iso.org/standard/80585.html
+  iso-iec-27017:
+    kind: standard
+    citation: 'ISO/IEC 27017:2015. *Information Technology — Security Techniques — Code of Practice for Information Security Controls Based on ISO/IEC 27002 for Cloud Services*.'
+    label: 'ISO/IEC 27017:2015'
+    year: 2015
+    title: Information Technology — Security Techniques — Code of Practice for Information Security Controls Based on ISO/IEC 27002 for Cloud Services
+    url: https://www.iso.org/standard/43757.html
+  iso-iec-27018:
+    kind: standard
+    citation: 'ISO/IEC 27018:2025. *Information Security, Cybersecurity and Privacy Protection — Code of Practice for Protection of PII in Public Clouds Acting as PII Processors*.'
+    label: 'ISO/IEC 27018:2025'
+    year: 2025
+    title: Information Security, Cybersecurity and Privacy Protection — Code of Practice for Protection of PII in Public Clouds Acting as PII Processors
+    url: https://www.iso.org/standard/27018
   iso-iec-27036-series:
     kind: standard
     citation: ISO/IEC 27036 series. *Cybersecurity — Supplier Relationships*.
@@ -693,6 +809,13 @@ sources:
     edition: '2025'
     year: 2025
     title: Privacy Information Management Systems — Requirements and Guidance
+  iso-iec-30134-2:
+    kind: standard
+    citation: 'ISO/IEC 30134-2:2016. *Information Technology — Data Centres — Key Performance Indicators — Part 2: Power Usage Effectiveness (PUE)*.'
+    label: 'ISO/IEC 30134-2:2016'
+    year: 2016
+    title: 'Information Technology — Data Centres — Key Performance Indicators — Part 2: Power Usage Effectiveness (PUE)'
+    url: https://www.iso.org/standard/63451.html
   iso-iec-38500:
     kind: standard
     citation: ISO/IEC 38500:2024. *Information Technology — Governance of IT for the Organization*.
@@ -891,6 +1014,12 @@ sources:
     kind: framework
     citation: 'Microsoft. *Azure Well-Architected Framework: AI Workloads on Azure*. Microsoft Learn.'
     title: 'Azure Well-Architected Framework: AI Workloads on Azure'
+  microsoft-cloud-adoption-framework:
+    kind: framework
+    citation: 'Microsoft. *Cloud Adoption Framework for Azure*. Microsoft Learn, consulted December 2026.'
+    year: 2026
+    title: Cloud Adoption Framework for Azure
+    url: https://learn.microsoft.com/azure/cloud-adoption-framework/
   mitchell-2019-model-cards-model:
     kind: article
     citation: Mitchell, M. et al. "Model Cards for Model Reporting". *Proceedings of the Conference on
@@ -972,6 +1101,27 @@ sources:
       public draft, December 2026.
     year: 2026
     title: SI RMF 2.0
+  nist-sp-800-145:
+    kind: standard
+    citation: 'Mell, P. and Grance, T. *The NIST Definition of Cloud Computing*. NIST SP 800-145, September 2011.'
+    label: Mell, P. and Grance, T
+    year: 2011
+    title: The NIST Definition of Cloud Computing
+    url: https://csrc.nist.gov/pubs/sp/800/145/final
+  nist-sp-800-207:
+    kind: standard
+    citation: 'Rose, S., Borchert, O., Mitchell, S. and Connelly, S. *Zero Trust Architecture*. NIST Special Publication 800-207. National Institute of Standards and Technology, 2020.'
+    label: Rose, S., Borchert, O., Mitchell, S. and Connelly, S
+    year: 2020
+    title: Zero Trust Architecture
+    url: https://doi.org/10.6028/NIST.SP.800-207
+  nist-sp-800-215:
+    kind: standard
+    citation: 'Chandramouli, R. and Butcher, Z. *Guide to a Secure Enterprise Network Landscape*. NIST Special Publication 800-215. National Institute of Standards and Technology, 2022.'
+    label: Chandramouli, R. and Butcher, Z
+    year: 2022
+    title: Guide to a Secure Enterprise Network Landscape
+    url: https://doi.org/10.6028/NIST.SP.800-215
   nygard-2011-documenting-architecture-decisions:
     kind: article
     citation: Nygard, M. "Documenting Architecture Decisions". Cognitect blog, 2011.
@@ -1030,6 +1180,12 @@ sources:
     citation: OpenTelemetry. *Semantic Conventions for Generative AI Systems*. Cloud Native Computing
       Foundation, in development.
     title: Semantic Conventions for Generative AI Systems
+  opentelemetry-specification:
+    kind: standard
+    citation: 'OpenTelemetry Authors. *OpenTelemetry Specification*. Cloud Native Computing Foundation.'
+    label: OpenTelemetry Authors
+    title: OpenTelemetry Specification
+    url: https://opentelemetry.io/docs/specs/otel/
   osterwalder-2010-business-model-generation:
     kind: book
     citation: Osterwalder, A. and Pigneur, Y. *Business Model Generation*. Wiley, 2010.
@@ -1093,6 +1249,27 @@ sources:
       of Trust* (AI Basic Act), in force since January 2026.
     year: 2026
     title: Framework Act on the Development of Artificial Intelligence and Establishment of Trust
+  rfc-1918:
+    kind: standard
+    citation: 'Rekhter, Y. et al. *Address Allocation for Private Internets*. RFC 1918. IETF, 1996.'
+    label: Rekhter, Y. et al
+    year: 1918
+    title: Address Allocation for Private Internets
+    url: https://www.rfc-editor.org/rfc/rfc1918
+  rfc-6598:
+    kind: standard
+    citation: 'Weil, J. et al. *IANA-Reserved IPv4 Prefix for Shared Address Space*. RFC 6598. IETF, 2012.'
+    label: Weil, J. et al
+    year: 2012
+    title: IANA-Reserved IPv4 Prefix for Shared Address Space
+    url: https://www.rfc-editor.org/rfc/rfc6598
+  rfc-8200:
+    kind: standard
+    citation: 'Deering, S. and Hinden, R. *Internet Protocol, Version 6 (IPv6) Specification*. RFC 8200. IETF, 2017.'
+    label: Deering, S. and Hinden, R
+    year: 2017
+    title: Internet Protocol, Version 6 (IPv6) Specification
+    url: https://www.rfc-editor.org/rfc/rfc8200
   rosenthal-2020-chaos-engineering-system:
     kind: book
     citation: 'Rosenthal, C. and Jones, N. *Chaos Engineering: System Resiliency in Practice*. O''Reilly

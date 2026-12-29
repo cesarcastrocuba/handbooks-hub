@@ -15,6 +15,24 @@ terms:
     source: book:AIG:13.5.3
     areas:
     - governance-compliance
+  account-hierarchy:
+    term: Account hierarchy
+    definition: 'The grouping of a provider''s accounts, subscriptions or projects into units by environment and sensitivity, under which policies apply.'
+    source: book:ECS:16.2.2
+    areas:
+    - cloud-infrastructure
+  account-vending:
+    term: Account vending
+    definition: The creation of new cloud accounts from a request through an automated pipeline, with guardrails inherited.
+    source: book:ECS:16.5.1
+    areas:
+    - cloud-infrastructure
+  address-plan:
+    term: Address plan
+    definition: The allocation of address space to regions, clouds, sites and environments in a hierarchy.
+    source: book:ECS:13.1.2
+    areas:
+    - networking
   adoption:
     term: Adoption
     definition: Regular use of an AI function in the work for which it was intended, with a better result
@@ -243,6 +261,31 @@ terms:
     source: book:AIG:11.3.3
     areas:
     - ai
+  autonomy:
+    term: Autonomy
+    definition: The ability of a workload to keep running at a site without a network connection to the centre.
+    source: book:ECS:5.1.2
+    areas:
+    - cloud-infrastructure
+  availability-class:
+    term: Availability class
+    definition: 'A grade of how far a facility''s power and cooling paths are redundant and can be maintained without outage.'
+    source: book:ECS:6.2.2
+    areas:
+    - cloud-infrastructure
+  availability-zone:
+    term: Zone
+    definition: A separate data centre or group of data centres within a cloud region, with independent power, cooling and network.
+    source: book:ECS:19.2.1
+    areas:
+    - cloud-infrastructure
+  base-image:
+    term: Base image
+    definition: A standard, hardened image from which servers or containers are built.
+    source: book:ECS:20.2.2
+    areas:
+    - cloud-infrastructure
+    - security
   baseline:
     term: Baseline
     definition: The measured state before an AI use is introduced, against which its effect is judged.
@@ -273,6 +316,20 @@ terms:
     source: book:AIG:4.3.2
     areas:
     - governance-compliance
+  bring-your-own-licence:
+    term: Bring your own licence
+    definition: The use, on cloud infrastructure, of software licences the enterprise already owns.
+    source: book:ECS:4.4.2
+    areas:
+    - cloud-infrastructure
+    - governance-compliance
+  byol-acronym:
+    term: BYOL
+    definition: Bring your own licence
+    source: book:ECS:4.4.2
+    areas:
+    - cloud-infrastructure
+    full_name: Bring your own licence
   central-assumption:
     term: Central assumption
     definition: The sentence on which an approval rests, and which must therefore be measured from the
@@ -302,18 +359,74 @@ terms:
     areas:
     - governance-compliance
     full_name: Council of Europe Treaty Series
+  circularity:
+    term: Circularity
+    definition: Giving hardware a second life by reuse inside the enterprise, resale or refurbishment.
+    source: book:ECS:21.4.2
+    areas:
+    - cloud-infrastructure
   closing-question:
     term: Closing question
     definition: A yes-or-no question that can end the assessment of a proposal at once.
     source: book:AIG:5.3.2
     areas:
     - governance-compliance
+  cloud-centre-of-excellence:
+    term: Cloud centre of excellence
+    definition: A cross-functional group that sets cloud standards, builds shared foundations and helps teams adopt the cloud.
+    source: book:ECS:15.1.1
+    areas:
+    - cloud-infrastructure
+    - governance-compliance
+  cloud-commitment:
+    term: Cloud commitment
+    definition: An agreement to spend an amount or use a capacity with a cloud provider in exchange for lower prices.
+    source: book:ECS:2.2.3
+    areas:
+    - cloud-infrastructure
+  cloud-exchange:
+    term: Cloud exchange
+    definition: A service in colocation facilities that provides virtual connections to many clouds and partners through one physical port.
+    source: book:ECS:12.2.2
+    areas:
+    - networking
+  cloud-marketplace:
+    term: Cloud marketplace
+    definition: A catalogue of third-party software and services billed through the cloud provider.
+    source: book:ECS:4.2.3
+    areas:
+    - cloud-infrastructure
+  cloud-region:
+    term: Region
+    definition: A geographic area where a cloud provider runs a set of zones, with its own services and control systems.
+    source: book:ECS:19.2.2
+    areas:
+    - cloud-infrastructure
+  cmdb-acronym:
+    term: CMDB
+    definition: Configuration management database
+    source: book:ECS:15.4.1
+    areas:
+    - cloud-infrastructure
+    full_name: Configuration management database
   cobit-acronym:
     term: COBIT
     definition: Governance framework of ISACA for information and technology
     source: book:AIG:9.8
     areas:
     - governance-compliance
+  colocation:
+    term: Colocation
+    definition: 'Space, power, cooling and connectivity rented in an operator''s facility, where the enterprise installs and runs its own equipment.'
+    source: book:ECS:3.2.2
+    areas:
+    - cloud-infrastructure
+  colocation-hub:
+    term: Colocation hub
+    definition: 'Network equipment in a colocation facility where the enterprise''s wide-area network, cloud interconnects, internet and partner links meet.'
+    source: book:ECS:12.2.1
+    areas:
+    - networking
   concentration:
     term: Concentration
     definition: Dependence of many uses on the same supplier, model, platform, region or person.
@@ -326,11 +439,30 @@ terms:
       source: book:AIG:6.2.2
     note: Concentration is to be known and decided, not always reduced.
     reviewed: 2026-12-28
+  configuration-drift:
+    term: Drift
+    definition: A difference between the configuration intended in code and the configuration actually running.
+    source: book:ECS:15.4.3
+    areas:
+    - cloud-infrastructure
+  configuration-record:
+    term: Configuration record
+    definition: A description of a component of a service and its relationships, often kept in a configuration management database.
+    source: book:ECS:15.4.1
+    areas:
+    - cloud-infrastructure
+    - governance-compliance
   conformity-assessment:
     term: Conformity assessment
     definition: The procedure that shows whether a high-risk system meets the requirements of the AI Act
       before it is placed on the market or put into service, also for the provider's own use.
     source: book:AIG:21.2
+    areas:
+    - governance-compliance
+  contract-register:
+    term: Contract register
+    definition: The list of every contract that pays for infrastructure, with supplier, scope, value and dates.
+    source: book:ECS:2.2.1
     areas:
     - governance-compliance
   control:
@@ -355,12 +487,24 @@ terms:
     - architecture
     - security
     - ai
+  control-plane:
+    term: Control plane
+    definition: The management functions of a platform that create, change and monitor resources, as distinct from the resources that run workloads.
+    source: book:ECS:7.4.3
+    areas:
+    - cloud-infrastructure
   control-profile:
     term: Control profile
     definition: The set of controls that applies automatically to a risk tier.
     source: book:AIG:12.4.4
     areas:
     - governance-compliance
+  converged-infrastructure:
+    term: Converged infrastructure
+    definition: A pre-validated combination of servers, storage and network, sold and supported as one system.
+    source: book:ECS:7.3.2
+    areas:
+    - cloud-infrastructure
   cost-of-delay:
     term: Cost of delay
     definition: The value that is lost for each month in which a use is not available.
@@ -381,6 +525,25 @@ terms:
     source: book:AIG:22.5.1
     areas:
     - governance-compliance
+  cut-over:
+    term: Cut-over
+    definition: The moment and procedure by which an application switches from its old place to its new one.
+    source: book:ECS:9.2.4
+    areas:
+    - cloud-infrastructure
+  data-boundary:
+    term: Data boundary
+    definition: 'A provider''s commitment to keep data, and some processing and support, within a geography such as the European Union.'
+    source: book:ECS:17.4.1
+    areas:
+    - cloud-infrastructure
+    - governance-compliance
+  data-centre-exit:
+    term: Data centre exit
+    definition: Emptying a facility of all workloads and hardware, then handing back or selling the building.
+    source: book:ECS:6.1.4
+    areas:
+    - cloud-infrastructure
   data-contract:
     term: Data contract
     definition: An agreement between a data producer and its consumers on meaning, quality, freshness
@@ -394,6 +557,13 @@ terms:
     source: book:AIG:17.2.1
     areas:
     - data
+  data-sovereignty:
+    term: Data sovereignty
+    definition: Control over where data is stored and processed, and who may access it.
+    source: book:ECS:17.1.1
+    areas:
+    - governance-compliance
+    - cloud-infrastructure
   decision-list:
     term: Decision list
     definition: A list of recurring decisions with one decider, the roles to be heard, a maximum time
@@ -408,6 +578,26 @@ terms:
     areas:
     - architecture
     - ai
+  decision-rights:
+    term: Decision rights
+    definition: The written split of who proposes, decides and is consulted for each kind of decision.
+    source: book:ECS:15.5.5
+    areas:
+    - governance-compliance
+  dedicated-interconnect:
+    term: Dedicated interconnect
+    definition: 'A private physical or virtual link between the enterprise''s network and a cloud provider''s network, outside the public internet.'
+    source: book:ECS:12.1.1
+    areas:
+    - networking
+    - cloud-infrastructure
+  dependency-group:
+    term: Dependency group
+    definition: A set of applications and infrastructure that must move together because of the dependencies between them.
+    source: book:ECS:2.3.3
+    areas:
+    - cloud-infrastructure
+    - architecture
   deployer:
     term: Deployer
     definition: The role under the AI Act of an organization that uses an AI system under its authority.
@@ -423,6 +613,20 @@ terms:
     not_confused_with:
     - provider
     reviewed: 2026-12-28
+  design-authority:
+    term: Design authority
+    definition: The forum that applies the infrastructure strategy to proposals, decides on exceptions within its mandate and keeps the roadmap current.
+    source: book:ECS:1.5.3
+    areas:
+    - architecture
+    - governance-compliance
+  detective-guardrail:
+    term: Detective guardrail
+    definition: A policy that finds resources that violate a rule after they are created.
+    source: book:ECS:16.4.2
+    areas:
+    - cloud-infrastructure
+    - security
   digital-sovereignty:
     term: Digital sovereignty
     definition: The ability to decide independently on data, systems and suppliers, even under legal or
@@ -431,6 +635,13 @@ terms:
     areas:
     - cloud-infrastructure
     - governance-compliance
+  disposition:
+    term: Disposition
+    definition: 'The treatment chosen for an application in a migration: retire, retain, rehost, relocate, replatform, refactor or repurchase.'
+    source: book:ECS:9.1.1
+    areas:
+    - cloud-infrastructure
+    - architecture
   dmn-acronym:
     term: DMN
     definition: Decision Model and Notation
@@ -461,6 +672,30 @@ terms:
     areas:
     - ai
     - data
+  dual-stack:
+    term: Dual stack
+    definition: Running IPv4 and IPv6 side by side on the same networks and hosts.
+    source: book:ECS:13.2.2
+    areas:
+    - networking
+  due-diligence:
+    term: Due diligence
+    definition: The gathering of evidence on each selection criterion from documents, tests and references before a provider is chosen.
+    source: book:ECS:3.4.5
+    areas:
+    - governance-compliance
+  edge:
+    term: Edge
+    definition: Places outside data centres and cloud regions where workloads run close to users, devices or sites.
+    source: book:ECS:8.1.1
+    areas:
+    - cloud-infrastructure
+  edge-tier:
+    term: Edge tier
+    definition: A kind of edge place, from devices to site servers to regional hubs.
+    source: book:ECS:8.1.2
+    areas:
+    - cloud-infrastructure
   edpb-acronym:
     term: EDPB
     definition: European Data Protection Board
@@ -483,6 +718,13 @@ terms:
     areas:
     - architecture
     - ai
+  endpoint-management:
+    term: Endpoint management
+    definition: Central configuration, updating and securing of user devices across their lifecycle.
+    source: book:ECS:8.4.2
+    areas:
+    - cloud-infrastructure
+    - security
   evaluation:
     term: Evaluation
     definition: Systematic testing of outputs against defined expectations, before release and in operation.
@@ -533,6 +775,19 @@ terms:
     areas:
     - cloud-infrastructure
     - governance-compliance
+  exit-strategy:
+    term: Exit strategy
+    definition: The conditions under which the enterprise would leave a provider, and the general approach for doing so.
+    source: book:ECS:18.3.1
+    areas:
+    - governance-compliance
+    - cloud-infrastructure
+  extended-support:
+    term: Extended support
+    definition: Paid support beyond the standard end date, offered by the vendor or a third party.
+    source: book:ECS:20.5.3
+    areas:
+    - cloud-infrastructure
   extension-catalogue:
     term: Extension catalogue
     definition: The list of examined skills, plugins, connectors and tool servers that may be installed.
@@ -561,6 +816,12 @@ terms:
     source: book:AIG:14.5.4
     areas:
     - architecture
+  federation:
+    term: Federation
+    definition: Signing in to a service with the enterprise identity, without separate user accounts in that service.
+    source: book:ECS:16.3.1
+    areas:
+    - security
   finops:
     term: FinOps
     definition: The practice of making technology cost visible, assigning it and steering it together
@@ -733,6 +994,30 @@ terms:
     areas:
     - ai
     - governance-compliance
+  hybrid-stack:
+    term: Hybrid stack
+    definition: 'A public provider''s services run on hardware in the enterprise''s site and managed from the provider''s cloud.'
+    source: book:ECS:5.2.3
+    areas:
+    - cloud-infrastructure
+  hyperconverged-infrastructure:
+    term: Hyperconverged infrastructure
+    definition: Infrastructure that combines compute and storage in each node, with software that pools storage across nodes.
+    source: book:ECS:7.3.3
+    areas:
+    - cloud-infrastructure
+  hyperscaler:
+    term: Hyperscaler
+    definition: A cloud provider with a very broad catalogue of services, many regions worldwide and capacity at very large scale.
+    source: book:ECS:3.1.1
+    areas:
+    - cloud-infrastructure
+  hypervisor:
+    term: Hypervisor
+    definition: Software that runs virtual machines on physical servers and shares the hardware among them.
+    source: book:ECS:7.1.4
+    areas:
+    - cloud-infrastructure
   iia-acronym:
     term: IIA
     definition: Institute of Internal Auditors
@@ -748,6 +1033,13 @@ terms:
     - ai
     - governance-compliance
     full_name: Infocomm Media Development Authority
+  immutable-copy:
+    term: Immutable copy
+    definition: A backup that cannot be changed or deleted for a retention period, even by administrators.
+    source: book:ECS:19.3.2
+    areas:
+    - security
+    - data
   impact-assessment:
     term: Impact assessment
     definition: An examination of the effects of an AI system on individuals, groups and society.
@@ -763,6 +1055,13 @@ terms:
     not_confused_with:
     - evaluation
     reviewed: 2026-12-28
+  impact-tolerance:
+    term: Impact tolerance
+    definition: The maximum disruption that an important business service can bear, set by the business.
+    source: book:ECS:19.1.1
+    areas:
+    - governance-compliance
+    - cloud-infrastructure
   incident-ai:
     term: Incident (AI)
     definition: An event in which an AI system caused or nearly caused harm, or acted outside its limits.
@@ -778,6 +1077,33 @@ terms:
     not_confused_with:
     - near-miss
     reviewed: 2026-12-28
+  inference:
+    term: Inference
+    definition: Running a trained model to produce outputs for users or systems.
+    source: book:ECS:22.1.3
+    areas:
+    - ai
+    - cloud-infrastructure
+  infrastructure-inventory:
+    term: Infrastructure inventory
+    definition: The record of sites, hosts, platforms, services, contracts and dependencies of the estate, each with an owner.
+    source: book:ECS:2.1.6
+    areas:
+    - cloud-infrastructure
+  infrastructure-scorecard:
+    term: Infrastructure scorecard
+    definition: A small set of outcome indicators across cost, resilience, security, agility, sustainability and modernization, reviewed quarterly.
+    source: book:ECS:23.4.1
+    areas:
+    - cloud-infrastructure
+    - governance-compliance
+  infrastructure-strategy:
+    term: Infrastructure strategy
+    definition: 'The enterprise''s decisions on the places, providers, networks and services on which its applications run, with principles and a roadmap.'
+    source: book:ECS:1.1.1
+    areas:
+    - cloud-infrastructure
+    - architecture
   intended-purpose:
     term: Intended purpose
     definition: The use for which a system is meant according to its provider; it determines the legal
@@ -786,6 +1112,12 @@ terms:
     areas:
     - ai
     - governance-compliance
+  internet-transport:
+    term: Internet transport
+    definition: Business broadband or fibre internet links used as the wide-area network, with encryption and overlay management.
+    source: book:ECS:11.1.2
+    areas:
+    - networking
   inventory:
     term: Inventory
     definition: The register of all AI uses with the facts needed for decisions.
@@ -800,12 +1132,70 @@ terms:
     not_confused_with:
     - agent-registry
     reviewed: 2026-12-28
+  ip-address-management:
+    term: IP address management
+    definition: The tool and process that records address allocations, assigns addresses and tracks their use.
+    source: book:ECS:13.1.3
+    areas:
+    - networking
+  ipam-acronym:
+    term: IPAM
+    definition: IP address management
+    source: book:ECS:13.1.3
+    areas:
+    - networking
+    full_name: IP address management
+  isolated-recovery-environment:
+    term: Isolated recovery environment
+    definition: A separate domain, with its own identity and network, where clean copies are kept and services can be rebuilt after an attack.
+    source: book:ECS:19.3.3
+    areas:
+    - security
+    - cloud-infrastructure
   knowledge-owner:
     term: Knowledge owner
     definition: The person in the business who answers for the content and validity of a knowledge source.
     source: book:AIG:17.3.2
     areas:
     - data
+  landing-zone:
+    term: Landing zone
+    definition: A pre-configured cloud environment with the structure, identity, network, logging, security and policies that workloads need.
+    source: book:ECS:16.1.1
+    areas:
+    - cloud-infrastructure
+    - security
+  large-legacy-platform:
+    term: Large legacy platform
+    definition: A system too large, old or specific for standard migration methods, such as a mainframe or a heavily customized enterprise package.
+    source: book:ECS:9.3.1
+    areas:
+    - cloud-infrastructure
+    - architecture
+  licence-metric:
+    term: Licence metric
+    definition: The unit by which software is licensed, such as physical cores, virtual cores, sockets, hosts or users.
+    source: book:ECS:4.4.1
+    areas:
+    - governance-compliance
+  lifecycle-state:
+    term: Lifecycle state
+    definition: 'The status of a technology in the standards catalogue: emerging, preferred, allowed, contained or retired.'
+    source: book:ECS:20.1.2
+    areas:
+    - cloud-infrastructure
+  local-internet-breakout:
+    term: Local internet breakout
+    definition: Sending internet-bound traffic directly from a site rather than through a central data centre.
+    source: book:ECS:11.3.1
+    areas:
+    - networking
+  managed-network-service:
+    term: Managed network service
+    definition: 'A contract under which a provider operates part or all of the enterprise''s network to agreed service levels.'
+    source: book:ECS:14.2.1
+    areas:
+    - networking
   mandate-of-an-agent:
     term: Mandate (of an agent)
     definition: A one-page decision on what an agent may do, for whom, within which limits and until when.
@@ -837,6 +1227,25 @@ terms:
     definition: A state of a capability that an assessor can confirm or reject by looking at evidence.
     source: book:AIG:3.2.1
     areas:
+    - governance-compliance
+  migration-factory:
+    term: Migration factory
+    definition: An organization that moves applications through standard steps, each run by specialized teams.
+    source: book:ECS:9.4.1
+    areas:
+    - cloud-infrastructure
+  migration-wave:
+    term: Migration wave
+    definition: A group of applications that moves together in one period of a migration programme.
+    source: book:ECS:9.2.2
+    areas:
+    - cloud-infrastructure
+  minimum-viable-company:
+    term: Minimum viable company
+    definition: The smallest set of services and infrastructure the enterprise needs to keep trading after a destructive attack.
+    source: book:ECS:19.3.4
+    areas:
+    - security
     - governance-compliance
   model:
     term: Model
@@ -876,6 +1285,25 @@ terms:
     - architecture
     - ai
     abbreviation: MCP
+  mpls-acronym:
+    term: MPLS
+    definition: Multiprotocol label switching
+    source: book:ECS:11.1.1
+    areas:
+    - networking
+    full_name: Multiprotocol label switching
+  multi-cloud:
+    term: Multi-cloud
+    definition: The use of more than one cloud provider; in its active form, the same workload runs on several providers at once.
+    source: book:ECS:3.3.4
+    areas:
+    - cloud-infrastructure
+  multicloud-network-platform:
+    term: Multicloud network platform
+    definition: A product that provides a common network overlay and management across several clouds.
+    source: book:ECS:12.4.3
+    areas:
+    - networking
   near-miss:
     term: Near miss
     definition: An event that could have caused harm and did not, reported for the sake of learning.
@@ -884,6 +1312,37 @@ terms:
     - security
     - ai
     - governance-compliance
+  network-as-a-service:
+    term: Network as a service
+    definition: Network equipment, software and operation delivered as a subscription, priced per site, user or port.
+    source: book:ECS:14.2.2
+    areas:
+    - networking
+  network-domain:
+    term: Network domain
+    definition: 'A part of the enterprise network with its own design and owner: branch and store, campus, data centre, cloud, wide area and internet.'
+    source: book:ECS:10.2.1
+    areas:
+    - networking
+  network-landing-zone:
+    term: Network landing zone
+    definition: 'The standard network foundation of a cloud landing zone: transit hub, inspection, DNS, address plan and rules for workload networks.'
+    source: book:ECS:12.3.2
+    areas:
+    - networking
+    - cloud-infrastructure
+  network-service:
+    term: Network service
+    definition: A function the network offers its users, such as site connectivity, cloud connectivity, internet access or remote access.
+    source: book:ECS:10.1.1
+    areas:
+    - networking
+  network-source-of-truth:
+    term: Network source of truth
+    definition: 'The authoritative record of the intended network: sites, devices, interfaces, addresses, circuits and their relationships.'
+    source: book:ECS:13.5.1
+    areas:
+    - networking
   nist-acronym:
     term: NIST
     definition: National Institute of Standards and Technology, United States
@@ -912,6 +1371,26 @@ terms:
     areas:
     - security
     - ai
+  offline-operation:
+    term: Offline operation
+    definition: The ability of site applications to keep critical functions running without the wide-area network.
+    source: book:ECS:11.5.3
+    areas:
+    - networking
+    - cloud-infrastructure
+  operational-sovereignty:
+    term: Operational sovereignty
+    definition: 'Control over who operates, supports and updates the services that hold the enterprise''s data.'
+    source: book:ECS:17.1.2
+    areas:
+    - governance-compliance
+    - cloud-infrastructure
+  outcome-indicator:
+    term: Outcome indicator
+    definition: A measure of a result that matters to the business, as distinct from an activity indicator that measures work done.
+    source: book:ECS:23.1.1
+    areas:
+    - governance-compliance
   owasp-acronym:
     term: OWASP
     definition: Open Worldwide Application Security Project
@@ -919,6 +1398,12 @@ terms:
     areas:
     - security
     full_name: Open Worldwide Application Security Project
+  path-diversity:
+    term: Diversity
+    definition: 'The property of a site''s links not sharing the same failure points, such as a cable route, exchange or provider.'
+    source: book:ECS:11.1.4
+    areas:
+    - networking
   pattern:
     term: Pattern
     definition: A combination of building blocks for a recurring kind of use.
@@ -941,6 +1426,13 @@ terms:
     areas:
     - ai
     - data
+  placement-policy:
+    term: Placement policy
+    definition: 'The rules that decide where each type of workload runs: defaults, tests, exceptions and records.'
+    source: book:ECS:5.5.1
+    areas:
+    - cloud-infrastructure
+    - architecture
   planted-error:
     term: Planted error
     definition: A known mistake that is inserted into supervised work in order to measure whether it is
@@ -949,6 +1441,19 @@ terms:
     areas:
     - ai
     - governance-compliance
+  platform-team:
+    term: Platform team
+    definition: A team that builds and runs shared foundations, such as landing zones, networks and identity integration, as products for other teams.
+    source: book:ECS:15.1.3
+    areas:
+    - cloud-infrastructure
+  policy-as-code:
+    term: Policy as code
+    definition: Guardrails written as versioned code, tested and deployed through pipelines.
+    source: book:ECS:16.4.4
+    areas:
+    - cloud-infrastructure
+    - security
   portability:
     term: Portability
     definition: The ability to move a use to another model with reasonable effort and known quality.
@@ -963,12 +1468,31 @@ terms:
     areas:
     - ai
     - governance-compliance
+  power-usage-effectiveness:
+    term: Power usage effectiveness
+    definition: 'The ratio of a data centre''s total energy use to the energy used by its IT equipment.'
+    source: book:ECS:6.2.3
+    areas:
+    - cloud-infrastructure
   predictive-ai:
     term: Predictive AI
     definition: AI that estimates a value or a class, such as a demand forecast.
     source: book:AIG:1.2.3
     areas:
     - ai
+  preventive-guardrail:
+    term: Preventive guardrail
+    definition: A policy that blocks an action before a resource is created or changed.
+    source: book:ECS:16.4.1
+    areas:
+    - cloud-infrastructure
+    - security
+  primary-provider:
+    term: Primary provider
+    definition: 'The cloud provider that runs most of an enterprise''s workloads, chosen with documented exit plans for important services.'
+    source: book:ECS:3.3.2
+    areas:
+    - cloud-infrastructure
   principal:
     term: Principal
     definition: The person or unit on whose behalf an agent acts.
@@ -976,6 +1500,37 @@ terms:
     areas:
     - security
     - ai
+  private-cellular-network:
+    term: Private cellular network
+    definition: 'A 4G or 5G network dedicated to one enterprise''s site, with its own radio units, core functions and devices.'
+    source: book:ECS:14.4.1
+    areas:
+    - networking
+  private-circuit:
+    term: Private circuit
+    definition: A wide-area link supplied by a carrier over its own network, with guaranteed performance.
+    source: book:ECS:11.1.1
+    areas:
+    - networking
+  private-cloud:
+    term: Private cloud
+    definition: Cloud-like self-service, automation and metering on infrastructure dedicated to one enterprise.
+    source: book:ECS:3.2.4
+    areas:
+    - cloud-infrastructure
+  private-dns:
+    term: Private DNS
+    definition: 'Name resolution for workloads, devices and services inside the enterprise''s networks.'
+    source: book:ECS:13.3.2
+    areas:
+    - networking
+  private-endpoint:
+    term: Private endpoint
+    definition: 'A private address through which workloads reach a provider''s platform service, such as a database, storage or AI model.'
+    source: book:ECS:12.3.4
+    areas:
+    - networking
+    - cloud-infrastructure
   productivity-j-curve:
     term: Productivity J-curve
     definition: The observation that a new general-purpose technology first costs productivity, because
@@ -1004,6 +1559,13 @@ terms:
     not_confused_with:
     - retrieval
     reviewed: 2026-12-28
+  protective-dns:
+    term: Protective DNS
+    definition: Name resolution that blocks known malicious domains and logs queries for security monitoring.
+    source: book:ECS:13.3.4
+    areas:
+    - networking
+    - security
   provider:
     term: Provider
     definition: The role under the AI Act of an organization that develops an AI system, or has it developed,
@@ -1021,6 +1583,26 @@ terms:
     not_confused_with:
     - deployer
     reviewed: 2026-12-28
+  provider-tier:
+    term: Provider tier
+    definition: A grade of an infrastructure provider by the importance of the business services it supports.
+    source: book:ECS:18.2.1
+    areas:
+    - governance-compliance
+  provisioned-throughput:
+    term: Provisioned throughput
+    definition: A purchased, guaranteed rate of requests or tokens for a model service, beyond the default quota.
+    source: book:ECS:22.4.3
+    areas:
+    - cloud-infrastructure
+    - ai
+  pue-acronym:
+    term: PUE
+    definition: Power usage effectiveness
+    source: book:ECS:6.2.3
+    areas:
+    - cloud-infrastructure
+    full_name: Power usage effectiveness
   purchase-mandate:
     term: Purchase mandate
     definition: A signed record of the limits within which an agent may buy for a person.
@@ -1035,6 +1617,12 @@ terms:
     areas:
     - governance-compliance
     full_name: Quality management system
+  rack-density:
+    term: Rack density
+    definition: The power drawn per rack, which determines cooling and power distribution design.
+    source: book:ECS:6.4.3
+    areas:
+    - cloud-infrastructure
   rag-acronym:
     term: RAG
     definition: 'Retrieval-augmented generation: a model answers with passages that a search has supplied'
@@ -1051,6 +1639,18 @@ terms:
     areas:
     - ai
     - governance-compliance
+  rebuild-test:
+    term: Service rebuild test
+    definition: A test that redeploys an important service in an alternative environment and checks that it works.
+    source: book:ECS:18.5.3
+    areas:
+    - cloud-infrastructure
+  reconciliation:
+    term: Reconciliation
+    definition: The regular comparison of the inventory with what discovery finds, with the differences resolved by owners.
+    source: book:ECS:2.5.2
+    areas:
+    - cloud-infrastructure
   red-line:
     term: Red line
     definition: A use that the enterprise will not pursue, whatever its value.
@@ -1080,6 +1680,25 @@ terms:
     - pattern
     - transition-architecture
     reviewed: 2026-12-28
+  reference-design:
+    term: Reference design
+    definition: The standard design for a type of site or environment, reused for every instance of it.
+    source: book:ECS:13.4.2
+    areas:
+    - networking
+    - architecture
+  refresh-cycle:
+    term: Refresh cycle
+    definition: The expected life of a hardware type before it is replaced.
+    source: book:ECS:20.3.2
+    areas:
+    - cloud-infrastructure
+  register-of-arrangements:
+    term: Register of arrangements
+    definition: The list of every provider contract with its tier, services, business services supported and key terms.
+    source: book:ECS:18.2.5
+    areas:
+    - governance-compliance
   regulatory-sandbox:
     term: Regulatory sandbox
     definition: An environment in which an authority supervises the test of an AI system before it reaches
@@ -1088,18 +1707,55 @@ terms:
     areas:
     - ai
     - governance-compliance
+  rehost:
+    term: Rehost
+    definition: Moving an application to new infrastructure without changing it.
+    source: book:ECS:9.1.3
+    areas:
+    - cloud-infrastructure
   renewal-calendar:
     term: Renewal calendar
     definition: A common view of model versions, product changes, contracts, laws and peak seasons.
     source: book:AIG:23.3.1
     areas:
     - governance-compliance
+  repatriation:
+    term: Repatriation
+    definition: Moving a workload from a public cloud to owned, colocated or dedicated infrastructure.
+    source: book:ECS:5.4.1
+    areas:
+    - cloud-infrastructure
+  replatform:
+    term: Replatform
+    definition: Moving an application while changing some parts to use cloud services, such as a managed database.
+    source: book:ECS:9.1.4
+    areas:
+    - cloud-infrastructure
+  reservation:
+    term: Reservation
+    definition: A commitment to capacity or hourly spend on a cloud service for one or three years, in exchange for a discount.
+    source: book:ECS:4.2.1
+    areas:
+    - cloud-infrastructure
+  reserved-capacity:
+    term: Reserved capacity
+    definition: Accelerator or compute capacity committed for a period, from weeks to years, to secure supply and a lower price.
+    source: book:ECS:22.2.3
+    areas:
+    - cloud-infrastructure
+    - ai
   residual-risk:
     term: Residual risk
     definition: The risk that remains after all measures.
     source: book:AIG:13.5
     areas:
     - governance-compliance
+  resilience-tier:
+    term: Resilience tier
+    definition: A class of applications with shared recovery targets, required designs and tests.
+    source: book:ECS:19.1.2
+    areas:
+    - cloud-infrastructure
   retrieval:
     term: Retrieval
     definition: The search for relevant passages in approved sources, which are given to a model as context.
@@ -1149,6 +1805,19 @@ terms:
     not_confused_with:
     - high-risk
     reviewed: 2026-12-28
+  sase:
+    term: SASE
+    definition: 'Secure access service edge: wide-area connectivity and security services delivered together from the cloud; its security part is the security service edge.'
+    source: book:ECS:11.4.1
+    areas:
+    - networking
+    - security
+  sd-wan:
+    term: SD-WAN
+    definition: A software-defined overlay that builds encrypted tunnels over any transport and steers traffic by application policy from a central controller.
+    source: book:ECS:11.2.1
+    areas:
+    - networking
   seam:
     term: Seam
     definition: A hand-off where a decision of one level must be applied at another, or a fact must be
@@ -1164,12 +1833,64 @@ terms:
     - security
     - ai
     - governance-compliance
+  sovereign-partition:
+    term: Sovereign partition
+    definition: 'A separate cloud operated by a provider''s European entity, with European staff and separate control systems.'
+    source: book:ECS:17.4.2
+    areas:
+    - cloud-infrastructure
+    - governance-compliance
+  specialized-gpu-cloud:
+    term: Specialized GPU cloud
+    definition: A provider focused on renting accelerators, often with newer hardware or lower prices than general clouds.
+    source: book:ECS:22.3.1
+    areas:
+    - cloud-infrastructure
+    - ai
+  spend-commitment:
+    term: Enterprise spend commitment
+    definition: A promise to spend a total amount with a provider over several years, in exchange for a discount on most services.
+    source: book:ECS:4.2.2
+    areas:
+    - cloud-infrastructure
+  spot-capacity:
+    term: Spot capacity
+    definition: Spare cloud capacity rented at a lower price that the provider can reclaim at short notice.
+    source: book:ECS:22.2.2
+    areas:
+    - cloud-infrastructure
+  sse-acronym:
+    term: SSE
+    definition: Security service edge
+    source: book:ECS:11.4.1
+    areas:
+    - networking
+    full_name: Security service edge
   stage-gate:
     term: Stage gate
     definition: A moment at which a use continues, changes or stops, based on agreed evidence.
     source: book:AIG:6.3.1
     areas:
     - governance-compliance
+  staged-rollout:
+    term: Staged rollout
+    definition: Applying a change to a few sites first and then to larger groups, with checks between stages.
+    source: book:ECS:8.3.3
+    areas:
+    - cloud-infrastructure
+  standard-kit:
+    term: Standard kit
+    definition: The defined set of hardware, software and configuration installed in every site of a kind.
+    source: book:ECS:8.3.1
+    areas:
+    - cloud-infrastructure
+  standards-catalogue:
+    term: Infrastructure standards catalogue
+    definition: The list of approved infrastructure technologies, each with its lifecycle state, owner and dates.
+    source: book:ECS:20.1.1
+    areas:
+    - cloud-infrastructure
+    - architecture
   statement-of-applicability:
     term: Statement of applicability
     definition: The document that lists the chosen controls of a management system and justifies each
@@ -1182,6 +1903,40 @@ terms:
     definition: A result, agreed before a test, at which the work ends.
     source: book:AIG:5.5.3
     areas:
+    - governance-compliance
+  stressed-exit:
+    term: Stressed exit
+    definition: An exit forced by events, such as a provider failure or a sanction, carried out under time pressure.
+    source: book:ECS:18.3.3
+    areas:
+    - governance-compliance
+    - cloud-infrastructure
+  switching:
+    term: Switching
+    definition: 'Moving workloads and data from one provider of data processing services to another, or to the enterprise''s own infrastructure.'
+    source: book:ECS:4.3.4
+    areas:
+    - cloud-infrastructure
+    - governance-compliance
+  technological-sovereignty:
+    term: Technological sovereignty
+    definition: The ability to replace a technology or provider within an acceptable time and cost.
+    source: book:ECS:17.1.4
+    areas:
+    - governance-compliance
+    - cloud-infrastructure
+  technology-footprint:
+    term: Technology footprint
+    definition: The total emissions of the devices, facilities, networks and cloud services the enterprise uses.
+    source: book:ECS:21.1.2
+    areas:
+    - cloud-infrastructure
+  telecom-expense-management:
+    term: Telecom expense management
+    definition: The tracking of invoices, inventories and usage of all telecom services.
+    source: book:ECS:14.1.5
+    areas:
+    - networking
     - governance-compliance
   three-lines-model:
     term: Three lines model
@@ -1202,6 +1957,13 @@ terms:
     source: book:AIG:4.5
     areas:
     - ai
+    - cloud-infrastructure
+  transit-hub:
+    term: Transit hub
+    definition: A central routing service in a cloud region that connects workload networks, shared services and external links.
+    source: book:ECS:12.3.1
+    areas:
+    - networking
     - cloud-infrastructure
   transition-architecture:
     term: Transition architecture
@@ -1236,6 +1998,13 @@ terms:
     areas:
     - architecture
     - security
+  unit-cost:
+    term: Unit cost
+    definition: Cost divided by a business measure, such as an order, a store or an employee.
+    source: book:ECS:23.2.2
+    areas:
+    - cloud-infrastructure
+    - governance-compliance
   use:
     term: Use
     definition: An AI system with a purpose, a context and a business owner; the unit of governance in
@@ -1271,6 +2040,19 @@ terms:
       source: book:AIG:5.1.1
     note: A value stream follows a result for a customer; a process may be only one part of it.
     reviewed: 2026-12-28
+  vdi-acronym:
+    term: VDI
+    definition: Virtual desktop infrastructure
+    source: book:ECS:8.4.3
+    areas:
+    - cloud-infrastructure
+    full_name: Virtual desktop infrastructure
+  virtual-desktop:
+    term: Virtual desktop
+    definition: 'A user''s desktop run in a data centre or cloud and streamed to any device.'
+    source: book:ECS:8.4.3
+    areas:
+    - cloud-infrastructure
   warm-alternative:
     term: Warm alternative
     definition: A second model that carries a small share of real traffic, so that a switch is possible
@@ -1278,6 +2060,34 @@ terms:
     source: book:AIG:16.4.3
     areas:
     - cloud-infrastructure
+  workload-identity:
+    term: Workload identity
+    definition: An identity given to an application or automation so that it can authenticate to services without stored secrets.
+    source: book:ECS:16.3.4
+    areas:
+    - security
+    - cloud-infrastructure
+  workload-placement:
+    term: Workload placement
+    definition: The decision on where a workload runs, from its data and legal constraints, latency and autonomy, cost, resilience and skills.
+    source: book:ECS:5.1.6
+    areas:
+    - cloud-infrastructure
+    - architecture
+  zero-touch-provisioning:
+    term: Zero-touch provisioning
+    definition: Automatic configuration of a new or replacement device when it is plugged in, without skilled staff on site.
+    source: book:ECS:8.3.4
+    areas:
+    - cloud-infrastructure
+    - networking
+  zero-trust-network-access:
+    term: Zero trust network access
+    definition: 'Access granted to specific applications, not to networks, after the user''s identity and device are verified.'
+    source: book:ECS:11.4.3
+    areas:
+    - networking
+    - security
   zone-for-building-without-code:
     term: Zone (for building without code)
     definition: A part of a platform with its own circle of builders, connectors, data and entry conditions.
@@ -1285,3 +2095,10 @@ terms:
     areas:
     - architecture
     - ai
+  ztna-acronym:
+    term: ZTNA
+    definition: Zero trust network access
+    source: book:ECS:11.4.3
+    areas:
+    - networking
+    full_name: Zero trust network access
