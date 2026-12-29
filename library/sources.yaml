@@ -798,6 +798,13 @@ sources:
     title: Information Technology — Artificial Intelligence — Guidance on Risk Management
     aliases:
     - ISO/IEC 23894
+  iso-iec-25010:
+    kind: standard
+    citation: 'ISO/IEC 25010:2023. *Systems and Software Engineering — Systems and Software Quality Requirements and Evaluation (SQuaRE) — Product Quality Model*.'
+    label: 'ISO/IEC 25010:2023'
+    year: 2023
+    title: 'Systems and Software Engineering — Systems and Software Quality Requirements and Evaluation (SQuaRE) — Product Quality Model'
+    url: https://www.iso.org/standard/78176.html
   iso-iec-27001:
     kind: standard
     citation: ISO/IEC 27001:2022. *Information Security, Cybersecurity and Privacy Protection — Information

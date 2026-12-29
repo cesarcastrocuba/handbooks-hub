@@ -964,6 +964,12 @@ terms:
     not_confused_with:
     - fallback
     reviewed: 2026-12-28
+  headroom:
+    term: 'Headroom'
+    definition: 'Spare capacity kept above the expected peak to absorb forecast errors, failures and sudden spikes.'
+    source: book:CNA:2.2.4
+    areas:
+    - cloud-infrastructure
   high-risk:
     term: High-risk
     definition: The legal class of AI systems with extensive duties under the AI Act; in this book also
@@ -1169,6 +1175,13 @@ terms:
     term: Large legacy platform
     definition: A system too large, old or specific for standard migration methods, such as a mainframe or a heavily customized enterprise package.
     source: book:ECS:9.3.1
+    areas:
+    - cloud-infrastructure
+    - architecture
+  latency-budget:
+    term: 'Latency budget'
+    definition: 'The division of an end-to-end latency target among the components of a request path, each with a share its owner can test.'
+    source: book:CNA:2.3.2
     areas:
     - cloud-infrastructure
     - architecture
@@ -1651,6 +1664,20 @@ terms:
     source: book:ECS:2.5.2
     areas:
     - cloud-infrastructure
+  recovery-point-objective:
+    term: 'Recovery point objective'
+    definition: 'The maximum data loss, expressed as a time, that a service or data store may suffer in a disaster (RPO).'
+    source: book:CNA:2.1.3
+    areas:
+    - cloud-infrastructure
+    - data
+  recovery-time-objective:
+    term: 'Recovery time objective'
+    definition: 'The maximum time allowed to restore a service or data store after a disaster (RTO).'
+    source: book:CNA:2.1.3
+    areas:
+    - cloud-infrastructure
+    - data
   red-line:
     term: Red line
     definition: A use that the enterprise will not pursue, whatever its value.
@@ -1833,6 +1860,13 @@ terms:
     - security
     - ai
     - governance-compliance
+  solution-infrastructure-design:
+    term: 'Solution infrastructure design'
+    definition: 'The set of decisions on where a solution runs, how its parts connect and how it meets its quality targets.'
+    source: book:CNA:1.1.1
+    areas:
+    - cloud-infrastructure
+    - architecture
   sovereign-partition:
     term: Sovereign partition
     definition: 'A separate cloud operated by a provider''s European entity, with European staff and separate control systems.'
