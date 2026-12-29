@@ -6,6 +6,12 @@ sources:
       45(2), 2012.
     year: 2012
     title: IEEE Computer
+  abadi-2013-design-implementation-modern:
+    kind: article
+    citation: Abadi, D. et al. "The Design and Implementation of Modern Column-Oriented Database Systems".
+      *Foundations and Trends in Databases*, 2013.
+    year: 2013
+    title: The Design and Implementation of Modern Column-Oriented Database Systems
   abreu-2025-moving-faster-reducing:
     kind: article
     citation: 'Abreu, R. et al. "Moving Faster and Reducing Risk: Using LLMs in Release Deployment". *ICSE-SEIP*,
@@ -139,6 +145,14 @@ sources:
     citation: Aim Security. "EchoLeak" (CVE-2025-32711). June 2025.
     year: 2025
     title: EchoLeak
+  akidau-2015-dataflow-model-practical:
+    kind: article
+    citation: 'Akidau, T. et al. "The Dataflow Model: A Practical Approach to Balancing Correctness, Latency,
+      and Cost in Massive-Scale, Unbounded, Out-of-Order Data Processing". *Proceedings of the VLDB Endowment*
+      8(12), 2015.'
+    year: 2015
+    title: 'The Dataflow Model: A Practical Approach to Balancing Correctness, Latency, and Cost in Massive-Scale,
+      Unbounded, Out-of-Order Data Processing'
   akidau-2018-streaming-systems:
     kind: web
     citation: Akidau, T., Chernyak, S. and Lax, R. *Streaming Systems*. O’Reilly, 2018.
@@ -161,6 +175,11 @@ sources:
       in Practice*. Morgan Kaufmann, 2015.'
     year: 2015
     title: 'Multi-Domain Master Data Management: Advanced MDM and Data Governance in Practice'
+  allspaw-2012-blameless-postmortems-just:
+    kind: article
+    citation: Allspaw, J. "Blameless PostMortems and a Just Culture". Code as Craft, Etsy, 2012.
+    year: 2012
+    title: Blameless PostMortems and a Just Culture
   allspaw-2016-debriefing-facilitation:
     kind: web
     citation: Allspaw, J., Evans, M. and Schauenberg, D. *Debriefing Facilitation Guide*. Etsy, 2016.
@@ -259,6 +278,12 @@ sources:
       Blue Hole Press, 2010.'
     year: 2010
     title: 'Kanban: Successful Evolutionary Change for Your Technology Business'
+  angles-2017-foundations-modern-query:
+    kind: article
+    citation: Angles, R. et al. "Foundations of Modern Query Languages for Graph Databases". *ACM Computing
+      Surveys*, 2017.
+    year: 2017
+    title: Foundations of Modern Query Languages for Graph Databases
   ansari-2024-chronos-learning-language:
     kind: article
     citation: 'Ansari, A. F. et al. "Chronos: Learning the Language of Time Series". *Transactions on
@@ -397,6 +422,18 @@ sources:
     label: Generally Accepted Recordkeeping Principles
     aliases:
     - GARP
+  armbrust-2020-delta-lake-high:
+    kind: article
+    citation: 'Armbrust, M. et al. "Delta Lake: High-Performance ACID Table Storage over Cloud Object
+      Stores". *Proceedings of the VLDB Endowment* 13(12), 2020.'
+    year: 2020
+    title: 'Delta Lake: High-Performance ACID Table Storage over Cloud Object Stores'
+  armbrust-2021-lakehouse-new-generation:
+    kind: article
+    citation: 'Armbrust, M., Ghodsi, A., Xin, R. and Zaharia, M. "Lakehouse: A New Generation of Open
+      Platforms that Unify Data Warehousing and Advanced Analytics". *CIDR*, 2021.'
+    year: 2021
+    title: 'Lakehouse: A New Generation of Open Platforms that Unify Data Warehousing and Advanced Analytics'
   asd-2024-best-practices-event:
     kind: web
     citation: Australian Signals Directorate and partners, including CISA. *Best Practices for Event Logging
@@ -444,6 +481,11 @@ sources:
     year: 2024
     title: 'Machine Learning Who to Nudge: Causal vs Predictive Targeting in a Field Experiment on Student
       Financial Aid Renewal'
+  atkinson-1989-object-oriented-database:
+    kind: article
+    citation: Atkinson, M. et al. "The Object-Oriented Database System Manifesto". *DOOD*, 1989.
+    year: 1989
+    title: The Object-Oriented Database System Manifesto
   atlow-2026-automated-diagnosis-repair:
     kind: article
     citation: 'Atlow, M. et al. "Automated Diagnosis and Repair of Failing Tests in Continuous Integration:
@@ -454,6 +496,12 @@ sources:
     kind: web
     citation: Red Canary. *Atomic Red Team*. Open-source project, current version.
     title: Atomic Red Team
+  aumuller-2020-ann-benchmarks-benchmarking:
+    kind: article
+    citation: 'Aumüller, M., Bernhardsson, E. and Faithfull, A. "ANN-Benchmarks: A Benchmarking Tool for
+      Approximate Nearest Neighbor Algorithms". *Information Systems*, 2020.'
+    year: 2020
+    title: 'ANN-Benchmarks: A Benchmarking Tool for Approximate Nearest Neighbor Algorithms'
   austin-1996-measuring-managing-performance:
     kind: book
     citation: Austin, R. D. *Measuring and Managing Performance in Organizations*. Dorset House, 1996.
@@ -480,6 +528,9 @@ sources:
     kind: documentation
     citation: Amazon Web Services. *AWS European Sovereign Cloud* documentation.
     title: AWS European Sovereign Cloud
+  aws-s3-user-guide:
+    kind: documentation
+    citation: 'Amazon Web Services. Amazon S3 User Guide: storage classes, lifecycle and Object Lock.'
   aws-well-architected-framework:
     kind: framework
     citation: 'Amazon Web Services. *AWS Well-Architected Framework*. Consulted December 2026.'
@@ -515,6 +566,11 @@ sources:
       *ICSE*, 2013.
     year: 2013
     title: Expectations, Outcomes, and Challenges of Modern Code Review
+  bailis-2013-highly-available-transactions:
+    kind: article
+    citation: 'Bailis, P. et al. "Highly Available Transactions: Virtues and Limitations". *PVLDB*, 2013.'
+    year: 2013
+    title: 'Highly Available Transactions: Virtues and Limitations'
   bainbridge-1983-ironies-automation:
     kind: article
     citation: Bainbridge, L. "Ironies of Automation". *Automatica*, 19(6), 1983.
@@ -573,6 +629,12 @@ sources:
       Essentials*. Addison-Wesley, 2025.'
     year: 2025
     title: 'Engineering AI Systems: Architecture and DevOps Essentials'
+  bayer-1972-organization-maintenance-large:
+    kind: article
+    citation: Bayer, R. and McCreight, E. "Organization and Maintenance of Large Ordered Indexes". *Acta
+      Informatica*, 1972.
+    year: 1972
+    title: Organization and Maintenance of Large Ordered Indexes
   bcbs-239:
     kind: guideline
     citation: Basel Committee on Banking Supervision. *Principles for Effective Risk Data Aggregation
@@ -705,6 +767,14 @@ sources:
       Companies". 2021.'
     year: 2021
     title: 'Dependency Confusion: How I Hacked Into Apple, Microsoft and Dozens of Other Companies'
+  bitol-odcs-odps:
+    kind: standard
+    citation: Bitol project, Linux Foundation AI and Data. Open Data Contract Standard and Open Data Product
+      Standard. bitol.io.
+    label: Open Data Contract Standard
+    aliases:
+    - ODCS
+    - Open Data Product Standard
   blackman-2022-ethical-machines:
     kind: book
     citation: Blackman, R. *Ethical Machines*. Harvard Business Review Press, 2022.
@@ -715,6 +785,12 @@ sources:
     citation: Blank-Edelman, D. N. *Becoming SRE*. O’Reilly, 2024.
     year: 2024
     title: Becoming SRE
+  bloom-1970-space-time-trade:
+    kind: article
+    citation: Bloom, B. H. "Space/Time Trade-offs in Hash Coding with Allowable Errors". *Communications
+      of the ACM*, 1970.
+    year: 1970
+    title: Space/Time Trade-offs in Hash Coding with Allowable Errors
   bockeler-2025-understanding-spec-driven:
     kind: article
     citation: 'Böckeler, B. "Understanding Spec-Driven-Development: Kiro, spec-kit, and Tessl". martinfowler.com,
@@ -747,6 +823,12 @@ sources:
       Recommended acquisition.
     year: 2015
     title: Crafting the InfoSec Playbook
+  boncz-2005-monetdb-x100-hyper:
+    kind: article
+    citation: 'Boncz, P., Zukowski, M. and Nes, N. "MonetDB/X100: Hyper-Pipelining Query Execution". *CIDR*,
+      2005.'
+    year: 2005
+    title: 'MonetDB/X100: Hyper-Pipelining Query Execution'
   boyens-2022-cybersecurity-supply-chain:
     kind: report
     citation: Boyens, J. et al. *Cybersecurity Supply Chain Risk Management Practices for Systems and
@@ -780,6 +862,11 @@ sources:
     title: 'General purpose technologies: ''Engines of growth''?'
     aliases:
     - Timothy Bresnahan and Manuel Trajtenberg
+  brewer-2000-towards-robust-distributed:
+    kind: article
+    citation: Brewer, E. "Towards Robust Distributed Systems". Keynote, *PODC*, 2000.
+    year: 2000
+    title: Towards Robust Distributed Systems
   briggs-2017-enterprise-cloud-strategy:
     kind: book
     citation: 'Briggs, B. and Kassner, E. *Enterprise Cloud Strategy*, 2nd edition. Microsoft Press, 2017.'
@@ -947,11 +1034,22 @@ sources:
       Learning and Information, 2024.'
     year: 2024
     title: 'Large Language Models for Developers: A Prompt-Based Exploration'
+  carbone-2015-apache-flink-stream:
+    kind: article
+    citation: 'Carbone, P. et al. "Apache Flink: Stream and Batch Processing in a Single Engine". *Bulletin
+      of the IEEE Computer Society Technical Committee on Data Engineering* 38(4), 2015.'
+    year: 2015
+    title: 'Apache Flink: Stream and Batch Processing in a Single Engine'
   carvey-2018-investigating-windows-systems:
     kind: book
     citation: Carvey, H. *Investigating Windows Systems*. Academic Press, 2018. Recommended acquisition.
     year: 2018
     title: Investigating Windows Systems
+  cattell-2000-object-data-standard:
+    kind: framework
+    citation: 'Cattell, R. G. G. et al. *The Object Data Standard: ODMG 3.0*. Morgan Kaufmann, 2000.'
+    year: 2000
+    title: 'The Object Data Standard: ODMG 3.0'
   cavoukian-2009-privacy-by-design:
     kind: framework
     citation: 'Cavoukian, A. *Privacy by Design: The 7 Foundational Principles*. Information and Privacy
@@ -1024,6 +1122,12 @@ sources:
       in DevSecOps CI/CD Pipelines*. NIST SP 800-204D, 2024.
     year: 2024
     title: Strategies for the Integration of Software Supply Chain Security in DevSecOps CI/CD Pipelines
+  chang-2006-bigtable-distributed-storage:
+    kind: article
+    citation: 'Chang, F. et al. "Bigtable: A Distributed Storage System for Structured Data". *OSDI*,
+      2006.'
+    year: 2006
+    title: 'Bigtable: A Distributed Storage System for Structured Data'
   chang-2024-leveling-up-fuzzing:
     kind: article
     citation: 'Chang, O., Liu, D. and Metzman, J. "Leveling Up Fuzzing: Finding more vulnerabilities with
@@ -1315,6 +1419,11 @@ sources:
     kind: documentation
     citation: Cloud providers' audit logging and threat detection documentation. Current versions (labelled
       examples).
+  cloud-database-service-documentation:
+    kind: documentation
+    citation: Amazon Web Services, Google Cloud, Microsoft Azure, Oracle. Database service documentation.
+      2026.
+    year: 2026
   cloud-security-alliance-2026-ai-controls-matrix:
     kind: web
     citation: Cloud Security Alliance. *AI Controls Matrix*, version 1.1. 2026.
@@ -1351,6 +1460,12 @@ sources:
       2025.
     year: 2025
     title: Hexagonal Architecture Explained
+  codd-1970-relational-model-data:
+    kind: article
+    citation: Codd, E. F. "A Relational Model of Data for Large Shared Data Banks". *Communications of
+      the ACM*, 1970.
+    year: 1970
+    title: A Relational Model of Data for Large Shared Data Banks
   cohn-2009-succeeding-agile:
     kind: book
     citation: Cohn, M. *Succeeding with Agile*. Addison-Wesley, 2009.
@@ -1393,6 +1508,11 @@ sources:
       5th edition, 2017.'
     year: 2017
     title: 'Winning at New Products: Creating Value Through Innovation'
+  corbett-2012-spanner-google-s:
+    kind: article
+    citation: 'Corbett, J. C. et al. "Spanner: Google''s Globally-Distributed Database". *OSDI*, 2012.'
+    year: 2012
+    title: 'Spanner: Google''s Globally-Distributed Database'
   cormack-2009-reciprocal-rank-fusion:
     kind: article
     citation: Cormack, G., Clarke, C. and Büttcher, S. "Reciprocal Rank Fusion Outperforms Condorcet and
@@ -1535,6 +1655,11 @@ sources:
       1.5 and later.
     title: Machine Learning Bill of Materials (ML-BOM)
     label: CycloneDX ML-BOM
+  dageville-2016-snowflake-elastic-data:
+    kind: article
+    citation: Dageville, B. et al. "The Snowflake Elastic Data Warehouse". *SIGMOD*, 2016.
+    year: 2016
+    title: The Snowflake Elastic Data Warehouse
   dahlquist-2022-principles-finance:
     kind: web
     citation: Dahlquist, J. and Knight, R. *Principles of Finance*. OpenStax, 2022.
@@ -1569,6 +1694,11 @@ sources:
     kind: documentation
     citation: DataHub Project. *DataHub Documentation*. LF AI & Data Foundation.
     title: DataHub Documentation
+  date-2003-introduction-database-systems:
+    kind: book
+    citation: Date, C. J. *An Introduction to Database Systems*, 8th ed. Addison-Wesley, 2003.
+    year: 2003
+    title: An Introduction to Database Systems
   datenschutzkonferenz-2025-orientierungshilfe-zu-datenschutzrechtlichen:
     kind: guideline
     citation: Datenschutzkonferenz. *Orientierungshilfe zu datenschutzrechtlichen Besonderheiten generativer
@@ -1603,6 +1733,12 @@ sources:
       arXiv 2610.27381, 2026.
     year: 2026
     title: Documentation Drift in AI-Generated Pull Requests
+  dean-2004-mapreduce-simplified-data:
+    kind: article
+    citation: 'Dean, J. and Ghemawat, S. "MapReduce: Simplified Data Processing on Large Clusters". *OSDI*,
+      2004.'
+    year: 2004
+    title: 'MapReduce: Simplified Data Processing on Large Clusters'
   dean-2013-tail-scale:
     kind: article
     citation: Dean, J. and Barroso, L. A. "The Tail at Scale". *Communications of the ACM*, 56(2), 2013.
@@ -1613,6 +1749,22 @@ sources:
     citation: Debenedetti, E. et al. "Defeating Prompt Injections by Design". arXiv 2503.18813, 2025.
     year: 2025
     title: Defeating Prompt Injections by Design
+  debrie-2020-dynamodb-book:
+    kind: book
+    citation: DeBrie, A. *The DynamoDB Book*. Self-published, 2020.
+    year: 2020
+    title: The DynamoDB Book
+  decandia-2007-dynamo-amazon-s:
+    kind: article
+    citation: 'DeCandia, G. et al. "Dynamo: Amazon''s Highly Available Key-value Store". *SOSP*, 2007.'
+    year: 2007
+    title: 'Dynamo: Amazon''s Highly Available Key-value Store'
+  dehghani-2019-how-move-beyond:
+    kind: article
+    citation: Dehghani, Z. "How to Move Beyond a Monolithic Data Lake to a Distributed Data Mesh". martinfowler.com,
+      2019.
+    year: 2019
+    title: How to Move Beyond a Monolithic Data Lake to a Distributed Data Mesh
   dehghani-2022-data-mesh-delivering:
     kind: book
     citation: 'Dehghani, Z. *Data Mesh: Delivering Data-Driven Value at Scale*. O''Reilly Media, 2022.'
@@ -2541,6 +2693,12 @@ sources:
       Media, 2nd edition, 2022.
     year: 2022
     title: Building Evolutionary Architectures
+  formal-2021-splade-sparse-lexical:
+    kind: article
+    citation: 'Formal, T., Piwowarski, B. and Clinchant, S. "SPLADE: Sparse Lexical and Expansion Model
+      for First Stage Ranking". *SIGIR*, 2021.'
+    year: 2021
+    title: 'SPLADE: Sparse Lexical and Expansion Model for First Stage Ranking'
   forsgren-2018-accelerate-science-lean:
     kind: book
     citation: 'Forsgren, N., Humble, J. and Kim, G. *Accelerate: The Science of Lean Software and DevOps*.
@@ -2593,6 +2751,11 @@ sources:
     kind: web
     citation: Fowler, M. “CQRS.” martinfowler.com, 2011.
     year: 2011
+  fowler-2016-evolutionary-database-design:
+    kind: article
+    citation: Fowler, M. and Sadalage, P. "Evolutionary Database Design". martinfowler.com, 2016.
+    year: 2016
+    title: Evolutionary Database Design
   fowler-2017-event-driven:
     kind: web
     citation: Fowler, M. “What do you mean by ‘Event-Driven’?” martinfowler.com, 2017.
@@ -2678,12 +2841,23 @@ sources:
     citation: Gentle, A. *Docs Like Code*. Just Write Click, 2017.
     year: 2017
     title: Docs Like Code
+  gentry-2009-fully-homomorphic-encryption:
+    kind: article
+    citation: Gentry, C. "Fully Homomorphic Encryption Using Ideal Lattices". *Proceedings of the ACM
+      Symposium on Theory of Computing*, 2009.
+    year: 2009
+    title: Fully Homomorphic Encryption Using Ideal Lattices
   ghaleb-2026-when-ai-agents:
     kind: article
     citation: 'Ghaleb, T. A. "When AI Agents Touch CI/CD Configurations: Frequency and Success". *MSR*,
       2026.'
     year: 2026
     title: 'When AI Agents Touch CI/CD Configurations: Frequency and Success'
+  ghemawat-2003-google-file-system:
+    kind: article
+    citation: Ghemawat, S., Gobioff, H. and Leung, S.-T. "The Google File System". *SOSP*, 2003.
+    year: 2003
+    title: The Google File System
   ghg-protocol-corporate-standard:
     kind: standard
     citation: 'World Resources Institute and World Business Council for Sustainable Development. *The Greenhouse Gas Protocol: A Corporate Accounting and Reporting Standard*, revised edition. 2004.'
@@ -2786,6 +2960,17 @@ sources:
   google-sovereign-cloud-documentation:
     kind: documentation
     citation: Google Cloud. Documentation of sovereign cloud offerings.
+  gorelik-2019-enterprise-big-data:
+    kind: book
+    citation: Gorelik, A. *The Enterprise Big Data Lake*. O'Reilly, 2019.
+    year: 2019
+    title: The Enterprise Big Data Lake
+  gray-1992-transaction-processing-concepts:
+    kind: book
+    citation: 'Gray, J. and Reuter, A. *Transaction Processing: Concepts and Techniques*. Morgan Kaufmann,
+      1992.'
+    year: 1992
+    title: 'Transaction Processing: Concepts and Techniques'
   green-2022-flaws-policies-requiring:
     kind: article
     citation: Green, B. "The Flaws of Policies Requiring Human Oversight of Government Algorithms". *Computer
@@ -2841,6 +3026,28 @@ sources:
     citation: Gu, C. et al. "Auditing Prompt Caching in Language Model APIs". arXiv 2502.07776, 2025.
     year: 2025
     title: Auditing Prompt Caching in Language Model APIs
+  guo-2020-accelerating-large-scale:
+    kind: article
+    citation: Guo, R. et al. "Accelerating Large-Scale Inference with Anisotropic Vector Quantization".
+      *ICML*, 2020.
+    year: 2020
+    title: Accelerating Large-Scale Inference with Anisotropic Vector Quantization
+  gupta-2015-amazon-redshift-case:
+    kind: article
+    citation: Gupta, A. et al. "Amazon Redshift and the Case for Simpler Data Warehouses". *SIGMOD*, 2015.
+    year: 2015
+    title: Amazon Redshift and the Case for Simpler Data Warehouses
+  guttman-1984-r-trees-dynamic:
+    kind: article
+    citation: 'Guttman, A. "R-Trees: A Dynamic Index Structure for Spatial Searching". *SIGMOD*, 1984.'
+    year: 1984
+    title: 'R-Trees: A Dynamic Index Structure for Spatial Searching'
+  hai-2016-constance-intelligent-data:
+    kind: article
+    citation: 'Hai, R., Geisler, S. and Quix, C. "Constance: An Intelligent Data Lake System". *SIGMOD*,
+      2016.'
+    year: 2016
+    title: 'Constance: An Intelligent Data Lake System'
   haigh-2026-major-step-change:
     kind: article
     citation: Haigh, P. "A Major Step Change in AI's Offensive Cyber Capability Demands a Response". National
@@ -2873,15 +3080,30 @@ sources:
       Roadmap". arXiv 2509.06216, 2025.'
     year: 2025
     title: 'Agentic Software Engineering: Foundational Pillars and a Research Roadmap'
+  hdfs-documentation:
+    kind: documentation
+    citation: Apache Software Foundation. HDFS Architecture and HDFS Erasure Coding. Apache Hadoop documentation.
   helland-2007-life-beyond-distributed:
     kind: web
     citation: 'Helland, P. “Life beyond Distributed Transactions: an Apostate’s Opinion.” Conference on
       Innovative Data Systems Research (CIDR), 2007.'
     year: 2007
+  hellerstein-2007-architecture-database-system:
+    kind: article
+    citation: Hellerstein, J. M., Stonebraker, M. and Hamilton, J. "Architecture of a Database System".
+      *Foundations and Trends in Databases*, 2007.
+    year: 2007
+    title: Architecture of a Database System
   herdr-herdr-documentation:
     kind: web
     citation: Herdr. *Herdr Documentation*. herdr.dev.
     title: Herdr Documentation
+  herlihy-1990-linearizability-correctness-condition:
+    kind: article
+    citation: 'Herlihy, M. P. and Wing, J. M. "Linearizability: A Correctness Condition for Concurrent
+      Objects". *ACM TOPLAS*, 1990.'
+    year: 1990
+    title: 'Linearizability: A Correctness Condition for Concurrent Objects'
   heuer-1999-psychology-intelligence-analysis:
     kind: web
     citation: Heuer, R. J. *Psychology of Intelligence Analysis*. Center for the Study of Intelligence,
@@ -2922,6 +3144,11 @@ sources:
     kind: web
     citation: Hodgson, P. “Feature Toggles (aka Feature Flags).” martinfowler.com, 2017.
     year: 2017
+  hogan-2021-knowledge-graphs:
+    kind: article
+    citation: Hogan, A. et al. "Knowledge Graphs". *ACM Computing Surveys*, 2021.
+    year: 2021
+    title: Knowledge Graphs
   hohpe-2003-enterprise-integration-patterns:
     kind: book
     citation: Hohpe, G. and Woolf, B. *Enterprise Integration Patterns*. Addison-Wesley, 2003.
@@ -2978,6 +3205,11 @@ sources:
       on Learning Representations (ICLR)*, 2022.'
     year: 2022
     title: 'LoRA: Low-Rank Adaptation of Large Language Models'
+  huang-2020-tidb-raft-based:
+    kind: article
+    citation: 'Huang, D. et al. "TiDB: A Raft-based HTAP Database". *PVLDB*, 2020.'
+    year: 2020
+    title: 'TiDB: A Raft-based HTAP Database'
   huang-2024-large-language-models:
     kind: article
     citation: Huang, J. et al. "Large Language Models Cannot Self-Correct Reasoning Yet". *ICLR*, 2024.
@@ -3076,6 +3308,10 @@ sources:
     citation: Ibryam, B. and Huß, R. *Kubernetes Patterns*. O’Reilly, 2019.
     year: 2019
     title: Kubernetes Patterns
+  iceberg-table-spec:
+    kind: standard
+    citation: Apache Iceberg. Table Spec and REST Catalog Specification. iceberg.apache.org.
+    label: Apache Iceberg table specification
   ico-2020-age-appropriate-design-code:
     kind: guideline
     citation: Information Commissioner's Office. *Age Appropriate Design Code*. ICO, 2020.
@@ -3198,6 +3434,11 @@ sources:
       September 2026.
     year: 2026
     title: Overlapping AI Outages Expose an Enterprise Resilience Gap
+  inmon-2005-building-data-warehouse:
+    kind: book
+    citation: Inmon, W. H. *Building the Data Warehouse*, 4th ed. Wiley, 2005.
+    year: 2005
+    title: Building the Data Warehouse
   iptc-digital-source-type:
     kind: documentation
     citation: IPTC. *Digital Source Type* vocabulary.
@@ -3656,6 +3897,14 @@ sources:
       intelligence by organizations
     aliases:
     - ISO/IEC 38507
+  iso-iec-39075:
+    kind: standard
+    citation: ISO/IEC 39075:2024, Information technology — Database languages — GQL.
+    label: GQL
+    edition: '2024'
+    year: 2024
+    aliases:
+    - ISO/IEC 39075
   iso-iec-42001:
     kind: standard
     citation: ISO/IEC 42001:2023. *Information Technology — Artificial Intelligence — Management System*.
@@ -3732,6 +3981,15 @@ sources:
     title: Information technology — Database languages — SQL
     aliases:
     - SQL standard
+  iso-iec-9075-16:
+    kind: standard
+    citation: 'ISO/IEC 9075-16:2023, Information technology — Database languages SQL — Part 16: Property
+      Graph Queries (SQL/PGQ).'
+    label: SQL/PGQ
+    edition: '2023'
+    year: 2023
+    aliases:
+    - ISO/IEC 9075-16
   iso-iec-ieee-12207-2026-2026-systems-software-engineering:
     kind: standard
     citation: 'ISO/IEC/IEEE 12207:2026. *Systems and software engineering: Software life cycle processes*.
@@ -3875,6 +4133,18 @@ sources:
     citation: Janca, T. *Alice and Bob Learn Secure Coding*. Wiley, 2025. Recommended acquisition.
     year: 2025
     title: Alice and Bob Learn Secure Coding
+  jegou-2011-product-quantization-nearest:
+    kind: article
+    citation: Jégou, H., Douze, M. and Schmid, C. "Product Quantization for Nearest Neighbor Search".
+      *IEEE Transactions on Pattern Analysis and Machine Intelligence*, 2011.
+    year: 2011
+    title: Product Quantization for Nearest Neighbor Search
+  jensen-2017-time-management-systems:
+    kind: article
+    citation: 'Jensen, S. K., Pedersen, T. B. and Thomsen, C. "Time Series Management Systems: A Survey".
+      *IEEE Transactions on Knowledge and Data Engineering*, 2017.'
+    year: 2017
+    title: 'Time Series Management Systems: A Survey'
   jia-2011-analysis-survey-development:
     kind: article
     citation: Jia, Y. and Harman, M. "An Analysis and Survey of the Development of Mutation Testing".
@@ -3887,6 +4157,12 @@ sources:
       *ICLR*, 2024.'
     year: 2024
     title: 'SWE-bench: Can Language Models Resolve Real-World GitHub Issues?'
+  johnson-2021-billion-scale-similarity:
+    kind: article
+    citation: Johnson, J., Douze, M. and Jégou, H. "Billion-Scale Similarity Search with GPUs". *IEEE
+      Transactions on Big Data*, 2021.
+    year: 2021
+    title: Billion-Scale Similarity Search with GPUs
   johnsson-2019-secure-design:
     kind: book
     citation: Johnsson, D. B., Deogun, D. and Sawano, D. *Secure by Design*. Manning, 2019.
@@ -3949,6 +4225,11 @@ sources:
       Evaluation". *ICLR*, 2026.'
     year: 2026
     title: 'Holistic Agent Leaderboard: The Missing Infrastructure for AI Agent Evaluation'
+  karger-1997-consistent-hashing-random:
+    kind: article
+    citation: Karger, D. et al. "Consistent Hashing and Random Trees". *STOC*, 1997.
+    year: 1997
+    title: Consistent Hashing and Random Trees
   karpathy-2017-software-2-0:
     kind: article
     citation: Karpathy, A. "Software 2.0". 2017.
@@ -3999,6 +4280,12 @@ sources:
     citation: Kersten, M. *Project to Product*. IT Revolution, 2018.
     year: 2018
     title: Project to Product
+  khattab-2020-colbert-efficient-effective:
+    kind: article
+    citation: 'Khattab, O. and Zaharia, M. "ColBERT: Efficient and Effective Passage Search via Contextualized
+      Late Interaction over BERT". *SIGIR*, 2020.'
+    year: 2020
+    title: 'ColBERT: Efficient and Effective Passage Search via Contextualized Late Interaction over BERT'
   khattab-2024-dspy-compiling-declarative:
     kind: article
     citation: 'Khattab, O. et al. "DSPy: Compiling Declarative Language Model Calls into State-of-the-Art
@@ -4042,6 +4329,11 @@ sources:
       Applications". arXiv 2609.31288, 2026.'
     year: 2026
     title: 'When the Model Retires: An Empirical Study of LLM Migration in Open-Source Applications'
+  kimball-2013-data-warehouse-toolkit:
+    kind: book
+    citation: Kimball, R. and Ross, M. *The Data Warehouse Toolkit*, 3rd ed. Wiley, 2013.
+    year: 2013
+    title: The Data Warehouse Toolkit
   kircher-2004-pattern-oriented-software:
     kind: book
     citation: 'Kircher, M. and Jain, P. *Pattern-Oriented Software Architecture, Volume 3: Patterns for
@@ -4065,6 +4357,14 @@ sources:
       Media, 2026.
     year: 2026
     title: Designing Data-Intensive Applications
+  kmip-2-1:
+    kind: standard
+    citation: OASIS. *Key Management Interoperability Protocol Specification*, version 2.1, 2020.
+    year: 2020
+    title: Key Management Interoperability Protocol Specification
+    label: KMIP
+    aliases:
+    - Key Management Interoperability Protocol
   knerler-2022-11-strategies-soc:
     kind: web
     citation: Knerler, K., Parker, I. and Zimmerman, C. *11 Strategies of a World-Class Cybersecurity
@@ -4110,6 +4410,12 @@ sources:
       Shops*. Study for the European Parliament, PE 772.655, July 2026.
     year: 2026
     title: Online Fraud and Fake Web Shops
+  kreps-2013-log-what-every:
+    kind: article
+    citation: 'Kreps, J. "The Log: What every software engineer should know about real-time data''s unifying
+      abstraction". LinkedIn Engineering, 2013.'
+    year: 2013
+    title: 'The Log: What every software engineer should know about real-time data''s unifying abstraction'
   kreps-2015-i-heart-logs:
     kind: book
     citation: 'Kreps, J. *I Heart Logs: Event Data, Stream Processing, and Data Integration*. O’Reilly,
@@ -4159,6 +4465,10 @@ sources:
     citation: Kubernetes project. *Pod Security Standards* and *Pod Security Admission*. Current versions.
     title: Pod Security Standards
     label: Pod Security Standards
+  kubernetes-storage-documentation:
+    kind: documentation
+    citation: Kubernetes Documentation. Persistent Volumes, Storage Classes and Container Storage Interface.
+      kubernetes.io.
   kuntz-2025-os-harm-benchmark:
     kind: article
     citation: 'Kuntz, T. et al. "OS-Harm: A Benchmark for Measuring Safety of Computer Use Agents". arXiv
@@ -4188,6 +4498,12 @@ sources:
       Program*, 2nd ed. Academic Press, 2019.'
     year: 2019
     title: 'Data Governance: How to Design, Deploy, and Sustain an Effective Data Governance Program'
+  lakshman-2010-cassandra-decentralized-structured:
+    kind: article
+    citation: 'Lakshman, A. and Malik, P. "Cassandra: A Decentralized Structured Storage System". *ACM
+      SIGOPS Operating Systems Review*, 2010.'
+    year: 2010
+    title: 'Cassandra: A Decentralized Structured Storage System'
   lakshmanan-2020-machine-learning-design:
     kind: book
     citation: Lakshmanan, V., Robinson, S. and Munn, M. *Machine Learning Design Patterns*. O'Reilly Media,
@@ -4205,6 +4521,11 @@ sources:
       of the ACM* 21(7), 1978.
     year: 1978
     title: Communications of the ACM
+  lamport-2001-paxos-made-simple:
+    kind: article
+    citation: Lamport, L. "Paxos Made Simple". *ACM SIGACT News*, 2001.
+    year: 2001
+    title: Paxos Made Simple
   laney-2018-infonomics-how-monetize:
     kind: book
     citation: 'Laney, D. B. *Infonomics: How to Monetize, Manage, and Measure Information as an Asset
@@ -4246,6 +4567,12 @@ sources:
       SANS Institute, 2016.
     year: 2016
     title: The Who, What, Where, When, Why and How of Effective Threat Hunting
+  lee-2024-delta-lake-definitive:
+    kind: book
+    citation: 'Lee, D., Wentling, T., Haines, S. and Babu, P. *Delta Lake: The Definitive Guide*. O''Reilly,
+      2024.'
+    year: 2024
+    title: 'Delta Lake: The Definitive Guide'
   lehman-1980-programs-life-cycles:
     kind: article
     citation: Lehman, M. M. "Programs, Life Cycles, and Laws of Software Evolution". *Proceedings of the
@@ -4313,6 +4640,12 @@ sources:
       KU Leuven, current version.'
     title: 'LINDDUN: Privacy Threat Modeling Framework'
     label: LINDDUN
+  linstedt-2015-building-scalable-data:
+    kind: book
+    citation: Linstedt, D. and Olschimke, M. *Building a Scalable Data Warehouse with Data Vault 2.0*.
+      Morgan Kaufmann, 2015.
+    year: 2015
+    title: Building a Scalable Data Warehouse with Data Vault 2.0
   linux-journal-2026-ai-uncovers-15:
     kind: article
     citation: Linux Journal. "AI Uncovers a 15-Year-Old Linux Kernel Root Vulnerability Hidden Since 2011".
@@ -4373,6 +4706,12 @@ sources:
     citation: Loshin, D. *The Practitioner's Guide to Data Quality Improvement*. Morgan Kaufmann, 2010.
     year: 2010
     title: The Practitioner's Guide to Data Quality Improvement
+  lu-2019-multi-model-databases:
+    kind: article
+    citation: 'Lu, J. and Holubová, I. "Multi-model Databases: A New Journey to Handle the Variety of
+      Data". *ACM Computing Surveys*, 2019.'
+    year: 2019
+    title: 'Multi-model Databases: A New Journey to Handle the Variety of Data'
   lu-2023-responsible-ai-best:
     kind: book
     citation: 'Lu, Q., Zhu, L., Whittle, J. and Xu, X. *Responsible AI: Best Practices for Creating Trustworthy
@@ -4479,6 +4818,12 @@ sources:
     citation: Mandiant. *M-Trends 2026*. Google Cloud, 2026.
     year: 2026
     title: M-Trends 2026
+  manning-2008-introduction-information-retrieval:
+    kind: book
+    citation: Manning, C. D., Raghavan, P. and Schütze, H. *Introduction to Information Retrieval*. Cambridge
+      University Press, 2008.
+    year: 2008
+    title: Introduction to Information Retrieval
   market-agent-applications:
     kind: documentation
     citation: 'Applications for agents of several makers, from their documentation: Conductor (conductor.build),
@@ -4718,9 +5063,20 @@ sources:
       54(6), 2021.
     year: 2021
     title: A Survey on Bias and Fairness in Machine Learning
+  melnik-2010-dremel-interactive-analysis:
+    kind: article
+    citation: 'Melnik, S. et al. "Dremel: Interactive Analysis of Web-Scale Datasets". *PVLDB*, 2010.'
+    year: 2010
+    title: 'Dremel: Interactive Analysis of Web-Scale Datasets'
   memory-for-agents:
     kind: documentation
     citation: 'Memory for agents, from their documentation: Cognee, Graphiti and Zep, Letta, Mem0.'
+  merkle-1987-digital-signature-based:
+    kind: article
+    citation: Merkle, R. C. "A Digital Signature Based on a Conventional Encryption Function". *CRYPTO*,
+      1987.
+    year: 1987
+    title: A Digital Signature Based on a Conventional Encryption Function
   meszaros-2007-xunit-test-patterns:
     kind: book
     citation: 'Meszaros, G. *xUnit Test Patterns: Refactoring Test Code*. Addison-Wesley, 2007.'
@@ -5044,6 +5400,11 @@ sources:
       Can''t, and How to Tell the Difference*. Princeton University Press, 2024.'
     year: 2024
     title: 'AI Snake Oil: What Artificial Intelligence Can Do, What It Can''t, and How to Tell the Difference'
+  nargesian-2019-data-lake-management:
+    kind: article
+    citation: 'Nargesian, F. et al. "Data Lake Management: Challenges and Opportunities". *PVLDB*, 2019.'
+    year: 2019
+    title: 'Data Lake Management: Challenges and Opportunities'
   narkhede-2017-kafka-definitive:
     kind: book
     citation: 'Narkhede, N., Shapira, G. and Palino, T. *Kafka: The Definitive Guide*. O’Reilly, 2017.'
@@ -5110,6 +5471,11 @@ sources:
     citation: Nielsen, J. *Usability Engineering*. Morgan Kaufmann, 1993.
     year: 1993
     title: Usability Engineering
+  nishtala-2013-scaling-memcache-facebook:
+    kind: article
+    citation: Nishtala, R. et al. "Scaling Memcache at Facebook". *NSDI*, 2013.
+    year: 2013
+    title: Scaling Memcache at Facebook
   nist-2020-nist-privacy-framework:
     kind: framework
     citation: 'National Institute of Standards and Technology. *NIST Privacy Framework: A Tool for Improving
@@ -5229,6 +5595,13 @@ sources:
     label: NIST IR 8259 Rev. 1
     aliases:
     - NIST IR 8259
+  nist-ir-8374:
+    kind: guideline
+    citation: 'Barker, W. et al. *Ransomware Risk Management: A Cybersecurity Framework Profile*. NIST
+      Interagency Report 8374, 2022.'
+    year: 2022
+    title: 'Ransomware Risk Management: A Cybersecurity Framework Profile'
+    label: NIST IR 8374
   nist-ir-8547:
     kind: report
     citation: National Institute of Standards and Technology. *Transition to Post-Quantum Cryptography
@@ -5378,6 +5751,13 @@ sources:
     label: NIST SP 800-184
     aliases:
     - SP 800-184
+  nist-sp-800-188:
+    kind: standard
+    citation: 'Garfinkel, S. et al. *De-Identifying Government Datasets: Techniques and Governance*. NIST
+      Special Publication 800-188, 2023.'
+    year: 2023
+    title: 'De-Identifying Government Datasets: Techniques and Governance'
+    label: NIST SP 800-188
   nist-sp-800-190:
     kind: guideline
     citation: 'NIST SP 800-190. *Application Container Security Guide*. National Institute of Standards and Technology, 2017.'
@@ -5632,6 +6012,11 @@ sources:
       (omarchy.org); Shadowfetch Linux (shadowfetch.com).'
     year: 2026
     title: Get started with the next generation of Apple Intelligence
+  o-neil-1996-log-structured-merge:
+    kind: article
+    citation: O'Neil, P. et al. "The Log-Structured Merge-Tree (LSM-Tree)". *Acta Informatica*, 1996.
+    year: 1996
+    title: The Log-Structured Merge-Tree (LSM-Tree)
   object-management-group-business-motivation-model:
     kind: framework
     citation: Object Management Group. *Business Motivation Model (BMM)*.
@@ -5694,6 +6079,12 @@ sources:
       Potential Sanctions Risks for Facilitating Ransomware Payments*. 2021.
     year: 2021
     title: Updated Advisory on Potential Sanctions Risks for Facilitating Ransomware Payments
+  ogc-simple-features:
+    kind: standard
+    citation: Open Geospatial Consortium. *OpenGIS Implementation Standard for Geographic Information
+      — Simple Feature Access*. Also ISO 19125.
+    title: OpenGIS Implementation Standard for Geographic Information — Simple Feature Access
+    label: OGC Simple Features
   ogsp-2025-owasp-top-10:
     kind: guideline
     citation: OWASP GenAI Security Project. *OWASP Top 10 for Agentic Applications for 2026*. 2025.
@@ -6072,12 +6463,24 @@ sources:
     kind: documentation
     citation: Pact Foundation. *Pact documentation*. docs.pact.io.
     title: Pact documentation
+  page-1999-pagerank-citation-ranking:
+    kind: article
+    citation: 'Page, L. et al. "The PageRank Citation Ranking: Bringing Order to the Web". Stanford InfoLab,
+      1999.'
+    year: 1999
+    title: 'The PageRank Citation Ranking: Bringing Order to the Web'
   palantir-ads-framework:
     kind: framework
     citation: Palantir. *Alerting and Detection Strategy Framework*. 2017.
     year: 2017
     title: Alerting and Detection Strategy Framework
     label: Alerting and Detection Strategy Framework
+  pan-2024-survey-vector-database:
+    kind: article
+    citation: Pan, J. J., Wang, J. and Li, G. "Survey of Vector Database Management Systems". *The VLDB
+      Journal*, 2024.
+    year: 2024
+    title: Survey of Vector Database Management Systems
   pang-2019-zanzibar-google-s:
     kind: article
     citation: 'Pang, R. et al. "Zanzibar: Google''s Consistent, Global Authorization System". *USENIX
@@ -6143,6 +6546,10 @@ sources:
       *SANER*, 2025.'
     year: 2025
     title: 'Building Your Own Product Copilot: Challenges, Opportunities, and Needs'
+  parquet-format-spec:
+    kind: standard
+    citation: Apache Software Foundation. Apache Parquet format specification. parquet.apache.org.
+    label: Apache Parquet format
   passi-2026-oversight-fallacy-why:
     kind: report
     citation: 'Passi, S. and Singh, R. *The Oversight Fallacy: Why AI Agents Require More than Humans-in-the-Loop*.
@@ -6213,6 +6620,12 @@ sources:
       Contributions". *IEEE Symposium on Security and Privacy*, 2022.
     year: 2022
     title: Asleep at the Keyboard? Assessing the Security of GitHub Copilot's Code Contributions
+  pelkonen-2015-gorilla-fast-scalable:
+    kind: article
+    citation: 'Pelkonen, T. et al. "Gorilla: A Fast, Scalable, In-Memory Time Series Database". *PVLDB*,
+      2015.'
+    year: 2015
+    title: 'Gorilla: A Fast, Scalable, In-Memory Time Series Database'
   peng-2023-impact-ai-developer:
     kind: article
     citation: 'Peng, S. et al. "The Impact of AI on Developer Productivity: Evidence from GitHub Copilot".
@@ -6314,6 +6727,12 @@ sources:
       Self-published, 2025.'
     year: 2025
     title: 'Architectural Metapatterns: The Pattern Language of Software Architecture'
+  polyzotis-2018-data-lifecycle-challenges:
+    kind: article
+    citation: 'Polyzotis, N., Roy, S., Whang, S. E. and Zinkevich, M. "Data Lifecycle Challenges in Production
+      Machine Learning: A Survey". *ACM SIGMOD Record* 47(2), 2018.'
+    year: 2018
+    title: 'Data Lifecycle Challenges in Production Machine Learning: A Survey'
   popescu-2026-investigating-autonomous-agent:
     kind: article
     citation: 'Popescu, R. M. et al. "Investigating Autonomous Agent Contributions in the Wild: Activity
@@ -6361,6 +6780,12 @@ sources:
     citation: 'Qian, C. et al. "ChatDev: Communicative Agents for Software Development". *ACL*, 2024.'
     year: 2024
     title: 'ChatDev: Communicative Agents for Software Development'
+  raasveldt-2019-duckdb-embeddable-analytical:
+    kind: article
+    citation: 'Raasveldt, M. and Mühleisen, H. "DuckDB: an Embeddable Analytical Database". *SIGMOD*,
+      2019.'
+    year: 2019
+    title: 'DuckDB: an Embeddable Analytical Database'
   radhakrishna-2026-uncle-bob-vs:
     kind: article
     citation: 'Radhakrishna, M. V. "Uncle Bob vs. Grady Booch: Rethinking Code Reviews in the Age of AI".
@@ -6430,6 +6855,12 @@ sources:
     citation: 'Redman, T. C. *Getting in Front on Data: Who Does What*. Technics Publications, 2016.'
     year: 2016
     title: 'Getting in Front on Data: Who Does What'
+  reed-1960-polynomial-codes-over:
+    kind: article
+    citation: Reed, I. S. and Solomon, G. "Polynomial Codes over Certain Finite Fields". *Journal of SIAM*,
+      1960.
+    year: 1960
+    title: Polynomial Codes over Certain Finite Fields
   reilly-2022-staff-engineer-s:
     kind: book
     citation: Reilly, T. *The Staff Engineer's Path*. O'Reilly Media, 2022.
@@ -6785,6 +7216,12 @@ sources:
     year: 2023
     title: Problem Details for HTTP APIs
     label: RFC 9457
+  rfc-9562:
+    kind: standard
+    citation: Davis, K. et al. RFC 9562, "Universally Unique IDentifiers (UUIDs)". IETF, 2024.
+    year: 2024
+    title: Universally Unique IDentifiers (UUIDs)
+    label: RFC 9562
   rfc-9700:
     kind: standard
     citation: Lodderstedt, T., Bradley, J., Labunets, A. and Fett, D. *Best Current Practice for OAuth
@@ -6847,6 +7284,17 @@ sources:
       2nd ed. O''Reilly, 2023.'
     year: 2023
     title: 'Intelligence-Driven Incident Response: Outwitting the Adversary'
+  robertson-2009-probabilistic-relevance-framework:
+    kind: article
+    citation: 'Robertson, S. and Zaragoza, H. "The Probabilistic Relevance Framework: BM25 and Beyond".
+      *Foundations and Trends in Information Retrieval*, 2009.'
+    year: 2009
+    title: 'The Probabilistic Relevance Framework: BM25 and Beyond'
+  robinson-2015-graph-databases:
+    kind: book
+    citation: Robinson, I., Webber, J. and Eifrem, E. *Graph Databases*, 2nd ed. O'Reilly, 2015.
+    year: 2015
+    title: Graph Databases
   roddie-2023-practical-threat-detection:
     kind: web
     citation: Roddie, M., Deyalsingh, J. and Katz, G. J. *Practical Threat Detection Engineering*. Packt,
@@ -6858,6 +7306,12 @@ sources:
     citation: Rogers, E. M. *Diffusion of Innovations*, 5th ed. Free Press, 2003.
     year: 2003
     title: Diffusion of Innovations
+  ronnback-2010-anchor-modeling-agile:
+    kind: article
+    citation: 'Rönnbäck, L. et al. "Anchor Modeling: Agile Information Modeling in Evolving Data Environments".
+      *Data & Knowledge Engineering*, 2010.'
+    year: 2010
+    title: 'Anchor Modeling: Agile Information Modeling in Evolving Data Environments'
   rosenthal-2020-chaos-engineering-system:
     kind: book
     citation: 'Rosenthal, C. and Jones, N. *Chaos Engineering: System Resiliency in Practice*. O''Reilly
@@ -6889,6 +7343,11 @@ sources:
     title: 'Good Strategy/Bad Strategy: The Difference and Why It Matters'
     aliases:
     - Richard Rumelt's
+  sadalage-2012-nosql-distilled:
+    kind: book
+    citation: Sadalage, P. J. and Fowler, M. *NoSQL Distilled*. Addison-Wesley, 2012.
+    year: 2012
+    title: NoSQL Distilled
   sadowski-2018-modern-code-review:
     kind: article
     citation: 'Sadowski, C. et al. "Modern Code Review: A Case Study at Google". *ICSE-SEIP*, 2018.'
@@ -7052,6 +7511,12 @@ sources:
       blog, 16 April 2026.'
     year: 2026
     title: 'Why MicroVMs: The Architecture Behind Docker Sandboxes'
+  selinger-1979-access-path-selection:
+    kind: article
+    citation: Selinger, P. G. et al. "Access Path Selection in a Relational Database Management System".
+      *SIGMOD*, 1979.
+    year: 1979
+    title: Access Path Selection in a Relational Database Management System
   shankar-2022-operationalizing-machine-learning:
     kind: article
     citation: 'Shankar, S. et al. "Operationalizing Machine Learning: An Interview Study". 2022.'
@@ -7063,6 +7528,11 @@ sources:
       Outputs with Human Preferences". *UIST*, 2024.
     year: 2024
     title: Who Validates the Validators? Aligning LLM-Assisted Evaluation of LLM Outputs with Human Preferences
+  shapiro-2011-conflict-free-replicated:
+    kind: article
+    citation: Shapiro, M. et al. "Conflict-Free Replicated Data Types". *SSS*, 2011.
+    year: 2011
+    title: Conflict-Free Replicated Data Types
   shen-2026-how-ai-impacts:
     kind: article
     citation: Shen, J. H. and Tamkin, A. "How AI Impacts Skill Formation". arXiv 2601.20245, 2026.
@@ -7074,6 +7544,12 @@ sources:
       Approach*. CRC Press, 2005.'
     year: 2005
     title: 'Enterprise Security Architecture: A Business-Driven Approach'
+  shiran-2024-apache-iceberg-definitive:
+    kind: book
+    citation: 'Shiran, T., Hughes, J. and Merced, A. *Apache Iceberg: The Definitive Guide*. O''Reilly,
+      2024.'
+    year: 2024
+    title: 'Apache Iceberg: The Definitive Guide'
   shortridge-2023-security-chaos-engineering:
     kind: book
     citation: 'Shortridge, K. with Rinehart, A. *Security Chaos Engineering: Sustaining Resilience in
@@ -7085,6 +7561,17 @@ sources:
     citation: 'Shostack, A. *Threat Modeling: Designing for Security*. Wiley, 2014.'
     year: 2014
     title: 'Threat Modeling: Designing for Security'
+  shvachko-2010-hadoop-distributed-file:
+    kind: article
+    citation: Shvachko, K. et al. "The Hadoop Distributed File System". *IEEE MSST*, 2010.
+    year: 2010
+    title: The Hadoop Distributed File System
+  siard:
+    kind: standard
+    citation: 'Swiss Federal Archives. *SIARD: Software Independent Archiving of Relational Databases*,
+      format specification. Also standardized as eCH-0165.'
+    title: 'SIARD: Software Independent Archiving of Relational Databases'
+    label: SIARD
   sigma-specification-2:
     kind: standard
     citation: SigmaHQ. *Sigma Specification*. Version 2.0, 2024.
@@ -7169,6 +7656,12 @@ sources:
     kind: documentation
     citation: SNIA. *SNIA Dictionary*. Storage Networking Industry Association.
     title: SNIA Dictionary
+  snodgrass-1999-developing-time-oriented:
+    kind: book
+    citation: Snodgrass, R. T. *Developing Time-Oriented Database Applications in SQL*. Morgan Kaufmann,
+      1999.
+    year: 1999
+    title: Developing Time-Oriented Database Applications in SQL
   soc-cmm:
     kind: framework
     citation: 'van Os, R. *SOC-CMM: Security Operations Center Capability Maturity Model*. Current version.'
@@ -7276,6 +7769,23 @@ sources:
     label: STIX 2.1
     aliases:
     - STIX
+  stonebraker-2005-c-store-column:
+    kind: article
+    citation: 'Stonebraker, M. et al. "C-Store: A Column-oriented DBMS". *VLDB*, 2005.'
+    year: 2005
+    title: 'C-Store: A Column-oriented DBMS'
+  stonebraker-2005-one-size-fits:
+    kind: article
+    citation: 'Stonebraker, M. and Çetintemel, U. "''One Size Fits All'': An Idea Whose Time Has Come
+      and Gone". *ICDE*, 2005.'
+    year: 2005
+    title: '''One Size Fits All'': An Idea Whose Time Has Come and Gone'
+  stonebraker-2024-what-goes-around:
+    kind: article
+    citation: Stonebraker, M. and Pavlo, A. "What Goes Around Comes Around... And Around...". *ACM SIGMOD
+      Record*, 2024.
+    year: 2024
+    title: What Goes Around Comes Around... And Around...
   storment-2023-cloud-finops:
     kind: book
     citation: Storment, J.R. and Fuller, M. *Cloud FinOps*. O'Reilly Media, 2nd edition, 2023.
@@ -7304,6 +7814,12 @@ sources:
       C. B. *MITRE ATT&CK: Design and Philosophy*. The MITRE Corporation, 2018.'
     year: 2018
     title: 'MITRE ATT&CK: Design and Philosophy'
+  subramanya-2019-diskann-fast-accurate:
+    kind: article
+    citation: 'Subramanya, S. J. et al. "DiskANN: Fast Accurate Billion-point Nearest Neighbor Search
+      on a Single Node". *NeurIPS*, 2019.'
+    year: 2019
+    title: 'DiskANN: Fast Accurate Billion-point Nearest Neighbor Search on a Single Node'
   summiting-the-pyramid:
     kind: framework
     citation: MITRE Center for Threat-Informed Defense. *Summiting the Pyramid*. MITRE, 2023.
@@ -7335,6 +7851,11 @@ sources:
       in Software Repositories". *MSR*, 2025.'
     year: 2025
     title: 'Prompting in the Wild: An Empirical Study of Prompt Evolution in Software Repositories'
+  taft-2020-cockroachdb-resilient-geo:
+    kind: article
+    citation: 'Taft, R. et al. "CockroachDB: The Resilient Geo-Distributed SQL Database". *SIGMOD*, 2020.'
+    year: 2020
+    title: 'CockroachDB: The Resilient Geo-Distributed SQL Database'
   tahiti:
     kind: framework
     citation: 'Dutch Payments Association. *TaHiTI: Targeted Hunting integrating Threat Intelligence*.
@@ -7450,6 +7971,12 @@ sources:
     citation: Rodriguez, R. and Open Threat Research Forge. *ThreatHunter Playbook*. Open-source project,
       current version (labelled example).
     title: ThreatHunter Playbook
+  thusoo-2009-hive-warehousing-solution:
+    kind: article
+    citation: 'Thusoo, A. et al. "Hive: A Warehousing Solution over a Map-Reduce Framework". *PVLDB*,
+      2009.'
+    year: 2009
+    title: 'Hive: A Warehousing Solution over a Map-Reduce Framework'
   tiber-eu:
     kind: framework
     citation: 'European Central Bank. *TIBER-EU Framework: How to implement the European framework for
@@ -7520,6 +8047,10 @@ sources:
       Bytes". *USENIX Security Symposium*, 2019.'
     year: 2019
     title: 'in-toto: Providing Farm-to-Table Guarantees for Bits and Bytes'
+  tpc-benchmarks:
+    kind: standard
+    citation: Transaction Processing Performance Council. TPC Benchmarks. tpc.org.
+    label: TPC benchmarks
   trail-of-bits-2025-weaponizing-image-scaling:
     kind: article
     citation: Trail of Bits. "Weaponizing Image Scaling Against Production AI Systems". August 2025.
@@ -7537,6 +8068,11 @@ sources:
       Strategy, and Structure*. Manning, 2024.'
     year: 2024
     title: 'Architecture Modernization: Socio-Technical Alignment of Software, Strategy, and Structure'
+  turnbull-2016-relevant-search:
+    kind: book
+    citation: Turnbull, D. and Berryman, J. *Relevant Search*. Manning, 2016.
+    year: 2016
+    title: Relevant Search
   tyree-2005-architecture-decisions-demystifying:
     kind: article
     citation: 'Tyree, J. and Akerman, A. "Architecture Decisions: Demystifying Architecture". *IEEE Software*,
@@ -7631,10 +8167,22 @@ sources:
       Systems 30*, 2017.
     year: 2017
     title: Attention Is All You Need
+  vavilapalli-2013-apache-hadoop-yarn:
+    kind: article
+    citation: 'Vavilapalli, V. K. et al. "Apache Hadoop YARN: Yet Another Resource Negotiator". *SoCC*,
+      2013.'
+    year: 2013
+    title: 'Apache Hadoop YARN: Yet Another Resource Negotiator'
   vendors-of-services:
     kind: documentation
     citation: 'Vendors of services, from their documentation: Datadog LLM Observability, LangSmith, MongoDB
       Atlas Vector Search, Oracle AI Vector Search, Pinecone, Weights & Biases Weave.'
+  verbitski-2017-amazon-aurora-design:
+    kind: article
+    citation: 'Verbitski, A. et al. "Amazon Aurora: Design Considerations for High Throughput Cloud-Native
+      Relational Databases". *SIGMOD*, 2017.'
+    year: 2017
+    title: 'Amazon Aurora: Design Considerations for High Throughput Cloud-Native Relational Databases'
   verizon-2026-dbir:
     kind: report
     citation: Verizon. *2026 Data Breach Investigations Report*. Verizon, 2026.
@@ -7706,6 +8254,16 @@ sources:
     label: PROV-DM
     aliases:
     - W3C PROV
+  w3c-rdf-sparql-shacl:
+    kind: standard
+    citation: W3C. *RDF 1.1 Concepts and Abstract Syntax*, *SPARQL 1.1 Query Language* and *Shapes Constraint
+      Language (SHACL)*. 2013–2017.
+    year: 2017
+    title: RDF 1.1 Concepts and Abstract Syntax
+    label: RDF 1.1
+    aliases:
+    - SPARQL 1.1
+    - SHACL
   w3c-webauthn-level-2:
     kind: standard
     citation: 'W3C. *Web Authentication: An API for accessing Public Key Credentials, Level 2*. W3C Recommendation,
@@ -7761,6 +8319,12 @@ sources:
     aliases:
     - WebAuthn
     - CTAP
+  weil-2006-ceph-scalable-high:
+    kind: article
+    citation: 'Weil, S. A. et al. "Ceph: A Scalable, High-Performance Distributed File System". *OSDI*,
+      2006.'
+    year: 2006
+    title: 'Ceph: A Scalable, High-Performance Distributed File System'
   weill-2024-building-enterprise-ai:
     kind: report
     citation: Weill, P., Woerner, S. L. and Sebastian, I. M. "Building Enterprise AI Maturity". MIT CISR
@@ -7785,6 +8349,11 @@ sources:
     kind: framework
     citation: WHATWG. *HTML Living Standard*, “Server-sent events.” html.spec.whatwg.org.
     title: HTML Living Standard
+  white-2015-hadoop-definitive:
+    kind: book
+    citation: 'White, T. *Hadoop: The Definitive Guide*, 4th ed. O''Reilly, 2015.'
+    year: 2015
+    title: 'Hadoop: The Definitive Guide'
   white-2023-prompt-pattern-catalog:
     kind: article
     citation: White, J. et al. "A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT".
@@ -7807,6 +8376,11 @@ sources:
     citation: Willison, S. "The Lethal Trifecta for AI Agents". June 2025.
     year: 2025
     title: The Lethal Trifecta for AI Agents
+  winand-2012-sql-performance-explained:
+    kind: book
+    citation: Winand, M. *SQL Performance Explained*. Self-published, 2012.
+    year: 2012
+    title: SQL Performance Explained
   winters-2020-software-engineering-google:
     kind: book
     citation: Winters, T., Manshreck, T. and Wright, H. *Software Engineering at Google*. O'Reilly Media,
@@ -7963,6 +8537,12 @@ sources:
     kind: framework
     citation: Zachman, J. A. *The Zachman Framework for Enterprise Architecture*. Zachman International.
     title: The Zachman Framework for Enterprise Architecture
+  zaharia-2012-resilient-distributed-datasets:
+    kind: article
+    citation: 'Zaharia, M. et al. "Resilient Distributed Datasets: A Fault-Tolerant Abstraction for In-Memory
+      Cluster Computing". *NSDI*, 2012.'
+    year: 2012
+    title: 'Resilient Distributed Datasets: A Fault-Tolerant Abstraction for In-Memory Cluster Computing'
   zalewski-2011-tangled-web-securing:
     kind: book
     citation: 'Zalewski, M. *The Tangled Web: A Guide to Securing Modern Web Applications*. No Starch
