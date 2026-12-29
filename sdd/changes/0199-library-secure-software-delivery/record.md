@@ -1,9 +1,9 @@
-# 0198: Library records for the Secure Software Delivery Handbook
+# 0199: Library records for the Secure Software Delivery Handbook
 
 ## Change
 
 The *Secure Software Delivery Handbook* (key `SSD`) is systematized with the shared library
-(HF-DEC-022, phase 5). Built on top of change 0197. Nothing removed.
+(HF-DEC-022, phase 5). Built on top of change 0198. Nothing removed.
 
 | File | Added | Changed | Notes |
 | --- | --- | --- | --- |
