@@ -4334,11 +4334,6 @@ sources:
     citation: Siriwardena, P. *OpenID Connect in Action*. Manning, 2023.
     year: 2023
     title: OpenID Connect in Action
-  skelton-2025-team-topologies:
-    kind: book
-    citation: Skelton, M. and Pais, M. *Team Topologies*, 2nd ed. IT Revolution, 2025.
-    year: 2025
-    title: Team Topologies
   skelton-2025-team-topologies-organizing:
     kind: book
     citation: 'Skelton, M. and Pais, M. *Team Topologies: Organizing Business and Technology Teams for
