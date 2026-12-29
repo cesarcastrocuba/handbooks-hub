@@ -1,5 +1,12 @@
 schema_version: '1.0'
 sources:
+  agache-2020-firecracker:
+    kind: article
+    citation: 'Alexandru Agache, Marc Brooker, Andreea Florescu, Alexandra Iordache, Anthony Liguori, Rolf Neugebauer, Phil Piwonka and Diana-Maria Popa. "Firecracker: Lightweight Virtualization for Serverless Applications". *17th USENIX Symposium on Networked Systems Design and Implementation (NSDI 20)*, 2020.'
+    label: 'Agache et al.'
+    year: 2020
+    title: '17th USENIX Symposium on Networked Systems Design and Implementation (NSDI 20)'
+    url: https://www.usenix.org/conference/nsdi20/presentation/agache
   agentic-ai-foundation-2026-agent2agent-a2a-protocol:
     kind: web
     citation: Agentic AI Foundation. *Agent2Agent (A2A) Protocol*, version 1.0. 2026.
@@ -118,6 +125,15 @@ sources:
     citation: Bengio, Y. et al. *International AI Safety Report 2026*. February 2026.
     year: 2026
     title: International AI Safety Report 2026
+  beyer-2016-site-reliability-engineering:
+    kind: book
+    citation: 'Betsy Beyer, Chris Jones, Jennifer Petoff and Niall Richard Murphy (eds.). *Site Reliability Engineering: How Google Runs Production Systems*. O''Reilly Media, 2016.'
+    label: 'Beyer et al.'
+    year: 2016
+    title: 'Site Reliability Engineering: How Google Runs Production Systems'
+    url: https://sre.google/sre-book/table-of-contents/
+    aliases:
+    - 'Site Reliability Engineering'
   blackman-2022-ethical-machines:
     kind: book
     citation: Blackman, R. *Ethical Machines*. Harvard Business Review Press, 2022.
@@ -179,11 +195,25 @@ sources:
     citation: Business Architecture Guild. *A Guide to the Business Architecture Body of Knowledge (BIZBOK
       Guide)*.
     title: A Guide to the Business Architecture Body of Knowledge (BIZBOK Guide)
+  cabforum-sc081:
+    kind: guideline
+    citation: 'CA/Browser Forum. *Ballot SC-081v3: Introduce Schedule of Reducing Validity and Data Reuse Periods*. April 2025.'
+    label: 'CA/Browser Forum ballot SC-081'
+    year: 2025
+    title: 'Ballot SC-081v3: Introduce Schedule of Reducing Validity and Data Reuse Periods'
+    url: https://cabforum.org/2025/04/11/ballot-sc081v3-introduce-schedule-of-reducing-validity-and-data-reuse-periods/
   cirnar-2024:
     kind: web
     citation: Commission Implementing Regulation (EU) 2026/2487 of 10 November 2026 on AI regulatory sandboxes
       under Regulation (EU) 2024/1689.
     year: 2024
+  cis-benchmarks:
+    kind: guideline
+    citation: 'Center for Internet Security. *CIS Benchmarks*. Consulted December 2026.'
+    label: 'CIS Benchmarks'
+    year: 2026
+    title: 'CIS Benchmarks'
+    url: https://www.cisecurity.org/cis-benchmarks
   cjeu-2023-case-c-634:
     kind: web
     citation: Court of Justice of the European Union. *Case C-634/21, SCHUFA Holding (Scoring)*. Judgment
@@ -215,6 +245,13 @@ sources:
     aliases:
     - 'Cloud Controls Matrix'
     - 'CCM'
+  cni-specification:
+    kind: standard
+    citation: 'Container Network Interface project (CNCF). *Container Network Interface (CNI) Specification*. Consulted December 2026.'
+    label: 'CNI specification'
+    year: 2026
+    title: 'Container Network Interface (CNI) Specification'
+    url: https://www.cni.dev/docs/spec/
   cooper-2017-winning-new-products:
     kind: book
     citation: 'Cooper, R. G. *Winning at New Products: Creating Value Through Innovation*. Basic Books,
@@ -293,6 +330,13 @@ sources:
       Summit 2024*. May 2024.
     year: 2024
     title: Frontier AI Safety Commitments, AI Seoul Summit 2024
+  donenfeld-2017-wireguard:
+    kind: article
+    citation: 'Donenfeld, J. A. "WireGuard: Next Generation Kernel Network Tunnel". *Network and Distributed System Security Symposium (NDSS)*, 2017.'
+    label: 'Donenfeld (2017)'
+    year: 2017
+    title: 'Network and Distributed System Security Symposium (NDSS)'
+    url: https://www.wireguard.com/papers/wireguard.pdf
   dora-2025-dora-ai-capabilities:
     kind: report
     citation: DORA. *DORA AI Capabilities Model*. Google Cloud, 2025.
@@ -305,6 +349,13 @@ sources:
     citation: DORA. *State of AI-assisted Software Development*. Google Cloud, 2025.
     year: 2025
     title: State of AI-assisted Software Development
+  dora-research-program:
+    kind: web
+    citation: 'DORA. *DORA Research Program and Software Delivery Performance Metrics*. Consulted December 2026.'
+    label: 'DORA'
+    year: 2026
+    title: 'DORA Research Program and Software Delivery Performance Metrics'
+    url: https://dora.dev/
   ebpf-io:
     kind: web
     citation: 'eBPF Foundation. *What is eBPF?* Consulted December 2026.'
@@ -356,6 +407,13 @@ sources:
     label: EN 50600
     title: Information Technology — Data Centre Facilities and Infrastructures
     url: https://www.cenelec.eu/
+  etcd-documentation:
+    kind: web
+    citation: 'etcd project (CNCF). *etcd documentation*. Consulted December 2026.'
+    label: 'etcd documentation'
+    year: 2026
+    title: 'etcd documentation'
+    url: https://etcd.io/docs/
   etsi-en-304-223:
     kind: standard
     citation: ETSI EN 304 223 V2.1.1. *Securing Artificial Intelligence (SAI); Baseline Cyber Security
@@ -554,6 +612,13 @@ sources:
       2026.
     year: 2026
     title: Revised Guidance on Model Risk Management
+  fhs-3-0:
+    kind: standard
+    citation: 'Linux Foundation. *Filesystem Hierarchy Standard*, version 3.0. 2015.'
+    label: 'Filesystem Hierarchy Standard'
+    year: 2015
+    title: 'Filesystem Hierarchy Standard'
+    url: https://refspecs.linuxfoundation.org/FHS_3.0/fhs/index.html
   fido-alliance-2026-fido-alliance-develop:
     kind: article
     citation: FIDO Alliance. "FIDO Alliance to Develop Standards for Trusted AI Agent Interactions". 28
@@ -1086,6 +1151,13 @@ sources:
       in Neural Information Processing Systems 33*, 2020.
     year: 2020
     title: Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks
+  linux-kvm:
+    kind: web
+    citation: 'KVM project. *Kernel Virtual Machine*, documentation. Consulted December 2026.'
+    label: 'KVM project'
+    year: 2026
+    title: 'Kernel Virtual Machine'
+    url: https://linux-kvm.org/
   liu-2026-agent-skills-wild:
     kind: article
     citation: 'Liu, Y. et al. "Agent Skills in the Wild: An Empirical Study of Security Vulnerabilities
@@ -1175,6 +1247,13 @@ sources:
     citation: 'Mollick, E. *Co-Intelligence: Living and Working with AI*. Portfolio, 2024.'
     year: 2024
     title: 'Co-Intelligence: Living and Working with AI'
+  morris-infrastructure-as-code:
+    kind: book
+    citation: 'Kief Morris. *Infrastructure as Code: Designing and Delivering Dynamic Systems for the Cloud Age*, 3rd edition. O''Reilly Media, 2025.'
+    label: 'Kief Morris'
+    year: 2025
+    title: 'Infrastructure as Code: Designing and Delivering Dynamic Systems for the Cloud Age'
+    url: https://www.thoughtworks.com/insights/books/infrastructure-as-code-3rd-ed
   nagji-2012-managing-your-innovation:
     kind: article
     citation: Nagji, B. and Tuff, G. "Managing Your Innovation Portfolio". *Harvard Business Review*,
@@ -1187,6 +1266,13 @@ sources:
       Can''t, and How to Tell the Difference*. Princeton University Press, 2024.'
     year: 2024
     title: 'AI Snake Oil: What Artificial Intelligence Can Do, What It Can''t, and How to Tell the Difference'
+  nftables-wiki:
+    kind: web
+    citation: 'Netfilter project. *nftables wiki*. Consulted December 2026.'
+    label: 'nftables documentation'
+    year: 2026
+    title: 'nftables wiki'
+    url: https://wiki.nftables.org/
   nist-2023-artificial-intelligence-risk:
     kind: framework
     citation: National Institute of Standards and Technology. *Artificial Intelligence Risk Management
@@ -1235,6 +1321,13 @@ sources:
       public draft, December 2026.
     year: 2026
     title: SI RMF 2.0
+  nist-sp-800-123:
+    kind: guideline
+    citation: 'NIST SP 800-123. *Guide to General Server Security*. National Institute of Standards and Technology, 2008.'
+    label: 'NIST SP 800-123'
+    year: 2008
+    title: 'Guide to General Server Security'
+    url: https://csrc.nist.gov/pubs/sp/800/123/final
   nist-sp-800-145:
     kind: standard
     citation: 'Mell, P. and Grance, T. *The NIST Definition of Cloud Computing*. NIST SP 800-145, September 2011.'
@@ -1242,6 +1335,13 @@ sources:
     year: 2011
     title: The NIST Definition of Cloud Computing
     url: https://csrc.nist.gov/pubs/sp/800/145/final
+  nist-sp-800-190:
+    kind: guideline
+    citation: 'NIST SP 800-190. *Application Container Security Guide*. National Institute of Standards and Technology, 2017.'
+    label: 'NIST SP 800-190'
+    year: 2017
+    title: 'Application Container Security Guide'
+    url: https://csrc.nist.gov/pubs/sp/800/190/final
   nist-sp-800-204a:
     kind: standard
     citation: 'Chandramouli, R. and Butcher, Z. *NIST SP 800-204A: Building Secure Microservices-based Applications Using Service-Mesh Architecture*. NIST, May 2020.'
@@ -1301,6 +1401,13 @@ sources:
     kind: framework
     citation: Object Management Group. *Decision Model and Notation (DMN)*.
     title: Decision Model and Notation (DMN)
+  oci-image-spec:
+    kind: standard
+    citation: 'Open Container Initiative. *OCI Image Format Specification*, version 1.1. 2024.'
+    label: 'OCI Image Format'
+    year: 2024
+    title: 'OCI Image Format Specification'
+    url: https://github.com/opencontainers/image-spec
   oecd-2022-oecd-framework-classification:
     kind: framework
     citation: OECD. *OECD Framework for the Classification of AI Systems*. OECD Digital Economy Papers,
@@ -1330,6 +1437,20 @@ sources:
     kind: documentation
     citation: 'Open-weight model families, from their model cards and licences: Gemma (Google), gpt-oss
       (OpenAI), Llama (Meta), Mistral (Mistral AI), Qwen (Alibaba Cloud).'
+  openconfig:
+    kind: web
+    citation: 'OpenConfig working group. *OpenConfig* (data models and gNMI specification). Consulted December 2026.'
+    label: 'OpenConfig'
+    year: 2026
+    title: 'OpenConfig'
+    url: https://www.openconfig.net/
+  opengitops-principles:
+    kind: framework
+    citation: 'OpenGitOps (CNCF GitOps Working Group). *GitOps Principles*, version 1.0.0. 2021.'
+    label: 'OpenGitOps'
+    year: 2021
+    title: 'GitOps Principles'
+    url: https://opengitops.dev/
   opentelemetry-semantic-conventions-generative:
     kind: web
     citation: OpenTelemetry. *Semantic Conventions for Generative AI Systems*. Cloud Native Computing
@@ -1406,6 +1527,20 @@ sources:
       of Trust* (AI Basic Act), in force since January 2026.
     year: 2026
     title: Framework Act on the Development of Artificial Intelligence and Establishment of Trust
+  rfc-1034:
+    kind: standard
+    citation: 'Mockapetris, P. *Domain Names - Concepts and Facilities*. RFC 1034. IETF, 1987.'
+    label: 'RFC 1034'
+    year: 1987
+    title: 'Domain Names - Concepts and Facilities'
+    url: https://www.rfc-editor.org/rfc/rfc1034
+  rfc-1191:
+    kind: standard
+    citation: 'Mogul, J. and Deering, S. *Path MTU Discovery*. RFC 1191. IETF, 1990.'
+    label: 'RFC 1191'
+    year: 1990
+    title: 'Path MTU Discovery'
+    url: https://www.rfc-editor.org/rfc/rfc1191
   rfc-1918:
     kind: standard
     citation: 'Rekhter, Y. et al. *Address Allocation for Private Internets*. RFC 1918. IETF, 1996.'
@@ -1413,6 +1548,27 @@ sources:
     year: 1918
     title: Address Allocation for Private Internets
     url: https://www.rfc-editor.org/rfc/rfc1918
+  rfc-3411:
+    kind: standard
+    citation: 'Harrington, D., Presuhn, R. and Wijnen, B. *An Architecture for Describing Simple Network Management Protocol (SNMP) Management Frameworks*. RFC 3411. IETF, 2002.'
+    label: 'RFC 3411'
+    year: 2002
+    title: 'An Architecture for Describing Simple Network Management Protocol (SNMP) Management Frameworks'
+    url: https://www.rfc-editor.org/rfc/rfc3411
+  rfc-4271:
+    kind: standard
+    citation: 'Rekhter, Y. (ed.), Li, T. (ed.) and Hares, S. (ed.). *A Border Gateway Protocol 4 (BGP-4)*. RFC 4271. IETF, 2006.'
+    label: 'RFC 4271'
+    year: 2006
+    title: 'A Border Gateway Protocol 4 (BGP-4)'
+    url: https://www.rfc-editor.org/rfc/rfc4271
+  rfc-4301:
+    kind: standard
+    citation: 'Kent, S. and Seo, K. *Security Architecture for the Internet Protocol*. RFC 4301. IETF, 2005.'
+    label: 'RFC 4301'
+    year: 2005
+    title: 'Security Architecture for the Internet Protocol'
+    url: https://www.rfc-editor.org/rfc/rfc4301
   rfc-4786:
     kind: standard
     citation: 'Abley, J. and Lindqvist, K. *RFC 4786: Operation of Anycast Services*. IETF, December 2006.'
@@ -1420,6 +1576,20 @@ sources:
     year: 2006
     title: 'RFC 4786: Operation of Anycast Services'
     url: https://www.rfc-editor.org/rfc/rfc4786
+  rfc-4821:
+    kind: standard
+    citation: 'Mathis, M. and Heffner, J. *Packetization Layer Path MTU Discovery*. RFC 4821. IETF, 2007.'
+    label: 'RFC 4821'
+    year: 2007
+    title: 'Packetization Layer Path MTU Discovery'
+    url: https://www.rfc-editor.org/rfc/rfc4821
+  rfc-6241:
+    kind: standard
+    citation: 'Enns, R. (ed.), Bjorklund, M. (ed.), Schoenwaelder, J. (ed.) and Bierman, A. (ed.). *Network Configuration Protocol (NETCONF)*. RFC 6241. IETF, 2011.'
+    label: 'RFC 6241'
+    year: 2011
+    title: 'Network Configuration Protocol (NETCONF)'
+    url: https://www.rfc-editor.org/rfc/rfc6241
   rfc-6598:
     kind: standard
     citation: 'Weil, J. et al. *IANA-Reserved IPv4 Prefix for Shared Address Space*. RFC 6598. IETF, 2012.'
@@ -1427,6 +1597,20 @@ sources:
     year: 2012
     title: IANA-Reserved IPv4 Prefix for Shared Address Space
     url: https://www.rfc-editor.org/rfc/rfc6598
+  rfc-7011:
+    kind: standard
+    citation: 'Claise, B. (ed.), Trammell, B. (ed.) and Aitken, P. *Specification of the IP Flow Information Export (IPFIX) Protocol for the Exchange of Flow Information*. RFC 7011. IETF, 2013.'
+    label: 'RFC 7011'
+    year: 2013
+    title: 'Specification of the IP Flow Information Export (IPFIX) Protocol for the Exchange of Flow Information'
+    url: https://www.rfc-editor.org/rfc/rfc7011
+  rfc-7296:
+    kind: standard
+    citation: 'Kaufman, C., Hoffman, P., Nir, Y., Eronen, P. and Kivinen, T. *Internet Key Exchange Protocol Version 2 (IKEv2)*. RFC 7296. IETF, 2014.'
+    label: 'RFC 7296'
+    year: 2014
+    title: 'Internet Key Exchange Protocol Version 2 (IKEv2)'
+    url: https://www.rfc-editor.org/rfc/rfc7296
   rfc-7348:
     kind: standard
     citation: 'Mahalingam, M. et al. *Virtual eXtensible Local Area Network (VXLAN): A Framework for Overlaying Virtualized Layer 2 Networks over Layer 3 Networks*. RFC 7348, IETF, August 2014.'
@@ -1441,6 +1625,27 @@ sources:
     year: 2015
     title: 'BGP MPLS-Based Ethernet VPN'
     url: https://www.rfc-editor.org/rfc/rfc7432
+  rfc-791:
+    kind: standard
+    citation: 'Postel, J. *Internet Protocol*. RFC 791. IETF, 1981.'
+    label: 'RFC 791'
+    year: 1981
+    title: 'Internet Protocol'
+    url: https://www.rfc-editor.org/rfc/rfc791
+  rfc-7950:
+    kind: standard
+    citation: 'Bjorklund, M. (ed.). *The YANG 1.1 Data Modeling Language*. RFC 7950. IETF, 2016.'
+    label: 'RFC 7950'
+    year: 2016
+    title: 'The YANG 1.1 Data Modeling Language'
+    url: https://www.rfc-editor.org/rfc/rfc7950
+  rfc-8040:
+    kind: standard
+    citation: 'Bierman, A., Bjorklund, M. and Watsen, K. *RESTCONF Protocol*. RFC 8040. IETF, 2017.'
+    label: 'RFC 8040'
+    year: 2017
+    title: 'RESTCONF Protocol'
+    url: https://www.rfc-editor.org/rfc/rfc8040
   rfc-8200:
     kind: standard
     citation: 'Deering, S. and Hinden, R. *Internet Protocol, Version 6 (IPv6) Specification*. RFC 8200. IETF, 2017.'
@@ -1448,6 +1653,13 @@ sources:
     year: 2017
     title: Internet Protocol, Version 6 (IPv6) Specification
     url: https://www.rfc-editor.org/rfc/rfc8200
+  rfc-8201:
+    kind: standard
+    citation: 'McCann, J., Deering, S., Mogul, J. and Hinden, R. (eds.). *Path MTU Discovery for IP version 6*. RFC 8201. IETF, 2017.'
+    label: 'RFC 8201'
+    year: 2017
+    title: 'Path MTU Discovery for IP version 6'
+    url: https://www.rfc-editor.org/rfc/rfc8201
   rfc-8365:
     kind: standard
     citation: 'Sajassi, A. et al. *A Network Virtualization Overlay Solution Using Ethernet VPN (EVPN)*. RFC 8365, IETF, March 2018.'
@@ -1455,6 +1667,27 @@ sources:
     year: 2018
     title: 'A Network Virtualization Overlay Solution Using Ethernet VPN (EVPN)'
     url: https://www.rfc-editor.org/rfc/rfc8365
+  rfc-8446:
+    kind: standard
+    citation: 'Rescorla, E. *The Transport Layer Security (TLS) Protocol Version 1.3*. RFC 8446. IETF, 2018.'
+    label: 'RFC 8446'
+    year: 2018
+    title: 'The Transport Layer Security (TLS) Protocol Version 1.3'
+    url: https://www.rfc-editor.org/rfc/rfc8446
+  rfc-8555:
+    kind: standard
+    citation: 'Barnes, R., Hoffman-Andrews, J., McCarney, D. and Kasten, J. *Automatic Certificate Management Environment (ACME)*. RFC 8555. IETF, 2019.'
+    label: 'RFC 8555'
+    year: 2019
+    title: 'Automatic Certificate Management Environment (ACME)'
+    url: https://www.rfc-editor.org/rfc/rfc8555
+  rfc-9000:
+    kind: standard
+    citation: 'Iyengar, J. and Thomson, M. (eds.). *QUIC: A UDP-Based Multiplexed and Secure Transport*. RFC 9000. IETF, 2021.'
+    label: 'RFC 9000'
+    year: 2021
+    title: 'QUIC: A UDP-Based Multiplexed and Secure Transport'
+    url: https://www.rfc-editor.org/rfc/rfc9000
   rfc-9110:
     kind: standard
     citation: 'Fielding, R., Nottingham, M. and Reschke, J. (eds.). *RFC 9110: HTTP Semantics*. IETF, June 2022.'
@@ -1469,6 +1702,20 @@ sources:
     year: 2022
     title: 'RFC 9111: HTTP Caching'
     url: https://www.rfc-editor.org/rfc/rfc9111
+  rfc-9293:
+    kind: standard
+    citation: 'Eddy, W. (ed.). *Transmission Control Protocol (TCP)*. RFC 9293. IETF, 2022.'
+    label: 'RFC 9293'
+    year: 2022
+    title: 'Transmission Control Protocol (TCP)'
+    url: https://www.rfc-editor.org/rfc/rfc9293
+  rfc-9364:
+    kind: standard
+    citation: 'Hoffman, P. *DNS Security Extensions (DNSSEC)*. RFC 9364 (BCP 237). IETF, 2023.'
+    label: 'RFC 9364'
+    year: 2023
+    title: 'DNS Security Extensions (DNSSEC)'
+    url: https://www.rfc-editor.org/rfc/rfc9364
   rosenthal-2020-chaos-engineering-system:
     kind: book
     citation: 'Rosenthal, C. and Jones, N. *Chaos Engineering: System Resiliency in Practice*. O''Reilly
@@ -1495,6 +1742,13 @@ sources:
       Information Processing Systems* 28, 2015.
     year: 2015
     title: Hidden Technical Debt in Machine Learning Systems
+  sigstore:
+    kind: web
+    citation: 'Sigstore project (OpenSSF). *Sigstore documentation*. Consulted December 2026.'
+    label: 'Sigstore'
+    year: 2026
+    title: 'Sigstore documentation'
+    url: https://docs.sigstore.dev/
   sihca-2026-artificial-intelligence-index:
     kind: report
     citation: Stanford Institute for Human-Centered AI. *Artificial Intelligence Index Report 2026*. April
@@ -1517,6 +1771,13 @@ sources:
     year: 2024
     title: 'The AI Risk Repository: A Comprehensive Meta-Review, Database, and Taxonomy of Risks from
       Artificial Intelligence'
+  slsa-spec:
+    kind: framework
+    citation: 'OpenSSF. *Supply-chain Levels for Software Artifacts (SLSA) Specification*, version 1.2. 2025.'
+    label: 'SLSA'
+    year: 2025
+    title: 'Supply-chain Levels for Software Artifacts (SLSA) Specification'
+    url: https://slsa.dev/spec/v1.2/
   spiffe:
     kind: web
     citation: 'SPIFFE project. *Secure Production Identity Framework for Everyone (SPIFFE)*. Consulted December 2026.'
@@ -1559,6 +1820,13 @@ sources:
     citation: Strengholt, P. *Data Management at Scale*, 2nd ed. O'Reilly Media, 2023.
     year: 2023
     title: Data Management at Scale
+  systemd-documentation:
+    kind: web
+    citation: 'systemd project. *systemd System and Service Manager*, documentation. Consulted December 2026.'
+    label: 'systemd'
+    year: 2026
+    title: 'systemd System and Service Manager'
+    url: https://systemd.io/
   the-mitre-corporation-2023-mitre-ai-maturity:
     kind: framework
     citation: The MITRE Corporation. *The MITRE AI Maturity Model and Organizational Assessment Tool Guide*.
