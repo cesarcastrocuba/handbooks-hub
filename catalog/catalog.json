@@ -511,9 +511,9 @@
       "repository": "https://github.com/cesarcastrocuba/docforge-data-architecture",
       "status": "published",
       "latest_release": {
-        "version": "1.0.1",
-        "tag": "v1.0.1",
-        "url": "https://github.com/cesarcastrocuba/docforge-data-architecture/releases/tag/v1.0.1",
+        "version": "1.0.2",
+        "tag": "v1.0.2",
+        "url": "https://github.com/cesarcastrocuba/docforge-data-architecture/releases/tag/v1.0.2",
         "published_at": "2026-12-29"
       }
     },
@@ -539,9 +539,9 @@
       "repository": "https://github.com/cesarcastrocuba/docforge-data-governance",
       "status": "published",
       "latest_release": {
-        "version": "1.0.1",
-        "tag": "v1.0.1",
-        "url": "https://github.com/cesarcastrocuba/docforge-data-governance/releases/tag/v1.0.1",
+        "version": "1.0.2",
+        "tag": "v1.0.2",
+        "url": "https://github.com/cesarcastrocuba/docforge-data-governance/releases/tag/v1.0.2",
         "published_at": "2026-12-29"
       }
     },
@@ -581,9 +581,9 @@
       "repository": "https://github.com/cesarcastrocuba/docforge-enterprise-architecture",
       "status": "published",
       "latest_release": {
-        "version": "1.2.3",
-        "tag": "v1.2.3",
-        "url": "https://github.com/cesarcastrocuba/docforge-enterprise-architecture/releases/tag/v1.2.3",
+        "version": "1.2.4",
+        "tag": "v1.2.4",
+        "url": "https://github.com/cesarcastrocuba/docforge-enterprise-architecture/releases/tag/v1.2.4",
         "published_at": "2026-12-29"
       }
     },
@@ -609,9 +609,9 @@
       "repository": "https://github.com/cesarcastrocuba/docforge-security-architecture",
       "status": "published",
       "latest_release": {
-        "version": "1.4.5",
-        "tag": "v1.4.5",
-        "url": "https://github.com/cesarcastrocuba/docforge-security-architecture/releases/tag/v1.4.5",
+        "version": "1.4.6",
+        "tag": "v1.4.6",
+        "url": "https://github.com/cesarcastrocuba/docforge-security-architecture/releases/tag/v1.4.6",
         "published_at": "2026-12-29"
       }
     },
