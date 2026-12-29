@@ -7,6 +7,12 @@ extend-ignore-re = [
 ]
 
 [default.extend-words]
+# Cloud strategy book records: HPE (vendor), DaaS (desktop as a service), CAF (cloud adoption framework).
+hpe = "hpe"
+daa = "daa"
+caf = "caf"
+# Cloud and Network Architecture Handbook key.
+cna = "cna"
 # Recovery time objective, PDF and PNG terms, and names used across the books and tools.
 rto = "rto"
 pn = "pn"
@@ -17,6 +23,7 @@ skelton = "skelton"
 weill = "weill"
 aks = "aks"
 packt = "packt"
+technics = "technics"
 
 # Quoted owner messages in Spanish (decision history).
 versiones = "versiones"

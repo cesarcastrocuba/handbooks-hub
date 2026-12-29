@@ -69,6 +69,7 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         run: |
           python -m docsite fetch-project
+          python -m docsite fetch-books
           python -m docsite build
           python -m docsite check
           quarto render _docsite

@@ -47,7 +47,9 @@ class XrefRegistryTests(unittest.TestCase):
 
         document = yaml.safe_load(REGISTRY.read_text(encoding="utf-8"))
         sites = companions.load_companions(document, str(REGISTRY))
-        self.assertEqual(set(sites), {"SA", "SW", "EA"})
+        # Every companion belongs to a registered book; the registry grows with each case site.
+        self.assertLessEqual({"SA", "SW", "EA"}, set(sites))
+        self.assertLessEqual(set(sites), set(document["books"]))
         for key, entries in sites.items():
             for site in entries:
                 with self.subTest(key=key, site=site["title"]):
