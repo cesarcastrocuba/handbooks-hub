@@ -76,6 +76,13 @@ sources:
     aliases:
     - 'AWS Cloud Adoption Framework'
     - 'AWS CAF'
+  aws-well-architected-framework:
+    kind: framework
+    citation: 'Amazon Web Services. *AWS Well-Architected Framework*. Consulted December 2026.'
+    label: 'AWS Well-Architected Framework'
+    year: 2026
+    title: 'AWS Well-Architected Framework'
+    url: https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html
   axelos-itil-4:
     kind: framework
     citation: 'AXELOS. *ITIL 4: Foundation*, ITIL 4 edition. TSO, 2019.'
@@ -83,6 +90,13 @@ sources:
     title: 'ITIL 4: Foundation'
     aliases:
     - 'ITIL 4'
+  azure-well-architected-framework:
+    kind: framework
+    citation: 'Microsoft. *Azure Well-Architected Framework*. Microsoft Learn, consulted December 2026.'
+    label: 'Azure Well-Architected Framework'
+    year: 2026
+    title: 'Azure Well-Architected Framework'
+    url: https://learn.microsoft.com/azure/well-architected/
   bainbridge-1983-ironies-automation:
     kind: article
     citation: Bainbridge, L. "Ironies of Automation". *Automatica*, 19(6), 1983.
@@ -627,6 +641,13 @@ sources:
     url: https://cloud.google.com/adoption-framework
     aliases:
     - 'Google Cloud Adoption Framework'
+  google-cloud-well-architected:
+    kind: framework
+    citation: 'Google Cloud. *Google Cloud Well-Architected Framework*. Consulted December 2026.'
+    label: 'Google Cloud Well-Architected Framework'
+    year: 2026
+    title: 'Google Cloud Well-Architected Framework'
+    url: https://cloud.google.com/architecture/framework
   google-cloud-well-architected-framework:
     kind: framework
     citation: 'Google Cloud. *Well-Architected Framework: AI and ML Perspective*. Google Cloud documentation.'
@@ -997,6 +1018,13 @@ sources:
       IT Alignment*. SK Publishing, 2nd edition, 2021.'
     year: 2021
     title: 'The Practice of Enterprise Architecture: A Modern Approach to Business and IT Alignment'
+  kubernetes-documentation:
+    kind: web
+    citation: 'The Kubernetes Authors. *Kubernetes Documentation*. kubernetes.io, consulted December 2026.'
+    label: 'Kubernetes documentation'
+    year: 2026
+    title: 'Kubernetes Documentation'
+    url: https://kubernetes.io/docs/home/
   lankhorst-2017-enterprise-architecture-work:
     kind: book
     citation: 'Lankhorst, M. et al. *Enterprise Architecture at Work: Modelling, Communication and Analysis*.
@@ -1322,6 +1350,20 @@ sources:
     year: 2012
     title: IANA-Reserved IPv4 Prefix for Shared Address Space
     url: https://www.rfc-editor.org/rfc/rfc6598
+  rfc-7348:
+    kind: standard
+    citation: 'Mahalingam, M. et al. *Virtual eXtensible Local Area Network (VXLAN): A Framework for Overlaying Virtualized Layer 2 Networks over Layer 3 Networks*. RFC 7348, IETF, August 2014.'
+    label: 'RFC 7348'
+    year: 2014
+    title: 'Virtual eXtensible Local Area Network (VXLAN): A Framework for Overlaying Virtualized Layer 2 Networks over Layer 3 Networks'
+    url: https://www.rfc-editor.org/rfc/rfc7348
+  rfc-7432:
+    kind: standard
+    citation: 'Sajassi, A. et al. *BGP MPLS-Based Ethernet VPN*. RFC 7432, IETF, February 2015.'
+    label: 'RFC 7432'
+    year: 2015
+    title: 'BGP MPLS-Based Ethernet VPN'
+    url: https://www.rfc-editor.org/rfc/rfc7432
   rfc-8200:
     kind: standard
     citation: 'Deering, S. and Hinden, R. *Internet Protocol, Version 6 (IPv6) Specification*. RFC 8200. IETF, 2017.'
@@ -1329,6 +1371,13 @@ sources:
     year: 2017
     title: Internet Protocol, Version 6 (IPv6) Specification
     url: https://www.rfc-editor.org/rfc/rfc8200
+  rfc-8365:
+    kind: standard
+    citation: 'Sajassi, A. et al. *A Network Virtualization Overlay Solution Using Ethernet VPN (EVPN)*. RFC 8365, IETF, March 2018.'
+    label: 'RFC 8365'
+    year: 2018
+    title: 'A Network Virtualization Overlay Solution Using Ethernet VPN (EVPN)'
+    url: https://www.rfc-editor.org/rfc/rfc8365
   rosenthal-2020-chaos-engineering-system:
     kind: book
     citation: 'Rosenthal, C. and Jones, N. *Chaos Engineering: System Resiliency in Practice*. O''Reilly

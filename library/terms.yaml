@@ -85,6 +85,14 @@ terms:
     - security
     - ai
     - governance-compliance
+  agent-sandbox:
+    term: 'Agent sandbox'
+    definition: 'An isolated environment where an agent runs code or commands without access to systems outside the allowed scope.'
+    source: book:CNA:8.4.1
+    areas:
+    - ai
+    - security
+    - cloud-infrastructure
   ai-act:
     term: AI Act
     definition: Regulation (EU) 2024/1689, the European law on artificial intelligence, as amended in
@@ -239,6 +247,13 @@ terms:
     broader:
     - human-oversight
     reviewed: 2026-12-28
+  architecture-fitness-function:
+    term: 'Architecture fitness function'
+    definition: 'An automated check that measures how well a system meets a chosen architectural characteristic, with a threshold, an owner and a mode.'
+    source: book:CNA:4.4.1
+    areas:
+    - architecture
+    - cloud-infrastructure
   assurance-case:
     term: Assurance case
     definition: A structured argument, supported by evidence, that a use is acceptable for a defined purpose
@@ -551,6 +566,13 @@ terms:
     source: book:AIG:17.2.2
     areas:
     - data
+  data-gravity:
+    term: 'Data gravity'
+    definition: 'The tendency of large datasets to attract the applications and services that use them, because moving the data is slow and costly.'
+    source: book:CNA:7.4.5
+    areas:
+    - data
+    - cloud-infrastructure
   data-product:
     term: Data product
     definition: A maintained set of data with an owner, a description and a promise to its users.
@@ -835,6 +857,12 @@ terms:
     source: book:AIG:17.5.1
     areas:
     - data
+  fleet-management:
+    term: 'Fleet management'
+    definition: 'Managing many clusters or sites as one estate, with shared configuration, policies and staged upgrades.'
+    source: book:CNA:6.2.2
+    areas:
+    - cloud-infrastructure
   foundation-increment:
     term: Foundation increment
     definition: A limited improvement of a shared ability, delivered together with the first use that
@@ -993,6 +1021,13 @@ terms:
     source: book:AIG:23.1
     areas:
     - governance-compliance
+  hub-and-spoke:
+    term: 'Hub and spoke'
+    definition: 'A network model that connects many spoke networks, one per account or solution, to a central hub that provides transit and shared services.'
+    source: book:CNA:10.2.1
+    areas:
+    - networking
+    - cloud-infrastructure
   human-oversight:
     term: Human oversight
     definition: Supervision by a person who can recognize an error and act, under five conditions.
@@ -1241,6 +1276,13 @@ terms:
     source: book:AIG:3.2.1
     areas:
     - governance-compliance
+  microvm:
+    term: 'MicroVM'
+    definition: 'A lightweight virtual machine with a minimal device model that starts in a fraction of a second and gives each workload its own kernel.'
+    source: book:CNA:5.4.1
+    areas:
+    - cloud-infrastructure
+    - security
   migration-factory:
     term: Migration factory
     definition: An organization that moves applications through standard steps, each run by specialized teams.
@@ -1852,6 +1894,12 @@ terms:
     source: book:AIG:1.4.4
     areas:
     - architecture
+  service-quota:
+    term: 'Service quota'
+    definition: 'An adjustable limit that a cloud provider sets per account or region, such as compute cores or accelerators, raised on request.'
+    source: book:CNA:3.4.2
+    areas:
+    - cloud-infrastructure
   shadow-ai:
     term: Shadow AI
     definition: AI tools that employees use for work without approval.
@@ -1860,6 +1908,13 @@ terms:
     - security
     - ai
     - governance-compliance
+  shared-responsibility-model:
+    term: 'Shared responsibility model'
+    definition: 'The division of tasks between a cloud provider and its customer for each service, from facilities and platform to data, identity and configuration.'
+    source: book:CNA:3.3.1
+    areas:
+    - cloud-infrastructure
+    - security
   solution-infrastructure-design:
     term: 'Solution infrastructure design'
     definition: 'The set of decisions on where a solution runs, how its parts connect and how it meets its quality targets.'
@@ -1887,6 +1942,12 @@ terms:
     source: book:ECS:4.2.2
     areas:
     - cloud-infrastructure
+  spine-leaf:
+    term: 'Spine-leaf'
+    definition: 'A network topology in which every leaf switch connects to every spine switch, giving equal paths between any two servers.'
+    source: book:CNA:10.4.1
+    areas:
+    - networking
   spot-capacity:
     term: Spot capacity
     definition: Spare cloud capacity rented at a lower price that the provider can reclaim at short notice.
@@ -2094,6 +2155,13 @@ terms:
     source: book:AIG:16.4.3
     areas:
     - cloud-infrastructure
+  well-architected-framework:
+    term: 'Well-architected framework'
+    definition: 'A provider''s structured guide of design principles, questions and practices for building good cloud solutions, organized in pillars.'
+    source: book:CNA:4.2.1
+    areas:
+    - cloud-infrastructure
+    - architecture
   workload-identity:
     term: Workload identity
     definition: An identity given to an application or automation so that it can authenticate to services without stored secrets.

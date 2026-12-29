@@ -907,3 +907,381 @@ products:
     category: provider-cross-cloud-interconnects
     licence: proprietary service
     status: active
+  azure-container-apps:
+    name: 'Azure Container Apps'
+    url: https://learn.microsoft.com/azure/container-apps/
+    category: serverless-containers
+    licence: 'proprietary service'
+    status: active
+    reviewed: 2026-12-29
+  google-cloud-run:
+    name: 'Google Cloud Run'
+    url: https://cloud.google.com/run
+    category: serverless-containers
+    licence: 'proprietary service'
+    status: active
+    reviewed: 2026-12-29
+  knative:
+    name: 'Knative'
+    url: https://knative.dev/
+    category: serverless-containers
+    licence: 'Apache-2.0'
+    status: active
+    reviewed: 2026-12-29
+  amazon-ecs:
+    name: 'Amazon ECS'
+    url: https://aws.amazon.com/ecs/
+    category: container-service
+    licence: 'proprietary service'
+    status: active
+    reviewed: 2026-12-29
+  aws-fargate:
+    name: 'AWS Fargate'
+    url: https://aws.amazon.com/fargate/
+    category: container-service
+    licence: 'proprietary service'
+    status: active
+    reviewed: 2026-12-29
+  azure-container-instances:
+    name: 'Azure Container Instances'
+    url: https://learn.microsoft.com/azure/container-instances/
+    category: container-service
+    licence: 'proprietary service'
+    status: active
+    reviewed: 2026-12-29
+  cloud-hypervisor:
+    name: 'Cloud Hypervisor'
+    url: https://www.cloudhypervisor.org/
+    category: microvm
+    licence: 'Apache-2.0 or BSD-3-Clause'
+    status: active
+    reviewed: 2026-12-29
+  firecracker:
+    name: 'Firecracker'
+    url: https://firecracker-microvm.github.io/
+    category: microvm
+    licence: 'Apache-2.0'
+    status: active
+    reviewed: 2026-12-29
+  gvisor:
+    name: 'gVisor'
+    url: https://gvisor.dev/
+    category: sandboxed-runtime
+    licence: 'Apache-2.0'
+    status: active
+    reviewed: 2026-12-29
+  kata-containers:
+    name: 'Kata Containers'
+    url: https://katacontainers.io/
+    category: sandboxed-runtime
+    licence: 'Apache-2.0'
+    status: active
+    reviewed: 2026-12-29
+  spin:
+    name: 'Spin'
+    url: https://spinframework.dev/
+    category: webassembly
+    licence: 'Apache-2.0'
+    status: active
+    reviewed: 2026-12-29
+  wasmedge:
+    name: 'WasmEdge'
+    url: https://wasmedge.org/
+    category: webassembly
+    licence: 'Apache-2.0'
+    status: active
+    reviewed: 2026-12-29
+  wasmtime:
+    name: 'Wasmtime'
+    url: https://wasmtime.dev/
+    category: webassembly
+    licence: 'Apache-2.0 with LLVM exception'
+    status: active
+    reviewed: 2026-12-29
+  azure-kubernetes-fleet-manager:
+    name: 'Azure Kubernetes Fleet Manager'
+    url: https://learn.microsoft.com/azure/kubernetes-fleet/
+    category: kubernetes-fleet
+    licence: 'proprietary service'
+    status: active
+    reviewed: 2026-12-29
+  gke-fleet-management:
+    name: 'GKE fleet management'
+    url: https://cloud.google.com/kubernetes-engine/fleet-management/docs
+    category: kubernetes-fleet
+    licence: 'proprietary service'
+    status: active
+    reviewed: 2026-12-29
+  open-cluster-management:
+    name: 'Open Cluster Management'
+    url: https://open-cluster-management.io/
+    category: kubernetes-fleet
+    licence: 'Apache-2.0'
+    status: active
+    reviewed: 2026-12-29
+  rancher:
+    name: 'Rancher'
+    url: https://www.rancher.com/
+    category: kubernetes-fleet
+    licence: 'Apache-2.0; commercial support'
+    status: active
+    reviewed: 2026-12-29
+  amazon-eks:
+    name: 'Amazon EKS'
+    url: https://aws.amazon.com/eks/
+    category: managed-kubernetes
+    licence: 'proprietary service'
+    status: active
+    reviewed: 2026-12-29
+  azure-kubernetes-service:
+    name: 'Azure Kubernetes Service'
+    url: https://learn.microsoft.com/azure/aks/
+    category: managed-kubernetes
+    licence: 'proprietary service'
+    status: active
+    reviewed: 2026-12-29
+  google-kubernetes-engine:
+    name: 'Google Kubernetes Engine'
+    url: https://cloud.google.com/kubernetes-engine
+    category: managed-kubernetes
+    licence: 'proprietary service'
+    status: active
+    reviewed: 2026-12-29
+  oracle-kubernetes-engine:
+    name: 'Oracle Kubernetes Engine'
+    url: https://www.oracle.com/cloud/cloud-native/kubernetes-engine/
+    category: managed-kubernetes
+    licence: 'proprietary service'
+    status: active
+    reviewed: 2026-12-29
+  canonical-kubernetes:
+    name: 'Canonical Kubernetes'
+    url: https://ubuntu.com/kubernetes
+    category: kubernetes-distribution
+    licence: 'GPL-3.0 and Apache-2.0 components; commercial support'
+    status: active
+    reviewed: 2026-12-29
+  red-hat-openshift:
+    name: 'Red Hat OpenShift'
+    url: https://www.redhat.com/technologies/cloud-computing/openshift
+    category: kubernetes-distribution
+    licence: 'commercial subscription'
+    status: active
+    reviewed: 2026-12-29
+  rke2:
+    name: 'RKE2'
+    url: https://docs.rke2.io/
+    category: kubernetes-distribution
+    licence: 'Apache-2.0'
+    status: active
+    reviewed: 2026-12-29
+  longhorn:
+    name: 'Longhorn'
+    url: https://longhorn.io/
+    category: kubernetes-storage
+    licence: 'Apache-2.0'
+    status: active
+    reviewed: 2026-12-29
+  openebs:
+    name: 'OpenEBS'
+    url: https://openebs.io/
+    category: kubernetes-storage
+    licence: 'Apache-2.0'
+    status: active
+    reviewed: 2026-12-29
+  portworx:
+    name: 'Portworx'
+    url: https://portworx.com/
+    category: kubernetes-storage
+    licence: 'commercial'
+    status: active
+    reviewed: 2026-12-29
+  rook:
+    name: 'Rook'
+    url: https://rook.io/
+    category: kubernetes-storage
+    licence: 'Apache-2.0'
+    status: active
+    reviewed: 2026-12-29
+  cloudnativepg:
+    name: 'CloudNativePG'
+    url: https://cloudnative-pg.io/
+    category: database-operator
+    licence: 'Apache-2.0'
+    status: active
+    reviewed: 2026-12-29
+  percona-operators:
+    name: 'Percona Operators'
+    url: https://www.percona.com/software/percona-operators
+    category: database-operator
+    licence: 'Apache-2.0'
+    status: active
+    reviewed: 2026-12-29
+  vitess:
+    name: 'Vitess'
+    url: https://vitess.io/
+    category: database-operator
+    licence: 'Apache-2.0'
+    status: active
+    reviewed: 2026-12-29
+  amd-instinct:
+    name: 'AMD Instinct'
+    url: https://www.amd.com/en/products/accelerators/instinct.html
+    category: accelerator
+    licence: 'proprietary hardware'
+    status: active
+    reviewed: 2026-12-29
+  kserve:
+    name: 'KServe'
+    url: https://kserve.github.io/website/
+    category: model-server
+    licence: 'Apache-2.0'
+    status: active
+    reviewed: 2026-12-29
+  sglang:
+    name: 'SGLang'
+    url: https://docs.sglang.ai/
+    category: model-server
+    licence: 'Apache-2.0'
+    status: active
+    reviewed: 2026-12-29
+  vllm:
+    name: 'vLLM'
+    url: https://docs.vllm.ai/
+    category: model-server
+    licence: 'Apache-2.0'
+    status: active
+    reviewed: 2026-12-29
+  amazon-bedrock-agentcore:
+    name: 'Amazon Bedrock AgentCore Runtime'
+    url: https://aws.amazon.com/bedrock/agentcore/
+    category: agent-runtime
+    licence: 'proprietary service'
+    status: active
+    reviewed: 2026-12-29
+  azure-container-apps-dynamic-sessions:
+    name: 'Azure Container Apps dynamic sessions'
+    url: https://learn.microsoft.com/azure/container-apps/sessions
+    category: agent-runtime
+    licence: 'proprietary service'
+    status: active
+    reviewed: 2026-12-29
+  microsoft-foundry-agent-service:
+    name: 'Microsoft Foundry Agent Service'
+    url: https://learn.microsoft.com/azure/ai-foundry/agents/overview
+    category: agent-runtime
+    licence: 'proprietary service'
+    status: active
+    reviewed: 2026-12-29
+  daytona:
+    name: 'Daytona'
+    url: https://www.daytona.io/
+    category: agent-sandbox
+    licence: 'AGPL-3.0; hosted service commercial'
+    status: active
+    reviewed: 2026-12-29
+  docker-sandboxes:
+    name: 'Docker Sandboxes'
+    url: https://docs.docker.com/ai/sandboxes/
+    category: agent-sandbox
+    licence: 'proprietary'
+    status: active
+    reviewed: 2026-12-29
+  e2b:
+    name: 'E2B'
+    url: https://e2b.dev/
+    category: agent-sandbox
+    licence: 'Apache-2.0; hosted service commercial'
+    status: active
+    reviewed: 2026-12-29
+  modal-sandboxes:
+    name: 'Modal Sandboxes'
+    url: https://modal.com/docs/guide/sandbox
+    category: agent-sandbox
+    licence: 'proprietary service'
+    status: active
+    reviewed: 2026-12-29
+  litert:
+    name: 'LiteRT'
+    url: https://ai.google.dev/edge/litert
+    category: edge-inference
+    licence: 'Apache-2.0'
+    status: active
+    reviewed: 2026-12-29
+  nvidia-tensorrt:
+    name: 'NVIDIA TensorRT'
+    url: https://developer.nvidia.com/tensorrt
+    category: edge-inference
+    licence: 'proprietary SDK; open-source parts Apache-2.0'
+    status: active
+    reviewed: 2026-12-29
+  onnx-runtime:
+    name: 'ONNX Runtime'
+    url: https://onnxruntime.ai/
+    category: edge-inference
+    licence: 'MIT'
+    status: active
+    reviewed: 2026-12-29
+  openvino:
+    name: 'OpenVINO'
+    url: https://docs.openvino.ai/
+    category: edge-inference
+    licence: 'Apache-2.0'
+    status: active
+    reviewed: 2026-12-29
+  argo-cd:
+    name: 'Argo CD'
+    url: https://argo-cd.readthedocs.io/
+    category: gitops
+    licence: 'Apache-2.0'
+    status: active
+    reviewed: 2026-12-29
+  kubeedge:
+    name: 'KubeEdge'
+    url: https://kubeedge.io/
+    category: edge-fleet
+    licence: 'Apache-2.0'
+    status: active
+    reviewed: 2026-12-29
+  arista-eos:
+    name: 'Arista EOS'
+    url: https://www.arista.com/en/products/eos
+    category: fabric-os
+    licence: 'proprietary'
+    status: active
+    reviewed: 2026-12-29
+  cisco-nx-os:
+    name: 'Cisco NX-OS'
+    url: https://www.cisco.com/site/us/en/products/networking/cloud-networking-switches/nx-os/index.html
+    category: fabric-os
+    licence: 'proprietary'
+    status: active
+    reviewed: 2026-12-29
+  nokia-sr-linux:
+    name: 'Nokia SR Linux'
+    url: https://www.nokia.com/ip-networks/service-router-linux-NOS/
+    category: fabric-os
+    licence: 'proprietary'
+    status: active
+    reviewed: 2026-12-29
+  arista-cloudvision:
+    name: 'Arista CloudVision'
+    url: https://www.arista.com/en/products/eos/eos-cloudvision
+    category: fabric-manager
+    licence: 'proprietary'
+    status: active
+    reviewed: 2026-12-29
+  juniper-apstra:
+    name: 'Juniper Apstra'
+    url: https://www.juniper.net/us/en/products/network-automation/apstra.html
+    category: fabric-manager
+    licence: 'proprietary'
+    status: active
+    reviewed: 2026-12-29
+  nokia-eda:
+    name: 'Nokia Event-Driven Automation'
+    url: https://www.nokia.com/data-center-networks/data-center-fabric/event-driven-automation/
+    category: fabric-manager
+    licence: 'proprietary'
+    status: active
+    reviewed: 2026-12-29
