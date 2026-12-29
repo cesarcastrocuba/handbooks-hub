@@ -7,6 +7,13 @@ terms:
     source: book:DA:18.2
     areas:
     - data
+    example:
+      source: book:DA:18.2
+      text: 'The retailer''s tier-1 databases keep three copies: native backups in production, copies in
+        a separate backup account in the second region and daily pulled copies in the recovery vault, each
+        under different administrators.'
+    note: Modern variants add one immutable or offline copy and zero errors on restore tests (3-2-1-1-0).
+    reviewed: 2026-12-29
   4-1-view-model:
     term: 4+1 view model
     definition: 'Kruchten’s view model: logical, development, process and physical views, exercised by scenarios
@@ -119,6 +126,13 @@ terms:
     source: book:DA:3.1
     areas:
     - data
+    example:
+      source: book:DA:3.1
+      text: The ordering team listed 18 access patterns; searching orders by part of a postcode and a surname
+        did not fit the relational design and went to the search engine.
+    note: Listed before the store is chosen; a pattern that the design cannot serve well is a reason for
+      a second store, not a later index.
+    reviewed: 2026-12-29
   access-reviews:
     term: Access Reviews
     definition: An access review, or recertification, is the periodic confirmation by an accountable person
@@ -314,12 +328,28 @@ terms:
     source: book:DA:10.5
     areas:
     - data
+    example:
+      source: book:DA:10.5
+      text: Of the retailer's systems, only stock, needed by stores in both halves of Europe at peak, was
+        a candidate for active-active.
+    not_confused_with:
+    - active-passive
+    note: Needs a rule for conflicting writes in two regions; most systems do not need it.
+    reviewed: 2026-12-29
   active-passive:
     term: Active-passive
     definition: A design in which one region writes and another stands by with a replica.
     source: book:DA:10.5
     areas:
     - data
+    example:
+      source: book:DA:10.5
+      text: Most of the retailer's systems used active-passive replication between two regions about 900
+        kilometres apart, with an RPO of one minute.
+    not_confused_with:
+    - active-active
+    note: The standby takes over after failover; data written since the last replication is the RPO.
+    reviewed: 2026-12-29
   active-record:
     term: Active record
     definition: A data source pattern in which an object carries both its data and the logic to persist
@@ -1617,6 +1647,13 @@ terms:
     source: book:DA:9.1
     areas:
     - data
+    example:
+      source: book:DA:9.1
+      text: Over 240,000 product variants, an approximate index cut search from about 70 to 4 milliseconds
+        at a recall at 10 of 0.97.
+    note: Trades a measured loss of recall for large gains in speed; recall is checked against exact search
+      on samples.
+    reviewed: 2026-12-29
   approximate-search:
     term: Approximate search
     definition: A method that finds most of the nearest vectors very quickly without comparing all of them.
@@ -1956,6 +1993,9 @@ terms:
     source: book:DA:4.3
     areas:
     - data
+    note: Cheapest per byte, with retrieval delays and minimum storage durations that make early deletion
+      costly.
+    reviewed: 2026-12-29
   archive-versus-backup:
     term: Archive versus Backup
     definition: An archive keeps data for retention and retrieval. A backup keeps copies for recovery after
@@ -2865,6 +2905,16 @@ terms:
     source: book:DA:4.1
     areas:
     - data
+    example:
+      source: book:DA:4.2
+      text: A nightly export used up the burst credits of the order database's block volume within 20 minutes,
+        and every order waited for storage for two hours.
+    not_confused_with:
+    - file-storage
+    - object-storage
+    note: Performance is bought as IOPS and throughput, often with burst limits that run out under steady
+      load.
+    reviewed: 2026-12-29
   bm25-acronym:
     term: BM25
     definition: A formula for ranking texts by the terms of a question
@@ -3088,6 +3138,8 @@ terms:
     source: book:DA:5.1
     areas:
     - data
+    note: When the working set no longer fits in it, reads go to storage and latency rises sharply.
+    reviewed: 2026-12-29
   bug-bounty:
     term: Bug bounty
     definition: A programme that rewards external researchers for reporting valid vulnerabilities within
@@ -3723,6 +3775,13 @@ terms:
     source: book:DA:13.3
     areas:
     - data
+    example:
+      source: book:DA:13.3
+      text: The retailer chose a catalog with an open REST protocol and credential vending; people lost
+        direct access to the lakehouse buckets the day it went live.
+    note: Gives every engine one view of table metadata and access; without it, open formats are files without
+      shared control.
+    reviewed: 2026-12-29
   cbam:
     term: CBAM
     definition: 'Cost Benefit Analysis Method: an SEI method that ranks architectural strategies by benefit
@@ -3882,6 +3941,12 @@ terms:
     source: book:DA:21.4
     areas:
     - data
+    example:
+      source: book:DA:21.4
+      text: One Monday the delay of the last change processed rose to four hours, because the collaboration
+        suite throttled the indexer after a bulk upload.
+    note: Lets an index follow additions, changes, deletions and permission changes without full rescans.
+    reviewed: 2026-12-29
   change-notification:
     term: Change Notification
     definition: Change notification informs owners and consumers of affected assets before a change goes
@@ -4002,6 +4067,9 @@ terms:
     source: book:DA:21.1
     areas:
     - data
+    note: Chunk size and boundaries decide what a retrieved passage can answer; each chunk keeps the permissions
+      of its document.
+    reviewed: 2026-12-29
   chunking:
     term: Chunking
     definition: The division of a document into passages that are embedded, found and shown to the model
@@ -4148,6 +4216,9 @@ terms:
     source: book:DA:18.3
     areas:
     - data
+    note: 'Part of cyber recovery: restored data is scanned there before it returns to production, so that
+      a restore does not bring the attacker back.'
+    reviewed: 2026-12-29
   clickfix:
     term: ClickFix
     definition: A lure that asks a user to paste and run a command to fix a fake error or pass a fake check,
@@ -4371,12 +4442,27 @@ terms:
     source: book:DA:16.2
     areas:
     - data
+    example:
+      source: book:DA:16.2
+      text: The retailer's catalog propagates the tag "personal" from a source column to every column derived
+        from it, using column-level lineage.
+    not_confused_with:
+    - row-level-security
+    note: Often driven by classification tags propagated through lineage rather than by grants on each column.
+    reviewed: 2026-12-29
   columnar-storage:
     term: Columnar storage
     definition: Storage that keeps values of one column together, which speeds scans.
     source: book:DA:11.2
     areas:
     - data
+    example:
+      source: book:DA:11.2
+      text: A monthly margin report over 4 billion rows took 70 minutes on a row store; on a columnar engine
+        clustered by date it read 3 % of the data in 40 seconds.
+    note: Reads only the columns a query names and compresses well, which suits analytics and penalizes
+      single-row updates.
+    reviewed: 2026-12-29
   command:
     term: Command
     definition: A command requests that an action be taken.
@@ -4641,6 +4727,15 @@ terms:
     source: book:DA:2.1
     areas:
     - data
+    example:
+      source: book:DA:2.1
+      text: The new order platform started from a conceptual model of 11 concepts on one page; the logical
+        model then had 23 entities and the first physical model 31 tables.
+    not_confused_with:
+    - logical-model
+    - physical-model
+    note: Agrees meaning with the business before any technology choice.
+    reviewed: 2026-12-29
   concurrency-control:
     term: Concurrency control
     definition: The mechanism that protects an invariant when concurrent updates are not ordered.
@@ -5683,6 +5778,13 @@ terms:
     source: book:DA:17.3
     areas:
     - data
+    example:
+      source: book:DA:17.3
+      text: At the retailer, disabling or destroying a key-encryption key needs two approvals, and the platform
+        team that administers keys cannot read restricted tables.
+    note: Gives the customer control of rotation, disabling and destruction, and with it the duty not to
+      lose the key.
+    reviewed: 2026-12-29
   customer-master-data:
     term: Customer Master Data
     definition: Customer master data describes the people and organizations that buy from the enterprise.
@@ -5758,6 +5860,13 @@ terms:
     source: book:DA:18.3
     areas:
     - data
+    example:
+      source: book:DA:18.3
+      text: An alert for 18 % of files changing with high entropy on one share turned out to be a legitimate
+        archive job; it was tuned for that job, not switched off.
+    note: Assumes the attacker had administrator rights, so copies must be immutable or isolated and restores
+      start in a clean environment.
+    reviewed: 2026-12-29
   cyber-resilience-act:
     term: CRA
     definition: 'Cyber Resilience Act: the EU regulation setting cybersecurity requirements for products
@@ -5914,11 +6023,16 @@ terms:
     reviewed: 2026-12-29
   data-architecture:
     term: Data architecture
-    definition: The structure of an enterprise's data, its stores and flows, and the decisions behind
-      them.
+    definition: The structure of an enterprise's data, its stores and flows, and the decisions behind them.
     source: book:DA:1.1
     areas:
     - data
+    example:
+      source: book:DA:1.1
+      text: The retailer split a draft "data strategy" into three parts with three owners; the part on stores
+        and platforms became the start of its data architecture.
+    note: Covers stores, platforms and flows; governance decides rules and engineering builds pipelines.
+    reviewed: 2026-12-29
   data-artifact:
     term: Data artifact
     definition: The models, dictionaries, data contracts, lineage maps, classification matrices and retention
@@ -6118,6 +6232,12 @@ terms:
     source: book:DA:1.4
     areas:
     - data
+    example:
+      source: book:DA:1.4
+      text: A spreadsheet listed 190 database instances; a scan found 310, among them an unencrypted copy
+        of the loyalty database with 4.6 million members.
+    note: Usually larger than any inventory says; discovery scans find stores that nobody listed.
+    reviewed: 2026-12-29
   data-ethics:
     term: Data Ethics
     definition: Data ethics is the evaluation of whether the collection, use and sharing of data respects
@@ -6129,11 +6249,18 @@ terms:
     reviewed: 2026-12-29
   data-fabric:
     term: Data fabric
-    definition: An architecture that connects data across stores through metadata, virtualization and
-      automation.
+    definition: An architecture that connects data across stores through metadata, virtualization and automation.
     source: book:DA:15.2
     areas:
     - data
+    example:
+      source: book:DA:15.2
+      text: The retailer's catalog proposed 2,100 automatic links between columns in its first month; owners
+        accepted 61 % of a sample of 300.
+    not_confused_with:
+    - data-mesh
+    note: Relies on active metadata and automated links, which still need owners to review them.
+    reviewed: 2026-12-29
   data-flow:
     term: Data flow
     definition: A trace of each fact from the producer that creates it, through validation, transformation
@@ -6195,6 +6322,12 @@ terms:
     source: book:DA:12.1
     areas:
     - data
+    example:
+      source: book:DA:12.1
+      text: The online division loaded about 2 billion click and search events a month as JSON; analysts
+        gave up because queries took 20 minutes and counts depended on parsing.
+    note: Raw files are cheap to land and costly to use without schemas, catalog and lifecycle.
+    reviewed: 2026-12-29
   data-lake-security:
     term: Data lake (security)
     definition: Low-cost storage of security telemetry for long retention, hunting and investigation, queried
@@ -6388,6 +6521,13 @@ terms:
     source: book:DA:22.1
     areas:
     - data
+    example:
+      source: book:DA:22.1
+      text: After a late feed, the retailer monitored freshness and volume per source on its 60 critical
+        data sets, and sent alerts to table owners.
+    note: Watches freshness, volume, schema, distribution and lineage of data, beside the health of the
+      jobs that move it.
+    reviewed: 2026-12-29
   data-owner:
     term: Data Owner
     definition: A data owner is accountable for a data set or domain and for decisions about its definition,
@@ -6731,6 +6871,14 @@ terms:
     source: book:DA:12.4
     areas:
     - data
+    broader:
+    - data-lake
+    example:
+      source: book:DA:12.4
+      text: A personal data scan found customer e-mail addresses in 340 folders of the Hadoop lake, including
+        copies of an extract with people who had asked for erasure.
+    note: The usual cause is missing ownership, catalog and lifecycle, not the storage technology.
+    reviewed: 2026-12-29
   data-transfer-charge:
     term: 'Data transfer charge'
     definition: 'A fee for moving data between zones, regions, providers or the internet.'
@@ -6780,12 +6928,24 @@ terms:
     source: book:DA:2.4
     areas:
     - data
+    example:
+      source: book:DA:2.4
+      text: A fourth point-of-sale system, added in the second year, needed four new satellites in the retailer's
+        vault and no change to existing tables.
+    note: Hubs, links and satellites absorb new sources without changing existing tables; users read stars
+      or wide tables built on top.
+    reviewed: 2026-12-29
   data-warehouse:
     term: Data warehouse
     definition: A store organized for analysis, with integrated, historized and modeled data.
     source: book:DA:11.1
     areas:
     - data
+    example:
+      source: book:DA:11.1
+      text: The retailer's warehouse, built nineteen years earlier in the Inmon style, had a normalized
+        core of 600 tables and 40 departmental marts.
+    reviewed: 2026-12-29
   database-operator:
     term: 'Database operator'
     definition: 'Kubernetes controller that runs a database, handling deployment, replication, backup and failover.'
@@ -7528,6 +7688,12 @@ terms:
     source: book:DA:2.3
     areas:
     - data
+    example:
+      source: book:DA:2.3
+      text: Conforming a product dimension built twice, with categories that differed in 3 % of products,
+        let the retailer report stock cover for all 240,000 variants.
+    note: Conformed dimensions are what let facts from different processes be reported together.
+    reviewed: 2026-12-29
   dimensions-beyond-sensitivity:
     term: Dimensions beyond Sensitivity
     definition: Dimensions beyond sensitivity are additional attributes that, together with the class, determine
@@ -7611,6 +7777,12 @@ terms:
     source: book:DA:5.4
     areas:
     - data
+    example:
+      source: book:DA:5.4
+      text: The retailer recorded distributed SQL as the option for the day it would need active stores
+        in two regions; one larger primary met the forecast at half the cost.
+    note: Worth its cost when one primary cannot carry the writes or writes are needed in several regions.
+    reviewed: 2026-12-29
   distributed-tracing:
     term: Distributed tracing
     definition: Recording the path and timing of a request across components as a tree of spans linked by
@@ -7669,6 +7841,11 @@ terms:
     source: book:DA:6.2
     areas:
     - data
+    example:
+      source: book:DA:6.2
+      text: Moving 85,000 products with variable attributes into documents turned product pages that needed
+        14 joins into a single read.
+    reviewed: 2026-12-29
   document-exposure:
     term: Document Exposure
     definition: Document exposure is the set of documents an AI assistant can retrieve and show, as determined
@@ -7957,6 +8134,11 @@ terms:
     source: book:DA:21.3
     areas:
     - data
+    not_confused_with:
+    - late-binding-permissions
+    note: Copies permissions into the index at indexing time; fast at query time and stale until the next
+      sync.
+    reviewed: 2026-12-29
   early-warning-indicator:
     term: Early warning indicator
     definition: A measure with an agreed threshold that signals a transformation drifting towards failure
@@ -8165,6 +8347,13 @@ terms:
     source: book:DA:20.3
     areas:
     - data
+    example:
+      source: book:DA:20.3
+      text: The retailer's privacy office confirmed that documents with personal data were excluded or redacted
+        before embedding, and entries are deleted within 24 hours of their source.
+    note: Exclusion and redaction of personal data happen before embedding, because vectors can leak what
+      they encode.
+    reviewed: 2026-12-29
   employee-data:
     term: Employee Data
     definition: Employee data is personal data about staff, applicants and contractors.
@@ -8208,6 +8397,13 @@ terms:
     source: book:DA:17.1
     areas:
     - data
+    example:
+      source: book:DA:17.1
+      text: The retailer encrypts national identifiers in the payroll export with application keys, so the
+        lakehouse stores only ciphertext.
+    note: Storage-level encryption protects against lost media; field or application encryption also protects
+      against administrators.
+    reviewed: 2026-12-29
   end-to-end-test:
     term: End-to-end test
     definition: A test that exercises a complete user journey through all deployed components.
@@ -8370,6 +8566,13 @@ terms:
     source: book:DA:4.4
     areas:
     - data
+    example:
+      source: book:DA:4.4
+      text: The retailer's Hadoop cluster held about 370 terabytes in 1.1 petabytes raw with triple replication;
+        on erasure-coded object storage the data kept needed far less.
+    note: Stores parity fragments instead of full copies, so durability costs far less raw capacity than
+      triple replication.
+    reviewed: 2026-12-29
   erosion:
     term: Erosion
     definition: The gradual loss of a structure through individually sensible changes.
@@ -9033,6 +9236,11 @@ terms:
     source: book:DA:17.3
     areas:
     - data
+    broader:
+    - customer-managed-key
+    note: Keeps key material outside the provider, at the price of an extra dependency in the path of every
+      decryption.
+    reviewed: 2026-12-29
   extreme-programming-xp:
     term: Extreme Programming (XP)
     definition: An agile method that combines short iterations with engineering practices such as pair programming,
@@ -9424,6 +9632,8 @@ terms:
     source: book:DA:10.3
     areas:
     - data
+    note: A token or lease number lets storage reject writes from a leader that lost its role.
+    reviewed: 2026-12-29
   fencing-token:
     term: Fencing token
     definition: A monotonically increasing number that lets a resource reject requests from a former leader.
@@ -9451,6 +9661,14 @@ terms:
     source: book:DA:4.1
     areas:
     - data
+    example:
+      source: book:DA:4.1
+      text: Moving 180 terabytes of nightly database exports from a file share to object storage with object
+        lock cut the cost by about 70 %.
+    not_confused_with:
+    - block-storage
+    - object-storage
+    reviewed: 2026-12-29
   finding-hot-spots:
     term: Finding Hot Spots
     definition: Hot spots are folders or collections with a high concentration of sensitive data or with
@@ -9960,6 +10178,11 @@ terms:
     source: book:DA:7.1
     areas:
     - data
+    example:
+      source: book:DA:7.1
+      text: The retailer's catalogue team drew compatibility of drills, bits, batteries and chargers with
+        "fits" and "replaces" edges, which became its first property graph model.
+    reviewed: 2026-12-29
   graph-engineering:
     term: Graph engineering
     definition: Designing an agentic system as nodes, routes and checkpoints fixed in advance, so that the
@@ -9978,11 +10201,17 @@ terms:
     reviewed: 2026-12-29
   graphrag:
     term: GraphRAG
-    definition: Retrieval that uses a graph of entities and relations, often built from documents, to
-      answer questions.
+    definition: Retrieval that uses a graph of entities and relations, often built from documents, to answer
+      questions.
     source: book:DA:21.5
     areas:
     - data
+    example:
+      source: book:DA:21.5
+      text: 'The retailer''s assistant uses a small graph of stores, refrigeration equipment models and
+        their procedures for one kind of question: what applies to the equipment in this store.'
+    note: Useful for questions about connected entities; most questions still go to passages and tools.
+    reviewed: 2026-12-29
   grounded-answer:
     term: Grounded answer
     definition: An answer that rests on supplied passages or data and cites them.
@@ -10066,6 +10295,11 @@ terms:
     source: book:DA:12.2
     areas:
     - data
+    example:
+      source: book:DA:12.2
+      text: The retailer's cluster ran HDFS, YARN, Hive, Spark and a small HBase table; its distribution
+        was two major versions behind and would lose support within two years.
+    reviewed: 2026-12-29
   hand-over:
     term: Hand-over
     definition: The transfer of a case from AI to a person, with the facts and the open question.
@@ -10460,6 +10694,9 @@ terms:
     source: book:DA:10.3
     areas:
     - data
+    note: Combines physical time with a logical counter, so events can be ordered across nodes without perfectly
+      synchronized clocks.
+    reviewed: 2026-12-29
   hybrid-search:
     term: Hybrid search
     definition: Search by several methods in parallel, with their lists of hits merged into one.
@@ -10890,6 +11127,13 @@ terms:
     source: book:DA:8.5
     areas:
     - data
+    example:
+      source: book:DA:8.5
+      text: A cache-aside layer absorbed 97 % of price reads on Black Friday, until a scheduled change for
+        40,000 products expired their prices at once.
+    note: Persistence and recovery options decide whether it may hold data of record or only caches and
+      sessions.
+    reviewed: 2026-12-29
   in-toto:
     term: in-toto
     definition: A framework and format for signed attestations about the steps and artefacts of a software
@@ -11057,6 +11301,12 @@ terms:
     source: book:DA:21.1
     areas:
     - data
+    example:
+      source: book:DA:21.1
+      text: The first full indexing of the procedures library took about nine hours; about 2 % of documents
+        failed, mostly password-protected files and scans without text.
+    note: Reports documents it could not read, so that owners can fix or replace them.
+    reviewed: 2026-12-29
   indicator-of-compromise-ioc:
     term: Indicator of compromise (IOC)
     definition: An observable artefact, such as a hash, domain or address, associated with malicious activity.
@@ -11458,6 +11708,8 @@ terms:
     source: book:DA:8.2
     areas:
     - data
+    note: Synonyms, stemming and normalization decide what it can match.
+    reviewed: 2026-12-29
   investigation-case:
     term: Case
     definition: The record of an investigation in case management, holding the alerts, evidence, decisions
@@ -11479,6 +11731,12 @@ terms:
     source: book:DA:4.2
     areas:
     - data
+    example:
+      source: book:DA:4.2
+      text: The order database slowed every evening at 22:00 because a nightly export used up the volume's
+        burst credits; moving the export to a read replica removed the problem.
+    note: Measured with the block size and latency; burst limits can hide a shortfall until a long job runs.
+    reviewed: 2026-12-29
   iops-acronym:
     term: IOPS
     definition: Input and output operations per second
@@ -11588,6 +11846,9 @@ terms:
     source: book:DA:5.1
     areas:
     - data
+    note: Weaker levels allow anomalies such as lost updates or write skew; the level is a per-transaction
+      choice, not a database constant.
+    reviewed: 2026-12-29
   it4it:
     term: IT4IT
     definition: An Open Group reference architecture for managing the business of IT as a value chain.
@@ -11709,12 +11970,22 @@ terms:
     source: book:DA:17.5
     areas:
     - data
+    note: Copies of keys held under separate control, so that backups stay readable when the primary key
+      service is lost.
+    reviewed: 2026-12-29
   key-hierarchy:
     term: Key hierarchy
     definition: The structure of root, key-encryption and data keys with their owners.
     source: book:DA:17.3
     areas:
     - data
+    example:
+      source: book:DA:17.3
+      text: At the retailer, disabling or destroying a key-encryption key needs two approvals from the key
+        owners.
+    note: Data keys are wrapped by key-encryption keys, so rotation and destruction touch few keys instead
+      of all data.
+    reviewed: 2026-12-29
   key-lifecycle-governance:
     term: Key Lifecycle Governance
     definition: Key lifecycle governance is the set of rules for creating, activating, rotating, suspending,
@@ -11766,6 +12037,11 @@ terms:
     source: book:DA:6.1
     areas:
     - data
+    example:
+      source: book:DA:6.1
+      text: Moving web shop sessions from the order database to an in-memory key-value store, with a 30-minute
+        time to live, freed a third of the database's capacity at peak.
+    reviewed: 2026-12-29
   keyless-signing:
     term: Keyless signing
     definition: Signing with short-lived certificates bound to a workload identity, recorded in a transparency
@@ -11878,6 +12154,13 @@ terms:
     source: book:DA:13.1
     areas:
     - data
+    example:
+      source: book:DA:13.1
+      text: The retailer's lakehouse promised one copy of tables, time travel for seven days and SQL under
+        five seconds for top dashboards, not sub-second web shop queries.
+    note: A statement of what it will not do, such as sub-second queries for a web shop, keeps operational
+      loads elsewhere.
+    reviewed: 2026-12-29
   landing-zone:
     term: Landing zone
     definition: A pre-configured cloud environment with the structure, identity, network, logging, security and policies that workloads need.
@@ -11918,6 +12201,10 @@ terms:
     source: book:DA:21.3
     areas:
     - data
+    not_confused_with:
+    - early-binding-permissions
+    note: Checks permissions at query time against the source; always current and slower.
+    reviewed: 2026-12-29
   latency:
     term: Latency
     definition: The time a request takes to reach a useful response.
@@ -12048,6 +12335,13 @@ terms:
     source: book:DA:8.3
     areas:
     - data
+    example:
+      source: book:DA:8.3
+      text: Daily digests of cabinet temperature readings went into an immutable ledger table, so an inspector
+        can verify that a day's readings are those recorded at the time.
+    note: An append-only feature in an engine already run often gives the same proof with less risk than
+      a dedicated product.
+    reviewed: 2026-12-29
   legacy-code:
     term: Legacy code
     definition: Code that the team must change but cannot change safely, often because it lacks tests.
@@ -12157,6 +12451,11 @@ terms:
     source: book:DA:4.3
     areas:
     - data
+    example:
+      source: book:DA:4.3
+      text: The retailer's lake had no lifecycle rules; rules for old versions and incomplete uploads alone
+        removed 90 terabytes in the first week.
+    reviewed: 2026-12-29
   lifecycle-state:
     term: Lifecycle state
     definition: 'The status of a technology in the standards catalogue: emerging, preferred, allowed, contained or retired.'
@@ -12248,6 +12547,12 @@ terms:
     source: book:DA:10.3
     areas:
     - data
+    example:
+      source: book:DA:10.3
+      text: Reservations at checkout needed linearizability per product and location, while stock on product
+        pages could be up to 60 seconds old.
+    note: The strongest single-object guarantee; needed for reservations, not for most reads.
+    reviewed: 2026-12-29
   liskov-substitution-principle:
     term: Liskov substitution principle
     definition: Subtypes must be usable wherever their base type is expected without altering correctness.
@@ -12435,6 +12740,14 @@ terms:
     source: book:DA:2.1
     areas:
     - data
+    example:
+      source: book:DA:2.1
+      text: The retailer's logical model for the new order platform had 23 entities, between a conceptual
+        model of 11 concepts and a first physical model of 31 tables.
+    not_confused_with:
+    - conceptual-model
+    - physical-model
+    reviewed: 2026-12-29
   logical-volume-management:
     term: 'Logical volume management'
     definition: 'A storage layer that groups block devices and divides them into volumes that can be resized without repartitioning.'
@@ -12519,6 +12832,8 @@ terms:
     source: book:DA:6.3
     areas:
     - data
+    note: Turns random writes into sequential ones and pays later in compaction and read amplification.
+    reviewed: 2026-12-29
   madr-acronym:
     term: MADR
     definition: Markdown Architectural Decision Records
@@ -12605,6 +12920,8 @@ terms:
     source: book:DA:11.2
     areas:
     - data
+    note: Distribution keys and data skew decide how evenly nodes share the work.
+    reviewed: 2026-12-29
   mast-acronym:
     term: MAST
     definition: Multi-Agent System Failure Taxonomy
@@ -12760,11 +13077,14 @@ terms:
     reviewed: 2026-12-29
   medallion-layers:
     term: Medallion layers
-    definition: Raw, cleaned and curated layers of an analytical platform, also called bronze, silver
-      and gold.
+    definition: Raw, cleaned and curated layers of an analytical platform, also called bronze, silver and
+      gold.
     source: book:DA:13.1
     areas:
     - data
+    note: Naming layers bronze, silver and gold is a convention; the contracts between layers matter more
+      than the names.
+    reviewed: 2026-12-29
   media-handling:
     term: Media handling
     definition: Controls on data through storage, transport and destruction of physical and removable media.
@@ -13112,6 +13432,10 @@ terms:
     source: book:DA:17.5
     areas:
     - data
+    broader:
+    - post-quantum-cryptography
+    note: Often deployed in hybrid form with a classical key exchange during the transition.
+    reviewed: 2026-12-29
   mlops-acronym:
     term: MLOps
     definition: Machine learning operations
@@ -13474,6 +13798,11 @@ terms:
     source: book:DA:7.4
     areas:
     - data
+    example:
+      source: book:DA:7.4
+      text: A relational engine with vector and graph extensions held passages, metadata and a small graph
+        for a first trial, until 410,000 passages needed a search engine.
+    reviewed: 2026-12-29
   multi-stage-build:
     term: Multi-stage build
     definition: A container build that compiles in one stage and copies only results into a minimal final
@@ -13535,6 +13864,12 @@ terms:
     source: book:DA:5.1
     areas:
     - data
+    example:
+      source: book:DA:5.1
+      text: Dead row versions in a frequently updated status table piled up until it took 40 gigabytes for
+        4 gigabytes of live rows.
+    note: Old row versions must be cleaned up; when cleaning lags, tables bloat.
+    reviewed: 2026-12-29
   mvcc-acronym:
     term: MVCC
     definition: Multi-version concurrency control
@@ -13830,18 +14165,33 @@ terms:
     source: book:DA:7.3
     areas:
     - data
+    example:
+      source: book:DA:7.3
+      text: The retailer's warehouse management system stored zones, aisles, racks and bins as objects;
+        extracting stock by bin needed the vendor's classes and broke at every upgrade.
+    reviewed: 2026-12-29
   object-lock:
     term: Object lock
     definition: A storage setting that prevents changes or deletion of objects for a period.
     source: book:DA:18.3
     areas:
     - data
+    note: Retention set in compliance mode cannot be shortened, even by the account's administrators.
+    reviewed: 2026-12-29
   object-storage:
     term: Object storage
     definition: Storage of objects in buckets, addressed by key over HTTP.
     source: book:DA:4.1
     areas:
     - data
+    example:
+      source: book:DA:4.1
+      text: Nightly database exports moved from fast file shares to object storage with object lock, at
+        about 70 % less cost and out of reach of ransomware.
+    not_confused_with:
+    - block-storage
+    - file-storage
+    reviewed: 2026-12-29
   observability:
     term: Observability
     definition: The ability to infer a system’s internal behavior from the signals it emits.
@@ -14197,6 +14547,9 @@ terms:
     source: book:DA:14.2
     areas:
     - data
+    note: Writes the event in the same transaction as the change, so that a relay can publish it without
+      dual writes.
+    reviewed: 2026-12-29
   outcome-indicator:
     term: Outcome indicator
     definition: A measure of a result that matters to the business, as distinct from an activity indicator that measures work done.
@@ -14646,6 +14999,13 @@ terms:
     source: book:DA:2.1
     areas:
     - data
+    example:
+      source: book:DA:2.1
+      text: The first physical model of the retailer's order platform had 31 tables for 23 logical entities.
+    not_confused_with:
+    - conceptual-model
+    - logical-model
+    reviewed: 2026-12-29
   physical-security:
     term: Physical security
     definition: Protection of facilities, hardware and media from unauthorized access.
@@ -14667,6 +15027,9 @@ terms:
     source: book:DA:18.5
     areas:
     - data
+    note: Keeps data replicated and minimal services running in the second region; compute is scaled up
+      only at failover.
+    reviewed: 2026-12-29
   pinned-version:
     term: Pinned version
     definition: An exact version of a model or tool that changes only by a deliberate decision.
@@ -14888,12 +15251,20 @@ terms:
     source: book:DA:20.1
     areas:
     - data
+    note: Joins each training label to feature values as they were at that time, which prevents leakage
+      from the future.
+    reviewed: 2026-12-29
   point-in-time-restore:
     term: Point-in-time restore
     definition: Restoring a database to a chosen moment from backups and logs.
     source: book:DA:18.4
     areas:
     - data
+    example:
+      source: book:DA:18.4
+      text: The retailer's quarterly test restored the 2.3-terabyte order database and replayed logs in
+        3 hours 10 minutes against a 4-hour objective, then ran 40 checks.
+    reviewed: 2026-12-29
   point-of-sale-pos:
     term: Point of sale (POS)
     definition: The till and its supporting systems in a store.
@@ -14943,6 +15314,13 @@ terms:
     source: book:DA:3.3
     areas:
     - data
+    example:
+      source: book:DA:3.3
+      text: The retailer supported one open-source relational engine for new work, kept the commercial one
+        for existing systems and planned to leave a legacy engine.
+    note: Each additional engine needs skills, on-call and backups, so the platform limits the supported
+      set.
+    reviewed: 2026-12-29
   pool-model:
     term: Pool model
     definition: A tenancy model in which tenants share resources and isolation is enforced in software.
@@ -15625,6 +16003,13 @@ terms:
     source: book:DA:7.1
     areas:
     - data
+    example:
+      source: book:DA:7.1
+      text: Compatibility of tools, bits, batteries and chargers became the retailer's first property graph
+        model in an afternoon.
+    not_confused_with:
+    - rdf
+    reviewed: 2026-12-29
   proportionality-assessment:
     term: Proportionality Assessment
     definition: A proportionality assessment weighs the benefit of a data use against its intrusion and
@@ -15961,6 +16346,11 @@ terms:
     source: book:DA:9.2
     areas:
     - data
+    example:
+      source: book:DA:9.2
+      text: With 8-bit quantization an HNSW index over 410,000 passages held about 0.4 gigabytes of vectors
+        instead of about 1.7, at a recall at 10 of 0.98.
+    reviewed: 2026-12-29
   quasi-identifiers:
     term: Quasi-identifiers
     definition: Quasi-identifiers are attributes that do not identify a person alone but do in combination.
@@ -15979,12 +16369,23 @@ terms:
     source: book:DA:5.2
     areas:
     - data
+    example:
+      source: book:DA:5.2
+      text: The plan showed a scan of the order table filtered by status; an index on status and date, newest
+        first, cut the query from nine seconds to 4 milliseconds.
+    reviewed: 2026-12-29
   quorum:
     term: Quorum
     definition: The number of replicas that must answer for a read or write to succeed.
     source: book:DA:6.5
     areas:
     - data
+    example:
+      source: book:DA:6.5
+      text: The retailer's loyalty events used LOCAL_QUORUM for writes, so events survived a node failure,
+        and ONE for marketing reads.
+    note: Read and write quorums that overlap give reads the latest acknowledged write.
+    reviewed: 2026-12-29
   quota:
     term: Quota
     definition: A limit set by a provider for requests and tokens per unit of time.
@@ -16053,6 +16454,14 @@ terms:
     source: book:DA:7.1
     areas:
     - data
+    example:
+      source: book:DA:7.1
+      text: Supplier product data arrived partly in a public product vocabulary, which the retailer mapped
+        onto the nodes of its property graph.
+    not_confused_with:
+    - property-graph
+    note: Fits shared public vocabularies and reasoning; property graphs fit traversal-heavy applications.
+    reviewed: 2026-12-29
   re-evaluation:
     term: Re-evaluation
     definition: A renewed decision on whether a use is still acceptable and worth its cost.
@@ -16107,6 +16516,12 @@ terms:
     source: book:DA:5.3
     areas:
     - data
+    example:
+      source: book:DA:5.3
+      text: Three read replicas served customer service and order history for the retailer's 2.3-terabyte
+        order database.
+    note: Replicas lag; screens that show a user's own recent writes must read from the primary.
+    reviewed: 2026-12-29
   read-through-cache:
     term: Read-through cache
     definition: A cache layer that loads an entry from the store itself on a miss.
@@ -16204,6 +16619,11 @@ terms:
     source: book:DA:9.2
     areas:
     - data
+    example:
+      source: book:DA:9.2
+      text: The procedures index reached a recall at 10 of 0.98 against exact search, with 8-bit quantization.
+    note: Measures the index, not the relevance of the embeddings.
+    reviewed: 2026-12-29
   recipient-based-controls:
     term: Recipient-Based Controls
     definition: Recipient-based controls adjust de-identification and safeguards to the trust and environment
@@ -17271,6 +17691,10 @@ terms:
     source: book:DA:16.2
     areas:
     - data
+    not_confused_with:
+    - column-level-security
+    note: Policies filter rows by attributes of the user, such as region or store.
+    reviewed: 2026-12-29
   rpa:
     term: RPA
     definition: 'Robotic process automation: software that operates an application through its user interface
@@ -17731,6 +18155,11 @@ terms:
     source: book:DA:8.2
     areas:
     - data
+    example:
+      source: book:DA:8.2
+      text: Synonym lists per language, fuzzy matching and a size normalizer cut zero-result product searches
+        from 11 % to 3 %.
+    reviewed: 2026-12-29
   secrets-manager:
     term: Secrets manager
     definition: A service that stores, issues and rotates secrets, ideally as short-lived dynamic credentials.
@@ -18068,6 +18497,11 @@ terms:
     source: book:DA:11.4
     areas:
     - data
+    example:
+      source: book:DA:11.4
+      text: The retailer defined 140 metrics in a semantic layer; gross margin, computed three ways before,
+        kept finance's definition.
+    reviewed: 2026-12-29
   semver:
     term: SemVer
     definition: 'Semantic versioning: a MAJOR.MINOR.PATCH scheme in which the numbers communicate compatibility.'
@@ -18330,6 +18764,12 @@ terms:
     source: book:DA:10.2
     areas:
     - data
+    example:
+      source: book:DA:10.2
+      text: One corporate loyalty account held 2,000 times the average events per partition; corporate accounts
+        moved to a table partitioned by employee and day.
+    note: A poor shard key concentrates load on hot partitions.
+    reviewed: 2026-12-29
   shared-kernel:
     term: Shared kernel
     definition: A small part of a model shared by two contexts under joint ownership.
@@ -18587,6 +19027,8 @@ terms:
     source: book:DA:13.6
     areas:
     - data
+    note: Fixed by compaction and by sizing writes, because each file costs metadata and an open call.
+    reviewed: 2026-12-29
   smallest-sufficient-model:
     term: Smallest sufficient model
     definition: The cheapest and fastest model that meets all requirements with a margin.
@@ -18949,6 +19391,8 @@ terms:
     source: book:DA:10.3
     areas:
     - data
+    note: Prevented by quorums and fencing, not by faster failure detection.
+    reviewed: 2026-12-29
   spot-capacity:
     term: Spot capacity
     definition: Spare cloud capacity rented at a lower price that the provider can reclaim at short notice.
@@ -19301,6 +19745,11 @@ terms:
     source: book:DA:23.1
     areas:
     - data
+    example:
+      source: book:DA:23.1
+      text: Change data capture kept the new engine in step for six weeks; parallel runs of 40 daily reports
+        showed two rounding differences, fixed before cutover.
+    reviewed: 2026-12-29
   strategic-data-questions:
     term: Strategic Data Questions
     definition: Strategic data questions are the few questions about data whose answers would most change
@@ -20175,12 +20624,19 @@ terms:
     source: book:DA:8.1
     areas:
     - data
+    example:
+      source: book:DA:8.1
+      text: A time-series extension with compression and continuous aggregates shrank a table of 230 million
+        energy readings to a tenth and monthly reports from 20 minutes to seconds.
+    reviewed: 2026-12-29
   time-travel:
     term: Time travel
     definition: Querying a table as it was at an earlier snapshot.
     source: book:DA:13.2
     areas:
     - data
+    note: Retention of old versions sets how far back queries can go and how much storage they cost.
+    reviewed: 2026-12-29
   timeline:
     term: Timeline
     definition: The ordered reconstruction of events in an incident, from first access to recovery.
@@ -20294,6 +20750,8 @@ terms:
     source: book:DA:6.3
     areas:
     - data
+    note: A delete marker that stays until compaction removes it; many tombstones slow reads.
+    reviewed: 2026-12-29
   tool:
     term: Tool
     definition: A named function with parameters that a model can propose to call.
@@ -20434,6 +20892,8 @@ terms:
     source: book:DA:20.1
     areas:
     - data
+    note: Avoided by computing features once, with the same code, for training and serving.
+    reviewed: 2026-12-29
   transaction-isolation:
     term: Transaction isolation
     definition: Isolation levels define which anomalies concurrent transactions can observe within a single
@@ -20649,6 +21109,12 @@ terms:
     source: book:DA:17.4
     areas:
     - data
+    example:
+      source: book:DA:17.4
+      text: The privacy office accepted confidential virtual machines with attestation for joint promotion
+        analyses, because neither party's operators could read the other's data.
+    note: Attestation proves which code runs in the enclave before data is released to it.
+    reviewed: 2026-12-29
   tsa:
     term: TSA
     definition: 'Transitional service agreement: an agreement under which one party continues to provide
@@ -20970,6 +21436,11 @@ terms:
     source: book:DA:9.2
     areas:
     - data
+    example:
+      source: book:DA:9.2
+      text: An HNSW index over 410,000 passages held about 0.4 gigabytes of quantized vectors and 0.2 gigabytes
+        of links in memory, with full vectors on disk for rescoring.
+    reviewed: 2026-12-29
   vector-search:
     term: Vector search
     definition: Retrieval that uses embeddings to find semantically similar content.
@@ -21098,6 +21569,8 @@ terms:
     source: book:DA:14.5
     areas:
     - data
+    note: Queries data where it lives, which avoids copies and puts load on the sources.
+    reviewed: 2026-12-29
   visual-platform:
     term: Visual platform
     definition: A product on which people draw flows of triggers, connectors, conditions and model steps
@@ -21337,6 +21810,11 @@ terms:
     source: book:DA:6.3
     areas:
     - data
+    example:
+      source: book:DA:6.3
+      text: A managed wide-column service stored 90 million loyalty events a day by member and day, newest
+        first, and answered a member's screen in 6 milliseconds.
+    reviewed: 2026-12-29
   work-package:
     term: Work package
     definition: A set of related changes grouped for planning and delivery on a roadmap.
@@ -21412,6 +21890,8 @@ terms:
     source: book:DA:5.1
     areas:
     - data
+    note: When it outgrows memory, latency rises long before the processor is busy.
+    reviewed: 2026-12-29
   workload-identity:
     term: Workload identity
     definition: An identity given to an application or automation so that it can authenticate to services without stored secrets.
@@ -21468,6 +21948,8 @@ terms:
     source: book:DA:5.1
     areas:
     - data
+    note: Also the source for replication, point-in-time restore and change data capture.
+    reviewed: 2026-12-29
   write-around-cache:
     term: Write-around cache
     definition: A strategy in which writes go only to the store and the cache is filled by later reads.
@@ -21550,6 +22032,8 @@ terms:
     source: book:DA:23.5
     areas:
     - data
+    note: Removes pipelines to build, not the need for contracts, ownership and cost control on the copies.
+    reviewed: 2026-12-29
   zero-touch-provisioning:
     term: Zero-touch provisioning
     definition: Automatic configuration of a new or replacement device when it is plugged in, without skilled staff on site.
