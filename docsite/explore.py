@@ -13,6 +13,7 @@ sources.
 
 from __future__ import annotations
 
+import calendar
 import io
 import json
 import re
@@ -46,10 +47,16 @@ KIND_NAMES = {
 }
 NUMBER = re.compile(r"^(\d+(?:\.\d+)*|[A-Z](?:\.\d+)*)\.?\s")
 TABLE_RULE = re.compile(r"^\|?\s*:?-{3,}:?\s*(\|\s*:?-{3,}:?\s*)*\|?\s*$")
+EXAMPLE_SOURCE = re.compile(r"^(book:[A-Z]+:[0-9A-Z]+(\.\d+)*|dictionary)$")
 REGION = re.compile(r"^<!-- library:.*?^<!-- /library -->$", re.MULTILINE | re.DOTALL)
 
-QUIET = frozenset({"url", "reviewed", "accessed"})
-"""Fields a book's text does not show: a change to them leaves no section to review."""
+QUIET = frozenset({"url", "reviewed", "accessed", "areas", "full_name", "abbreviation", "synonyms", "example",
+                   "note", "not_confused_with", "broader"})
+"""Fields a book's text does not show: a change to them leaves no section to review. The dictionary
+fields (areas to broader) appear only on the library's own term pages."""
+
+TERM_LISTS = ("areas", "synonyms", "not_confused_with", "broader")
+"""Term fields that hold a list; ``areas`` names keys of ``areas.yaml``, the others, ``synonyms`` aside, term keys."""
 
 Page = tuple[str, str, str, str]
 """title, description, body, the file the page is read from."""
@@ -303,11 +310,42 @@ def load_books(out: Path) -> list[dict[str, Any]]:
 
 def load_records(folder: Path) -> dict[str, dict[str, dict[str, Any]]]:
     records: dict[str, dict[str, dict[str, Any]]] = {}
-    for kind in ("sources", "terms", "products"):
+    for kind in ("sources", "terms", "products", "areas"):
         path = folder / f"{kind}.yaml"
         document = yaml.safe_load(path.read_text(encoding="utf-8")) if path.is_file() else {}
         records[kind] = json.loads(json.dumps((document or {}).get(kind) or {}, default=str))
     return records
+
+
+def term_problems(records: dict[str, Any]) -> list[str]:
+    """The dictionary fields of every term: lists, keys that exist, example sources, review dates."""
+    terms, areas, problems = records["terms"], records.get("areas") or {}, []
+    for key, record in terms.items():
+        where = f"terms.{key}"
+        if not record.get("areas"):
+            problems.append(f"{where}: needs areas")
+        for field in TERM_LISTS:
+            value = record.get(field, [])
+            if not isinstance(value, list):
+                problems.append(f"{where}: {field} must be a list")
+                continue
+            known = areas if field == "areas" else None if field == "synonyms" else terms
+            problems += [f"{where}: {field} names unknown {item}" for item in value
+                         if known is not None and item not in known]
+        if key in record.get("broader", []) + record.get("not_confused_with", []):
+            problems.append(f"{where}: names itself")
+        example = record.get("example")
+        if example is not None:
+            if not (isinstance(example, dict) and example.get("text") and EXAMPLE_SOURCE.match(str(example.get("source", "")))):
+                problems.append(f"{where}: example needs text and a source, book:KEY:N.M or dictionary")
+        if "reviewed" in record and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(record["reviewed"])):
+            problems.append(f"{where}: reviewed must be a date (YYYY-MM-DD)")
+    return problems
+
+
+def narrower(key: str, records: dict[str, Any]) -> list[str]:
+    return sorted((k for k, r in records["terms"].items() if key in (r.get("broader") or [])),
+                  key=lambda k: str(records["terms"][k]["term"]).casefold())
 
 
 # --------------------------------------------------------------------------- page parts
@@ -467,24 +505,57 @@ def book_numbers_section(book: dict[str, Any] | None) -> str:
             "current the book is against the library's shared records.\n")
 
 
-def dictionary_page(records: dict[str, Any]) -> Page:
-    terms = sorted(records["terms"].items(), key=lambda item: str(item[1]["term"]).casefold())
+def coverage(books: list[dict[str, Any]]) -> str:
+    """Which handbooks the shared records come from so far, read from the books' data."""
+    joined = [_short(b) for b in books if b.get("library")]
+    if not joined:
+        return "No handbook uses the shared records yet."
+    names = joined[0] if len(joined) == 1 else ", ".join(joined[:-1]) + " and " + joined[-1]
+    rest = len(books) - len(joined)
+    return (f"So far the records come from {names}" + (f"; the other {rest} handbooks join at their next edition." if rest else ".")
+            )
+
+
+def dictionary_page(records: dict[str, Any], books: list[dict[str, Any]] = ()) -> Page:
+    names = list(records["terms"].items())
+    for key, record in records["terms"].items():
+        for other in [record.get("full_name"), record.get("abbreviation"), *(record.get("synonyms") or [])]:
+            if other:
+                names.append((key, {"term": other, "alias_of": record["term"]}))
+    terms = sorted(names, key=lambda item: str(item[1]["term"]).casefold())
     letters: dict[str, list[tuple[str, dict[str, Any]]]] = {}
     for key, record in terms:
         first = str(record["term"])[:1].upper()
         letters.setdefault(first if first.isalpha() else "#", []).append((key, record))
     jump = " · ".join(f"[{letter}](#letter-{letter.lower() if letter != '#' else 'other'})" for letter in letters)
     parts = [
-        f"{len(terms)} terms, each defined once in the library and linked to the section that "
-        "defines it and every section that uses it. Definitions are in English.\n\n",
+        f"{len(records['terms'])} terms, each defined once in the library and linked to the section that "
+        "defines it and every section that uses it. Definitions are in English. " + coverage(list(books)) + "\n\n",
         f"{jump}\n",
+        _by_area(records),
     ]
     for letter, entries in letters.items():
         anchor = letter.lower() if letter != "#" else "other"
         parts.append(f"\n## {letter} {{#letter-{anchor}}}\n\n")
-        parts += [f"- [{_md(r['term'])}]({_term_page(k)}): {_md(r['definition'])}\n" for k, r in entries]
-    return ("Dictionary", "Every term of the handbooks, defined once, with the sections that define and use it.",
+        for k, r in entries:
+            if r.get("alias_of"):
+                parts.append(f"- {_md(r['term'])}: see [{_md(r['alias_of'])}]({_term_page(k)})\n")
+            else:
+                parts.append(f"- [{_md(r['term'])}]({_term_page(k)}): {_md(r['definition'])}\n")
+    return ("Dictionary", "The terms of the handbooks, each defined once, with the sections that define and use it.",
             "".join(parts), "library/terms.yaml")
+
+
+def _by_area(records: dict[str, Any]) -> str:
+    """One folded list per area that has terms; an area with none is left out."""
+    parts = []
+    for area, info in (records.get("areas") or {}).items():
+        keys = sorted((k for k, r in records["terms"].items() if area in (r.get("areas") or [])),
+                      key=lambda k: str(records["terms"][k]["term"]).casefold())
+        if keys:
+            links = ", ".join(f"[{_md(records['terms'][k]['term'])}]({_term_page(k)})" for k in keys)
+            parts.append(f'<details class="explore-all"><summary>{escape(str(info["title"]))} ({len(keys)})</summary>\n\n{links}\n\n</details>\n\n')
+    return "\n**By area**\n\n" + "".join(parts) if parts else ""
 
 
 def _defining(record: dict[str, Any], books: list[dict[str, Any]], records: dict[str, Any]) -> str:
@@ -521,6 +592,56 @@ def related_terms(key: str, records: dict[str, Any]) -> list[str]:
     return found
 
 
+def _date(iso: str) -> str:
+    year, month, day = (int(x) for x in iso.split("-"))
+    return f"{day} {calendar.month_name[month]} {year}"
+
+
+def _term_link(key: str, records: dict[str, Any]) -> str:
+    return f"[{_md(records['terms'][key]['term'])}]({key}.qmd)"
+
+
+def _term_facts(key: str, record: dict[str, Any], records: dict[str, Any]) -> str:
+    """Names and areas, as one short list under the definition."""
+    facts = []
+    if record.get("full_name"):
+        facts.append(f"Stands for: {_md(record['full_name'])}")
+    if record.get("abbreviation"):
+        facts.append(f"Abbreviation: {_md(record['abbreviation'])}")
+    if record.get("synonyms"):
+        facts.append("Also called: " + ", ".join(_md(x) for x in record["synonyms"]))
+    areas = records.get("areas") or {}
+    if record.get("areas"):
+        facts.append("Area: " + ", ".join(_md(areas[a]["title"]) for a in record["areas"] if a in areas))
+    return "\n" + " · ".join(facts) + "\n" if facts else ""
+
+
+def _term_guidance(key: str, record: dict[str, Any], records: dict[str, Any], books: list[dict[str, Any]]) -> str:
+    """Example, what not to confuse it with, broader and narrower terms."""
+    parts = []
+    example = record.get("example")
+    if example:
+        origin = str(example.get("source"))
+        place = (_defining({"source": origin}, books, records) if origin.startswith("book:")
+                 else "written for the dictionary")
+        parts.append(f"\n## Example {{#example}}\n\n> {_md(example['text'])}\n\nFrom: {place}.\n")
+    confused = record.get("not_confused_with") or []
+    if record.get("note") or confused:
+        parts.append("\n## Not to be confused with {#note}\n\n")
+        if record.get("note"):
+            parts.append(f"{_md(record['note'])}\n")
+        if confused:
+            parts.append("\nSee " + ", ".join(_term_link(c, records) for c in confused) + ".\n")
+    broader, below = record.get("broader") or [], narrower(key, records)
+    if broader or below:
+        parts.append("\n## Broader and narrower terms {#hierarchy}\n\n")
+        if broader:
+            parts.append("- Broader: " + ", ".join(_term_link(b, records) for b in broader) + "\n")
+        if below:
+            parts.append("- Narrower: " + ", ".join(_term_link(n, records) for n in below) + "\n")
+    return "".join(parts)
+
+
 def term_page(key: str, record: dict[str, Any], records: dict[str, Any], books: list[dict[str, Any]]) -> Page:
     here = "explore/" + _term_page(key)
     lines: list[str] = [f"## Definition {{#definition}}\n\n> {_md(record['definition'])}\n\n"]
@@ -538,6 +659,8 @@ def term_page(key: str, record: dict[str, Any], records: dict[str, Any], books: 
             also.append(f"{_short(b)}, {'section' if len(rest) == 1 else 'sections'} {links}")
     if also:
         lines.append("\nAlso defined in " + "; ".join(also) + ".\n")
+    lines.append(_term_facts(key, record, records))
+    lines.append(_term_guidance(key, record, records, books))
     used = [(b, (b.get("uses") or {}).get(key, [])) for b in books if (b.get("uses") or {}).get(key)]
     cited = _citing(books, "terms", key)
     if used or cited:
@@ -570,10 +693,14 @@ def term_page(key: str, record: dict[str, Any], records: dict[str, Any], books: 
                              + (f" ([official page]({rec['url']}))" if rec.get("url") else "") + "\n")
             else:
                 lines.append(f"- {_md(rec.get('citation', source))}" + (f" [Link]({rec['url']})" if rec.get("url") else "") + "\n")
-    related = related_terms(key, records)
+    shown = set(record.get("not_confused_with") or []) | set(record.get("broader") or []) | set(narrower(key, records))
+    related = [r for r in related_terms(key, records) if r not in shown]
     if related:
         lines.append("\n## Related terms {#related}\n\n" + ", ".join(
             f"[{_md(records['terms'][r]['term'])}]({r}.qmd)" for r in related) + "\n")
+    reviewed = str(record.get("reviewed") or "")
+    lines.append(f"\nLast reviewed against its defining section: {_date(reviewed)}.\n" if reviewed
+                 else "\nThe example, note and broader terms of this entry are not written yet.\n")
     lines.append("\n[All terms](../dictionary.qmd)\n")
     # The hero names what the page is; the definition is said once, in its block.
     return (str(record["term"]), "A term of the library's dictionary: its definition, where it comes from and where the handbooks use it.",
@@ -600,11 +727,11 @@ def standards_page(records: dict[str, Any], books: list[dict[str, Any]]) -> Page
         f"{len(entries)} entries: {summary}. Each is written once, with its edition and status; every "
         "section that cites it is listed on its page, so a new edition or a change in the law shows at "
         "once where the books need a look. The books describe each one in their own words; no text "
-        "of a standard is reproduced.\n\n"
+        "of a standard is reproduced. " + coverage(books) + "\n\n"
         "| Standard or law | Kind | Edition | Status | Sections citing it | Books |\n"
         "| :--- | :--- | :--- | :--- | ---: | ---: |\n" + "".join(rows)
     )
-    return ("Standards and laws", "Every standard, framework and law the handbooks cite, with its edition, status and citing sections.",
+    return ("Standards and laws", "The standards, frameworks and laws the handbooks cite, with its edition, status and citing sections.",
             body, "library/sources.yaml")
 
 
@@ -661,9 +788,9 @@ def references_page(records: dict[str, Any], books: list[dict[str, Any]]) -> Pag
         "for(const r of document.querySelectorAll('tr[data-kind]'))r.hidden=!!s.value&&r.dataset.kind!==s.value})})()</script>"
     )
     body = (
-        f"One bibliography for the whole library: {len(entries)} works, each written once and cited by "
-        "key, so a corrected reference is corrected in every book at its next edition. Choose a type "
-        "to narrow the list.\n\n```{=html}\n" + table + "\n```\n"
+        f"One bibliography for the library: {len(entries)} works, each written once and cited by "
+        "key, so a corrected reference is corrected in every book at its next edition. " + coverage(books)
+        + " Choose a type to narrow the list.\n\n```{=html}\n" + table + "\n```\n"
     )
     return ("References", "The shared bibliography of the handbooks, filterable by type.", body, "library/sources.yaml")
 
@@ -672,7 +799,7 @@ def changes(book: dict[str, Any], records: dict[str, Any]) -> list[dict[str, Any
     """The records a book's edition was built with that changed in the library since."""
     lock = book.get("lock") or {}
     found = []
-    for kind in ("sources", "terms", "products"):
+    for kind in ("sources", "terms", "products", "areas"):
         for key, old in sorted((lock.get(kind) or {}).items()):
             new = records[kind].get(key)
             fields = ["removed"] if new is None else sorted(
@@ -762,7 +889,7 @@ def pages(records: dict[str, Any], books: list[dict[str, Any]], repo: Path) -> d
     """Every Explore page by its site path."""
     out: dict[str, Page] = {
         "explore/index.qmd": index_page(records, books),
-        "explore/dictionary.qmd": dictionary_page(records),
+        "explore/dictionary.qmd": dictionary_page(records, books),
         "explore/standards.qmd": standards_page(records, books),
         "explore/references.qmd": references_page(records, books),
         "explore/review-status.qmd": review_page(records, books, repo),
@@ -822,14 +949,35 @@ def detail_chrome(html: str, kind: str, name: str) -> str:
         end = html.find("</li>", at)
         current = (f'<ul class="list-unstyled sidebar-section depth2 explore-current"><li class="sidebar-item">'
                    f'<div class="sidebar-item-container"><a href="{name}.html" class="sidebar-item-text '
-                   f'sidebar-link active" aria-current="page"><span class="menu-text">{text}</span></a>'
+                   f'sidebar-link handbook-nav-practice active" aria-current="page"><span class="menu-text">{text}</span></a>'
                    f'</div></li></ul>\n')
         html = html[:end] + current + html[end:]
     return html
 
 
+LISTS = ("dictionary", "standards", "references", "review-status")
+
+
+def list_chrome(html: str) -> str:
+    """A list page of Explore: the breadcrumb passes through Explore, like its entries."""
+    match = _CRUMBS.search(html)
+    if not match or 'href="index.html">Explore</a>' in match.group(0):
+        return html
+    crumbs = match.group(0).replace('<a href="../index.html">Home</a>',
+                                    '<a href="../index.html">Home</a><a href="index.html">Explore</a>', 1)
+    return html[:match.start()] + crumbs + html[match.end():]
+
+
 def apply_detail_chrome(site: Path) -> int:
     count = 0
+    for name in LISTS:
+        page = site / "explore" / f"{name}.html"
+        if page.is_file():
+            text = page.read_text(encoding="utf-8")
+            new = list_chrome(text)
+            if new != text:
+                page.write_text(new, encoding="utf-8")
+                count += 1
     for kind in DETAIL:
         for page in sorted((site / "explore" / kind).glob("*.html")):
             text = page.read_text(encoding="utf-8")

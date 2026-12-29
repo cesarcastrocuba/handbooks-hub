@@ -113,7 +113,7 @@ class ExploreTests(unittest.TestCase):
         self.assertIn('<a href="../index.html">Explore</a><a href="../standards.html">Standards and laws</a>', html)
         self.assertIn('aria-expanded="true"', html)
         self.assertIn("depth1 show", html)
-        self.assertIn('href="iso-x.html" class="sidebar-item-text sidebar-link active" aria-current="page"', html)
+        self.assertIn('href="iso-x.html" class="sidebar-item-text sidebar-link handbook-nav-practice active" aria-current="page"', html)
         self.assertEqual(explore.detail_chrome(html, "standards", "iso-x"), html)
 
     def test_a_new_address_leaves_nothing_to_review(self) -> None:
@@ -126,6 +126,49 @@ class ExploreTests(unittest.TestCase):
         records = {**RECORDS, "terms": {**RECORDS["terms"],
                                         "registry": {"term": "Agent registry", "definition": "The list of every agent."}}}
         self.assertEqual(explore.related_terms("agent", records), ["registry"])
+
+    def test_dictionary_fields_make_the_term_page(self) -> None:
+        records = {**RECORDS, "areas": {"ai": {"title": "AI"}}, "terms": {
+            "agent": {**RECORDS["terms"]["agent"], "areas": ["ai"], "broader": ["system"], "not_confused_with": ["bot"],
+                      "note": "A bot only answers.", "reviewed": "2026-12-28",
+                      "example": {"text": "An agent books a delivery.", "source": "book:X:1.2"}},
+            "system": {"term": "System", "definition": "Infers.", "source": "book:X:1.2", "areas": ["ai"]},
+            "bot": {"term": "Bot", "definition": "Answers.", "source": "book:X:1.2", "areas": ["ai"],
+                    "full_name": "Chat robot"}}}
+        self.assertEqual(explore.term_problems(records), [])
+        pages = explore.pages(records, [BOOK], support.REPO_ROOT)
+        agent = pages["explore/dictionary/agent.qmd"][2]
+        for text in ("Area: AI", "## Example", "From: X, section [1.2 Agents]", "A bot only answers.",
+                     "[Bot](bot.qmd)", "Broader: [System](system.qmd)", "28 December 2026"):
+            self.assertIn(text, agent)
+        self.assertIn("Narrower: [Agent](agent.qmd)", pages["explore/dictionary/system.qmd"][2])
+        self.assertIn("- Chat robot: see [Bot](dictionary/bot.qmd)", pages["explore/dictionary.qmd"][2])
+        # Dictionary-only fields leave no section to review.
+        book = {**BOOK, "lock": {**BOOK["lock"], "terms": {"agent": RECORDS["terms"]["agent"]}}}
+        self.assertNotIn("agent", [c["key"] for c in explore.changes(book, records)])
+
+    def test_dictionary_field_problems(self) -> None:
+        records = {**RECORDS, "areas": {"ai": {"title": "AI"}}, "terms": {"agent": {
+            **RECORDS["terms"]["agent"], "areas": ["law"], "broader": ["agent"], "reviewed": "soon",
+            "example": {"text": "x", "source": "chapter 1"}}}}
+        problems = " ".join(explore.term_problems(records))
+        for text in ("areas names unknown law", "names itself", "example needs", "reviewed must be a date"):
+            self.assertIn(text, problems)
+
+    def test_the_lists_say_which_books_they_cover(self) -> None:
+        for path in ("explore/dictionary.qmd", "explore/standards.qmd", "explore/references.qmd"):
+            self.assertIn("So far the records come from X; the other 1 handbooks join", self.pages[path][2])
+
+    def test_a_list_page_passes_through_explore(self) -> None:
+        html = ('<nav class="site-crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a>'
+                '<span aria-current="page">Dictionary</span></nav>')
+        once = explore.list_chrome(html)
+        self.assertIn('<a href="index.html">Explore</a><span aria-current="page">Dictionary', once)
+        self.assertEqual(explore.list_chrome(once), once)
+
+    def test_the_library_terms_are_valid(self) -> None:
+        records = explore.load_records(support.REPO_ROOT / "library")
+        self.assertEqual(explore.term_problems(records), [])
 
 
 if __name__ == "__main__":
