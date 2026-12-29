@@ -6332,11 +6332,14 @@ sources:
       Apress, 2019.
     year: 2019
     title: Rethinking Productivity in Software Engineering
-  safe-6-0:
+  safe-ai-native:
     kind: framework
-    citation: Scaled Agile, Inc. *SAFe 6.0 Framework*.
-    title: SAFe 6.0 Framework
-    label: SAFe 6.0
+    citation: Scaled Agile, Inc. *AI-Native SAFe*. Scaled Agile, 2026.
+    year: 2026
+    title: AI-Native SAFe
+    label: AI-Native SAFe
+    aliases:
+    - SAFe
   sahoo-2024-systematic-survey-prompt:
     kind: article
     citation: 'Sahoo, P. et al. "A Systematic Survey of Prompt Engineering in Large Language Models: Techniques
