@@ -898,6 +898,8 @@ products:
     category: security-service-edge-and-sase-platforms
     licence: proprietary service
     status: active
+    aliases:
+    - Zscaler
   aws-interconnect-multicloud:
     name: AWS Interconnect – multicloud
     url: https://aws.amazon.com/interconnect/multicloud/
@@ -1995,11 +1997,13 @@ products:
     licence: 'Apache-2.0'
     status: active
   opa-gatekeeper:
-    name: 'OPA Gatekeeper'
+    name: OPA Gatekeeper
     url: https://open-policy-agent.github.io/gatekeeper/
     category: kubernetes-admission-policies
-    licence: 'Apache-2.0'
+    licence: Apache-2.0
     status: active
+    aliases:
+    - Gatekeeper
   azure-policy:
     name: 'Azure Policy'
     url: https://learn.microsoft.com/azure/governance/policy/
@@ -2279,11 +2283,13 @@ products:
     aliases:
     - Claude Code on the web
   github-copilot-coding-agent:
-    name: 'GitHub Copilot coding agent'
+    name: GitHub Copilot coding agent
     url: https://docs.github.com/en/copilot/concepts/agents/coding-agent
     category: coding-agents
-    licence: 'Commercial'
+    licence: Commercial
     status: active
+    aliases:
+    - Copilot coding agent
   openai-codex:
     name: OpenAI Codex
     url: https://openai.com/codex/
@@ -2293,6 +2299,7 @@ products:
     aliases:
     - Codex CLI
     - Codex cloud
+    - Codex
   gemini-cli:
     name: 'Gemini CLI'
     url: https://github.com/google-gemini/gemini-cli
@@ -3403,4 +3410,810 @@ products:
     url: https://github.com/zellij-org/zellij
     category: terminals-for-agents
     licence: MIT
+    status: active
+  google-cloud-identity:
+    name: Google Cloud Identity
+    url: https://cloud.google.com/identity
+    category: workforce-identity-providers
+    licence: proprietary service
+    status: active
+  jumpcloud:
+    name: JumpCloud
+    url: https://jumpcloud.com/
+    category: workforce-identity-providers
+    licence: proprietary service
+    status: active
+  microsoft-entra-id:
+    name: Microsoft Entra ID
+    url: https://www.microsoft.com/en-us/security/business/identity-access/microsoft-entra-id
+    category: workforce-identity-providers
+    licence: proprietary service
+    status: active
+  okta-workforce-identity:
+    name: Okta Workforce Identity
+    url: https://www.okta.com/workforce-identity/
+    category: workforce-identity-providers
+    licence: proprietary service
+    status: active
+  ping-identity:
+    name: Ping Identity
+    url: https://www.pingidentity.com/
+    category: workforce-identity-providers
+    licence: proprietary
+    status: active
+  keycloak:
+    name: Keycloak
+    url: https://www.keycloak.org/
+    category: workforce-identity-providers
+    licence: Apache-2.0
+    status: active
+  amazon-cognito:
+    name: Amazon Cognito
+    url: https://aws.amazon.com/cognito/
+    category: customer-identity
+    licence: proprietary service
+    status: active
+  auth0:
+    name: Auth0
+    url: https://auth0.com/
+    category: customer-identity
+    licence: proprietary service
+    status: active
+  microsoft-entra-external-id:
+    name: Microsoft Entra External ID
+    url: https://www.microsoft.com/en-us/security/business/identity-access/microsoft-entra-external-id
+    category: customer-identity
+    licence: proprietary service
+    status: active
+  ory:
+    name: Ory
+    url: https://www.ory.sh/
+    category: customer-identity
+    licence: Apache-2.0; hosted service commercial
+    status: active
+  beyondtrust:
+    name: BeyondTrust
+    url: https://www.beyondtrust.com/
+    category: privileged-access
+    licence: proprietary
+    status: active
+  cyberark:
+    name: CyberArk
+    url: https://www.cyberark.com/
+    category: privileged-access
+    licence: proprietary
+    status: active
+  delinea:
+    name: Delinea
+    url: https://delinea.com/
+    category: privileged-access
+    licence: proprietary
+    status: active
+  omada:
+    name: Omada
+    url: https://omadaidentity.com/
+    category: identity-governance
+    licence: proprietary
+    status: active
+  sailpoint:
+    name: SailPoint
+    url: https://www.sailpoint.com/
+    category: identity-governance
+    licence: proprietary
+    status: active
+  saviynt:
+    name: Saviynt
+    url: https://saviynt.com/
+    category: identity-governance
+    licence: proprietary service
+    status: active
+  evolveum-midpoint:
+    name: Evolveum midPoint
+    url: https://evolveum.com/midpoint/
+    category: identity-governance
+    licence: EUPL-1.2
+    status: active
+  check-point-quantum:
+    name: Check Point Quantum
+    url: https://www.checkpoint.com/quantum/
+    category: network-firewalls
+    licence: proprietary
+    status: active
+  cisco-secure-firewall:
+    name: Cisco Secure Firewall
+    url: https://www.cisco.com/site/us/en/products/security/firewalls/index.html
+    category: network-firewalls
+    licence: proprietary
+    status: active
+  fortinet-fortigate:
+    name: Fortinet FortiGate
+    url: https://www.fortinet.com/products/next-generation-firewall
+    category: network-firewalls
+    licence: proprietary
+    status: active
+  juniper-srx:
+    name: Juniper SRX
+    url: https://www.juniper.net/us/en/products/security/srx-series.html
+    category: network-firewalls
+    licence: proprietary
+    status: active
+  palo-alto-networks-ngfw:
+    name: Palo Alto Networks next-generation firewalls
+    url: https://www.paloaltonetworks.com/network-security/next-generation-firewall
+    category: network-firewalls
+    licence: proprietary
+    status: active
+    aliases:
+    - Palo Alto Networks
+  aws-network-firewall:
+    name: AWS Network Firewall
+    url: https://aws.amazon.com/network-firewall/
+    category: network-firewalls
+    licence: proprietary service
+    status: active
+  azure-firewall:
+    name: Azure Firewall
+    url: https://azure.microsoft.com/en-us/products/azure-firewall
+    category: network-firewalls
+    licence: proprietary service
+    status: active
+  google-cloud-ngfw:
+    name: Google Cloud Next Generation Firewall
+    url: https://cloud.google.com/firewall
+    category: network-firewalls
+    licence: proprietary service
+    status: active
+  nftables:
+    name: nftables
+    url: https://netfilter.org/projects/nftables/
+    category: network-firewalls
+    licence: GPL-2.0
+    status: active
+  opnsense:
+    name: OPNsense
+    url: https://opnsense.org/
+    category: network-firewalls
+    licence: BSD-2-Clause
+    status: active
+  pfsense-ce:
+    name: pfSense Community Edition
+    url: https://www.pfsense.org/
+    category: network-firewalls
+    licence: Apache-2.0
+    status: active
+  akamai-app-api-protector:
+    name: Akamai App and API Protector
+    url: https://www.akamai.com/products/app-and-api-protector
+    category: web-application-firewalls
+    licence: proprietary service
+    status: active
+  cloudflare-waf:
+    name: Cloudflare WAF
+    url: https://www.cloudflare.com/application-services/products/waf/
+    category: web-application-firewalls
+    licence: proprietary service
+    status: active
+  fastly-next-gen-waf:
+    name: Fastly Next-Gen WAF
+    url: https://www.fastly.com/products/web-application-api-protection
+    category: web-application-firewalls
+    licence: proprietary service
+    status: active
+  aws-waf:
+    name: AWS WAF
+    url: https://aws.amazon.com/waf/
+    category: web-application-firewalls
+    licence: proprietary service
+    status: active
+  azure-web-application-firewall:
+    name: Azure Web Application Firewall
+    url: https://azure.microsoft.com/en-us/products/web-application-firewall
+    category: web-application-firewalls
+    licence: proprietary service
+    status: active
+  google-cloud-armor:
+    name: Google Cloud Armor
+    url: https://cloud.google.com/security/products/armor
+    category: web-application-firewalls
+    licence: proprietary service
+    status: active
+  f5-big-ip-advanced-waf:
+    name: F5 BIG-IP Advanced WAF
+    url: https://www.f5.com/products/big-ip-services/advanced-waf
+    category: web-application-firewalls
+    licence: proprietary
+    status: active
+  fortinet-fortiweb:
+    name: Fortinet FortiWeb
+    url: https://www.fortinet.com/products/web-application-firewall/fortiweb
+    category: web-application-firewalls
+    licence: proprietary
+    status: active
+  imperva-waf:
+    name: Imperva Web Application Firewall
+    url: https://www.imperva.com/products/web-application-firewall-waf/
+    category: web-application-firewalls
+    licence: proprietary
+    status: active
+  coraza:
+    name: Coraza
+    url: https://coraza.io/
+    category: web-application-firewalls
+    licence: Apache-2.0
+    status: active
+  modsecurity:
+    name: ModSecurity
+    url: https://github.com/owasp-modsecurity/ModSecurity
+    category: web-application-firewalls
+    licence: Apache-2.0
+    status: active
+  cato-networks-sase:
+    name: Cato SASE Cloud
+    url: https://www.catonetworks.com/
+    category: security-service-edge-and-sase-platforms
+    licence: proprietary service
+    status: active
+    aliases:
+    - Cato Networks
+  cisco-secure-access:
+    name: Cisco Secure Access
+    url: https://www.cisco.com/site/us/en/products/security/secure-access/index.html
+    category: security-service-edge-and-sase-platforms
+    licence: proprietary service
+    status: active
+  prisma-access:
+    name: Prisma Access
+    url: https://www.paloaltonetworks.com/sase/access
+    category: security-service-edge-and-sase-platforms
+    licence: proprietary service
+    status: active
+    aliases:
+    - Palo Alto Networks Prisma Access
+  squid:
+    name: Squid
+    url: https://www.squid-cache.org/
+    category: forward-proxy
+    licence: GPL-2.0-or-later
+    status: active
+  black-duck:
+    name: Black Duck
+    url: https://www.blackduck.com/
+    category: application-security-testing
+    licence: proprietary
+    status: active
+  checkmarx-one:
+    name: Checkmarx One
+    url: https://checkmarx.com/
+    category: application-security-testing
+    licence: proprietary service
+    status: active
+  claude-security:
+    name: Claude Security
+    url: https://claude.com/solutions/cybersecurity
+    category: security-agents
+    licence: proprietary service
+    status: active
+  codemender:
+    name: CodeMender
+    url: https://blog.google/technology/safety-security/ai-security-frontier-strategy-tools/
+    category: security-agents
+    licence: proprietary
+    status: active
+  codex-security:
+    name: Codex Security
+    url: https://openai.com/codex/
+    category: security-agents
+    licence: proprietary service
+    status: active
+  codeql:
+    name: CodeQL
+    url: https://codeql.github.com/
+    category: application-security-testing
+    licence: MIT (queries and libraries); CodeQL CLI under GitHub terms
+    free for public code: null
+    status: active
+  coderabbit:
+    name: CodeRabbit
+    url: https://www.coderabbit.ai/
+    category: ai-code-review
+    licence: proprietary service
+    status: active
+  copilot-code-review:
+    name: Copilot code review
+    url: https://docs.github.com/en/copilot/concepts/agents/code-review
+    category: ai-code-review
+    licence: proprietary service
+    status: active
+  gitguardian:
+    name: GitGuardian
+    url: https://www.gitguardian.com/
+    category: secrets-detection
+    licence: proprietary service
+    status: active
+  github-advanced-security:
+    name: GitHub Advanced Security
+    url: https://github.com/security/advanced-security
+    category: application-security-testing
+    licence: proprietary service
+    status: active
+  github-secret-scanning:
+    name: GitHub secret scanning
+    url: https://docs.github.com/en/code-security/secret-scanning
+    category: secrets-detection
+    licence: proprietary service
+    status: active
+  greptile:
+    name: Greptile
+    url: https://www.greptile.com/
+    category: ai-code-review
+    licence: proprietary service
+    status: active
+  mend:
+    name: Mend
+    url: https://www.mend.io/
+    category: application-security-testing
+    licence: proprietary
+    status: active
+  osv-scanner:
+    name: OSV-Scanner
+    url: https://github.com/google/osv-scanner
+    category: application-security-testing
+    licence: Apache-2.0
+    status: active
+  owasp-dependency-check:
+    name: OWASP Dependency-Check
+    url: https://github.com/jeremylong/DependencyCheck
+    category: application-security-testing
+    licence: Apache-2.0
+    status: active
+  pr-agent:
+    name: PR-Agent
+    url: https://github.com/qodo-ai/pr-agent
+    category: ai-code-review
+    licence: MIT
+    status: active
+  semgrep-ce:
+    name: Semgrep Community Edition
+    url: https://github.com/semgrep/semgrep
+    category: application-security-testing
+    licence: LGPL-2.1
+    status: active
+  snyk-code:
+    name: Snyk Code
+    url: https://snyk.io/product/snyk-code/
+    category: application-security-testing
+    licence: proprietary service
+    status: active
+  snyk-open-source:
+    name: Snyk Open Source
+    url: https://snyk.io/product/open-source-security-management/
+    category: application-security-testing
+    licence: proprietary service
+    status: active
+  sonarqube-community-build:
+    name: SonarQube Community Build
+    url: https://github.com/SonarSource/sonarqube
+    category: application-security-testing
+    licence: LGPL-3.0
+    status: active
+  sonatype-lifecycle:
+    name: Sonatype Lifecycle
+    url: https://www.sonatype.com/products/sonatype-lifecycle
+    category: application-security-testing
+    licence: proprietary
+    status: active
+  veracode:
+    name: Veracode
+    url: https://www.veracode.com/
+    category: application-security-testing
+    licence: proprietary service
+    status: active
+  cdxgen:
+    name: cdxgen
+    url: https://github.com/CycloneDX/cdxgen
+    category: sbom-tools
+    licence: Apache-2.0
+    status: active
+  cedar:
+    name: Cedar
+    url: https://www.cedarpolicy.com/
+    category: policy-engines
+    licence: Apache-2.0
+    status: active
+  hashicorp-sentinel:
+    name: HashiCorp Sentinel
+    url: https://developer.hashicorp.com/sentinel
+    category: policy-engines
+    licence: proprietary
+    status: active
+    aliases:
+    - Sentinel
+  azure-pipelines:
+    name: Azure Pipelines
+    url: https://azure.microsoft.com/en-us/products/devops/pipelines
+    category: delivery-platforms
+    licence: proprietary service
+    status: active
+    aliases:
+    - Azure DevOps (Azure Pipelines)
+    - Azure DevOps
+  azure-repos:
+    name: Azure Repos
+    url: https://azure.microsoft.com/en-us/products/devops/repos
+    category: delivery-platforms
+    licence: proprietary service
+    status: active
+  bitbucket:
+    name: Bitbucket
+    url: https://bitbucket.org/
+    category: delivery-platforms
+    licence: proprietary service
+    status: active
+  github:
+    name: GitHub
+    url: https://github.com/
+    category: delivery-platforms
+    licence: proprietary service
+    status: active
+  gitlab:
+    name: GitLab
+    url: https://about.gitlab.com/
+    category: delivery-platforms
+    licence: MIT (Community Edition); enterprise editions are commercial
+    status: active
+  github-actions:
+    name: GitHub Actions
+    url: https://github.com/features/actions
+    category: delivery-platforms
+    licence: proprietary service
+    status: active
+  gitlab-ci-cd:
+    name: GitLab CI/CD
+    url: https://docs.gitlab.com/ci/
+    category: delivery-platforms
+    licence: MIT (Community Edition); enterprise editions are commercial
+    status: active
+  jenkins:
+    name: Jenkins
+    url: https://www.jenkins.io/
+    category: delivery-platforms
+    licence: MIT
+    status: active
+  buildkite:
+    name: Buildkite
+    url: https://buildkite.com/
+    category: delivery-platforms
+    licence: proprietary service
+    status: active
+  circleci:
+    name: CircleCI
+    url: https://circleci.com/
+    category: delivery-platforms
+    licence: proprietary service
+    status: active
+  tekton:
+    name: Tekton
+    url: https://tekton.dev/
+    category: delivery-platforms
+    licence: Apache-2.0
+    status: active
+  google-security-operations:
+    name: Google Security Operations
+    url: https://cloud.google.com/security/products/security-operations
+    category: siem
+    licence: proprietary service
+    status: active
+    aliases:
+    - Google Security Operations SOAR
+  microsoft-sentinel:
+    name: Microsoft Sentinel
+    url: https://www.microsoft.com/en-us/security/business/siem-and-xdr/microsoft-sentinel
+    category: siem
+    licence: proprietary service
+    status: active
+  crowdstrike-falcon-next-gen-siem:
+    name: CrowdStrike Falcon Next-Gen SIEM
+    url: https://www.crowdstrike.com/platform/next-gen-siem/
+    category: siem
+    licence: proprietary service
+    status: active
+  elastic-security:
+    name: Elastic Security
+    url: https://www.elastic.co/security
+    category: siem
+    licence: Elastic License 2.0, SSPL or AGPL-3.0; hosted service commercial
+    status: active
+  splunk-enterprise-security:
+    name: Splunk Enterprise Security
+    url: https://www.splunk.com/en_us/products/enterprise-security.html
+    category: siem
+    licence: proprietary
+    status: active
+  sumo-logic:
+    name: Sumo Logic
+    url: https://www.sumologic.com/
+    category: siem
+    licence: proprietary service
+    status: active
+  wazuh:
+    name: Wazuh
+    url: https://wazuh.com/
+    category: siem
+    licence: GPL-2.0 and AGPL-3.0
+    status: active
+  amazon-security-lake:
+    name: Amazon Security Lake
+    url: https://aws.amazon.com/security-lake/
+    category: security-data-lakes
+    licence: proprietary service
+    status: active
+  cribl-lake:
+    name: Cribl Lake
+    url: https://cribl.io/lake/
+    category: security-data-lakes
+    licence: proprietary service
+    status: active
+  databricks:
+    name: Databricks
+    url: https://www.databricks.com/
+    category: security-data-lakes
+    licence: proprietary service
+    status: active
+  snowflake:
+    name: Snowflake
+    url: https://www.snowflake.com/
+    category: security-data-lakes
+    licence: proprietary service
+    status: active
+  clickhouse:
+    name: ClickHouse
+    url: https://clickhouse.com/
+    category: security-data-lakes
+    licence: Apache-2.0; hosted service commercial
+    status: active
+  microsoft-defender-xdr:
+    name: Microsoft Defender XDR
+    url: https://www.microsoft.com/en-us/security/business/siem-and-xdr/microsoft-defender-xdr
+    category: xdr
+    licence: proprietary service
+    status: active
+  crowdstrike-falcon:
+    name: CrowdStrike Falcon
+    url: https://www.crowdstrike.com/platform/
+    category: xdr
+    licence: proprietary service
+    status: active
+  cortex-xdr:
+    name: Palo Alto Networks Cortex XDR
+    url: https://www.paloaltonetworks.com/cortex/cortex-xdr
+    category: xdr
+    licence: proprietary service
+    status: active
+  sentinelone-singularity:
+    name: SentinelOne Singularity
+    url: https://www.sentinelone.com/platform/
+    category: xdr
+    licence: proprietary service
+    status: active
+  trend-vision-one:
+    name: Trend Vision One
+    url: https://www.trendmicro.com/en_us/business/products/one-platform.html
+    category: xdr
+    licence: proprietary service
+    status: active
+  microsoft-sentinel-playbooks:
+    name: Microsoft Sentinel playbooks
+    url: https://learn.microsoft.com/en-us/azure/sentinel/automation/automate-responses-with-playbooks
+    category: soar
+    licence: proprietary service
+    status: active
+  cortex-xsoar:
+    name: Palo Alto Networks Cortex XSOAR
+    url: https://www.paloaltonetworks.com/cortex/cortex-xsoar
+    category: soar
+    licence: proprietary
+    status: active
+  splunk-soar:
+    name: Splunk SOAR
+    url: https://www.splunk.com/en_us/products/splunk-security-orchestration-and-automation.html
+    category: soar
+    licence: proprietary
+    status: active
+  tines:
+    name: Tines
+    url: https://www.tines.com/
+    category: soar
+    licence: proprietary service
+    status: active
+  torq:
+    name: Torq
+    url: https://torq.io/
+    category: soar
+    licence: proprietary service
+    status: active
+  shuffle:
+    name: Shuffle
+    url: https://shuffler.io/
+    category: soar
+    licence: AGPL-3.0; hosted service commercial
+    status: active
+  cribl-stream:
+    name: Cribl Stream
+    url: https://cribl.io/stream/
+    category: telemetry
+    licence: proprietary
+    status: active
+  aws-cloudtrail:
+    name: AWS CloudTrail
+    url: https://aws.amazon.com/cloudtrail/
+    category: cloud-audit-logs
+    licence: proprietary service
+    status: active
+    aliases:
+    - CloudTrail
+  google-cloud-audit-logs:
+    name: Cloud Audit Logs
+    url: https://cloud.google.com/logging/docs/audit
+    category: cloud-audit-logs
+    licence: proprietary service
+    status: active
+  azure-activity-log:
+    name: Azure Activity log
+    url: https://learn.microsoft.com/en-us/azure/azure-monitor/platform/activity-log
+    category: cloud-audit-logs
+    licence: proprietary service
+    status: active
+    aliases:
+    - Activity log
+  amazon-guardduty:
+    name: Amazon GuardDuty
+    url: https://aws.amazon.com/guardduty/
+    category: cloud-threat-detection
+    licence: proprietary service
+    status: active
+    aliases:
+    - GuardDuty
+  aws-security-hub:
+    name: AWS Security Hub
+    url: https://aws.amazon.com/security-hub/
+    category: cloud-threat-detection
+    licence: proprietary service
+    status: active
+    aliases:
+    - Security Hub
+  google-security-command-center:
+    name: Security Command Center
+    url: https://cloud.google.com/security/products/security-command-center
+    category: cloud-threat-detection
+    licence: proprietary service
+    status: active
+  microsoft-defender-for-cloud:
+    name: Microsoft Defender for Cloud
+    url: https://www.microsoft.com/en-us/security/business/cloud-security/microsoft-defender-cloud
+    category: cloud-threat-detection
+    licence: proprietary service
+    status: active
+  grr:
+    name: GRR Rapid Response
+    url: https://github.com/google/grr
+    category: forensic-tools
+    licence: Apache-2.0
+    status: active
+    aliases:
+    - GRR
+  velociraptor:
+    name: Velociraptor
+    url: https://docs.velociraptor.app/
+    category: forensic-tools
+    licence: AGPL-3.0
+    status: active
+  kape:
+    name: KAPE
+    url: https://www.kroll.com/en/services/cyber/incident-response-recovery/kroll-artifact-parser-and-extractor-kape
+    category: forensic-tools
+    licence: proprietary; free for some uses
+    status: active
+  memprocfs:
+    name: MemProcFS
+    url: https://github.com/ufrisk/MemProcFS
+    category: forensic-tools
+    licence: AGPL-3.0
+    status: active
+  volatility-3:
+    name: Volatility 3
+    url: https://volatilityfoundation.org/
+    category: forensic-tools
+    licence: Volatility Software License 1.0
+    status: active
+  magnet-axiom:
+    name: Magnet AXIOM
+    url: https://www.magnetforensics.com/products/magnet-axiom/
+    category: forensic-tools
+    licence: proprietary
+    status: active
+  autopsy:
+    name: Autopsy
+    url: https://www.autopsy.com/
+    category: forensic-tools
+    licence: Apache-2.0
+    status: active
+  the-sleuth-kit:
+    name: The Sleuth Kit
+    url: https://www.sleuthkit.org/sleuthkit/
+    category: forensic-tools
+    licence: IPL-1.0, CPL-1.0 and GPL-2.0 (mixed)
+    status: active
+  encase-forensic:
+    name: EnCase Forensic
+    url: https://www.opentext.com/products/encase-forensic
+    category: forensic-tools
+    licence: proprietary
+    status: active
+  x-ways-forensics:
+    name: X-Ways Forensics
+    url: https://www.x-ways.net/forensics/
+    category: forensic-tools
+    licence: proprietary
+    status: active
+  plaso:
+    name: Plaso
+    url: https://github.com/log2timeline/plaso
+    category: forensic-tools
+    licence: Apache-2.0
+    status: active
+    aliases:
+    - log2timeline
+  timesketch:
+    name: Timesketch
+    url: https://timesketch.org/
+    category: forensic-tools
+    licence: Apache-2.0
+    status: active
+  cellebrite:
+    name: Cellebrite
+    url: https://cellebrite.com/
+    category: forensic-tools
+    licence: proprietary
+    status: active
+  magnet-graykey:
+    name: Magnet GrayKey
+    url: https://www.magnetforensics.com/products/magnet-graykey/
+    category: forensic-tools
+    licence: proprietary
+    status: active
+  msab-xry:
+    name: MSAB XRY
+    url: https://www.msab.com/product/xry-extract/
+    category: forensic-tools
+    licence: proprietary
+    status: active
+  yara:
+    name: YARA
+    url: https://virustotal.github.io/yara/
+    category: detection-rule-engines
+    licence: BSD-3-Clause
+    status: active
+  yara-x:
+    name: YARA-X
+    url: https://virustotal.github.io/yara-x/
+    category: detection-rule-engines
+    licence: BSD-3-Clause
+    status: active
+  snort:
+    name: Snort
+    url: https://www.snort.org/
+    category: detection-rule-engines
+    licence: GPL-2.0
+    status: active
+  suricata:
+    name: Suricata
+    url: https://suricata.io/
+    category: detection-rule-engines
+    licence: GPL-2.0
+    status: active
+  zeek:
+    name: Zeek
+    url: https://zeek.org/
+    category: detection-rule-engines
+    licence: BSD-3-Clause
     status: active
