@@ -36,7 +36,7 @@ sources:
   adkins-2020-building-secure-reliable:
     kind: book
     citation: Adkins, H., Beyer, B., Blankinship, P., Lewandowski, P., Oprea, A. and Stubblefield, A.
-      *Building Secure and Reliable Systems*. O'Reilly, 2020. Recommended acquisition.
+      *Building Secure and Reliable Systems*. O'Reilly, 2020.
     year: 2020
     title: Building Secure and Reliable Systems
   adobe-real-time-customer:
@@ -945,7 +945,7 @@ sources:
     title: 'Extreme Programming Explained: Embrace Change'
   beck-2023-tidy-first:
     kind: book
-    citation: Beck, K. *Tidy First?* O’Reilly, 2023. Recommended reading.
+    citation: Beck, K. *Tidy First?* O’Reilly, 2023.
     year: 2023
     title: Tidy First?
   becker-2025-measuring-impact-early:
@@ -989,8 +989,7 @@ sources:
     title: Building an Event-Driven Data Mesh
   bellemare-2025-building-event-driven:
     kind: book
-    citation: Bellemare, A. *Building Event-Driven Microservices*, 2nd ed. O’Reilly, 2025. Recommended
-      reading.
+    citation: Bellemare, A. *Building Event-Driven Microservices*, 2nd ed. O’Reilly, 2025.
     year: 2025
     title: Building Event-Driven Microservices
   bellotti-2021-kill-it-fire:
@@ -1123,7 +1122,6 @@ sources:
   bollinger-2015-crafting-infosec-playbook:
     kind: web
     citation: Bollinger, J., Enright, B. and Valites, M. *Crafting the InfoSec Playbook*. O'Reilly, 2015.
-      Recommended acquisition.
     year: 2015
     title: Crafting the InfoSec Playbook
   boncz-2005-monetdb-x100-hyper:
@@ -1361,7 +1359,7 @@ sources:
     title: Lightweight Asynchronous Snapshots for Distributed Dataflows
   carvey-2018-investigating-windows-systems:
     kind: book
-    citation: Carvey, H. *Investigating Windows Systems*. Academic Press, 2018. Recommended acquisition.
+    citation: Carvey, H. *Investigating Windows Systems*. Academic Press, 2018.
     year: 2018
     title: Investigating Windows Systems
   cattell-2000-object-data-standard:
@@ -1841,8 +1839,7 @@ sources:
     title: Data Classification
   collins-2017-network-security-through:
     kind: web
-    citation: Collins, M. *Network Security Through Data Analysis*. 2nd edition, O'Reilly, 2017. Recommended
-      acquisition.
+    citation: Collins, M. *Network Security Through Data Analysis*. 2nd edition, O'Reilly, 2017.
     year: 2017
     title: Network Security Through Data Analysis
   commvault-documentation:
@@ -3271,7 +3268,7 @@ sources:
   forsgren-2025-frictionless-7-steps:
     kind: book
     citation: 'Forsgren, N. and Noda, A. *Frictionless: 7 Steps to Remove Barriers, Unlock Value, and
-      Outpace Your Competition in the AI Era*. Shift Key Press, 2025. Recommended acquisition.'
+      Outpace Your Competition in the AI Era*. Shift Key Press, 2025.'
     year: 2025
     title: 'Frictionless: 7 Steps to Remove Barriers, Unlock Value, and Outpace Your Competition in the
       AI Era'
@@ -3370,8 +3367,8 @@ sources:
     title: 'Design Patterns: Elements of Reusable Object-Oriented Software'
   gandhi-2023-head-first-software:
     kind: book
-    citation: Gandhi, R., Richards, M. and Ford, N. *Head First Software Architecture*. O’Reilly, 2023.
-    year: 2023
+    citation: Gandhi, R., Richards, M. and Ford, N. *Head First Software Architecture*. O’Reilly, 2024.
+    year: 2024
     title: Head First Software Architecture
   gao-2023-retrieval-augmented-generation:
     kind: article
@@ -3820,7 +3817,7 @@ sources:
     title: 'ADKAR: A Model for Change in Business, Government and Our Community'
   hidalgo-2020-implementing-service-level:
     kind: book
-    citation: Hidalgo, A. *Implementing Service Level Objectives*. O’Reilly, 2020. Recommended reading.
+    citation: Hidalgo, A. *Implementing Service Level Objectives*. O’Reilly, 2020.
     year: 2020
     title: Implementing Service Level Objectives
   hightouch-documentation:
@@ -3945,13 +3942,13 @@ sources:
   hughes-2023-software-transparency-supply:
     kind: book
     citation: 'Hughes, C. and Turner, T. *Software Transparency: Supply Chain Security in an Era of a
-      Software-Driven Society*. Wiley, 2023. Recommended acquisition.'
+      Software-Driven Society*. Wiley, 2023.'
     year: 2023
     title: 'Software Transparency: Supply Chain Security in an Era of a Software-Driven Society'
   hughes-2024-effective-vulnerability-management:
     kind: book
     citation: 'Hughes, C. and Robinson, N. *Effective Vulnerability Management: Managing Risk in the Vulnerable
-      Digital Ecosystem*. Wiley, 2024. Recommended acquisition.'
+      Digital Ecosystem*. Wiley, 2024.'
     year: 2024
     title: 'Effective Vulnerability Management: Managing Risk in the Vulnerable Digital Ecosystem'
   hulten-2018-building-intelligent-systems:
@@ -4490,11 +4487,11 @@ sources:
     url: https://www.iso.org/standard/80585.html
   iso-iec-27017:
     kind: standard
-    citation: 'ISO/IEC 27017:2015. *Information Technology — Security Techniques — Code of Practice for Information Security Controls Based on ISO/IEC 27002 for Cloud Services*.'
-    label: 'ISO/IEC 27017:2015'
-    year: 2015
-    title: Information Technology — Security Techniques — Code of Practice for Information Security Controls Based on ISO/IEC 27002 for Cloud Services
-    url: https://www.iso.org/standard/43757.html
+    citation: 'ISO/IEC 27017:2026. *Information Security, Cybersecurity and Privacy Protection — Information Security Controls Based on ISO/IEC 27002 for Cloud Services*.'
+    label: 'ISO/IEC 27017:2026'
+    year: 2026
+    title: Information Security, Cybersecurity and Privacy Protection — Information Security Controls Based on ISO/IEC 27002 for Cloud Services
+    url: https://www.iso.org/standard/27017
   iso-iec-27018:
     kind: standard
     citation: 'ISO/IEC 27018:2025. *Information Security, Cybersecurity and Privacy Protection — Code of Practice for Protection of PII in Public Clouds Acting as PII Processors*.'
@@ -4875,7 +4872,7 @@ sources:
     title: Alice and Bob Learn Application Security
   janca-2025-alice-bob-learn:
     kind: book
-    citation: Janca, T. *Alice and Bob Learn Secure Coding*. Wiley, 2025. Recommended acquisition.
+    citation: Janca, T. *Alice and Bob Learn Secure Coding*. Wiley, 2025.
     year: 2025
     title: Alice and Bob Learn Secure Coding
   jarvelin-2002-cumulated-gain-based:
@@ -4948,7 +4945,7 @@ sources:
     title: How Does Agentic Commerce Work?
   joshi-2023-patterns-distributed-systems:
     kind: book
-    citation: Joshi, U. *Patterns of Distributed Systems*. Addison-Wesley, 2023. Recommended reading.
+    citation: Joshi, U. *Patterns of Distributed Systems*. Addison-Wesley, 2023.
     year: 2023
     title: Patterns of Distributed Systems
   json-schema-2020-json-schema-media:
@@ -4969,7 +4966,7 @@ sources:
   kaiser-2025-architecture-flow-adaptive:
     kind: book
     citation: 'Kaiser, S. *Architecture for Flow: Adaptive Systems with Domain-Driven Design, Wardley
-      Mapping, and Team Topologies*. Addison-Wesley, 2025. Recommended reading.'
+      Mapping, and Team Topologies*. Addison-Wesley, 2025.'
     year: 2025
     title: 'Architecture for Flow: Adaptive Systems with Domain-Driven Design, Wardley Mapping, and Team
       Topologies'
@@ -5085,7 +5082,7 @@ sources:
   kim-2021-devops-handbook:
     kind: book
     citation: Kim, G., Humble, J., Debois, P., Willis, J. and Forsgren, N. *The DevOps Handbook*. 2nd
-      edition, IT Revolution, 2021. Recommended acquisition.
+      edition, IT Revolution, 2021.
     year: 2021
     title: The DevOps Handbook
   kim-2025-towards-science-scaling:
@@ -5164,8 +5161,7 @@ sources:
     title: Trustworthy Online Controlled Experiments
   kohnfelder-2021-designing-secure-software:
     kind: book
-    citation: 'Kohnfelder, L. *Designing Secure Software: A Guide for Developers*. No Starch Press, 2021.
-      Recommended acquisition.'
+    citation: 'Kohnfelder, L. *Designing Secure Software: A Guide for Developers*. No Starch Press, 2021.'
     year: 2021
     title: 'Designing Secure Software: A Guide for Developers'
   koi-security-2025:
@@ -5450,7 +5446,6 @@ sources:
   ligh-2014-art-memory-forensics:
     kind: book
     citation: Ligh, M. H., Case, A., Levy, J. and Walters, A. *The Art of Memory Forensics*. Wiley, 2014.
-      Recommended acquisition.
     year: 2014
     title: The Art of Memory Forensics
   linddun:
@@ -5618,7 +5613,7 @@ sources:
   magnusson-2020-practical-vulnerability-management:
     kind: book
     citation: 'Magnusson, A. *Practical Vulnerability Management: A Strategic Approach to Managing Cyber
-      Risk*. No Starch Press, 2020. Recommended acquisition.'
+      Risk*. No Starch Press, 2020.'
     year: 2020
     title: 'Practical Vulnerability Management: A Strategic Approach to Managing Cyber Risk'
   majors-2022-observability-engineering:
@@ -6349,7 +6344,7 @@ sources:
   muniz-2015-security-operations-center:
     kind: book
     citation: 'Muniz, J., McIntyre, G. and AlFardan, N. *Security Operations Center: Building, Operating,
-      and Maintaining Your SOC*. Cisco Press, 2015. Recommended acquisition.'
+      and Maintaining Your SOC*. Cisco Press, 2015.'
     year: 2015
     title: 'Security Operations Center: Building, Operating, and Maintaining Your SOC'
   murphy-hill-2026-adoption-impact-command:
@@ -8665,7 +8660,6 @@ sources:
   schnepp-2017-incident-management-operations:
     kind: web
     citation: Schnepp, R., Vidal, R. and Hawley, C. *Incident Management for Operations*. O'Reilly, 2017.
-      Recommended acquisition.
     year: 2017
     title: Incident Management for Operations
   schroeder-2025-vcache-verified-semantic:
@@ -9313,6 +9307,11 @@ sources:
     citation: Tidwell, J. *Designing Interfaces*, 2nd ed. O’Reilly, 2011.
     year: 2011
     title: Designing Interfaces
+  tidwell-2020-designing-interfaces:
+    kind: book
+    citation: Tidwell, J., Brewer, C. and Valencia, A. *Designing Interfaces*, 3rd ed. O’Reilly, 2020.
+    year: 2020
+    title: Designing Interfaces
   tiia-2024-artificial-intelligence-auditing:
     kind: framework
     citation: The Institute of Internal Auditors. *Artificial Intelligence Auditing Framework*. Updated
@@ -9488,7 +9487,7 @@ sources:
   van-kelle-2024-collaborative-software-design:
     kind: book
     citation: 'van Kelle, E., Verschatse, G. and Baas-Schwegler, K. *Collaborative Software Design: How
-      to Facilitate Domain Modeling Decisions*. Manning, 2024. Recommended reading.'
+      to Facilitate Domain Modeling Decisions*. Manning, 2024.'
     year: 2024
     title: 'Collaborative Software Design: How to Facilitate Domain Modeling Decisions'
   vassilev-2025-adversarial-machine-learning:
@@ -9778,7 +9777,7 @@ sources:
     title: 'Data Is Everybody''s Business: The Fundamentals of Data Monetization'
   wlaschin-2018-domain-modeling-made:
     kind: book
-    citation: Wlaschin, S. *Domain Modeling Made Functional*. Pragmatic Bookshelf, 2018. Recommended reading.
+    citation: Wlaschin, S. *Domain Modeling Made Functional*. Pragmatic Bookshelf, 2018.
     year: 2018
     title: Domain Modeling Made Functional
   wmlcg-2026-webmcp:
@@ -9868,7 +9867,7 @@ sources:
     title: 'OpenRCA: Can Large Language Models Locate the Root Cause of Software Failures?'
   yahia-2023-effective-threat-investigation:
     kind: web
-    citation: Yahia, M. *Effective Threat Investigation for SOC Analysts*. Packt, 2023. Recommended acquisition.
+    citation: Yahia, M. *Effective Threat Investigation for SOC Analysts*. Packt, 2023.
     year: 2023
     title: Effective Threat Investigation for SOC Analysts
   yamasaki-2026-who-writes-docs:
@@ -9912,7 +9911,7 @@ sources:
     title: Effective Harnesses for Long-Running Agents
   young-versioning-event-sourced-system:
     kind: web
-    citation: Young, G. *Versioning in an Event Sourced System*. Leanpub. Recommended reading.
+    citation: Young, G. *Versioning in an Event Sourced System*. Leanpub.
     title: Versioning in an Event Sourced System
   zachman-1987-framework-information-systems:
     kind: article
