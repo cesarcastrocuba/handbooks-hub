@@ -895,3 +895,15 @@ products:
     category: security-service-edge-and-sase-platforms
     licence: proprietary service
     status: active
+  aws-interconnect-multicloud:
+    name: AWS Interconnect – multicloud
+    url: https://aws.amazon.com/interconnect/multicloud/
+    category: provider-cross-cloud-interconnects
+    licence: proprietary service
+    status: active
+  oracle-interconnect-azure:
+    name: Oracle Interconnect for Microsoft Azure
+    url: https://docs.oracle.com/en-us/iaas/Content/Network/Concepts/azure.htm
+    category: provider-cross-cloud-interconnects
+    licence: proprietary service
+    status: active
