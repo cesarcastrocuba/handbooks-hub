@@ -262,6 +262,11 @@ sources:
     year: 2024
     title: Telecommunications Infrastructure Standard for Data Centers
     url: https://tiaonline.org/products-and-services/tia942certification/
+  anssi-secnumcloud:
+    kind: framework
+    citation: ANSSI. *SecNumCloud* qualification scheme.
+    title: SecNumCloud
+    label: SecNumCloud
   anthropic-2024-building-effective-agents:
     kind: article
     citation: Anthropic. "Building Effective Agents". Anthropic Engineering, December 2024.
@@ -343,6 +348,14 @@ sources:
     citation: Anthropic. "Programmatic tool calling". Claude Platform documentation, 2026.
     year: 2026
     title: Programmatic tool calling
+  apqc-process-classification-framework:
+    kind: framework
+    citation: APQC. *Process Classification Framework*, cross-industry and retail versions.
+    title: Process Classification Framework
+    label: APQC PCF
+    aliases:
+    - Process Classification Framework
+    - APQC Process Classification Framework
   arazzo-1-1:
     kind: standard
     citation: OpenAPI Initiative. *Arazzo Specification 1.1.0*. 2026.
@@ -359,6 +372,14 @@ sources:
     label: ArchiMate 3.2
     aliases:
     - ArchiMate
+  archimate-4:
+    kind: standard
+    citation: The Open Group. *ArchiMate 4 Specification*. The Open Group, 2026.
+    year: 2026
+    title: ArchiMate 4 Specification
+    label: ArchiMate 4
+    aliases:
+    - ArchiMate 4 Specification
   asd-2024-best-practices-event:
     kind: web
     citation: Australian Signals Directorate and partners, including CISA. *Best Practices for Event Logging
@@ -438,6 +459,10 @@ sources:
     aliases:
     - 'AWS Cloud Adoption Framework'
     - 'AWS CAF'
+  aws-european-sovereign-cloud:
+    kind: documentation
+    citation: Amazon Web Services. *AWS European Sovereign Cloud* documentation.
+    title: AWS European Sovereign Cloud
   aws-well-architected-framework:
     kind: framework
     citation: 'Amazon Web Services. *AWS Well-Architected Framework*. Consulted December 2026.'
@@ -445,6 +470,14 @@ sources:
     year: 2026
     title: 'AWS Well-Architected Framework'
     url: https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html
+  axelos-2020-msp-5:
+    kind: book
+    citation: AXELOS. *Managing Successful Programmes*, 5th ed. TSO, 2020.
+    year: 2020
+    title: Managing Successful Programmes
+    label: MSP
+    aliases:
+    - Managing Successful Programmes
   axelos-itil-4:
     kind: framework
     citation: 'AXELOS. *ITIL 4: Foundation*, ITIL 4 edition. TSO, 2019.'
@@ -1392,6 +1425,11 @@ sources:
       1992.
     year: 1992
     title: The WyCash Portfolio Management System
+  currie-2024-building-green-software:
+    kind: book
+    citation: Currie, A., Hsu, S. and Bergman, S. *Building Green Software*. O’Reilly, 2024.
+    year: 2024
+    title: Building Green Software
   cve-cna-rules:
     kind: guideline
     citation: CVE Program. *CVE Numbering Authority (CNA) Operational Rules*. Current version.
@@ -1549,6 +1587,13 @@ sources:
       Langfuse, LangGraph, Llama Guard, Paperclip, LlamaIndex, Milvus, MLflow, NeMo Guardrails, Ollama,
       OpenLIT, OpenSearch, pgvector, promptfoo, Qdrant, Ragas, Strands Agents, TrustMark, Vespa, vLLM,
       Weaviate.'
+  dodaf-2-02:
+    kind: framework
+    citation: US Department of Defense. *DoD Architecture Framework (DoDAF)*, version 2.02.
+    title: DoD Architecture Framework (DoDAF)
+    label: DoDAF
+    aliases:
+    - DoD Architecture Framework
   donenfeld-2017-wireguard:
     kind: article
     citation: 'Donenfeld, J. A. "WireGuard: Next Generation Kernel Network Tunnel". *Network and Distributed System Security Symposium (NDSS)*, 2017.'
@@ -1591,6 +1636,11 @@ sources:
     citation: Driessen, V. “A successful Git branching model.” nvie.com, 2010 (with a note of reflection
       added in 2020).
     year: 2020
+  dssc-data-spaces-blueprint:
+    kind: guideline
+    citation: Data Spaces Support Centre. *Data Spaces Blueprint*. Current version.
+    title: Data Spaces Blueprint
+    label: Data Spaces Blueprint
   dwork-2014-algorithmic-foundations-differential:
     kind: book
     citation: Dwork, C. and Roth, A. *The Algorithmic Foundations of Differential Privacy*. Foundations
@@ -1604,6 +1654,15 @@ sources:
     year: 2026
     title: 'What is eBPF?'
     url: https://ebpf.io/what-is-ebpf/
+  eclipse-dataspace-protocol-1-0:
+    kind: standard
+    citation: Eclipse Foundation. *Eclipse Dataspace Protocol*, version 1.0. 2025.
+    year: 2025
+    title: Eclipse Dataspace Protocol
+    label: Dataspace Protocol 1.0
+    aliases:
+    - Eclipse Dataspace Protocol
+    - Dataspace Protocol
   ecma-424:
     kind: standard
     citation: 'Ecma International. *ECMA-424: CycloneDX Bill of Materials Specification*. 1st edition,
@@ -1800,6 +1859,12 @@ sources:
       management*. Official Journal of the European Union, C/2025/3445, 2025.
     year: 2025
     title: Council Recommendation on an EU Blueprint for cyber crisis management
+  eu-digital-product-passport:
+    kind: web
+    citation: European Commission. *Digital Product Passport*. Single Market and Economy, 2026.
+    year: 2026
+    title: Digital Product Passport
+    label: Digital Product Passport
   eu-directive-2002-58:
     kind: law
     citation: European Union. *Directive 2002/58/EC — Privacy and electronic communications (ePrivacy
@@ -1889,6 +1954,14 @@ sources:
     year: 2023
     aliases:
     - Regulation (EU) 2023/1230
+  eu-regulation-2023-1542:
+    kind: law
+    citation: European Union. *Regulation (EU) 2023/1542 concerning batteries and waste batteries*. 2023.
+    year: 2023
+    title: Regulation (EU) 2023/1542 concerning batteries and waste batteries
+    label: Batteries Regulation
+    aliases:
+    - Regulation (EU) 2023/1542
   eu-regulation-2023-2854:
     kind: law
     citation: Regulation (EU) 2023/2854. *Data Act*. 2023.
@@ -1933,6 +2006,17 @@ sources:
     - Regulation (EU) 2024/1689
     status: current
     url: https://eur-lex.europa.eu/eli/reg/2024/1689/oj
+  eu-regulation-2024-1781:
+    kind: law
+    citation: European Union. *Regulation (EU) 2024/1781 establishing a framework for the setting of ecodesign
+      requirements for sustainable products*. 2024.
+    year: 2024
+    title: Regulation (EU) 2024/1781 establishing a framework for the setting of ecodesign requirements
+      for sustainable products
+    label: Ecodesign for Sustainable Products Regulation
+    aliases:
+    - Regulation (EU) 2024/1781
+    - ESPR
   eu-regulation-2026-1744:
     kind: law
     citation: Regulation (EU) 2026/1744 of 8 July 2026 amending Regulations (EU) 2024/1689, (EU) 2018/1139
@@ -2089,6 +2173,11 @@ sources:
       Patterns*. Wiley, 2013.'
     year: 2013
     title: 'Security Patterns in Practice: Designing Secure Architectures Using Software Patterns'
+  fernando-2023-solution-architecture-patterns:
+    kind: book
+    citation: Fernando, C. *Solution Architecture Patterns for Enterprise*. Apress, 2023.
+    year: 2023
+    title: Solution Architecture Patterns for Enterprise
   ferraiolo-2007-role-based-access:
     kind: book
     citation: Ferraiolo, D. F., Kuhn, D. R. and Chandramouli, R. *Role-Based Access Control*, 2nd ed.
@@ -2454,6 +2543,9 @@ sources:
     citation: Google PAIR. *People + AI Guidebook*.
     title: People + AI Guidebook
     label: People + AI Guidebook
+  google-sovereign-cloud-documentation:
+    kind: documentation
+    citation: Google Cloud. Documentation of sovereign cloud offerings.
   green-2022-flaws-policies-requiring:
     kind: article
     citation: Green, B. "The Flaws of Policies Requiring Human Oversight of Government Algorithms". *Computer
@@ -2466,6 +2558,9 @@ sources:
     year: 2026
     title: SCI for AI Specification
     label: SCI for AI
+  green-software-foundation-guidance:
+    kind: documentation
+    citation: Green Software Foundation. Guidance and patterns on software carbon intensity.
   gregg-2020-systems-performance-enterprise:
     kind: book
     citation: 'Gregg, B. *Systems Performance: Enterprise and the Cloud*, 2nd ed. Addison-Wesley, 2020.'
@@ -2829,6 +2924,12 @@ sources:
     citation: 'ISACA. *COBIT 2019 Framework: Governance and Management Objectives*. 2018.'
     year: 2018
     title: 'COBIT 2019 Framework: Governance and Management Objectives'
+  isaca-2018-cobit-2019-introduction:
+    kind: framework
+    citation: 'ISACA. *COBIT 2019 Framework: Introduction and Methodology*. ISACA, 2018.'
+    year: 2018
+    title: 'COBIT 2019 Framework: Introduction and Methodology'
+    label: 'COBIT 2019: Introduction and Methodology'
   isaca-2024-artificial-intelligence-audit:
     kind: web
     citation: ISACA. *Artificial Intelligence Audit Toolkit*. 2024.
@@ -3265,6 +3366,22 @@ sources:
     url: https://www.iso.org/standard/74393.html
     aliases:
     - ISO/IEC/IEEE 42010:2022
+  iso-iec-ieee-42020:
+    kind: standard
+    citation: ISO/IEC/IEEE 42020:2019, *Software, systems and enterprise — Architecture processes*.
+    year: 2019
+    title: Software, systems and enterprise — Architecture processes
+    label: ISO/IEC/IEEE 42020:2019
+    aliases:
+    - ISO/IEC/IEEE 42020
+  iso-iec-ieee-42030:
+    kind: standard
+    citation: ISO/IEC/IEEE 42030:2019, *Software, systems and enterprise — Architecture evaluation framework*.
+    year: 2019
+    title: Software, systems and enterprise — Architecture evaluation framework
+    label: ISO/IEC/IEEE 42030:2019
+    aliases:
+    - ISO/IEC/IEEE 42030
   iso-iec-tr-20226:
     kind: standard
     citation: ISO/IEC TR 20226:2025. *Information technology — Artificial intelligence — Environmental sustainability
@@ -3325,6 +3442,13 @@ sources:
     citation: 'Isolation and terminals, from their documentation: Daytona, Development Containers specification,
       Docker and Docker Sandboxes, E2B, Firecracker, GitHub Codespaces, gVisor, Herdr, Kata Containers,
       Modal Sandboxes, Podman, tmux, Zellij.'
+  it4it-3-0-1:
+    kind: standard
+    citation: The Open Group. *The IT4IT Standard*, version 3.0.1.
+    title: The IT4IT Standard
+    label: IT4IT
+    aliases:
+    - IT4IT Standard
   jackson-2019-micro-frontends:
     kind: web
     citation: Jackson, C. “Micro Frontends.” martinfowler.com, 2019.
@@ -3680,6 +3804,12 @@ sources:
       Controls in CloudFormation and CDK". AWS DevOps Blog, 9 December 2026.'
     year: 2026
     title: 'Guardrails for AI Agents: AWS Managed Proactive Controls in CloudFormation and CDK'
+  lapalme-2012-three-schools:
+    kind: article
+    citation: Lapalme, J. “Three Schools of Thought on Enterprise Architecture.” *IT Professional* 14(6),
+      2012, pp. 37–43.
+    year: 2012
+    title: IT Professional
   lauret-2025-design-web-apis:
     kind: book
     citation: Lauret, A. *The Design of Web APIs*, 2nd ed. Manning, 2025.
@@ -3957,6 +4087,11 @@ sources:
     citation: 'Hosting and delivery platforms, from their documentation: Atlassian Bitbucket, Azure DevOps
       (Azure Pipelines and Azure Repos), Buildkite, CircleCI, GitHub (Actions, Advanced Security, Copilot,
       secret scanning), GitLab, Jenkins.'
+  market-ea-vendors:
+    kind: documentation
+    citation: 'Vendors and projects, from their documentation: Archi, Ardoq, Avolution ABACUS, Bizzdesign
+      Horizzon, Delos Cloud, IONOS, MEGA HOPEX, Orbus iServer, OVHcloud, S3NS, SAP LeanIX, Scaleway, Sparx
+      Systems Enterprise Architect, STACKIT, Structurizr, Visual Paradigm.'
   market-front-end-frameworks-sw:
     kind: documentation
     citation: 'Front-end frameworks: Angular, Astro, Next.js, Nuxt, React, React Router, Solid and SolidStart,
@@ -4261,6 +4396,9 @@ sources:
     kind: web
     citation: Microsoft. *Noisy Neighbor antipattern*. learn.microsoft.com/azure/architecture/antipatterns/noisy-neighbor/noisy-neighbor.
     title: Noisy Neighbor antipattern
+  microsoft-sovereign-cloud:
+    kind: documentation
+    citation: Microsoft. Documentation of Microsoft Sovereign Cloud.
   microsoft-threat-intelligence-2025-think-before-you:
     kind: article
     citation: 'Microsoft Threat Intelligence. "Think Before You Click(Fix): Analyzing the ClickFix Social
@@ -4433,6 +4571,13 @@ sources:
     year: 2025
     title: 'The Attacker Moves Second: Stronger Adaptive Attacks Bypass Defenses Against LLM Jailbreaks
       and Prompt Injections'
+  nato-architecture-framework-4:
+    kind: framework
+    citation: NATO. *NATO Architecture Framework*, version 4.
+    title: NATO Architecture Framework
+    label: NAF
+    aliases:
+    - NATO Architecture Framework
   naur-1985-programming-as-theory:
     kind: article
     citation: Naur, P. "Programming as Theory Building". *Microprocessing and Microprogramming*, 1985.
@@ -4913,6 +5058,15 @@ sources:
     citation: 'Noda, A. et al. "DevEx: What Actually Drives Productivity". *ACM Queue*, 2023.'
     year: 2023
     title: 'DevEx: What Actually Drives Productivity'
+  nord-2003-integrating-atam-cbam:
+    kind: article
+    citation: Nord, R. L., Barbacci, M. R., Clements, P., Kazman, R., Klein, M., O’Brien, L. and Tomayko,
+      J. E. *Integrating the Architecture Tradeoff Analysis Method (ATAM) with the Cost Benefit Analysis
+      Method (CBAM)*. Technical Note CMU/SEI-2003-TN-038. Software Engineering Institute, Carnegie Mellon
+      University, 2003.
+    year: 2003
+    title: Integrating the Architecture Tradeoff Analysis Method (ATAM) with the Cost Benefit Analysis
+      Method (CBAM)
   nsa-cisa-2023-defending-ci-cd:
     kind: guideline
     citation: NSA and CISA. *Defending Continuous Integration/Continuous Delivery (CI/CD) Environments*.
@@ -5029,6 +5183,15 @@ sources:
     year: 2024
     title: 'Impact of LLM-based Review Comment Generation in Practice: A Mixed Open-/Closed-source User
       Study'
+  omb-2013-feaf-2:
+    kind: framework
+    citation: Office of Management and Budget. *Federal Enterprise Architecture Framework*, version 2,
+      2013.
+    year: 2013
+    title: Federal Enterprise Architecture Framework
+    label: FEAF
+    aliases:
+    - Federal Enterprise Architecture Framework
   omb-m-21-31:
     kind: web
     citation: Office of Management and Budget. *Improving the Federal Government's Investigative and Remediation
@@ -5036,6 +5199,18 @@ sources:
     year: 2021
     title: Improving the Federal Government's Investigative and Remediation Capabilities Related to Cybersecurity
       Incidents
+  omg-arts-retail-standards:
+    kind: standard
+    citation: Object Management Group. *ARTS* retail standards.
+    title: ARTS
+    label: ARTS
+  omg-uaf:
+    kind: framework
+    citation: Object Management Group. *Unified Architecture Framework (UAF)*.
+    title: Unified Architecture Framework (UAF)
+    label: UAF
+    aliases:
+    - Unified Architecture Framework
   ong-2024-routellm-learning-route:
     kind: article
     citation: 'Ong, I. et al. "RouteLLM: Learning to Route LLMs with Preference Data". arXiv 2406.18665,
@@ -5493,6 +5668,22 @@ sources:
       arXiv 2302.06590, 2023.'
     year: 2023
     title: 'The Impact of AI on Developer Productivity: Evidence from GitHub Copilot'
+  peoplecert-2023-prince2-7:
+    kind: book
+    citation: PeopleCert. *Managing Successful Projects with PRINCE2*, 7th ed. PeopleCert, 2023.
+    year: 2023
+    title: Managing Successful Projects with PRINCE2
+    label: PRINCE2
+    aliases:
+    - PRINCE2 7
+  peoplecert-2026-itil-5:
+    kind: framework
+    citation: PeopleCert. *ITIL (Version 5)*. PeopleCert, 2026.
+    year: 2026
+    title: ITIL (Version 5)
+    label: ITIL (Version 5)
+    aliases:
+    - ITIL 5
   peoplecert-itil-4:
     kind: web
     citation: PeopleCert. *ITIL 4* and *ITIL (Version 5)*. peoplecert.org.
@@ -5542,6 +5733,24 @@ sources:
       Assistants". arXiv 2602.00180, 2026.'
     year: 2026
     title: 'Spec-Driven Development: From Code to Contract in the Age of AI Coding Assistants'
+  pmi-2021-pmbok-guide-7:
+    kind: guideline
+    citation: Project Management Institute. *The Standard for Project Management and A Guide to the Project
+      Management Body of Knowledge (PMBOK Guide)*, 7th ed. PMI, 2021.
+    year: 2021
+    title: The Standard for Project Management and A Guide to the Project Management Body of Knowledge
+      (PMBOK Guide)
+    label: PMBOK Guide, 7th edition
+  pmi-2025-pmbok-guide-8:
+    kind: guideline
+    citation: Project Management Institute. *A Guide to the Project Management Body of Knowledge (PMBOK
+      Guide)*, 8th ed. PMI, 2025.
+    year: 2025
+    title: A Guide to the Project Management Body of Knowledge (PMBOK Guide)
+    label: PMBOK Guide
+    aliases:
+    - PMBOK Guide, 8th edition
+    - PMBOK
   poltorak-2025-architectural-metapatterns-pattern:
     kind: book
     citation: 'Poltorak, D. *Architectural Metapatterns: The Pattern Language of Software Architecture*.
@@ -6123,12 +6332,25 @@ sources:
       Apress, 2019.
     year: 2019
     title: Rethinking Productivity in Software Engineering
+  safe-ai-native:
+    kind: framework
+    citation: Scaled Agile, Inc. *AI-Native SAFe*. Scaled Agile, 2026.
+    year: 2026
+    title: AI-Native SAFe
+    label: AI-Native SAFe
+    aliases:
+    - SAFe
   sahoo-2024-systematic-survey-prompt:
     kind: article
     citation: 'Sahoo, P. et al. "A Systematic Survey of Prompt Engineering in Large Language Models: Techniques
       and Applications". arXiv 2402.07927, 2024.'
     year: 2024
     title: 'A Systematic Survey of Prompt Engineering in Large Language Models: Techniques and Applications'
+  salatino-2024-platform-engineering-kubernetes:
+    kind: book
+    citation: Salatino, M. *Platform Engineering on Kubernetes*. Manning, 2024.
+    year: 2024
+    title: Platform Engineering on Kubernetes
   saltzer-1975-protection-information-computer:
     kind: article
     citation: Saltzer, J. H. and Schroeder, M. D. "The Protection of Information in Computer Systems".
@@ -6661,6 +6883,28 @@ sources:
     citation: Threat Modeling Manifesto working group. *Threat Modeling Manifesto*. 2020.
     year: 2020
     title: Threat Modeling Manifesto
+  togaf-10-fundamental-content:
+    kind: framework
+    citation: 'The Open Group. *The TOGAF Standard, 10th Edition: Fundamental Content*. The Open Group,
+      2025.'
+    year: 2025
+    title: 'The TOGAF Standard, 10th Edition: Fundamental Content'
+    label: TOGAF Standard
+    aliases:
+    - TOGAF
+    - TOGAF Standard, 10th Edition
+  togaf-10-series-guides:
+    kind: framework
+    citation: 'The Open Group. *The TOGAF Standard, 10th Edition: Series Guides*. The Open Group, 2025.'
+    year: 2025
+    title: 'The TOGAF Standard, 10th Edition: Series Guides'
+    label: TOGAF Series Guides
+  togaf-guide-risk-security:
+    kind: guideline
+    citation: 'The Open Group. *TOGAF Series Guide: Integrating Risk and Security within a TOGAF Enterprise
+      Architecture*.'
+    title: 'TOGAF Series Guide: Integrating Risk and Security within a TOGAF Enterprise Architecture'
+    label: 'TOGAF Series Guide: Integrating Risk and Security'
   tornhill-2024-your-code-as:
     kind: book
     citation: Tornhill, A. *Your Code as a Crime Scene*, 2nd ed. Pragmatic Bookshelf, 2024.
@@ -6701,6 +6945,12 @@ sources:
       of AI*. 2025.
     year: 2025
     title: Code of Practice for the Cyber Security of AI
+  ulrich-2010-business-architecture:
+    kind: book
+    citation: 'Ulrich, W. and McWhorter, N. *Business Architecture: The Art and Practice of Business Transformation*.
+      Meghan-Kiffer Press, 2010.'
+    year: 2010
+    title: 'Business Architecture: The Art and Practice of Business Transformation'
   unesco-2021-recommendation-ethics-artificial:
     kind: web
     citation: UNESCO. *Recommendation on the Ethics of Artificial Intelligence*. 2021.
@@ -6737,6 +6987,11 @@ sources:
     year: 2024
     title: SEC Charges Two Investment Advisers with Making False and Misleading Statements about Their
       Use of Artificial Intelligence
+  van-der-aalst-2016-process-mining:
+    kind: book
+    citation: 'van der Aalst, W. M. P. *Process Mining: Data Science in Action*, 2nd ed. Springer, 2016.'
+    year: 2016
+    title: 'Process Mining: Data Science in Action'
   van-deursen-2019-dependency-injection-principles:
     kind: book
     citation: 'van Deursen, S. and Seemann, M. *Dependency Injection: Principles, Practices, and Patterns*.
@@ -6890,6 +7145,12 @@ sources:
       Business School Press, 2002.
     year: 2002
     title: Cultivating Communities of Practice
+  westrum-2004-typology-cultures:
+    kind: article
+    citation: Westrum, R. “A Typology of Organisational Cultures.” *Quality and Safety in Health Care*
+      13(Suppl II), 2004, pp. ii22–ii27.
+    year: 2004
+    title: Quality and Safety in Health Care
   whatwg-html-living-standard:
     kind: framework
     citation: WHATWG. *HTML Living Standard*, “Server-sent events.” html.spec.whatwg.org.
@@ -7036,6 +7297,12 @@ sources:
     kind: web
     citation: Young, G. *Versioning in an Event Sourced System*. Leanpub. Recommended reading.
     title: Versioning in an Event Sourced System
+  zachman-1987-framework-information-systems:
+    kind: article
+    citation: Zachman, J. A. “A Framework for Information Systems Architecture.” *IBM Systems Journal*
+      26(3), 1987, pp. 276–292.
+    year: 1987
+    title: IBM Systems Journal
   zachman-zachman-framework-enterprise:
     kind: framework
     citation: Zachman, J. A. *The Zachman Framework for Enterprise Architecture*. Zachman International.

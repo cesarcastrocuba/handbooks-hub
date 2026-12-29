@@ -176,6 +176,20 @@ terms:
     book_definitions:
       SEC: 'Automatic Certificate Management Environment: the protocol for automated issuance and renewal of
         certificates.'
+  acmm:
+    term: ACMM
+    definition: 'Architecture Capability Maturity Model: a model that rates the maturity of an architecture
+      practice across several characteristics on a scale of levels.'
+    source: book:EA:21.1.2
+    areas:
+    - architecture
+    example:
+      source: book:EA:21.1.2
+      text: The reference retailer found its practice around ACMM level 2, with business linkage and IT
+        investment at level 1, and set level 3 as the two-year target.
+    note: A maturity model for the architecture practice from the TOGAF series; outcomes matter more than
+      the level reached.
+    reviewed: 2026-12-29
   acquired-estate:
     term: Acquired estate
     definition: The systems, accounts and sites of an acquired company before they are brought onto the
@@ -198,6 +212,16 @@ terms:
       text: The acquiring agreement required notification within 24 hours of a suspected card data compromise,
         a deadline found in a tabletop.
     note: A contractual notification route that runs alongside the regulatory ones.
+    reviewed: 2026-12-29
+  acquisition-integration:
+    term: Acquisition integration
+    definition: The planned combination of an acquired organization's capabilities, applications, data and
+      people with the acquirer's, delivered in tranches towards an agreed end state.
+    source: book:EA:19.3.3
+    areas:
+    - architecture
+    note: Each acquired capability is absorbed, kept or replaced by deliberate choice, delivered in tranches
+      with transition architectures.
     reviewed: 2026-12-29
   action-guardrail:
     term: Action guardrail
@@ -315,6 +339,9 @@ terms:
     note: The TOGAF cycle is adapted, not followed literally; a solution architect usually works inside
       phases C to G.
     reviewed: 2026-12-29
+    book_definitions:
+      EA: 'Architecture Development Method: the iterative method at the core of the TOGAF Standard, organized
+        as phases from preliminary to architecture change management.'
   admission-control:
     term: Admission control
     definition: Policy evaluated when a workload is deployed to a cluster, rejecting images or configurations
@@ -710,6 +737,9 @@ terms:
     not_confused_with:
     - gdpr-acronym
     reviewed: 2026-12-28
+    book_definitions:
+      EA: Regulation (EU) 2024/1689, as amended, which sets risk-based obligations for AI systems placed on
+        the EU market or used in the EU.
   ai-architecture:
     term: AI architecture
     definition: 'The design of the system around a model: the data it may use, the context it receives,
@@ -826,6 +856,21 @@ terms:
     - incident-ai
     - near-miss
     reviewed: 2026-12-29
+  ai-inventory:
+    term: AI inventory
+    definition: The register of every AI system used or deployed by the enterprise, including embedded features
+      and tools, with owner, purpose and risk tier.
+    source: book:EA:22.2.1
+    areas:
+    - ai
+    - governance-compliance
+    example:
+      source: book:EA:22.2.1
+      text: The first inventory found 47 AI systems, including 19 embedded in purchased products and 9 employee
+        tools used without approval.
+    note: Kept in the architecture repository and linked to applications, data and suppliers rather than
+      as a separate list.
+    reviewed: 2026-12-29
   ai-literacy:
     term: AI literacy
     definition: The ability of people to use, question and limit AI in their own tasks.
@@ -866,6 +911,9 @@ terms:
     note: Gives AI use one controlled path; direct access to external AI services is routed through it or
       blocked.
     reviewed: 2026-12-29
+    book_definitions:
+      EA: A shared platform that provides model access through a gateway, approved models, evaluation, observability
+        and retrieval services to teams building AI features.
   ai-portfolio:
     term: AI portfolio
     definition: The set of all AI uses, managed together according to value, risk, cost and dependencies.
@@ -974,6 +1022,20 @@ terms:
     areas:
     - security
     note: Publishes the Trust Services Criteria; the audit firm, not AICPA, issues each SOC report.
+    reviewed: 2026-12-29
+  aims:
+    term: AI management system (AIMS)
+    definition: A management system for the responsible development and use of AI, as specified by ISO/IEC
+      42001.
+    source: book:EA:22.3.2
+    areas:
+    - ai
+    - governance-compliance
+    example:
+      source: book:EA:22.3.2
+      text: The retailer scoped an AI management system aligned with ISO/IEC 42001 on its existing ISO/IEC
+        27001 processes.
+    note: The management system that ISO/IEC 42001 specifies; it can be certified.
     reviewed: 2026-12-29
   alert:
     term: Alert
@@ -1264,6 +1326,19 @@ terms:
     - architecture
     note: Ends with retirement; announced deprecation and usage monitoring come before an API is removed.
     reviewed: 2026-12-29
+  api-product:
+    term: API product
+    definition: An API managed as a product, with an owner, consumers, a roadmap, versioning and service
+      levels.
+    source: book:EA:12.3.2
+    areas:
+    - architecture
+    example:
+      source: book:EA:12.3.2
+      text: The retailer defined 12 API products in its first year, among them Orders, Stock Availability,
+        Products, Prices and Shipments.
+    note: An API with an owner, consumers and a lifecycle, managed for value rather than as a project interface.
+    reviewed: 2026-12-29
   api-specification:
     term: API specification
     definition: The machine-readable expression of an interface in OpenAPI, AsyncAPI, JSON Schema, Avro
@@ -1291,6 +1366,19 @@ terms:
     source: book:AIG:11.6
     areas:
     - governance-compliance
+  application-inventory:
+    term: Application inventory
+    definition: The authoritative list of applications with a defined set of mandatory attributes, used
+      as the foundation of portfolio management.
+    source: book:EA:11.1.3
+    areas:
+    - architecture
+    example:
+      source: book:EA:11.1.3
+      text: The inventory held 150 applications under a definition that counted SaaS subscriptions and significant
+        end-user tools but excluded infrastructure.
+    note: Its definition of what counts as an application decides every later count.
+    reviewed: 2026-12-29
   application-portfolio:
     term: Application portfolio
     definition: The governed inventory of all applications in an enterprise, capturing their business capabilities,
@@ -1300,6 +1388,33 @@ terms:
     - architecture
     note: An input owned by enterprise architecture; a solution reads it to decide reuse, replacement and
       retirement.
+    reviewed: 2026-12-29
+  application-portfolio-management:
+    term: Application portfolio management
+    definition: The continuous assessment of applications by business fit, technical fit, cost and risk
+      to decide investment and retirement.
+    source: book:EA:11.2.3
+    areas:
+    - architecture
+    example:
+      source: book:EA:11.2.3
+      text: Among the four order capture applications, the checkout was classified as invest, the point-of-sale
+        as tolerate and the other two as eliminate.
+    note: Assesses applications by business and technical fit and turns the assessment into dispositions
+      and funding decisions.
+    reviewed: 2026-12-29
+  application-rationalization:
+    term: Rationalization
+    definition: The reduction of overlap and cost in the application portfolio through retirement, consolidation
+      and replacement.
+    source: book:EA:11.3.1
+    areas:
+    - architecture
+    example:
+      source: book:EA:11.3.1
+      text: The plan targeted a reduction from 150 to about 118 applications in three years.
+    note: Reduces redundant, low-value and at-risk applications; benefits count only once systems are switched
+      off.
     reviewed: 2026-12-29
   application-security:
     term: Application security
@@ -1392,6 +1507,18 @@ terms:
     not_confused_with:
     - hybrid-search
     reviewed: 2026-12-29
+  apqc-pcf:
+    term: APQC PCF
+    definition: 'APQC Process Classification Framework: a cross-industry taxonomy of business processes
+      used as a reference for process architecture and benchmarking.'
+    source: book:EA:4.7.1
+    areas:
+    - architecture
+    example:
+      source: book:EA:4.7.1
+      text: The reference retailer started its process map from the APQC retail PCF.
+    note: A reference model to start from and adapt, not a target structure to copy.
+    reviewed: 2026-12-29
   arc42:
     term: arc42
     definition: A pragmatic, freely available template for documenting software architecture in twelve sections.
@@ -1410,6 +1537,9 @@ terms:
     - architecture
     note: A modeling language; it does not prescribe a method or a template.
     reviewed: 2026-12-29
+    book_definitions:
+      EA: An Open Group modelling language for enterprise architecture with business, application and technology
+        layers and motivation and implementation extensions.
   architectural-runway:
     term: Architectural runway
     definition: The existing structure and infrastructure needed to implement near-term features without
@@ -1447,6 +1577,45 @@ terms:
         partner APIs and analytics; the choice of web framework, wrapped by adapters, is not.
     note: Significance comes from cost of change and reach, not from the size of the topic.
     reviewed: 2026-12-29
+  architecture-board:
+    term: Architecture board
+    definition: The senior body that sets architecture direction, approves principles and enterprise standards
+      and decides escalated questions.
+    source: book:EA:18.1.2
+    areas:
+    - architecture
+    - governance-compliance
+    example:
+      source: book:EA:18.1.2
+      text: A single monthly review board became a quarterly enterprise architecture board, a weekly design
+        authority and four domain councils.
+    note: Sets direction and decides significant exceptions; routine reviews belong lower down.
+    not_confused_with:
+    - design-authority
+    reviewed: 2026-12-29
+  architecture-bridge:
+    term: Bridge
+    definition: A temporary interface or component that lets old and new architectures coexist during a
+      transition and is removed afterwards.
+    source: book:EA:16.4.3
+    areas:
+    - architecture
+    note: A temporary interface between old and new during a transition; each bridge needs an owner and
+      a removal date.
+    reviewed: 2026-12-29
+  architecture-brief:
+    term: Architecture brief
+    definition: A short document issued before design that gives an initiative its enterprise context, constraints,
+      decisions already taken and escalation thresholds.
+    source: book:EA:2.4.2
+    areas:
+    - architecture
+    example:
+      source: book:EA:2.4.2
+      text: A template that pre-filled capabilities and principles from the repository cut the average brief
+        lead time from seventeen to eight working days.
+    note: A short framing of an initiative from the enterprise view, handed to the solution architect.
+    reviewed: 2026-12-29
   architecture-characteristic:
     term: Architecture characteristic
     definition: A quality the system must exhibit, such as performance or modifiability, defined with a
@@ -1472,6 +1641,9 @@ terms:
     - icd
     note: An agreement on architecture commitments; it is not an interface's ICD.
     reviewed: 2026-12-29
+    book_definitions:
+      EA: An agreement between the architecture function and a delivery team or supplier on the conformance
+        requirements, checkpoints and deviations of an initiative.
   architecture-decision-record:
     term: 'Architecture decision record'
     definition: 'A document of one significant decision: its context, the options considered, the choice and its consequences (ADR).'
@@ -1490,6 +1662,20 @@ terms:
       text: For the quarterly business review the architect derived a one-page brief from the same sources,
         leading with the decision to add a second payment provider.
     note: One description per solution, with audience-specific material derived from it.
+    reviewed: 2026-12-29
+  architecture-dispensation:
+    term: Dispensation
+    definition: A formally approved, time-limited exception to a principle, policy or standard, with risk
+      and compensating controls recorded.
+    source: book:EA:6.5.1
+    areas:
+    - architecture
+    - governance-compliance
+    example:
+      source: book:EA:6.5.1
+      text: In its first year, the retailer approved 31 exceptions with a median duration of nine months.
+    note: A time-limited, recorded permission to deviate from a standard, with an expiry and a remediation
+      plan.
     reviewed: 2026-12-29
   architecture-evaluation:
     term: Architecture evaluation
@@ -1558,6 +1744,9 @@ terms:
         the uniqueness constraint and the test that replays a request.
     note: Valuable for its links; an unlinked document store is not a repository.
     reviewed: 2026-12-29
+    book_definitions:
+      EA: The managed store of architecture models, inventories, standards and decisions, with defined ownership
+        and quality.
   architecture-review:
     term: Architecture review
     definition: A risk-focused examination of whether a design can satisfy its requirements and whether
@@ -1599,6 +1788,9 @@ terms:
         functions it retires and its milestone evidence.
     note: Includes retirement criteria; a roadmap that only adds capabilities grows the estate.
     reviewed: 2026-12-29
+    book_definitions:
+      EA: A time-based view of the changes that move the enterprise from baseline to target, with dependencies
+        and confidence.
   architecture-test:
     term: Architecture test
     definition: An automated check that the built system conforms to its intended architecture, such as
@@ -1631,6 +1823,9 @@ terms:
     note: An enterprise input that frames the solution; the solution architecture refines it rather than
       restating it.
     reviewed: 2026-12-29
+    book_definitions:
+      EA: A high-level description of the target, the outcomes it serves and the case for change, used to secure
+        stakeholder agreement.
   arid:
     term: ARID
     definition: 'Active Reviews for Intermediate Designs: a review in which future users of an incomplete
@@ -1692,6 +1887,18 @@ terms:
       text: The superseded payment HLD is retained with a successor pointer for audit when the asynchronous
         workflow replaces the synchronous design.
     note: A superseded artifact is retained with a pointer, not deleted.
+    reviewed: 2026-12-29
+  arts:
+    term: ARTS
+    definition: 'Association for Retail Technology Standards: a set of retail data and process reference
+      models.'
+    source: book:EA:4.7.2
+    areas:
+    - architecture
+    example:
+      source: book:EA:4.7.2
+      text: The retailer started its information model from the ARTS data model.
+    note: Retail reference models and standards now maintained by the Object Management Group.
     reviewed: 2026-12-29
   as2:
     term: AS2
@@ -1984,6 +2191,8 @@ terms:
     - source
     note: Prefer the origin of a fact over its copies.
     reviewed: 2026-12-29
+    book_definitions:
+      EA: The system designated as the source of truth for a type of data or attribute.
   authority-level:
     term: Authority level
     definition: One of five levels, from *informs* to *acts alone*, that state how far a system may go
@@ -2093,6 +2302,15 @@ terms:
     source: book:ECS:19.2.1
     areas:
     - cloud-infrastructure
+  babok:
+    term: BABOK
+    definition: 'Business Analysis Body of Knowledge: the IIBA guide to business analysis practice.'
+    source: book:EA:4.6.2
+    areas:
+    - architecture
+    note: The IIBA guide to business analysis; its capability and requirements work should use the enterprise
+      capability map.
+    reviewed: 2026-12-29
   backend-for-frontend:
     term: Back end for front end (BFF)
     definition: A server-side component that holds tokens on behalf of a browser application, which keeps
@@ -2175,6 +2393,16 @@ terms:
     book_definitions:
       AIE: The state before a change, measured in the same way as the state after it.
       AIS: The present process or a simple method, with measured results, against which a system is compared.
+  baseline-architecture:
+    term: Baseline architecture
+    definition: A description of the existing architecture, used as the starting point for gap analysis.
+    source: book:EA:16.1.1
+    areas:
+    - architecture
+    note: Documented only as far as gap analysis needs; full baseline documentation rarely pays.
+    not_confused_with:
+    - target-architecture
+    reviewed: 2026-12-29
   baseline-behaviour:
     term: Baseline (behaviour)
     definition: The normal pattern of an entity's activity against which anomalies are measured.
@@ -2258,6 +2486,20 @@ terms:
         and memorized solutions.
     note: Public tasks inevitably end up in training data; keep a private set.
     reviewed: 2026-12-29
+  benefits-map:
+    term: Benefits map
+    definition: A diagram that links enablers and changes to the intermediate and end benefits they produce
+      and to the objectives they serve.
+    source: book:EA:17.3.2
+    areas:
+    - architecture
+    example:
+      source: book:EA:17.3.2
+      text: For stock visibility, the data product and API (outputs) enabled single-stock promising (business
+        change), which produced fewer cancellations (benefits).
+    note: Links outputs to business changes, benefits and objectives, so that benefits can be owned and
+      measured.
+    reviewed: 2026-12-29
   benefits-owner:
     term: Benefits owner
     definition: The person who answers for turning a calculated benefit into a real one.
@@ -2294,6 +2536,15 @@ terms:
         is achievable.
     note: Derives recovery objectives from business consequence; technology follows from it.
     reviewed: 2026-12-29
+  bian:
+    term: BIAN
+    definition: 'Banking Industry Architecture Network: a reference model of service domains for banking.'
+    source: book:EA:4.7.3
+    areas:
+    - architecture
+    note: The banking industry reference architecture; cited in the book as an example of an industry reference
+      model.
+    reviewed: 2026-12-29
   bizbok-acronym:
     term: BIZBOK
     definition: Business Architecture Body of Knowledge
@@ -2301,6 +2552,9 @@ terms:
     areas:
     - architecture
     full_name: Business Architecture Body of Knowledge
+    book_definitions:
+      EA: 'Business Architecture Body of Knowledge: the Business Architecture Guild''s guide to business architecture
+        practice.'
   blameless-review:
     term: Blameless review
     definition: A review that examines how the system made an action reasonable at the time, rather than
@@ -2553,6 +2807,16 @@ terms:
     - security
     - cloud-infrastructure
     note: Shared across trust zones, a poisoned cache entry reaches trusted builds.
+  building-block:
+    term: Building block
+    definition: A reusable package of capability that can be combined with others to deliver architectures
+      and solutions.
+    source: book:EA:13.1.2
+    areas:
+    - architecture
+    note: A reusable component of business, IT or architectural capability, defined in TOGAF as architecture
+      or solution building block.
+    reviewed: 2026-12-29
   bulkhead:
     term: Bulkhead
     definition: Isolation of resources so that a failure or overload in one part cannot exhaust the resources
@@ -2621,6 +2885,20 @@ terms:
     not_confused_with:
     - sabsa
     reviewed: 2026-12-29
+  business-attribute-profile:
+    term: Business attribute profile
+    definition: In SABSA, a set of business-defined qualities, with measures, from which security requirements
+      are derived.
+    source: book:EA:15.1.2
+    areas:
+    - security
+    - architecture
+    example:
+      source: book:EA:15.1.2
+      text: The profile for online ordering selected availability, integrity of orders and prices, confidentiality
+        of customer and payment data and auditability, each with a target.
+    note: A SABSA technique that states security needs in business terms before any control is chosen.
+    reviewed: 2026-12-29
   business-capability:
     term: Business capability
     definition: A stable statement of what the organization must be able to do, expressed independently
@@ -2633,6 +2911,9 @@ terms:
       text: The capability is order capture, and the main path ends with a durable order in state ACCEPTED.
     note: Stable while applications, teams and technology change.
     reviewed: 2026-12-29
+    book_definitions:
+      EA: What an enterprise is able to do to achieve its purpose, independent of who does it, how or with which
+        systems.
   business-case:
     term: Business case
     definition: A comparison of expected value, cost, alternatives and risk over a stated time horizon,
@@ -2652,6 +2933,19 @@ terms:
     - cloud-infrastructure
     note: Kept aligned with the business impact analysis and exercised; an unexercised plan is an assumption.
     reviewed: 2026-12-29
+  business-driver:
+    term: Driver
+    definition: An internal or external condition that motivates an organization to define goals and make
+      changes.
+    source: book:EA:7.2.3
+    areas:
+    - architecture
+    example:
+      source: book:EA:7.2.3
+      text: The retailer modelled six drivers, among them competitors faster delivery promises and the end
+        of support for its ERP version.
+    note: An external or internal condition that motivates change; in the motivation model it leads to goals.
+    reviewed: 2026-12-29
   business-email-compromise-bec:
     term: Business email compromise (BEC)
     definition: Fraud in which an attacker uses or imitates a business email account to have money or data
@@ -2663,6 +2957,18 @@ terms:
       source: book:DIR:10.3
       text: 23 reported payment change requests in a year, 9 from compromised supplier mailboxes.
     note: The playbook's first action is a call to the bank, because recovery of funds depends on hours.
+    reviewed: 2026-12-29
+  business-model-canvas:
+    term: Business Model Canvas
+    definition: A one-page template that describes how an organization creates, delivers and captures value.
+    source: book:EA:7.3.1
+    areas:
+    - architecture
+    example:
+      source: book:EA:7.3.1
+      text: The canvas showed marketplaces in both the channels block and the competitor list.
+    note: Nine blocks on one page; it frames strategy for architecture but does not replace the capability
+      map.
     reviewed: 2026-12-29
   business-observability:
     term: Business observability
@@ -2686,6 +2992,18 @@ terms:
     - architecture
     note: Enforced wherever breaking it would matter, usually in the owning domain model, not in the user
       interface.
+    reviewed: 2026-12-29
+  business-scenario:
+    term: Business scenario
+    definition: A description of a business problem and its context, used to derive and test architecture
+      requirements.
+    source: book:EA:7.5.2
+    areas:
+    - architecture
+    example:
+      source: book:EA:7.5.2
+      text: Click and collect, ship from store and return in store anchored a six-page architecture vision.
+    note: A described business situation used in TOGAF Phase A to derive requirements and test the vision.
     reviewed: 2026-12-29
   business-time:
     term: Business time
@@ -2859,6 +3177,19 @@ terms:
     - data
     note: Applies only during a partition; PACELC adds the latency trade-off when the network is healthy.
     reviewed: 2026-12-29
+  capability-based-planning:
+    term: Capability-based planning
+    definition: Planning and prioritizing investment by the improvements needed in capabilities rather than
+      by projects or departments.
+    source: book:EA:8.4.1
+    areas:
+    - architecture
+    example:
+      source: book:EA:8.4.1
+      text: For doubling online sales, Order Orchestration had to move from maturity 1 to 3 within 18 months,
+        delivered in increments.
+    note: Plans change as increments of capability that combine process, data, technology, people and policy.
+    reviewed: 2026-12-29
   capability-contract:
     term: Capability contract
     definition: 'The published agreement for one platform capability: what it provides, its objectives,
@@ -2871,6 +3202,30 @@ terms:
       text: 'The database capability is offered as a declarative specification in each service repository:
         a managed relational database with backups, encryption, monitoring and a restore test.'
     note: Lists what the consumer inherits and what stays with the consumer.
+    reviewed: 2026-12-29
+  capability-heat-map:
+    term: Heat map
+    definition: A capability map coloured by an assessment dimension, such as maturity, importance or investment.
+    source: book:EA:8.3.3
+    areas:
+    - architecture
+    example:
+      source: book:EA:8.3.3
+      text: The heat map showed Order Orchestration with high importance and maturity 1.
+    note: Colours capabilities by an assessment such as maturity, importance or cost.
+    reviewed: 2026-12-29
+  capability-map:
+    term: Capability map
+    definition: A structured, hierarchical model of an enterprise's capabilities, usually two or three levels
+      deep.
+    source: book:EA:8.2.3
+    areas:
+    - architecture
+    example:
+      source: book:EA:8.2.3
+      text: The approved map had 12 level 1 and 64 level 2 capabilities, with identifiers such as CAP-ORD-02
+        Order Orchestration.
+    note: Each capability appears once, children fully describe their parent and siblings do not overlap.
     reviewed: 2026-12-29
   capability-set:
     term: Capability set
@@ -2906,6 +3261,15 @@ terms:
     - architecture
     note: Sized for the busiest and most degraded hours, with headroom for recovery, not for averages.
     reviewed: 2026-12-29
+  carbon-aware-computing:
+    term: Carbon-aware computing
+    definition: Running flexible workloads at times and in locations where electricity has a lower carbon
+      intensity, within their deadlines and residency constraints.
+    source: book:EA:23.2.9
+    areas:
+    - cloud-infrastructure
+    note: Shifting flexible work in time or place to when and where electricity is cleaner.
+    reviewed: 2026-12-29
   cardinality:
     term: Cardinality
     definition: The number of distinct label combinations of a metric; each combination becomes a separate
@@ -2918,6 +3282,19 @@ terms:
       text: A promotion_code label with thousands of values was removed from the placement metric and kept
         as a trace attribute.
     note: The number of distinct label values; high cardinality multiplies metric series and cost.
+    reviewed: 2026-12-29
+  carve-out:
+    term: Carve-out
+    definition: The separation of a business unit with its applications, data and people from the enterprise,
+      often supported by transitional service agreements.
+    source: book:EA:19.3.4
+    areas:
+    - architecture
+    example:
+      source: book:EA:19.3.4
+      text: The retailer carved out a small wholesale unit under a nine-month transition service agreement
+        for order processing and finance.
+    note: Separating a business for sale; the seller often keeps running services under a TSA for a period.
     reviewed: 2026-12-29
   casb:
     term: CASB
@@ -3388,6 +3765,9 @@ terms:
     areas:
     - cloud-infrastructure
     full_name: Configuration management database
+    book_definitions:
+      EA: 'Configuration management database: the store of configuration items and their relationships used
+        by service management.'
   cnapp:
     term: CNAPP
     definition: 'Cloud-native application protection platform: a combination of posture management, workload
@@ -3407,6 +3787,9 @@ terms:
     source: book:AIG:9.8
     areas:
     - governance-compliance
+    book_definitions:
+      EA: A framework of governance and management objectives for enterprise information and technology, published
+        by ISACA.
   code-owners:
     term: Code owners
     definition: A file that names the people or teams whose review is required for changes to given paths.
@@ -3499,6 +3882,8 @@ terms:
     note: A limit on team scope; platforms exist partly to reduce it.
     reviewed: 2026-12-29
     book_definitions:
+      EA: The amount of information and responsibility a team must hold to work effectively, used to size team
+        scope.
       SW: The amount of information a team must hold to deliver and operate its software.
   cohesion:
     term: Cohesion
@@ -3547,6 +3932,9 @@ terms:
         SP 800-53 and the CIS Controls.
     note: Held as data, so one piece of evidence serves several assessments.
     reviewed: 2026-12-29
+    book_definitions:
+      EA: A single set of controls mapped to several regulations and standards, so that each control is implemented
+        and evidenced once.
   common-control-set:
     term: Common control set
     definition: One list of the organization's delivery controls, each mapped to all external requirements
@@ -3571,6 +3959,15 @@ terms:
       source: book:AIE:9.3.1
       text: Three layers with a timeout of ten seconds each make thirty.
     note: Passed on through all layers of one operation.
+    reviewed: 2026-12-29
+  community-of-practice:
+    term: Community of practice
+    definition: A voluntary group of practitioners who share knowledge and develop common practices across
+      teams.
+    source: book:EA:13.2.5
+    areas:
+    - architecture
+    note: A voluntary network of practitioners that spreads standards and know-how; it does not decide.
     reviewed: 2026-12-29
   compaction:
     term: Compaction
@@ -3693,6 +4090,20 @@ terms:
       source: book:AIG:6.2.2
     note: Concentration is to be known and decided, not always reduced.
     reviewed: 2026-12-28
+  concentration-risk:
+    term: Concentration risk
+    definition: The risk that dependence on one provider of a critical service creates unacceptable exposure
+      for the enterprise or the sector.
+    source: book:EA:14.3.2
+    areas:
+    - cloud-infrastructure
+    - governance-compliance
+    example:
+      source: book:EA:14.3.2
+      text: After the data centre exit, 19 of the 23 important-service applications would depend on the
+        primary provider.
+    note: A risk for the enterprise and, at sector level, for supervisors, as in DORA.
+    reviewed: 2026-12-29
   concurrency-control:
     term: Concurrency control
     definition: The mechanism that protects an invariant when concurrent updates are not ordered.
@@ -4216,6 +4627,8 @@ terms:
     note: Used deliberately in the inverse Conway manoeuvre, shaping teams to get the intended structure.
     reviewed: 2026-12-29
     book_definitions:
+      EA: The observation that the structure of a system tends to mirror the communication structure of the
+        organization that builds it.
       SW: The observation that systems tend to mirror the communication structures of the organizations that
         design them.
   coordinated-vulnerability-disclosure:
@@ -4442,6 +4855,19 @@ terms:
     broader:
     - case
     reviewed: 2026-12-29
+  critical-data-element:
+    term: Critical data element
+    definition: A data element whose quality materially affects important decisions, services or regulatory
+      obligations and is therefore governed with priority.
+    source: book:EA:10.5.2
+    areas:
+    - data
+    example:
+      source: book:EA:10.5.2
+      text: The data council set quality targets for 26 critical data elements.
+    note: The few data items whose errors would harm reporting, operations or customers; quality targets
+      are set for them first.
+    reviewed: 2026-12-29
   crown-jewel:
     term: Crown jewel
     definition: An asset whose compromise would cause the greatest harm to the organization.
@@ -4548,6 +4974,20 @@ terms:
     - cnapp
     note: Finds misconfigurations after the fact; recurring findings become pipeline checks or organization
       policies.
+    reviewed: 2026-12-29
+  csrd:
+    term: CSRD
+    definition: 'Corporate Sustainability Reporting Directive: the EU directive that requires in-scope companies
+      to report on sustainability matters.'
+    source: book:EA:23.1.3
+    areas:
+    - governance-compliance
+    example:
+      source: book:EA:23.1.3
+      text: The retailer fell within the amended CSRD thresholds and prepared its first report covering
+        financial year 2027.
+    note: Directive (EU) 2022/2464, narrowed by Omnibus I to undertakings above 1,000 employees and 450
+      million euros of turnover.
     reviewed: 2026-12-29
   csrf:
     term: CSRF
@@ -4690,6 +5130,15 @@ terms:
         one generator.
     note: Standardized as ECMA-424; one of the two common SBOM formats beside SPDX.
     reviewed: 2026-12-29
+  dama-dmbok:
+    term: DAMA-DMBOK
+    definition: The Data Management Body of Knowledge published by DAMA International.
+    source: book:EA:4.6.3
+    areas:
+    - data
+    note: The DAMA body of knowledge for data management; the book uses it for data governance and architecture
+      vocabulary.
+    reviewed: 2026-12-29
   dast:
     term: Dynamic testing (DAST)
     definition: Testing a running application from outside by sending requests and analysing responses.
@@ -4777,6 +5226,8 @@ terms:
     - data
     note: Groups facts by meaning and accountability, not by database.
     reviewed: 2026-12-29
+    book_definitions:
+      EA: A grouping of related data with a single accountable owner, usually aligned with a business domain.
   data-flow:
     term: Data flow
     definition: A trace of each fact from the producer that creates it, through validation, transformation
@@ -4882,6 +5333,20 @@ terms:
     not_confused_with:
     - active-record
     reviewed: 2026-12-29
+  data-mesh:
+    term: Data mesh
+    definition: An approach to analytical data based on domain ownership, data as a product, a self-serve
+      platform and federated computational governance.
+    source: book:EA:10.3.2
+    areas:
+    - data
+    example:
+      source: book:EA:10.3.2
+      text: 'The retailer adopted a hybrid: the Supply Chain and Commerce domains published data products,
+        starting with stock availability.'
+    note: Domain ownership, data as a product, a self-serve platform and federated governance; adopted partly
+      in most enterprises.
+    reviewed: 2026-12-29
   data-migration:
     term: Data migration
     definition: The planned movement and transformation of persistent data from a source system to a target
@@ -4960,6 +5425,9 @@ terms:
     source: book:AIG:17.2.1
     areas:
     - data
+    book_definitions:
+      EA: A data set published by a domain for others to use, with an owner, a contract, documentation and service
+        levels.
   data-quality:
     term: Data quality
     definition: The degree to which data is fit for the decisions and processes that consume it, measured
@@ -5010,6 +5478,18 @@ terms:
     areas:
     - governance-compliance
     - cloud-infrastructure
+  data-space:
+    term: Data space
+    definition: An arrangement in which independent organizations share data under common rules, identities
+      and contracts, each keeping control of its own data.
+    source: book:EA:12.6.5
+    areas:
+    - data
+    example:
+      source: book:EA:12.6.5
+      text: A logistics data space asked the retailer to share delivery forecasts with carriers.
+    note: Sharing under common rules and connectors while each party keeps control of its data.
+    reviewed: 2026-12-29
   data-store:
     term: Data store
     definition: The persistence technology chosen for a defined set of access patterns, consistency requirements
@@ -5153,6 +5633,19 @@ terms:
     book_definitions:
       SA: The allocation of who may decide a class of architecture question, who must be consulted and who is
         accountable for the outcome.
+  decision-rights-matrix:
+    term: Decision rights matrix
+    definition: A table that states which body or role decides, is consulted on or is informed of each type
+      of architecture decision.
+    source: book:EA:18.1.5
+    areas:
+    - architecture
+    - governance-compliance
+    example:
+      source: book:EA:18.1.5
+      text: A decision rights matrix with 14 decision types was published in the architecture portal.
+    note: States for each decision type who decides, who is consulted and who is informed.
+    reviewed: 2026-12-29
   declarative-infrastructure-code:
     term: 'Declarative infrastructure code'
     definition: 'Infrastructure code that describes the desired end state of resources and leaves the tool to work out the changes needed to reach it.'
@@ -5465,6 +5958,9 @@ terms:
     areas:
     - architecture
     - governance-compliance
+    book_definitions:
+      EA: A standing forum that takes architecture decisions on initiatives and cross-domain questions within
+        delegated limits.
   design-system:
     term: Design system
     definition: A shared set of interface components, patterns and guidelines that gives clients a consistent
@@ -5633,6 +6129,21 @@ terms:
     - security
     note: Answers what happened with evidence that can withstand scrutiny.
     reviewed: 2026-12-29
+  digital-product-passport:
+    term: Digital product passport
+    definition: Product data required by law, reachable through a data carrier on the product and kept available
+      for its life.
+    source: book:EA:10.4.5
+    areas:
+    - data
+    - governance-compliance
+    example:
+      source: book:EA:10.4.5
+      text: The first passport is for batteries in February 2027; the architects added a regulatory data
+        domain to the product master.
+    note: Created by the Ecodesign for Sustainable Products Regulation; delegated acts set the data per
+      product group.
+    reviewed: 2026-12-29
   digital-sovereignty:
     term: Digital sovereignty
     definition: The ability to decide independently on data, systems and suppliers, even under legal or
@@ -5765,6 +6276,15 @@ terms:
     not_confused_with:
     - drift-between-text-and-code
     - drift
+    reviewed: 2026-12-29
+  domain-council:
+    term: Domain council
+    definition: A forum that takes architecture decisions within one business domain under delegated authority.
+    source: book:EA:18.1.4
+    areas:
+    - architecture
+    - governance-compliance
+    note: Takes domain decisions and tier 2 reviews within limits delegated by the design authority.
     reviewed: 2026-12-29
   domain-event:
     term: Domain event
@@ -5955,6 +6475,24 @@ terms:
     - security
     note: Shortened by detection; long dwell times usually mean discovery by a third party.
     reviewed: 2026-12-29
+  ea-function:
+    term: EA function
+    definition: The organizational unit and practice responsible for enterprise architecture.
+    source: book:EA:2.1.1
+    areas:
+    - architecture
+    note: The organizational unit that holds the enterprise architecture mandate, services and decision
+      rights.
+    reviewed: 2026-12-29
+  early-warning-indicator:
+    term: Early warning indicator
+    definition: A measure with an agreed threshold that signals a transformation drifting towards failure
+      while there is still time to act.
+    source: book:EA:19.5.7
+    areas:
+    - architecture
+    note: A signal that a transformation is going wrong, watched before the outcome measures show it.
+    reviewed: 2026-12-29
   early-warning-nis2:
     term: Early warning (NIS2)
     definition: The first notification of a significant incident to the CSIRT or authority, due within 24
@@ -6125,6 +6663,16 @@ terms:
     reviewed: 2026-12-29
     book_definitions:
       SA: The vector representation of content that makes semantic search possible.
+  enabling-team:
+    term: Enabling team
+    definition: A team that helps stream-aligned teams acquire missing capabilities, then steps back.
+    source: book:EA:20.3.2
+    areas:
+    - architecture
+    note: Helps stream-aligned teams acquire a capability for a limited time, then steps back.
+    broader:
+    - team-topologies
+    reviewed: 2026-12-29
   encapsulation:
     term: Encapsulation
     definition: Bundling data with the operations on it and restricting direct access to the data.
@@ -6172,6 +6720,32 @@ terms:
       source: book:DIR:12.1.3
       text: Automatic enrichment of every alert with asset, identity and alert history.
     note: The first thing to automate; it saves analyst time on every alert.
+    reviewed: 2026-12-29
+  enterprise-architecture:
+    term: Enterprise architecture
+    definition: The discipline that describes and directs the structure of an enterprise, its business,
+      information, applications and technology, so that change serves strategy.
+    source: book:EA:1.1.1
+    areas:
+    - architecture
+    example:
+      source: book:EA:1.1.1
+      text: The team kept one strategic view, three segment views and handed each funded initiative to a
+        solution architect.
+    note: Spans the whole enterprise and its change over time; solution and software architecture work inside
+      it.
+    reviewed: 2026-12-29
+  enterprise-information-model:
+    term: Enterprise information model
+    definition: A conceptual model of the main business concepts of the enterprise, their definitions and
+      relationships.
+    source: book:EA:10.1.1
+    areas:
+    - data
+    example:
+      source: book:EA:10.1.1
+      text: The model had 42 concepts in eight subject areas, among them Party, Product, Order and Inventory.
+    note: A conceptual model of the enterprise's main concepts and definitions, not a database design.
     reviewed: 2026-12-29
   entity:
     term: Entity
@@ -6522,6 +7096,18 @@ terms:
     reviewed: 2026-12-29
     book_definitions:
       SW: A message announcing that something has happened, published without knowledge of who will react.
+  event-backbone:
+    term: Event backbone
+    definition: A governed streaming platform on which domains publish business events for other domains
+      to consume.
+    source: book:EA:12.4.1
+    areas:
+    - architecture
+    example:
+      source: book:EA:12.4.1
+      text: Within a year, the backbone carried 23 event streams with an average of four consumers each.
+    note: A shared event streaming platform that domains publish to and consume from.
+    reviewed: 2026-12-29
   event-carried-state-transfer:
     term: Event-carried state transfer
     definition: An event that includes the data consumers need, so that they hold a copy and need not call
@@ -6753,6 +7339,8 @@ terms:
     areas:
     - cloud-infrastructure
     - governance-compliance
+    book_definitions:
+      EA: A tested plan for moving a service away from a provider within an acceptable time and cost.
   exit-strategy:
     term: Exit strategy
     definition: The conditions under which the enterprise would leave a provider, and the general approach for doing so.
@@ -7054,6 +7642,16 @@ terms:
     note: Stated per function and per failure; a system tolerates the failures it was designed and tested
       for.
     reviewed: 2026-12-29
+  feaf:
+    term: FEAF
+    definition: 'Federal Enterprise Architecture Framework: the United States federal government''s enterprise
+      architecture framework.'
+    source: book:EA:3.4.1
+    areas:
+    - architecture
+    note: The US federal enterprise architecture framework; the book uses its reference-model approach as
+      an example.
+    reviewed: 2026-12-29
   feature:
     term: Feature
     definition: A prepared value that describes a property of an object for a model, such as sales of the
@@ -7097,6 +7695,18 @@ terms:
       prevents leaks from the future.
     not_confused_with:
     - vector-store
+    reviewed: 2026-12-29
+  federated-practice:
+    term: Federated practice
+    definition: An operating model of the EA function in which a small core team sets shared methods and
+      standards and domain architects work within business domains.
+    source: book:EA:2.2.2
+    areas:
+    - architecture
+    example:
+      source: book:EA:2.2.2
+      text: A core of three architects plus domain architects for Commerce, Merchandising and Supply Chain.
+    note: A small central core with architects embedded in domains, sharing one method and repository.
     reviewed: 2026-12-29
   federation:
     term: Federation
@@ -7165,6 +7775,8 @@ terms:
     areas:
     - cloud-infrastructure
     book_definitions:
+      EA: A practice that brings financial accountability to variable cloud spend through collaboration between
+        engineering, finance and business.
       SA: The practice that links cloud consumption to accountable teams and business value through cost allocation,
         optimization and forecasting.
   fitness-for-use:
@@ -7212,6 +7824,15 @@ terms:
     note: Show who talked to whom without content; cheap enough to keep longer than packets.
     not_confused_with:
     - packet-capture
+    reviewed: 2026-12-29
+  flow-metrics:
+    term: Flow metrics
+    definition: Measures of the movement of work through a value stream or delivery system, such as flow
+      time, flow load and flow efficiency.
+    source: book:EA:9.2.2
+    areas:
+    - architecture
+    note: Flow velocity, time, load, efficiency and distribution of work items, from the Flow Framework.
     reviewed: 2026-12-29
   focus-acronym:
     term: FOCUS
@@ -7332,6 +7953,19 @@ terms:
     book_definitions:
       SSD: Testing by feeding large numbers of generated, often malformed inputs to find crashes and unexpected
         behaviour.
+  gap-analysis:
+    term: Gap analysis
+    definition: A comparison of baseline and target architectures that identifies what must be added, changed
+      or removed.
+    source: book:EA:16.2.1
+    areas:
+    - architecture
+    example:
+      source: book:EA:16.2.1
+      text: Comparing four order capture applications with a target of two surfaced 18 interfaces to retire
+        and a change of system of record for returns.
+    note: Compares baseline and target per layer; the gaps become work packages.
+    reviewed: 2026-12-29
   gateway:
     term: Gateway
     definition: The shared service through which uses reach models, with identity, limits, protection,
@@ -7602,6 +8236,8 @@ terms:
     - control
     reviewed: 2026-12-28
     book_definitions:
+      EA: A mandatory rule expressed as an automated check or constraint that keeps teams within agreed limits
+        without a manual review.
       SA: The repeatable, usually automated, control that makes the standard observable in everyday delivery.
       SSD: A control that keeps teams within safe limits while letting them move fast, often automated.
       SEC: A preventive or detective control built into a platform, such as an organization policy in a landing
@@ -8297,6 +8933,8 @@ terms:
     - governance-compliance
     - cloud-infrastructure
     book_definitions:
+      EA: The maximum level of disruption to an important business service that an organization will accept,
+        expressed as time or volume.
       SEC: The maximum tolerable disruption to an important business service, expressed as time or volume.
   important-business-service:
     term: Important business service
@@ -8307,6 +8945,9 @@ terms:
     - security
     - governance-compliance
     note: Each has an impact tolerance that recovery is designed and tested against.
+    book_definitions:
+      EA: A service provided to external users whose disruption could cause intolerable harm to customers, the
+        market or the firm.
   impossible-travel:
     term: Impossible travel
     definition: Sign-ins from locations too far apart for the time between them, a signal of credential
@@ -8669,6 +9310,15 @@ terms:
     not_confused_with:
     - domain-event
     reviewed: 2026-12-29
+  integration-management-office:
+    term: Integration management office
+    definition: The temporary team that plans, coordinates and tracks the integration of an acquired business
+      across functions until the end state is reached.
+    source: book:EA:19.3.7
+    areas:
+    - architecture
+    note: The temporary office that runs an acquisition integration across functions.
+    reviewed: 2026-12-29
   integration-security:
     term: Integration security
     definition: The controls that protect each crossing of a trust boundary.
@@ -8870,6 +9520,15 @@ terms:
     - architecture
     note: Publishes standards alone or jointly with IEC and IEEE.
     reviewed: 2026-12-29
+  iso-iec-38500:
+    term: ISO/IEC 38500
+    definition: The international standard for the governance of IT for the organization.
+    source: book:EA:4.1.1
+    areas:
+    - architecture
+    - governance-compliance
+    note: 'Principles for the governance of IT by the governing body: evaluate, direct and monitor.'
+    reviewed: 2026-12-29
   iso-iec-ieee-42010:
     term: ISO/IEC/IEEE 42010
     definition: 'What an architecture description should contain: identified stakeholders and their concerns,
@@ -8880,6 +9539,9 @@ terms:
     - architecture
     note: Defines what a description contains, not how it is laid out; arc42 supplies the outline.
     reviewed: 2026-12-29
+    book_definitions:
+      EA: 'The international standard for architecture description: stakeholders, concerns, viewpoints, views
+        and correspondences.'
   isolated-recovery-environment:
     term: Isolated recovery environment
     definition: A separate domain, with its own identity and network, where clean copies are kept and services can be rebuilt after an attack.
@@ -8901,6 +9563,19 @@ terms:
     - containment
     note: Keeps the response tooling connected, so investigation can continue.
     reviewed: 2026-12-29
+  it4it:
+    term: IT4IT
+    definition: An Open Group reference architecture for managing the business of IT as a value chain.
+    source: book:EA:4.3.1
+    areas:
+    - architecture
+    - governance-compliance
+    example:
+      source: book:EA:4.3.1
+      text: Mapping eleven technology management tools to IT4IT showed that the portfolio tool and team
+        backlogs shared no identifier.
+    note: The Open Group reference architecture for managing the business of technology.
+    reviewed: 2026-12-29
   itil:
     term: ITIL
     definition: A framework of IT and digital service-management practices, including change enablement.
@@ -8909,6 +9584,8 @@ terms:
     - architecture
     note: Its change enablement practice allows standard, normal and emergency changes.
     reviewed: 2026-12-29
+    book_definitions:
+      EA: A framework of service management practices organized around a service value system.
   json-acronym:
     term: JSON
     definition: JavaScript Object Notation
@@ -9093,6 +9770,8 @@ terms:
     - cloud-infrastructure
     - security
     book_definitions:
+      EA: A pre-configured cloud environment with identity, network, logging, security and tagging controls
+        into which workloads are deployed.
       SA: 'The governed foundation for workloads: account or subscription hierarchy, identity, network, policy,
         logging, budgets and deployment baselines, established before workloads proliferate.'
       SEC: The pre-configured cloud foundation of accounts, networks, identity, logging and guardrails into
@@ -9216,6 +9895,20 @@ terms:
       text: The outbox relay and the nightly payment reconciliation run under leader election through a
         lease in the database.
     note: Picks one instance to do singleton work; pair it with fencing tokens.
+    reviewed: 2026-12-29
+  lean-portfolio-management:
+    term: Lean portfolio management
+    definition: A portfolio approach that funds value streams, limits work in progress and decides with
+      lightweight business cases.
+    source: book:EA:4.4.2
+    areas:
+    - architecture
+    example:
+      source: book:EA:4.4.2
+      text: The Order Orchestration improvement became an enabler epic with a lean business case in the
+        commerce portfolio.
+    note: Funds value streams instead of projects and limits work in progress; architecture enters through
+      enablers and guardrails.
     reviewed: 2026-12-29
   least-privilege:
     term: 'Least privilege'
@@ -9670,6 +10363,9 @@ terms:
     - data
     note: Resolves identity across systems; it does not make the hub authoritative for every attribute.
     reviewed: 2026-12-29
+    book_definitions:
+      EA: "Master data management: the disciplines and tools that keep shared business entities, such as product, customer and location,
+        consistent across systems."
   mean-time-to-contain:
     term: Mean time to contain
     definition: The average time from detection to containment; percentiles by severity are more informative.
@@ -9796,6 +10492,9 @@ terms:
     areas:
     - ai
     note: Used in the appendix to relate the practices of the book to each other.
+    book_definitions:
+      EA: A model of the types of elements and relationships that architecture models may contain, with their
+        attributes.
   metr-acronym:
     term: METR
     definition: An independent organization that evaluates AI systems
@@ -10246,6 +10945,16 @@ terms:
     - architecture
     note: One repository for many components; it needs code owners and build tooling that scale with it.
     reviewed: 2026-12-29
+  motivation-model:
+    term: Motivation model
+    definition: A model of drivers, assessments, goals, outcomes, principles and requirements that explains
+      why the architecture changes.
+    source: book:EA:7.2.1
+    areas:
+    - architecture
+    note: Drivers, assessments, goals, outcomes and requirements, linked so that each change traces to a
+      reason.
+    reviewed: 2026-12-29
   mpls-acronym:
     term: MPLS
     definition: Multiprotocol label switching
@@ -10262,6 +10971,19 @@ terms:
     - architecture
     - cloud-infrastructure
     note: Suits constrained devices and unreliable networks, with quality-of-service levels per message.
+    reviewed: 2026-12-29
+  msp:
+    term: MSP
+    definition: 'Managing Successful Programmes: a programme management framework organized around tranches
+      and benefits.'
+    source: book:EA:4.5.3
+    areas:
+    - architecture
+    example:
+      source: book:EA:4.5.3
+      text: The acquisition integration ran as an MSP programme with three tranches, each matching a transition
+        architecture.
+    note: Managing Successful Programmes, a programme management method with tranches, blueprints and benefits.
     reviewed: 2026-12-29
   mssp:
     term: MSSP
@@ -10382,6 +11104,14 @@ terms:
     - security
     - networking
     note: Admits devices to a segment by identity and posture, which matters where users share devices.
+  naf:
+    term: NAF
+    definition: NATO Architecture Framework.
+    source: book:EA:3.4.2
+    areas:
+    - architecture
+    note: The NATO architecture framework, a grid of viewpoints; cited as a defence example.
+    reviewed: 2026-12-29
   ndr:
     term: NDR
     definition: 'Network detection and response: detection based on network traffic and flow analysis.'
@@ -10740,6 +11470,18 @@ terms:
     - security
     broader:
     - vex
+  operating-model:
+    term: Operating model
+    definition: The way an enterprise organizes processes, data, technology and people to deliver value,
+      including the degree of integration and standardization.
+    source: book:EA:7.3.3
+    areas:
+    - architecture
+    example:
+      source: book:EA:7.3.3
+      text: 'The operating model was coordination: shared customer and order data with local store processes.'
+    note: In Ross, Weill and Robertson, the degree of business process integration and standardization.
+    reviewed: 2026-12-29
   operational-artifact:
     term: Operational artifact
     definition: The runbooks, playbooks, SLOs, dashboards, alert catalogs, deployment and rollback plans,
@@ -10761,6 +11503,17 @@ terms:
       text: The readiness review finds the runbook has no step for reconciling authorizations stuck in a
         pending state, so go-live is conditional on adding and rehearsing it.
     note: Proven by rehearsal; a runbook nobody has run is a draft.
+    reviewed: 2026-12-29
+  operational-resilience:
+    term: Operational resilience
+    definition: The ability of an organization to prevent, adapt to, respond to, recover from and learn
+      from operational disruption.
+    source: book:EA:15.6.1
+    areas:
+    - security
+    - governance-compliance
+    note: Set by important business services and impact tolerances, and tested with severe but plausible
+      scenarios.
     reviewed: 2026-12-29
   operational-security:
     term: Operational security
@@ -11134,6 +11887,8 @@ terms:
     - golden-path
     reviewed: 2026-12-29
     book_definitions:
+      EA: A supported, pre-approved way to build a common type of solution, with standards and controls built
+        in.
       SSD: A supported, opinionated path for a common engineering task that includes security controls by default.
   paw:
     term: PAW
@@ -11387,6 +12142,9 @@ terms:
         before setting its roadmap.
     note: Adoption is earned; mandates cover outcomes, not tools.
     reviewed: 2026-12-29
+    book_definitions:
+      EA: The management of an internal platform with a product owner, a roadmap, service levels and internal
+        customers.
   platform-engineering:
     term: Platform engineering
     definition: The discipline that offers reusable capabilities — pipelines, secrets, observability, service
@@ -11411,6 +12169,8 @@ terms:
     source: book:ECS:15.1.3
     areas:
     - cloud-infrastructure
+    book_definitions:
+      EA: A team that provides internal services that reduce the cognitive load of stream-aligned teams.
   plausible-error:
     term: Plausible error
     definition: An incorrect output that in form and tone cannot be distinguished from a correct one.
@@ -11478,6 +12238,8 @@ terms:
     - cloud-infrastructure
     - security
     book_definitions:
+      EA: The expression of policies and standards as machine-readable rules that are evaluated automatically
+        in pipelines and platforms.
       SA: Organizational rules expressed as versioned, tested code that the platform evaluates automatically.
       SSD: Expressing rules as code that engines evaluate automatically, with tests and versioning.
       SEC: Policies expressed in a machine-readable language, versioned, tested and enforced automatically.
@@ -11686,6 +12448,8 @@ terms:
         and a duplicate-delivery test.
     note: Each one has an owner and at least one guardrail, so it can be checked.
     reviewed: 2026-12-29
+    book_definitions:
+      EA: A durable, enterprise-wide rule with a rationale and implications that guides decisions.
   principle-conflict:
     term: Principle conflict
     definition: A principle conflict exists when two principles that are both accepted point to different
@@ -11844,6 +12608,19 @@ terms:
     - incident-management
     note: Removes underlying causes; incident management restores service first.
     reviewed: 2026-12-29
+  process-mining:
+    term: Process mining
+    definition: The analysis of event logs from information systems to discover and measure how processes
+      actually run.
+    source: book:EA:9.3.4
+    areas:
+    - architecture
+    example:
+      source: book:EA:9.3.4
+      text: Process mining on order and ERP event logs found that 14% of online orders needed a manual sourcing
+        correction.
+    note: Discovers and checks real process flows from event logs.
+    reviewed: 2026-12-29
   product-liability:
     term: Product liability
     definition: No-fault liability of a manufacturer for damage caused by a defective product, which under
@@ -11856,6 +12633,17 @@ terms:
       source: book:SSD:22.2.6
       text: Retention of release evidence for two products was extended from three years to eleven.
     note: No-fault liability, so evidence of how a release was made matters years later.
+    reviewed: 2026-12-29
+  product-orientation:
+    term: Product orientation
+    definition: Organizing and funding work around persistent products and teams rather than temporary projects.
+    source: book:EA:20.2.2
+    areas:
+    - architecture
+    example:
+      source: book:EA:20.2.2
+      text: The retailer moved three domains to a catalogue of 31 products linked to capabilities.
+    note: Long-lived teams own products and outcomes, funded continuously rather than by project.
     reviewed: 2026-12-29
   product-with-digital-elements:
     term: Product with digital elements
@@ -12603,6 +13391,16 @@ terms:
     areas:
     - networking
     - architecture
+  reference-model:
+    term: Reference model
+    definition: A generic, reusable model of a domain, such as processes, data or technology, adapted by
+      an enterprise as a starting point.
+    source: book:EA:4.7.4
+    areas:
+    - architecture
+    note: A generic model of a domain that an enterprise adapts and maps, keeping the version it started
+      from.
+    reviewed: 2026-12-29
   reference-security-architecture:
     term: Reference security architecture
     definition: A reusable design for a recurring type of system, with threats, controls and patterns.
@@ -13108,6 +13906,7 @@ terms:
     - residual-risk
     reviewed: 2026-12-28
     book_definitions:
+      EA: The amount and type of risk an organization is willing to pursue or retain to achieve its objectives.
       SEC: The amount and type of risk an organization is willing to take, expressed in terms that guide design.
   risk-based-prioritization:
     term: Risk-based prioritization
@@ -13346,6 +14145,19 @@ terms:
     - cloud-infrastructure
     note: The provider operates the application; configuration, data and identity stay with the customer.
     reviewed: 2026-12-29
+  saas-management:
+    term: SaaS management
+    definition: The governance of software-as-a-service subscriptions, including onboarding, identity, data,
+      cost and exit.
+    source: book:EA:11.5.1
+    areas:
+    - cloud-infrastructure
+    - architecture
+    example:
+      source: book:EA:11.5.1
+      text: Discovery from single sign-on and expense data found 63 SaaS subscriptions not in the inventory.
+    note: Keeps SaaS in the inventory with owners, contracts, data and exit terms.
+    reviewed: 2026-12-29
   sabsa:
     term: SABSA
     definition: A business-driven method for security architecture that derives controls from business attributes
@@ -13360,6 +14172,8 @@ terms:
         of nine to thirteen attributes.
     note: Can be applied to the services that matter most rather than to the whole estate.
     reviewed: 2026-12-29
+    book_definitions:
+      EA: 'Sherwood Applied Business Security Architecture: a business-driven framework for security architecture.'
   sad:
     term: SAD
     definition: 'Solution architecture description: the living description of a specific system or solution,
@@ -13383,6 +14197,8 @@ terms:
     - architecture
     note: Organizes delivery across many teams; it is not an architecture method.
     reviewed: 2026-12-29
+    book_definitions:
+      EA: 'Scaled Agile Framework: a framework for scaling agile delivery and portfolio management.'
   safe-state:
     term: Safe state
     definition: The condition in which a system causes no harm, even if it no longer fulfils its task.
@@ -14178,6 +14994,16 @@ terms:
     - security
     - ai
     - governance-compliance
+  shadow-it:
+    term: Shadow IT
+    definition: Technology acquired or built without the knowledge or approval of the IT function.
+    source: book:EA:11.5.2
+    areas:
+    - architecture
+    - security
+    note: Technology used without the knowledge of the technology function; discovered, then registered,
+      replaced or cancelled.
+    reviewed: 2026-12-29
   shadow-operation:
     term: Shadow operation
     definition: Processing of real requests by a new version without anyone seeing its results.
@@ -14518,6 +15344,9 @@ terms:
     areas:
     - cloud-infrastructure
     - architecture
+    book_definitions:
+      EA: A Green Software Foundation specification that expresses software emissions as a rate per functional
+        unit.
   software-composition-analysis:
     term: Composition analysis
     definition: 'Software composition analysis (SCA): identifying components in software and matching them
@@ -14903,6 +15732,9 @@ terms:
     - architecture
     note: Binding only through contract, regulation or policy; otherwise it is guidance.
     reviewed: 2026-12-29
+    book_definitions:
+      EA: A mandatory specification that implements a policy or principle, such as a technology, format or practice
+        to be used.
   standard-kit:
     term: Standard kit
     definition: The defined set of hardware, software and configuration installed in every site of a kind.
@@ -14924,6 +15756,8 @@ terms:
     areas:
     - cloud-infrastructure
     - architecture
+    book_definitions:
+      EA: The published list of technology and practice standards with their lifecycle status.
   state-machine:
     term: State machine
     definition: The permitted states of a case and the transitions between them, defined independently of
@@ -15031,6 +15865,8 @@ terms:
     note: Moves one capability at a time behind a routing façade, with parallel runs and reconciliation.
     reviewed: 2026-12-29
     book_definitions:
+      EA: Replacing a system incrementally by routing functions to new components until the old system can be
+        switched off.
       SW: Replacing a system incrementally by routing functionality to a new implementation piece by piece.
   stream-aligned-team:
     term: Stream-aligned team
@@ -15044,6 +15880,8 @@ terms:
         no longer need three teams.
     note: Owns a flow of change end to end; platform and enabling teams reduce its load.
     reviewed: 2026-12-29
+    book_definitions:
+      EA: A team aligned to a flow of work from a business domain or value stream, with end-to-end responsibility.
   stream-processing:
     term: Stream processing
     definition: Continuous computation over unbounded streams of events.
@@ -15358,6 +16196,20 @@ terms:
     - security
     note: Requested from registrars and hosts for fake shops and phishing sites.
     reviewed: 2026-12-29
+  target-architecture:
+    term: Target architecture
+    definition: A description of the future state of the architecture that the enterprise intends to reach.
+    source: book:EA:16.1.2
+    areas:
+    - architecture
+    example:
+      source: book:EA:16.1.2
+      text: A three-year strategic target at application level, reviewed yearly, plus segment targets reviewed
+        twice a year.
+    note: The intended future state; held at different levels of detail and revised as strategy changes.
+    not_confused_with:
+    - baseline-architecture
+    reviewed: 2026-12-29
   task-budget:
     term: Task budget
     definition: An amount for a whole assignment of an agent, across all runs, subagents and repetitions.
@@ -15391,6 +16243,9 @@ terms:
     - architecture
     note: Includes exit and parallel running; a comparison without them favors lock-in.
     reviewed: 2026-12-29
+    book_definitions:
+      EA: 'Total cost of ownership: all costs of acquiring, running, changing and retiring a capability or application
+        over its life.'
   tdd:
     term: TDD
     definition: 'Technical Design Document: the detailed design artifact; in testing contexts, test-driven
@@ -15412,6 +16267,8 @@ terms:
         owns the pricing engine.
     note: Four team types and three interaction modes for designing teams around flow.
     reviewed: 2026-12-29
+    book_definitions:
+      EA: An approach to organization design based on four team types and three interaction modes.
   technical-debt:
     term: Technical debt
     definition: The future cost or constraint created by a design choice.
@@ -15421,6 +16278,7 @@ terms:
     note: Recorded with interest and an owner; unrecorded debt is discovered as incidents.
     reviewed: 2026-12-29
     book_definitions:
+      EA: The future cost created by choices that speed delivery now but make later change harder.
       SW: The future cost of change caused by design or code choices that were expedient at the time.
   technological-sovereignty:
     term: Technological sovereignty
@@ -15435,6 +16293,31 @@ terms:
     source: book:ECS:21.1.2
     areas:
     - cloud-infrastructure
+  technology-radar:
+    term: Technology radar
+    definition: A visual catalogue of technologies classified in rings such as adopt, trial, assess and
+      hold.
+    source: book:EA:13.2.2
+    areas:
+    - architecture
+    example:
+      source: book:EA:13.2.2
+      text: The first radar had 68 entries from two workshops with the engineering community and was republished
+        every six months.
+    note: Shows technologies by ring (adopt, trial, assess, hold); it communicates the standards, it does
+      not replace them.
+    reviewed: 2026-12-29
+  technology-reference-model:
+    term: Technology reference model (TRM)
+    definition: A taxonomy of technology services and building blocks used to classify and govern technologies.
+    source: book:EA:13.1.1
+    areas:
+    - architecture
+    example:
+      source: book:EA:13.1.1
+      text: The TRM had eight top-level categories and 46 subcategories.
+    note: A taxonomy of technology services used to classify products and find overlaps.
+    reviewed: 2026-12-29
   telecom-expense-management:
     term: Telecom expense management
     definition: The tracking of invoices, inventories and usage of all telecom services.
@@ -15716,6 +16599,18 @@ terms:
       source: book:AIE:2.4.4
       text: 'METR''s estimate of November 2026: the length doubles about every 3.6 months, at 50% success.'
     reviewed: 2026-12-29
+  time-model:
+    term: TIME
+    definition: A portfolio classification into tolerate, invest, migrate and eliminate, based on business
+      and technical fit.
+    source: book:EA:11.2.3
+    areas:
+    - architecture
+    example:
+      source: book:EA:11.2.3
+      text: The TIME model gave 31 invest, 64 tolerate, 27 migrate and 28 eliminate.
+    note: Tolerate, invest, migrate, eliminate, set from business and technical fit.
+    reviewed: 2026-12-29
   timeline:
     term: Timeline
     definition: The ordered reconstruction of events in an incident, from first access to recovery.
@@ -15765,6 +16660,7 @@ terms:
     - architecture
     full_name: The Open Group Architecture Framework
     book_definitions:
+      EA: The Open Group's enterprise architecture framework, comprising the ADM, content and capability guidance.
       SA: 'The Open Group Architecture Framework: an enterprise architecture standard with concepts, governance
         guidance and the ADM.'
   toil:
@@ -15984,6 +16880,8 @@ terms:
     source: book:AIG:23.2.3
     areas:
     - architecture
+    book_definitions:
+      EA: A stable, valuable intermediate state between baseline and target architectures.
   transparency-log:
     term: Transparency log
     definition: An append-only public or private log of signatures or certificates that can be audited.
@@ -16083,6 +16981,16 @@ terms:
     areas:
     - security
     note: Owned by the platform team; teams call it rather than copy it.
+  tsa:
+    term: TSA
+    definition: 'Transitional service agreement: an agreement under which one party continues to provide
+      services to another for a period after a divestiture.'
+    source: book:EA:19.3.4
+    areas:
+    - architecture
+    note: Transition service agreement; the seller runs services for a carved-out business for a limited
+      period.
+    reviewed: 2026-12-29
   tuning:
     term: Tuning
     definition: The change of the parameters of a model with the enterprise's own examples.
@@ -16296,6 +17204,20 @@ terms:
       source: book:AIG:5.1.1
     note: A value stream follows a result for a customer; a process may be only one part of it.
     reviewed: 2026-12-28
+    book_definitions:
+      EA: An end-to-end set of value-adding stages that deliver a result to a customer or stakeholder.
+  value-stream-mapping:
+    term: Value stream mapping
+    definition: A lean technique for drawing the steps, delays and information flows of a value stream to
+      find waste.
+    source: book:EA:9.2.1
+    areas:
+    - architecture
+    example:
+      source: book:EA:9.2.1
+      text: The ship-from-store order took about 52 hours of lead time for 21 minutes of process time.
+    note: Maps lead time, process time and quality (%C&A) along a flow to find waste.
+    reviewed: 2026-12-29
   vdi-acronym:
     term: VDI
     definition: Virtual desktop infrastructure
@@ -16399,6 +17321,19 @@ terms:
     book_definitions:
       SW: Iterating with an AI tool from conversational requests without a specification, suited to prototypes
         and throwaway code.
+  viewpoint:
+    term: Viewpoint
+    definition: A specification of the conventions for constructing and using a view to address particular
+      stakeholder concerns.
+    source: book:EA:5.3.1
+    areas:
+    - architecture
+    example:
+      source: book:EA:5.3.1
+      text: Four core viewpoints were published on an internal portal, generated nightly from the repository.
+    note: The conventions for building views for a set of concerns (ISO/IEC/IEEE 42010); a view applies
+      a viewpoint.
+    reviewed: 2026-12-29
   virtual-desktop:
     term: Virtual desktop
     definition: 'A user''s desktop run in a data centre or cloud and streamed to any device.'
@@ -16525,6 +17460,19 @@ terms:
     reviewed: 2026-12-29
     book_definitions:
       SW: A minimal end-to-end implementation that exercises the main architectural elements.
+  wardley-map:
+    term: Wardley map
+    definition: A map of a value chain positioned by the evolution of each component, used to inform strategic
+      choices.
+    source: book:EA:7.4.1
+    areas:
+    - architecture
+    example:
+      source: book:EA:7.4.1
+      text: The value chain for reliable delivery placed order orchestration and stock visibility in the
+        custom-built stage.
+    note: Places components of a value chain on an evolution axis to decide what to build, buy or consume.
+    reviewed: 2026-12-29
   warm-alternative:
     term: Warm alternative
     definition: A second model that carries a small share of real traffic, so that a switch is possible
@@ -16610,6 +17558,17 @@ terms:
     - architecture
     - cloud-infrastructure
     note: Provider frameworks share similar pillars; the reviews produce risks, not certificates.
+    reviewed: 2026-12-29
+  work-package:
+    term: Work package
+    definition: A set of related changes grouped for planning and delivery on a roadmap.
+    source: book:EA:16.3.1
+    areas:
+    - architecture
+    example:
+      source: book:EA:16.3.1
+      text: The 22 order management gaps were grouped into five work packages.
+    note: A set of actions that closes gaps; work packages are sequenced into transition architectures.
     reviewed: 2026-12-29
   worked-example:
     term: Worked example
@@ -16762,6 +17721,8 @@ terms:
     - architecture
     note: A classification scheme for descriptions, not a method for producing them.
     reviewed: 2026-12-29
+    book_definitions:
+      EA: An ontology that classifies enterprise descriptions by perspective and interrogative.
   zero-touch-provisioning:
     term: Zero-touch provisioning
     definition: Automatic configuration of a new or replacement device when it is plugged in, without skilled staff on site.
@@ -16778,6 +17739,9 @@ terms:
     - security
     note: Verifies every request with identity and context; network location grants nothing.
     reviewed: 2026-12-29
+    book_definitions:
+      EA: A security model that grants no implicit trust based on network location and verifies every access
+        request.
   zero-trust-architecture:
     term: Zero trust architecture
     definition: An architecture in which no request is trusted because of its network location; each is
