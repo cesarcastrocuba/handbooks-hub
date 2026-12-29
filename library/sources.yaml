@@ -3386,11 +3386,6 @@ sources:
     citation: Mandiant, Google Threat Intelligence Group. "Defending vSphere from UNC3944". 23 July 2025.
     year: 2025
     title: Defending vSphere from UNC3944
-  mandiant-2025-m-trends-2025:
-    kind: report
-    citation: Mandiant. *M-Trends 2025*. Google Cloud, 2025.
-    year: 2025
-    title: M-Trends 2025
   mandiant-2026-m-trends-2026:
     kind: web
     citation: Mandiant. *M-Trends 2026*. Google Cloud, 2026.
@@ -5866,11 +5861,11 @@ sources:
     kind: documentation
     citation: 'Vendors of services, from their documentation: Datadog LLM Observability, LangSmith, MongoDB
       Atlas Vector Search, Oracle AI Vector Search, Pinecone, Weights & Biases Weave.'
-  verizon-2025-dbir:
+  verizon-2026-dbir:
     kind: report
-    citation: Verizon. *2025 Data Breach Investigations Report*. Verizon, 2025.
-    year: 2025
-    title: 2025 Data Breach Investigations Report
+    citation: Verizon. *2026 Data Breach Investigations Report*. Verizon, 2026.
+    year: 2026
+    title: 2026 Data Breach Investigations Report
   vernon-2013-implementing-domain-driven:
     kind: book
     citation: Vernon, V. *Implementing Domain-Driven Design*. Addison-Wesley, 2013.
