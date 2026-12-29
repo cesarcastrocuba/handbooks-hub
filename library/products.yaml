@@ -5834,6 +5834,8 @@ products:
     status: active
     aliases:
     - Vertex AI Search
+    - Agent Search in Gemini Enterprise Agent Platform
+    - Agent Search
   securiti:
     name: Securiti
     url: https://securiti.ai/
