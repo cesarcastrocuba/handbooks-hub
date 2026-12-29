@@ -436,6 +436,42 @@
         "title": "Architecture trilogy",
         "position": 2
       }
+    },
+    {
+      "id": "enterprise-cloud-strategy-handbook",
+      "slug": "enterprise-cloud-strategy-handbook",
+      "title": "Enterprise Cloud Strategy Handbook",
+      "summary": "A vendor-neutral guide to cloud, infrastructure and networks at enterprise level: sourcing and contracts, placement, data centres, edge, enterprise networks, landing zones, sovereignty, exit, resilience and AI capacity.",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-enterprise-cloud-strategy/",
+      "github_edition": "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/read/README.md",
+      "categories": [
+        "architecture"
+      ],
+      "status": "published",
+      "latest_release": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "url": "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/releases/tag/v1.0.0",
+        "published_at": "2026-12-29",
+        "manifest_url": "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/releases/download/v1.0.0/publication-manifest.json",
+        "checksums_url": "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/releases/download/v1.0.0/SHA256SUMS.txt",
+        "assets": {
+          "pdf": "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/releases/download/v1.0.0/book.pdf",
+          "html": "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/releases/download/v1.0.0/book-html.zip",
+          "docx": "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/releases/download/v1.0.0/book.docx",
+          "epub": "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/releases/download/v1.0.0/book.epub",
+          "markdown": "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/releases/download/v1.0.0/book.md",
+          "source": "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/releases/download/v1.0.0/book-source.zip"
+        }
+      },
+      "authors": [
+        "Franz César Castro Cuba"
+      ],
+      "series": {
+        "id": "cloud",
+        "title": "Cloud trilogy",
+        "position": 1
+      }
     }
   ],
   "case_sites": [
@@ -604,6 +640,20 @@
         "version": "1.6.2",
         "tag": "v1.6.2",
         "url": "https://github.com/cesarcastrocuba/docforge-solutions-architecture/releases/tag/v1.6.2",
+        "published_at": "2026-12-29"
+      }
+    },
+    {
+      "slug": "docforge-enterprise-cloud-strategy",
+      "title": "Enterprise cloud strategy cases",
+      "companion_of": "enterprise-cloud-strategy-handbook",
+      "site_url": "https://cesarcastrocuba.github.io/docforge-enterprise-cloud-strategy/",
+      "repository": "https://github.com/cesarcastrocuba/docforge-enterprise-cloud-strategy",
+      "status": "published",
+      "latest_release": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "url": "https://github.com/cesarcastrocuba/docforge-enterprise-cloud-strategy/releases/tag/v1.0.0",
         "published_at": "2026-12-29"
       }
     }

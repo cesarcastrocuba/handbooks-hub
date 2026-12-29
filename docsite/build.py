@@ -128,7 +128,7 @@ def _position(book: dict[str, Any]) -> int:
     return int((book.get("series") or {}).get("position", 99))
 
 
-SERIES_ORDER = {"architecture": 1, "security": 2, "ai": 3, "data": 4}
+SERIES_ORDER = {"architecture": 1, "security": 2, "ai": 3, "data": 4, "cloud": 5}
 """The order of the series on the shelves: the architecture trilogy first, as in the library."""
 
 
