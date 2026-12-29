@@ -1285,3 +1285,521 @@ products:
     licence: 'proprietary'
     status: active
     reviewed: 2026-12-29
+  aws-elastic-load-balancing:
+    name: 'Elastic Load Balancing'
+    url: https://aws.amazon.com/elasticloadbalancing/
+    category: load-balancer
+    licence: 'proprietary service'
+    status: active
+    reviewed: 2026-12-29
+  azure-load-balancer:
+    name: 'Azure Load Balancer'
+    url: https://learn.microsoft.com/azure/load-balancer/
+    category: load-balancer
+    licence: 'proprietary service'
+    status: active
+    reviewed: 2026-12-29
+  azure-application-gateway:
+    name: 'Azure Application Gateway'
+    url: https://learn.microsoft.com/azure/application-gateway/
+    category: load-balancer
+    licence: 'proprietary service'
+    status: active
+    reviewed: 2026-12-29
+  google-cloud-load-balancing:
+    name: 'Cloud Load Balancing'
+    url: https://cloud.google.com/load-balancing
+    category: load-balancer
+    licence: 'proprietary service'
+    status: active
+    reviewed: 2026-12-29
+  aws-global-accelerator:
+    name: 'AWS Global Accelerator'
+    url: https://aws.amazon.com/global-accelerator/
+    category: global-entry
+    licence: 'proprietary service'
+    status: active
+    reviewed: 2026-12-29
+  azure-front-door:
+    name: 'Azure Front Door'
+    url: https://learn.microsoft.com/azure/frontdoor/
+    category: global-entry
+    licence: 'proprietary service'
+    status: active
+    reviewed: 2026-12-29
+  envoy-gateway:
+    name: 'Envoy Gateway'
+    url: https://gateway.envoyproxy.io/
+    category: gateway-api
+    licence: 'Apache-2.0'
+    status: active
+    reviewed: 2026-12-29
+  istio:
+    name: 'Istio'
+    url: https://istio.io/
+    category: service-mesh
+    licence: 'Apache-2.0'
+    status: active
+    reviewed: 2026-12-29
+  nginx-gateway-fabric:
+    name: 'NGINX Gateway Fabric'
+    url: https://docs.nginx.com/nginx-gateway-fabric/
+    category: gateway-api
+    licence: 'Apache-2.0'
+    status: active
+    reviewed: 2026-12-29
+  traefik:
+    name: 'Traefik Proxy'
+    url: https://doc.traefik.io/traefik/
+    category: gateway-api
+    licence: 'MIT'
+    status: active
+    reviewed: 2026-12-29
+  amazon-api-gateway:
+    name: 'Amazon API Gateway'
+    url: https://aws.amazon.com/api-gateway/
+    category: api-gateway
+    licence: 'proprietary service'
+    status: active
+    reviewed: 2026-12-29
+  apigee:
+    name: 'Apigee'
+    url: https://cloud.google.com/apigee
+    category: api-gateway
+    licence: 'proprietary service'
+    status: active
+    reviewed: 2026-12-29
+  azure-api-management:
+    name: 'Azure API Management'
+    url: https://learn.microsoft.com/azure/api-management/
+    category: api-gateway
+    licence: 'proprietary service'
+    status: active
+    reviewed: 2026-12-29
+  kong-gateway:
+    name: 'Kong Gateway'
+    url: https://developer.konghq.com/gateway/
+    category: api-gateway
+    licence: 'Apache-2.0 core; enterprise editions are commercial'
+    status: active
+    reviewed: 2026-12-29
+  akamai-cdn:
+    name: 'Akamai'
+    url: https://www.akamai.com/solutions/content-delivery-network
+    category: cdn
+    licence: 'proprietary service'
+    status: active
+    reviewed: 2026-12-29
+  amazon-cloudfront:
+    name: 'Amazon CloudFront'
+    url: https://aws.amazon.com/cloudfront/
+    category: cdn
+    licence: 'proprietary service'
+    status: active
+    reviewed: 2026-12-29
+  google-cloud-cdn:
+    name: 'Cloud CDN'
+    url: https://cloud.google.com/cdn
+    category: cdn
+    licence: 'proprietary service'
+    status: active
+    reviewed: 2026-12-29
+  cloudflare-application-services:
+    name: 'Cloudflare'
+    url: https://www.cloudflare.com/application-services/
+    category: cdn
+    licence: 'proprietary service'
+    status: active
+    reviewed: 2026-12-29
+  fastly:
+    name: 'Fastly'
+    url: https://www.fastly.com/
+    category: cdn
+    licence: 'proprietary service'
+    status: active
+    reviewed: 2026-12-29
+  amazon-route-53:
+    name: 'Amazon Route 53'
+    url: https://aws.amazon.com/route53/
+    category: dns
+    licence: 'proprietary service'
+    status: active
+    reviewed: 2026-12-29
+  azure-dns:
+    name: 'Azure DNS'
+    url: https://learn.microsoft.com/azure/dns/
+    category: dns
+    licence: 'proprietary service'
+    status: active
+    reviewed: 2026-12-29
+  google-cloud-dns:
+    name: 'Cloud DNS'
+    url: https://cloud.google.com/dns
+    category: dns
+    licence: 'proprietary service'
+    status: active
+    reviewed: 2026-12-29
+  cloudflare-workers:
+    name: 'Cloudflare Workers'
+    url: https://developers.cloudflare.com/workers/
+    category: edge-compute
+    licence: 'proprietary service'
+    status: active
+    reviewed: 2026-12-29
+  cloudfront-functions:
+    name: 'CloudFront Functions'
+    url: https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/cloudfront-functions.html
+    category: edge-compute
+    licence: 'proprietary service'
+    status: active
+    reviewed: 2026-12-29
+  fastly-compute:
+    name: 'Fastly Compute'
+    url: https://www.fastly.com/products/edge-compute
+    category: edge-compute
+    licence: 'proprietary service'
+    status: active
+    reviewed: 2026-12-29
+  consul:
+    name: 'Consul'
+    url: https://developer.hashicorp.com/consul
+    category: service-mesh
+    licence: 'BUSL-1.1; enterprise editions are commercial'
+    status: active
+    reviewed: 2026-12-29
+  linkerd:
+    name: 'Linkerd'
+    url: https://linkerd.io/
+    category: service-mesh
+    licence: 'Apache-2.0; stable releases from Buoyant are commercial'
+    status: active
+    reviewed: 2026-12-29
+  calico:
+    name: 'Calico'
+    url: https://docs.tigera.io/calico/latest/about/
+    category: network-plugin
+    licence: 'Apache-2.0; enterprise editions are commercial'
+    status: active
+    reviewed: 2026-12-29
+  cilium:
+    name: 'Cilium'
+    url: https://cilium.io/
+    category: network-plugin
+    licence: 'Apache-2.0'
+    status: active
+    reviewed: 2026-12-29
+  aws-fault-injection-service:
+    name: 'AWS Fault Injection Service'
+    url: https://aws.amazon.com/fis/
+    category: failure-injection
+    licence: 'proprietary service'
+    status: active
+    reviewed: 2026-12-29
+  azure-chaos-studio:
+    name: 'Azure Chaos Studio'
+    url: https://learn.microsoft.com/azure/chaos-studio/
+    category: failure-injection
+    licence: 'proprietary service'
+    status: active
+    reviewed: 2026-12-29
+  chaos-mesh:
+    name: 'Chaos Mesh'
+    url: https://chaos-mesh.org/
+    category: failure-injection
+    licence: 'Apache-2.0'
+    status: active
+    reviewed: 2026-12-29
+  litmuschaos:
+    name: 'LitmusChaos'
+    url: https://litmuschaos.io/
+    category: failure-injection
+    licence: 'Apache-2.0'
+    status: active
+    reviewed: 2026-12-29
+  aws-elastic-disaster-recovery:
+    name: 'AWS Elastic Disaster Recovery'
+    url: https://aws.amazon.com/disaster-recovery/
+    category: disaster-recovery
+    licence: 'proprietary service'
+    status: active
+    reviewed: 2026-12-29
+  azure-site-recovery:
+    name: 'Azure Site Recovery'
+    url: https://learn.microsoft.com/azure/site-recovery/
+    category: disaster-recovery
+    licence: 'proprietary service'
+    status: active
+    reviewed: 2026-12-29
+  google-backup-and-dr:
+    name: 'Backup and DR Service'
+    url: https://cloud.google.com/backup-disaster-recovery
+    category: disaster-recovery
+    licence: 'proprietary service'
+    status: active
+    reviewed: 2026-12-29
+  velero:
+    name: 'Velero'
+    url: https://velero.io/
+    category: kubernetes-backup
+    licence: 'Apache-2.0'
+    status: active
+    reviewed: 2026-12-29
+  veeam-kasten:
+    name: 'Veeam Kasten'
+    url: https://www.veeam.com/products/cloud/kubernetes-data-protection.html
+    category: kubernetes-backup
+    licence: 'proprietary; free edition with limits'
+    status: active
+    reviewed: 2026-12-29
+  kubernetes-cluster-autoscaler:
+    name: 'Cluster Autoscaler'
+    url: https://github.com/kubernetes/autoscaler
+    category: autoscaling
+    licence: 'Apache-2.0'
+    status: active
+    reviewed: 2026-12-29
+  karpenter:
+    name: 'Karpenter'
+    url: https://karpenter.sh/
+    category: autoscaling
+    licence: 'Apache-2.0'
+    status: active
+    reviewed: 2026-12-29
+  keda:
+    name: 'KEDA'
+    url: https://keda.sh/
+    category: autoscaling
+    licence: 'Apache-2.0'
+    status: active
+    reviewed: 2026-12-29
+  apache-jmeter:
+    name: 'Apache JMeter'
+    url: https://jmeter.apache.org/
+    category: load-testing
+    licence: 'Apache-2.0'
+    status: active
+    reviewed: 2026-12-29
+  grafana-k6:
+    name: 'Grafana k6'
+    url: https://grafana.com/docs/k6/latest/
+    category: load-testing
+    licence: 'AGPL-3.0; cloud service is commercial'
+    status: active
+    reviewed: 2026-12-29
+  locust:
+    name: 'Locust'
+    url: https://locust.io/
+    category: load-testing
+    licence: 'MIT'
+    status: active
+    reviewed: 2026-12-29
+  opentelemetry-collector:
+    name: 'OpenTelemetry Collector'
+    url: https://opentelemetry.io/docs/collector/
+    category: telemetry
+    licence: 'Apache-2.0'
+    status: active
+    reviewed: 2026-12-29
+  prometheus:
+    name: 'Prometheus'
+    url: https://prometheus.io/
+    category: telemetry
+    licence: 'Apache-2.0'
+    status: active
+    reviewed: 2026-12-29
+  amazon-cloudwatch:
+    name: 'Amazon CloudWatch'
+    url: https://aws.amazon.com/cloudwatch/
+    category: observability
+    licence: 'proprietary service'
+    status: active
+    reviewed: 2026-12-29
+  azure-monitor:
+    name: 'Azure Monitor'
+    url: https://learn.microsoft.com/azure/azure-monitor/
+    category: observability
+    licence: 'proprietary service'
+    status: active
+    reviewed: 2026-12-29
+  datadog:
+    name: 'Datadog'
+    url: https://www.datadoghq.com/
+    category: observability
+    licence: 'proprietary service'
+    status: active
+    reviewed: 2026-12-29
+  dynatrace:
+    name: 'Dynatrace'
+    url: https://www.dynatrace.com/
+    category: observability
+    licence: 'proprietary service'
+    status: active
+    reviewed: 2026-12-29
+  google-cloud-observability:
+    name: 'Google Cloud Observability'
+    url: https://cloud.google.com/products/observability
+    category: observability
+    licence: 'proprietary service'
+    status: active
+    reviewed: 2026-12-29
+  grafana-cloud:
+    name: 'Grafana Cloud'
+    url: https://grafana.com/products/cloud/
+    category: observability
+    licence: 'proprietary service; Grafana is AGPL-3.0'
+    status: active
+    reviewed: 2026-12-29
+  aws-cost-explorer:
+    name: 'AWS Cost Explorer'
+    url: https://aws.amazon.com/aws-cost-management/aws-cost-explorer/
+    category: cost-management
+    licence: 'proprietary service'
+    status: active
+    reviewed: 2026-12-29
+  microsoft-cost-management:
+    name: 'Microsoft Cost Management'
+    url: https://learn.microsoft.com/azure/cost-management-billing/
+    category: cost-management
+    licence: 'proprietary service'
+    status: active
+    reviewed: 2026-12-29
+  google-cloud-billing:
+    name: 'Google Cloud Billing reports'
+    url: https://cloud.google.com/billing/docs/reports
+    category: cost-management
+    licence: 'proprietary service'
+    status: active
+    reviewed: 2026-12-29
+  kubecost:
+    name: 'Kubecost'
+    url: https://www.ibm.com/products/kubecost
+    category: cost-management
+    licence: 'proprietary; free tier available'
+    status: active
+    reviewed: 2026-12-29
+  opencost:
+    name: 'OpenCost'
+    url: https://opencost.io/
+    category: cost-management
+    licence: 'Apache-2.0'
+    status: active
+    reviewed: 2026-12-29
+  infracost:
+    name: 'Infracost'
+    url: https://www.infracost.io/
+    category: cost-management
+    licence: 'Apache-2.0 CLI; cloud service is commercial'
+    status: active
+    reviewed: 2026-12-29
+  aws-kms:
+    name: 'AWS Key Management Service'
+    url: https://aws.amazon.com/kms/
+    category: key-management
+    licence: 'proprietary service'
+    status: active
+    reviewed: 2026-12-29
+  azure-key-vault:
+    name: 'Azure Key Vault'
+    url: https://learn.microsoft.com/azure/key-vault/
+    category: key-management
+    licence: 'proprietary service'
+    status: active
+    reviewed: 2026-12-29
+  google-cloud-kms:
+    name: 'Cloud KMS'
+    url: https://cloud.google.com/kms/docs
+    category: key-management
+    licence: 'proprietary service'
+    status: active
+    reviewed: 2026-12-29
+  aws-secrets-manager:
+    name: 'AWS Secrets Manager'
+    url: https://aws.amazon.com/secrets-manager/
+    category: secrets
+    licence: 'proprietary service'
+    status: active
+    reviewed: 2026-12-29
+  hashicorp-vault:
+    name: 'HashiCorp Vault'
+    url: https://developer.hashicorp.com/vault
+    category: secrets
+    licence: 'BUSL-1.1; enterprise editions are commercial'
+    status: active
+    reviewed: 2026-12-29
+  openbao:
+    name: 'OpenBao'
+    url: https://openbao.org/
+    category: secrets
+    licence: 'MPL-2.0'
+    status: active
+    reviewed: 2026-12-29
+  google-secret-manager:
+    name: 'Secret Manager'
+    url: https://cloud.google.com/secret-manager
+    category: secrets
+    licence: 'proprietary service'
+    status: active
+    reviewed: 2026-12-29
+  crossplane:
+    name: 'Crossplane'
+    url: https://www.crossplane.io/
+    category: infrastructure-code
+    licence: 'Apache-2.0'
+    status: active
+    reviewed: 2026-12-29
+  opentofu:
+    name: 'OpenTofu'
+    url: https://opentofu.org/
+    category: infrastructure-code
+    licence: 'MPL-2.0'
+    status: active
+    reviewed: 2026-12-29
+  pulumi:
+    name: 'Pulumi'
+    url: https://www.pulumi.com/
+    category: infrastructure-code
+    licence: 'Apache-2.0; cloud service is commercial'
+    status: active
+    reviewed: 2026-12-29
+  terraform:
+    name: 'Terraform'
+    url: https://developer.hashicorp.com/terraform
+    category: infrastructure-code
+    licence: 'BUSL-1.1; cloud service is commercial'
+    status: active
+    reviewed: 2026-12-29
+  apache-iceberg:
+    name: 'Apache Iceberg'
+    url: https://iceberg.apache.org/
+    category: table-format
+    licence: 'Apache-2.0'
+    status: active
+    reviewed: 2026-12-29
+  delta-lake:
+    name: 'Delta Lake'
+    url: https://delta.io/
+    category: table-format
+    licence: 'Apache-2.0'
+    status: active
+    reviewed: 2026-12-29
+  d2-lang:
+    name: 'D2'
+    url: https://d2lang.com/
+    category: diagrams-as-code
+    licence: 'MPL-2.0'
+    status: active
+    reviewed: 2026-12-29
+  plantuml:
+    name: 'PlantUML'
+    url: https://plantuml.com/
+    category: diagrams-as-code
+    licence: 'GPL-3.0 (other licences available)'
+    status: active
+    reviewed: 2026-12-29
+  structurizr:
+    name: 'Structurizr'
+    url: https://structurizr.com/
+    category: diagrams-as-code
+    licence: 'Apache-2.0 tooling; hosted service is commercial'
+    status: active
+    reviewed: 2026-12-29

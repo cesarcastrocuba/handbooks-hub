@@ -305,6 +305,13 @@ sources:
     citation: DORA. *State of AI-assisted Software Development*. Google Cloud, 2025.
     year: 2025
     title: State of AI-assisted Software Development
+  ebpf-io:
+    kind: web
+    citation: 'eBPF Foundation. *What is eBPF?* Consulted December 2026.'
+    label: 'ebpf.io'
+    year: 2026
+    title: 'What is eBPF?'
+    url: https://ebpf.io/what-is-ebpf/
   edpb-2020-guidelines-05-2020:
     kind: guideline
     citation: European Data Protection Board. *Guidelines 05/2020 on Consent under Regulation 2016/679*.
@@ -568,12 +575,26 @@ sources:
     kind: web
     citation: FinOps Foundation. *FinOps for AI*. FinOps Foundation working group material.
     title: FinOps for AI
+  finops-framework:
+    kind: framework
+    citation: 'FinOps Foundation. *FinOps Framework*. Consulted December 2026.'
+    label: 'FinOps Framework'
+    year: 2026
+    title: 'FinOps Framework'
+    url: https://www.finops.org/framework/
   fleck-2026-governing-ai-agents:
     kind: article
     citation: 'Fleck, A. "Governing AI agents at scale: Lessons from our journey at Microsoft". Microsoft
       Inside Track, 2026.'
     year: 2026
     title: 'Governing AI agents at scale: Lessons from our journey at Microsoft'
+  focus-specification:
+    kind: standard
+    citation: 'FinOps Foundation. *FinOps Open Cost and Usage Specification (FOCUS)*. Consulted December 2026.'
+    label: 'FOCUS'
+    year: 2026
+    title: 'FinOps Open Cost and Usage Specification (FOCUS)'
+    url: https://focus.finops.org/
   ford-2022-building-evolutionary-architectures:
     kind: book
     citation: Ford, N., Parsons, R., Kua, P. and Sadalage, P. *Building Evolutionary Architectures*. O'Reilly
@@ -658,6 +679,13 @@ sources:
       Law & Security Review*, 2022.
     year: 2022
     title: The Flaws of Policies Requiring Human Oversight of Government Algorithms
+  gregg-use-method:
+    kind: web
+    citation: 'Gregg, B. *The USE Method*. Consulted December 2026.'
+    label: 'Brendan Gregg'
+    year: 2026
+    title: 'The USE Method'
+    url: https://www.brendangregg.com/usemethod.html
   hammer-1990-reengineering-work-don:
     kind: article
     citation: 'Hammer, M. "Reengineering Work: Don''t Automate, Obliterate". *Harvard Business Review*,
@@ -777,6 +805,13 @@ sources:
     year: 2017
     title: 'Information Technology — IT Asset Management — Part 1: IT Asset Management Systems — Requirements'
     url: https://www.iso.org/standard/68531.html
+  iso-iec-19941:
+    kind: standard
+    citation: 'ISO/IEC 19941:2017. *Information Technology — Cloud Computing — Interoperability and Portability*.'
+    label: 'ISO/IEC 19941'
+    year: 1994
+    title: 'Information Technology — Cloud Computing — Interoperability and Portability'
+    url: https://www.iso.org/standard/66639.html
   iso-iec-20000-1:
     kind: standard
     citation: 'ISO/IEC 20000-1:2018. *Information Technology — Service Management — Part 1: Service Management System Requirements*.'
@@ -962,6 +997,13 @@ sources:
     title: Information technology — Artificial intelligence — AI system life cycle processes
     aliases:
     - ISO/IEC 5338
+  iso-iec-ieee-42010:
+    kind: standard
+    citation: 'ISO/IEC/IEEE 42010:2022. *Software, Systems and Enterprise — Architecture Description*.'
+    label: 'ISO/IEC/IEEE 42010'
+    year: 2010
+    title: 'Software, Systems and Enterprise — Architecture Description'
+    url: https://www.iso.org/standard/74393.html
   iso-iec-tr-24028:
     kind: standard
     citation: ISO/IEC TR 24028:2020. *Information technology — Artificial intelligence — Overview of trustworthiness
@@ -1025,6 +1067,13 @@ sources:
     year: 2026
     title: 'Kubernetes Documentation'
     url: https://kubernetes.io/docs/home/
+  kubernetes-gateway-api:
+    kind: web
+    citation: 'Kubernetes SIG Network. *Gateway API*. Consulted December 2026.'
+    label: 'Kubernetes Gateway API'
+    year: 2026
+    title: 'Gateway API'
+    url: https://gateway-api.sigs.k8s.io/
   lankhorst-2017-enterprise-architecture-work:
     kind: book
     citation: 'Lankhorst, M. et al. *Enterprise Architecture at Work: Modelling, Communication and Analysis*.
@@ -1193,6 +1242,13 @@ sources:
     year: 2011
     title: The NIST Definition of Cloud Computing
     url: https://csrc.nist.gov/pubs/sp/800/145/final
+  nist-sp-800-204a:
+    kind: standard
+    citation: 'Chandramouli, R. and Butcher, Z. *NIST SP 800-204A: Building Secure Microservices-based Applications Using Service-Mesh Architecture*. NIST, May 2020.'
+    label: 'NIST SP 800-204A'
+    year: 2020
+    title: 'NIST SP 800-204A: Building Secure Microservices-based Applications Using Service-Mesh Architecture'
+    url: https://csrc.nist.gov/pubs/sp/800/204/a/final
   nist-sp-800-207:
     kind: standard
     citation: 'Rose, S., Borchert, O., Mitchell, S. and Connelly, S. *Zero Trust Architecture*. NIST Special Publication 800-207. National Institute of Standards and Technology, 2020.'
@@ -1207,6 +1263,20 @@ sources:
     year: 2022
     title: Guide to a Secure Enterprise Network Landscape
     url: https://doi.org/10.6028/NIST.SP.800-215
+  nist-sp-800-34r1:
+    kind: standard
+    citation: 'Swanson, M. et al. *NIST SP 800-34 Rev. 1: Contingency Planning Guide for Federal Information Systems*. NIST, May 2010.'
+    label: 'NIST SP 800-34 Rev. 1'
+    year: 2010
+    title: 'NIST SP 800-34 Rev. 1: Contingency Planning Guide for Federal Information Systems'
+    url: https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final
+  nist-sp-800-57p1:
+    kind: standard
+    citation: 'Barker, E. *NIST SP 800-57 Part 1 Rev. 5: Recommendation for Key Management: Part 1 – General*. NIST, May 2020.'
+    label: 'NIST SP 800-57 Part 1'
+    year: 2020
+    title: 'NIST SP 800-57 Part 1 Rev. 5: Recommendation for Key Management: Part 1 – General'
+    url: https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final
   nygard-2011-documenting-architecture-decisions:
     kind: article
     citation: Nygard, M. "Documenting Architecture Decisions". Cognitect blog, 2011.
@@ -1343,6 +1413,13 @@ sources:
     year: 1918
     title: Address Allocation for Private Internets
     url: https://www.rfc-editor.org/rfc/rfc1918
+  rfc-4786:
+    kind: standard
+    citation: 'Abley, J. and Lindqvist, K. *RFC 4786: Operation of Anycast Services*. IETF, December 2006.'
+    label: 'RFC 4786'
+    year: 2006
+    title: 'RFC 4786: Operation of Anycast Services'
+    url: https://www.rfc-editor.org/rfc/rfc4786
   rfc-6598:
     kind: standard
     citation: 'Weil, J. et al. *IANA-Reserved IPv4 Prefix for Shared Address Space*. RFC 6598. IETF, 2012.'
@@ -1378,6 +1455,20 @@ sources:
     year: 2018
     title: 'A Network Virtualization Overlay Solution Using Ethernet VPN (EVPN)'
     url: https://www.rfc-editor.org/rfc/rfc8365
+  rfc-9110:
+    kind: standard
+    citation: 'Fielding, R., Nottingham, M. and Reschke, J. (eds.). *RFC 9110: HTTP Semantics*. IETF, June 2022.'
+    label: 'RFC 9110'
+    year: 2022
+    title: 'RFC 9110: HTTP Semantics'
+    url: https://www.rfc-editor.org/rfc/rfc9110
+  rfc-9111:
+    kind: standard
+    citation: 'Fielding, R., Nottingham, M. and Reschke, J. (eds.). *RFC 9111: HTTP Caching*. IETF, June 2022.'
+    label: 'RFC 9111'
+    year: 2022
+    title: 'RFC 9111: HTTP Caching'
+    url: https://www.rfc-editor.org/rfc/rfc9111
   rosenthal-2020-chaos-engineering-system:
     kind: book
     citation: 'Rosenthal, C. and Jones, N. *Chaos Engineering: System Resiliency in Practice*. O''Reilly
@@ -1426,6 +1517,13 @@ sources:
     year: 2024
     title: 'The AI Risk Repository: A Comprehensive Meta-Review, Database, and Taxonomy of Risks from
       Artificial Intelligence'
+  spiffe:
+    kind: web
+    citation: 'SPIFFE project. *Secure Production Identity Framework for Everyone (SPIFFE)*. Consulted December 2026.'
+    label: 'SPIFFE'
+    year: 2026
+    title: 'Secure Production Identity Framework for Everyone (SPIFFE)'
+    url: https://spiffe.io/docs/latest/spiffe-about/overview/
   state-of-california-2026-transparency-frontier-artificial:
     kind: law
     citation: State of California. *Transparency in Frontier Artificial Intelligence Act* (SB 53). Signed

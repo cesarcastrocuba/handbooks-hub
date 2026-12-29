@@ -224,6 +224,12 @@ terms:
     broader:
     - high-risk
     reviewed: 2026-12-28
+  anycast:
+    term: 'Anycast'
+    definition: 'A routing method in which the same address is announced from many locations, so that each user reaches the nearest one.'
+    source: book:CNA:13.2.1
+    areas:
+    - networking
   applicability-matrix:
     term: Applicability matrix
     definition: A table of rules that leads from facts about a use to duties, dates and controls.
@@ -247,6 +253,12 @@ terms:
     broader:
     - human-oversight
     reviewed: 2026-12-28
+  architecture-decision-record:
+    term: 'Architecture decision record'
+    definition: 'A document of one significant decision: its context, the options considered, the choice and its consequences (ADR).'
+    source: book:CNA:22.3.1
+    areas:
+    - architecture
   architecture-fitness-function:
     term: 'Architecture fitness function'
     definition: 'An automated check that measures how well a system meets a chosen architectural characteristic, with a threshold, an owner and a mode.'
@@ -280,6 +292,12 @@ terms:
     term: Autonomy
     definition: The ability of a workload to keep running at a site without a network connection to the centre.
     source: book:ECS:5.1.2
+    areas:
+    - cloud-infrastructure
+  autoscaling:
+    term: 'Autoscaling'
+    definition: 'The automatic adjustment of the number or size of instances according to load.'
+    source: book:CNA:17.2.1
     areas:
     - cloud-infrastructure
   availability-class:
@@ -325,6 +343,13 @@ terms:
     areas:
     - architecture
     full_name: Business Architecture Body of Knowledge
+  blast-radius:
+    term: 'Blast radius'
+    definition: 'The share of users, services or data affected when a component fails.'
+    source: book:CNA:15.1.4
+    areas:
+    - cloud-infrastructure
+    - architecture
   break-even-point:
     term: Break-even point
     definition: The rate of successful outcomes at which a use covers its cost.
@@ -374,6 +399,13 @@ terms:
     areas:
     - governance-compliance
     full_name: Council of Europe Treaty Series
+  change-data-capture:
+    term: 'Change data capture'
+    definition: 'The capture of changes from a database''s logs so that they can be applied to another system, keeping it current (CDC).'
+    source: book:CNA:20.3.2
+    areas:
+    - data
+    - cloud-infrastructure
   circularity:
     term: Circularity
     definition: Giving hardware a second life by reuse inside the enterprise, resale or refurbishment.
@@ -474,6 +506,13 @@ terms:
     source: book:AIG:21.2
     areas:
     - governance-compliance
+  content-delivery-network:
+    term: 'Content delivery network'
+    definition: 'A distributed set of edge caches that serve content to users from locations close to them (CDN).'
+    source: book:CNA:13.3.1
+    areas:
+    - networking
+    - cloud-infrastructure
   contract-register:
     term: Contract register
     definition: The list of every contract that pays for infrastructure, with supplier, scope, value and dates.
@@ -586,6 +625,13 @@ terms:
     areas:
     - governance-compliance
     - cloud-infrastructure
+  data-transfer-charge:
+    term: 'Data transfer charge'
+    definition: 'A fee for moving data between zones, regions, providers or the internet.'
+    source: book:CNA:18.3.1
+    areas:
+    - cloud-infrastructure
+    - networking
   decision-list:
     term: Decision list
     definition: A list of recurring decisions with one decider, the roles to be heard, a maximum time
@@ -606,6 +652,12 @@ terms:
     source: book:ECS:15.5.5
     areas:
     - governance-compliance
+  decommissioning:
+    term: 'Decommissioning'
+    definition: 'The planned removal of infrastructure, including its data, addresses, rules, records and contracts.'
+    source: book:CNA:23.2.1
+    areas:
+    - cloud-infrastructure
   dedicated-interconnect:
     term: Dedicated interconnect
     definition: 'A private physical or virtual link between the enterprise''s network and a cloud provider''s network, outside the public internet.'
@@ -649,6 +701,12 @@ terms:
     areas:
     - cloud-infrastructure
     - security
+  diagrams-as-code:
+    term: 'Diagrams as code'
+    definition: 'Diagrams described in text files that tools render, kept in version control.'
+    source: book:CNA:22.2.1
+    areas:
+    - architecture
   digital-sovereignty:
     term: Digital sovereignty
     definition: The ability to decide independently on data, systems and suppliers, even under legal or
@@ -706,6 +764,19 @@ terms:
     source: book:ECS:3.4.5
     areas:
     - governance-compliance
+  east-west-traffic:
+    term: 'East-west traffic'
+    definition: 'The traffic between services, workloads and data stores inside an environment, as opposed to traffic entering or leaving it.'
+    source: book:CNA:14.1.1
+    areas:
+    - networking
+  ebpf:
+    term: 'eBPF'
+    definition: 'A technology that runs sandboxed programs inside the operating system kernel, triggered by events such as network packets.'
+    source: book:CNA:14.3.1
+    areas:
+    - networking
+    - cloud-infrastructure
   edge:
     term: Edge
     definition: Places outside data centres and cloud regions where workloads run close to users, devices or sites.
@@ -747,6 +818,20 @@ terms:
     areas:
     - cloud-infrastructure
     - security
+  envelope-encryption:
+    term: 'Envelope encryption'
+    definition: 'The encryption of data with a data key, which is itself encrypted with a master key held in a key service.'
+    source: book:CNA:19.4.3
+    areas:
+    - security
+    - cloud-infrastructure
+  error-budget:
+    term: 'Error budget'
+    definition: 'The amount of unavailability an availability target allows in a period, used to balance reliability and change.'
+    source: book:CNA:15.5.5
+    areas:
+    - cloud-infrastructure
+    - architecture
   evaluation:
     term: Evaluation
     definition: Systematic testing of outputs against defined expectations, before release and in operation.
@@ -817,6 +902,13 @@ terms:
     areas:
     - architecture
     - ai
+  failure-domain:
+    term: 'Failure domain'
+    definition: 'A set of components that can fail together because they share a cause, such as power, software or an operator.'
+    source: book:CNA:15.1.1
+    areas:
+    - cloud-infrastructure
+    - architecture
   fallback:
     term: Fallback
     definition: The way in which work continues when an AI system is wrong, limited or absent.
@@ -911,6 +1003,13 @@ terms:
     not_confused_with:
     - guardrail
     reviewed: 2026-12-28
+  gateway-api:
+    term: 'Gateway API'
+    definition: 'A Kubernetes API for describing traffic entry and routing, with separate resources for the infrastructure, the gateway and the routes.'
+    source: book:CNA:12.3.2
+    areas:
+    - networking
+    - cloud-infrastructure
   gdpr-acronym:
     term: GDPR
     definition: General Data Protection Regulation
@@ -1220,6 +1319,13 @@ terms:
     areas:
     - cloud-infrastructure
     - architecture
+  least-privilege:
+    term: 'Least privilege'
+    definition: 'The principle that each identity has only the permissions needed for its tasks, for as long as it needs them.'
+    source: book:CNA:19.2.1
+    areas:
+    - security
+    - cloud-infrastructure
   licence-metric:
     term: Licence metric
     definition: The unit by which software is licensed, such as physical cores, virtual cores, sockets, hosts or users.
@@ -1231,6 +1337,13 @@ terms:
     definition: 'The status of a technology in the standards catalogue: emerging, preferred, allowed, contained or retired.'
     source: book:ECS:20.1.2
     areas:
+    - cloud-infrastructure
+  load-balancer:
+    term: 'Load balancer'
+    definition: 'A component that receives traffic on one address and distributes it across several backend instances.'
+    source: book:CNA:12.1.1
+    areas:
+    - networking
     - cloud-infrastructure
   local-internet-breakout:
     term: Local internet breakout
@@ -1386,6 +1499,13 @@ terms:
     areas:
     - networking
     - cloud-infrastructure
+  network-policy:
+    term: 'Network policy'
+    definition: 'A rule that allows or denies traffic between workloads based on labels, namespaces, identities or addresses.'
+    source: book:CNA:14.5.1
+    areas:
+    - networking
+    - security
   network-service:
     term: Network service
     definition: A function the network offers its users, such as site connectivity, cloud connectivity, internet access or remote access.
@@ -1687,6 +1807,13 @@ terms:
     - ai
     - data
     full_name: Retrieval-augmented generation
+  rate-limiting:
+    term: 'Rate limiting'
+    definition: 'The restriction of the number of requests a client, consumer or source can make in a period.'
+    source: book:CNA:12.5.1
+    areas:
+    - networking
+    - architecture
   re-evaluation:
     term: Re-evaluation
     definition: A renewed decision on whether a use is still acceptable and worth its cost.
@@ -1800,6 +1927,13 @@ terms:
     source: book:ECS:9.1.4
     areas:
     - cloud-infrastructure
+  replication-lag:
+    term: 'Replication lag'
+    definition: 'The delay between a write in the primary and its appearance in a replica.'
+    source: book:CNA:16.4.2
+    areas:
+    - data
+    - cloud-infrastructure
   reservation:
     term: Reservation
     definition: A commitment to capacity or hourly spend on a cloud service for one or three years, in exchange for a discount.
@@ -1840,6 +1974,12 @@ terms:
     not_confused_with:
     - prompt
     reviewed: 2026-12-28
+  rightsizing:
+    term: 'Rightsizing'
+    definition: 'The adjustment of the size and type of resources to match their measured use.'
+    source: book:CNA:18.4.1
+    areas:
+    - cloud-infrastructure
   risk-appetite:
     term: Risk appetite
     definition: The amount and type of risk that the governing body will accept in pursuit of its goals.
@@ -1874,6 +2014,13 @@ terms:
     not_confused_with:
     - high-risk
     reviewed: 2026-12-28
+  runbook:
+    term: 'Runbook'
+    definition: 'A documented procedure for an operational task or failure, with steps, decisions and commands.'
+    source: book:CNA:22.4.1
+    areas:
+    - cloud-infrastructure
+    - architecture
   sase:
     term: SASE
     definition: 'Secure access service edge: wide-area connectivity and security services delivered together from the cloud; its security part is the security service edge.'
@@ -1894,6 +2041,13 @@ terms:
     source: book:AIG:1.4.4
     areas:
     - architecture
+  service-mesh:
+    term: 'Service mesh'
+    definition: 'An infrastructure layer that handles service-to-service communication: identity, encryption, routing, retries and telemetry.'
+    source: book:CNA:14.2.1
+    areas:
+    - networking
+    - cloud-infrastructure
   service-quota:
     term: 'Service quota'
     definition: 'An adjustable limit that a cloud provider sets per account or region, such as compute cores or accelerators, raised on request.'
@@ -1915,6 +2069,13 @@ terms:
     areas:
     - cloud-infrastructure
     - security
+  software-carbon-intensity:
+    term: 'Software carbon intensity'
+    definition: 'The emissions of software expressed per unit of work, such as per order or per request (SCI).'
+    source: book:CNA:23.3.2
+    areas:
+    - cloud-infrastructure
+    - architecture
   solution-infrastructure-design:
     term: 'Solution infrastructure design'
     definition: 'The set of decisions on where a solution runs, how its parts connect and how it meets its quality targets.'
@@ -2033,6 +2194,13 @@ terms:
     areas:
     - networking
     - governance-compliance
+  telemetry-pipeline:
+    term: 'Telemetry pipeline'
+    definition: 'The components that collect metrics, logs and traces from sources, process them and send them to stores.'
+    source: book:CNA:17.5.1
+    areas:
+    - cloud-infrastructure
+    - architecture
   three-lines-model:
     term: Three lines model
     definition: The distinction between managing risk, supporting and challenging it, and assuring independently.
@@ -2155,6 +2323,20 @@ terms:
     source: book:AIG:16.4.3
     areas:
     - cloud-infrastructure
+  warm-standby:
+    term: 'Warm standby'
+    definition: 'A recovery topology that runs a smaller, working copy of a solution in the recovery region, scaled up at failover.'
+    source: book:CNA:16.2.3
+    areas:
+    - cloud-infrastructure
+    - architecture
+  web-application-firewall:
+    term: 'Web application firewall'
+    definition: 'A component that inspects HTTP requests and blocks those that match attack patterns or violate rules (WAF).'
+    source: book:CNA:13.4.1
+    areas:
+    - networking
+    - security
   well-architected-framework:
     term: 'Well-architected framework'
     definition: 'A provider''s structured guide of design principles, questions and practices for building good cloud solutions, organized in pillars.'
