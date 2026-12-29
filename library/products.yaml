@@ -4307,6 +4307,8 @@ products:
     category: event-streaming
     licence: proprietary service
     status: active
+    aliases:
+    - Amazon Kinesis Data Streams
   amazon-msk:
     name: Amazon MSK
     url: https://aws.amazon.com/msk/
@@ -4661,6 +4663,8 @@ products:
     category: event-streaming
     licence: proprietary service
     status: active
+    aliases:
+    - Google Cloud Managed Service for Apache Kafka
   mercurial:
     name: Mercurial
     url: https://www.mercurial-scm.org/
@@ -4743,6 +4747,8 @@ products:
     category: event-streaming
     licence: proprietary service
     status: active
+    aliases:
+    - Google Cloud Pub/Sub
   pulumi-neo:
     name: Pulumi Neo
     url: https://www.pulumi.com/product/neo/
@@ -4836,4 +4842,292 @@ products:
     url: https://cloud.google.com/iam/docs/workload-identity-federation
     category: workload-identity
     licence: proprietary service
+    status: active
+  activemq-artemis:
+    name: ActiveMQ Artemis
+    url: https://activemq.apache.org/components/artemis/
+    category: message-queues
+    licence: Apache-2.0
+    status: active
+    aliases:
+    - Apache ActiveMQ Artemis
+  amazon-sns:
+    name: Amazon SNS
+    url: https://aws.amazon.com/sns/
+    category: message-queues
+    licence: proprietary service
+    status: active
+    aliases:
+    - SNS
+  apache-pulsar:
+    name: Apache Pulsar
+    url: https://pulsar.apache.org/
+    category: event-streaming
+    licence: Apache-2.0
+    status: active
+  redpanda:
+    name: Redpanda
+    url: https://www.redpanda.com/
+    category: event-streaming
+    licence: Business Source License 1.1 and Redpanda Community License (source-available); commercial
+      enterprise features
+    status: active
+  confluent-cloud:
+    name: Confluent Cloud
+    url: https://www.confluent.io/confluent-cloud/
+    category: event-streaming
+    licence: proprietary service
+    status: active
+  nats:
+    name: NATS
+    url: https://nats.io/
+    category: message-queues
+    licence: Apache-2.0
+    status: active
+    aliases:
+    - NATS with JetStream
+    - JetStream
+  cadence-workflow:
+    name: Cadence
+    url: https://cadenceworkflow.io/
+    category: workflow-engines
+    licence: Apache-2.0
+    status: active
+  dbos:
+    name: DBOS
+    url: https://www.dbos.dev/
+    category: workflow-engines
+    licence: MIT
+    status: active
+  restate:
+    name: Restate
+    url: https://restate.dev/
+    category: workflow-engines
+    licence: Business Source License 1.1
+    status: active
+  restate-cloud:
+    name: Restate Cloud
+    url: https://restate.dev/cloud/
+    category: workflow-engines
+    licence: proprietary service
+    status: active
+  temporal:
+    name: Temporal
+    url: https://temporal.io/
+    category: workflow-engines
+    licence: MIT
+    status: active
+  temporal-cloud:
+    name: Temporal Cloud
+    url: https://temporal.io/cloud
+    category: workflow-engines
+    licence: proprietary service
+    status: active
+  google-cloud-workflows:
+    name: Google Cloud Workflows
+    url: https://cloud.google.com/workflows
+    category: workflow-engines
+    licence: proprietary service
+    status: active
+  azure-durable-functions:
+    name: Azure Durable Functions
+    url: https://learn.microsoft.com/en-us/azure/azure-functions/durable/durable-functions-overview
+    category: workflow-engines
+    licence: MIT (extension); Durable Task framework Apache-2.0; hosted service commercial
+    status: active
+    aliases:
+    - Durable Functions
+    - Durable Task framework
+  inngest:
+    name: Inngest
+    url: https://www.inngest.com/
+    category: workflow-engines
+    licence: Server Side Public License 1.0 with delayed Apache-2.0; hosted service commercial
+    status: active
+    aliases:
+    - hosted Inngest
+  camunda:
+    name: Camunda
+    url: https://camunda.com/
+    category: workflow-engines
+    licence: Camunda License 1.0 (source-available); hosted service commercial
+    status: active
+    aliases:
+    - Camunda SaaS
+  flowable:
+    name: Flowable
+    url: https://www.flowable.com/
+    category: workflow-engines
+    licence: Apache-2.0
+    status: active
+  angular:
+    name: Angular
+    url: https://angular.dev/
+    category: front-end-frameworks
+    licence: MIT
+    status: active
+  react:
+    name: React
+    url: https://react.dev/
+    category: front-end-frameworks
+    licence: MIT
+    status: active
+  nextjs:
+    name: Next.js
+    url: https://nextjs.org/
+    category: front-end-frameworks
+    licence: MIT
+    status: active
+  react-router:
+    name: React Router
+    url: https://reactrouter.com/
+    category: front-end-frameworks
+    licence: MIT
+    status: active
+    aliases:
+    - Remix
+  solid:
+    name: Solid
+    url: https://www.solidjs.com/
+    category: front-end-frameworks
+    licence: MIT
+    status: active
+    aliases:
+    - SolidJS
+  solidstart:
+    name: SolidStart
+    url: https://start.solidjs.com/
+    category: front-end-frameworks
+    licence: MIT
+    status: active
+  svelte:
+    name: Svelte
+    url: https://svelte.dev/
+    category: front-end-frameworks
+    licence: MIT
+    status: active
+  sveltekit:
+    name: SvelteKit
+    url: https://svelte.dev/docs/kit
+    category: front-end-frameworks
+    licence: MIT
+    status: active
+  vue:
+    name: Vue
+    url: https://vuejs.org/
+    category: front-end-frameworks
+    licence: MIT
+    status: active
+    aliases:
+    - Vue.js
+  nuxt:
+    name: Nuxt
+    url: https://nuxt.com/
+    category: front-end-frameworks
+    licence: MIT
+    status: active
+  astro:
+    name: Astro
+    url: https://astro.build/
+    category: front-end-frameworks
+    licence: MIT
+    status: active
+  automerge:
+    name: Automerge
+    url: https://automerge.org/
+    category: local-first
+    licence: MIT
+    status: active
+  yjs:
+    name: Yjs
+    url: https://yjs.dev/
+    category: local-first
+    licence: MIT
+    status: active
+  electricsql:
+    name: ElectricSQL
+    url: https://electric-sql.com/
+    category: local-first
+    licence: Apache-2.0
+    status: active
+  powersync:
+    name: PowerSync
+    url: https://www.powersync.com/
+    category: local-first
+    licence: Apache-2.0 (service); hosted service commercial
+    status: active
+  couchbase-lite:
+    name: Couchbase Lite
+    url: https://www.couchbase.com/products/lite/
+    category: local-first
+    licence: Business Source License 1.1 and other licences (source-available); commercial editions
+    status: active
+  realm:
+    name: Realm
+    url: https://github.com/realm/realm-core
+    category: local-first
+    licence: Apache-2.0
+    status: active
+  sqlite:
+    name: SQLite
+    url: https://sqlite.org/
+    category: databases
+    licence: public domain
+    status: active
+  azure-boards:
+    name: Azure Boards
+    url: https://azure.microsoft.com/en-us/products/devops/boards
+    category: work-tracking
+    licence: proprietary service
+    status: active
+  github-issues:
+    name: GitHub Issues
+    url: https://github.com/features/issues
+    category: work-tracking
+    licence: proprietary service
+    status: active
+    aliases:
+    - GitHub Issues and Projects
+    - GitHub Projects
+  jira:
+    name: Jira
+    url: https://www.atlassian.com/software/jira
+    category: work-tracking
+    licence: proprietary
+    status: active
+  linear:
+    name: Linear
+    url: https://linear.app/
+    category: work-tracking
+    licence: proprietary service
+    status: active
+  youtrack:
+    name: YouTrack
+    url: https://www.jetbrains.com/youtrack/
+    category: work-tracking
+    licence: proprietary
+    status: active
+  openproject:
+    name: OpenProject
+    url: https://www.openproject.org/
+    category: work-tracking
+    licence: GPL-3.0
+    status: active
+  plane:
+    name: Plane
+    url: https://plane.so/
+    category: work-tracking
+    licence: AGPL-3.0
+    status: active
+  redmine:
+    name: Redmine
+    url: https://www.redmine.org/
+    category: work-tracking
+    licence: GPL-2.0
+    status: active
+  taiga:
+    name: Taiga
+    url: https://taiga.io/
+    category: work-tracking
+    licence: MPL-2.0
     status: active

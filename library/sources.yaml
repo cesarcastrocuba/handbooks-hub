@@ -243,6 +243,12 @@ sources:
       2019.'
     year: 2019
     title: 'Software Engineering for Machine Learning: A Case Study'
+  anderson-2010-kanban-successful-evolutionary:
+    kind: book
+    citation: 'Anderson, D. J. *Kanban: Successful Evolutionary Change for Your Technology Business*.
+      Blue Hole Press, 2010.'
+    year: 2010
+    title: 'Kanban: Successful Evolutionary Change for Your Technology Business'
   ansari-2024-chronos-learning-language:
     kind: article
     citation: 'Ansari, A. F. et al. "Chronos: Learning the Language of Time Series". *Transactions on
@@ -337,6 +343,14 @@ sources:
     citation: Anthropic. "Programmatic tool calling". Claude Platform documentation, 2026.
     year: 2026
     title: Programmatic tool calling
+  arazzo-1-0:
+    kind: standard
+    citation: OpenAPI Initiative. *Arazzo Specification 1.0*. 2024.
+    year: 2024
+    title: Arazzo Specification 1.0
+    label: Arazzo 1.0
+    aliases:
+    - Arazzo
   archimate-3-2:
     kind: standard
     citation: The Open Group. *ArchiMate 3.2 Specification*. 2022.
@@ -374,6 +388,11 @@ sources:
     label: AsyncAPI
     aliases:
     - AsyncAPI Specification
+  atchison-2020-architecting-scale:
+    kind: book
+    citation: Atchison, L. *Architecting for Scale*, 2nd ed. O’Reilly, 2020.
+    year: 2020
+    title: Architecting for Scale
   atchison-2020-architecting-scale-how:
     kind: book
     citation: 'Atchison, L. *Architecting for Scale: How to Maintain High Availability and Manage Risk
@@ -509,6 +528,17 @@ sources:
     citation: 'Beck, K. *Test-Driven Development: By Example*. Addison-Wesley, 2002.'
     year: 2002
     title: 'Test-Driven Development: By Example'
+  beck-2004-extreme-programming-explained:
+    kind: book
+    citation: 'Beck, K. and Andres, C. *Extreme Programming Explained: Embrace Change*, 2nd ed. Addison-Wesley,
+      2004.'
+    year: 2004
+    title: 'Extreme Programming Explained: Embrace Change'
+  beck-2023-tidy-first:
+    kind: book
+    citation: Beck, K. *Tidy First?* O’Reilly, 2023. Recommended reading.
+    year: 2023
+    title: Tidy First?
   becker-2025-measuring-impact-early:
     kind: article
     citation: Becker, J. et al. "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer
@@ -543,6 +573,17 @@ sources:
     citation: Bellemare, A. *Building Event-Driven Microservices*. O’Reilly, 2020.
     year: 2020
     title: Building Event-Driven Microservices
+  bellemare-2023-building-event-driven:
+    kind: book
+    citation: Bellemare, A. *Building an Event-Driven Data Mesh*. O’Reilly, 2023.
+    year: 2023
+    title: Building an Event-Driven Data Mesh
+  bellemare-2025-building-event-driven:
+    kind: book
+    citation: Bellemare, A. *Building Event-Driven Microservices*, 2nd ed. O’Reilly, 2025. Recommended
+      reading.
+    year: 2025
+    title: Building Event-Driven Microservices
   bellotti-2021-kill-it-fire:
     kind: book
     citation: 'Bellotti, M. *Kill It with Fire: Manage Aging Computer Systems*. No Starch Press, 2021.'
@@ -558,6 +599,10 @@ sources:
     citation: Berenson, H. et al. “A Critique of ANSI SQL Isolation Levels.” Proceedings of ACM SIGMOD,
       1995.
     year: 1995
+  bernhardt-2012-boundaries:
+    kind: web
+    citation: Bernhardt, G. “Boundaries.” Conference talk, RubyConf, 2012.
+    year: 2012
   berryman-2025-prompt-engineering-llms:
     kind: book
     citation: Berryman, J. and Ziegler, A. *Prompt Engineering for LLMs*. O'Reilly Media, 2025.
@@ -630,6 +675,9 @@ sources:
       17 February 2026.
     year: 2026
     title: Harness Engineering — First Thoughts
+  bogard-vertical-slice-architecture:
+    kind: article
+    citation: Bogard, J. “Vertical Slice Architecture.” Blog article, jimmybogard.com.
   boin-2016-politics-crisis-management:
     kind: book
     citation: 'Boin, A., ''t Hart, P., Stern, E. and Sundelius, B. *The Politics of Crisis Management:
@@ -662,6 +710,11 @@ sources:
       Debt Reduction". *IEEE International Conference on Big Data*, 2017.'
     year: 2017
     title: 'The ML Test Score: A Rubric for ML Production Readiness and Technical Debt Reduction'
+  breshears-2009-art-concurrency:
+    kind: book
+    citation: Breshears, C. *The Art of Concurrency*. O’Reilly, 2009.
+    year: 2009
+    title: The Art of Concurrency
   bresnahan-1995-general-purpose-technologies:
     kind: article
     citation: 'Bresnahan, T. F. and Trajtenberg, M. "General purpose technologies: ''Engines of growth''?"
@@ -681,6 +734,12 @@ sources:
     kind: article
     citation: Brooker, M. "Timeouts, Retries, and Backoff with Jitter". Amazon Builders' Library.
     title: Timeouts, Retries, and Backoff with Jitter
+  brooks-1975-mythical-man-month:
+    kind: book
+    citation: 'Brooks, F. P., Jr. *The Mythical Man-Month: Essays on Software Engineering*. Addison-Wesley,
+      1975.'
+    year: 1975
+    title: 'The Mythical Man-Month: Essays on Software Engineering'
   brooks-1995-mythical-man-month:
     kind: book
     citation: Brooks, F. P. *The Mythical Man-Month*, anniversary ed. Addison-Wesley, 1995.
@@ -692,6 +751,13 @@ sources:
       Reprinted in *The Mythical Man-Month*, anniversary ed. Addison-Wesley, 1995.'
     year: 1995
     title: 'No Silver Bullet: Essence and Accidents of Software Engineering'
+  brown-2019-software-architecture-developers:
+    kind: book
+    citation: 'Brown, S. *Software Architecture for Developers, Volume 2: Visualise, Document and Explore
+      Your Software Architecture*. Leanpub, 2019.'
+    year: 2019
+    title: 'Software Architecture for Developers, Volume 2: Visualise, Document and Explore Your Software
+      Architecture'
   brown-2020-language-models-are:
     kind: article
     citation: Brown, T. B. et al. "Language Models Are Few-Shot Learners". *NeurIPS*, 2020.
@@ -745,6 +811,11 @@ sources:
     year: 2025
     title: 'Endoscopist Deskilling Risk after Exposure to Artificial Intelligence in Colonoscopy: A Multicentre,
       Observational Study'
+  burns-2018-designing-distributed-systems:
+    kind: book
+    citation: Burns, B. *Designing Distributed Systems*. O’Reilly, 2018.
+    year: 2018
+    title: Designing Distributed Systems
   burns-2018-managing-kubernetes-operating:
     kind: book
     citation: 'Burns, B. and Tracey, C. *Managing Kubernetes: Operating Kubernetes Clusters in the Real
@@ -757,6 +828,18 @@ sources:
       2509.22908, 2025.'
     year: 2025
     title: 'A benchmark for vericoding: formally verified program synthesis'
+  buschmann-1996-pattern-oriented-software:
+    kind: book
+    citation: 'Buschmann, F., Meunier, R., Rohnert, H., Sommerlad, P. and Stal, M. *Pattern-Oriented Software
+      Architecture, Volume 1: A System of Patterns*. Wiley, 1996.'
+    year: 1996
+    title: 'Pattern-Oriented Software Architecture, Volume 1: A System of Patterns'
+  buschmann-2007-pattern-oriented-software:
+    kind: book
+    citation: 'Buschmann, F., Henney, K. and Schmidt, D. C. *Pattern-Oriented Software Architecture, Volume
+      4: A Pattern Language for Distributed Computing*. Wiley, 2007.'
+    year: 2007
+    title: 'Pattern-Oriented Software Architecture, Volume 4: A Pattern Language for Distributed Computing'
   business-architecture-guild-business-architecture-body:
     kind: web
     citation: Business Architecture Guild. *A Guide to the Business Architecture Body of Knowledge (BIZBOK
@@ -795,6 +878,18 @@ sources:
     year: 2013
     title: The Diamond Model of Intrusion Analysis
     label: Diamond Model
+  campbell-2018-cognitive-complexity-new:
+    kind: article
+    citation: 'Campbell, G. A. *Cognitive Complexity: A New Way of Measuring Understandability*. SonarSource
+      white paper, 2018.'
+    year: 2018
+    title: 'Cognitive Complexity: A New Way of Measuring Understandability'
+  campesato-2024-large-language-models:
+    kind: book
+    citation: 'Campesato, O. *Large Language Models for Developers: A Prompt-Based Exploration*. Mercury
+      Learning and Information, 2024.'
+    year: 2024
+    title: 'Large Language Models for Developers: A Prompt-Based Exploration'
   carvey-2018-investigating-windows-systems:
     kind: book
     citation: Carvey, H. *Investigating Windows Systems*. Academic Press, 2018. Recommended acquisition.
@@ -895,6 +990,12 @@ sources:
       *EuroSys*, 2024.
     year: 2024
     title: Automatic Root Cause Analysis via Large Language Models for Cloud Incidents
+  chidamber-1994-ieee-transactions-software:
+    kind: article
+    citation: Chidamber, S. R. and Kemerer, C. F. “A Metrics Suite for Object Oriented Design.” *IEEE
+      Transactions on Software Engineering* 20(6), 1994, pp. 476–493.
+    year: 1994
+    title: IEEE Transactions on Software Engineering
   churilov-2026-range-shrinks-threat:
     kind: article
     citation: 'Churilov, A. "The Range Shrinks, the Threat Remains: Re-evaluating LLM Package Hallucinations
@@ -1090,6 +1191,12 @@ sources:
       Software Engineering Institute, Carnegie Mellon University, 2000.
     year: 2000
     title: Active Reviews for Intermediate Designs
+  clements-2002-documenting-software-architectures:
+    kind: book
+    citation: 'Clements, P. et al. *Documenting Software Architectures: Views and Beyond*. Addison-Wesley,
+      2002.'
+    year: 2002
+    title: 'Documenting Software Architectures: Views and Beyond'
   clements-2002-evaluating-software-architectures:
     kind: book
     citation: 'Clements, P., Kazman, R. and Klein, M. *Evaluating Software Architectures: Methods and
@@ -1141,6 +1248,12 @@ sources:
     citation: Cockburn, A. "Hexagonal Architecture". 2005.
     year: 2005
     title: Hexagonal Architecture
+  cockburn-2025-hexagonal-architecture-explained:
+    kind: book
+    citation: Cockburn, A. and Garrido de Paz, J. M. *Hexagonal Architecture Explained*. Self-published,
+      2025.
+    year: 2025
+    title: Hexagonal Architecture Explained
   cohn-2009-succeeding-agile:
     kind: book
     citation: Cohn, M. *Succeeding with Agile*. Addison-Wesley, 2009.
@@ -1340,6 +1453,11 @@ sources:
       Intelligence*. Harvard Business Review Press, 2023.'
     year: 2023
     title: 'All-in on AI: How Smart Companies Win Big with Artificial Intelligence'
+  davis-2019-cloud-native-patterns:
+    kind: book
+    citation: Davis, C. *Cloud Native Patterns*. Manning, 2019.
+    year: 2019
+    title: Cloud Native Patterns
   de-michele-2026-documentation-drift-ai:
     kind: article
     citation: De Michele, W. and Tantithamthavorn, K. "Documentation Drift in AI-Generated Pull Requests".
@@ -2079,6 +2197,11 @@ sources:
     year: 2020
     title: PSIRT Services Framework
     label: PSIRT Services Framework
+  flanders-2025-mastering-opentelemetry-observability:
+    kind: book
+    citation: Flanders, S. *Mastering OpenTelemetry and Observability*. Wiley, 2025.
+    year: 2025
+    title: Mastering OpenTelemetry and Observability
   fleck-2026-governing-ai-agents:
     kind: article
     citation: 'Fleck, A. "Governing AI agents at scale: Lessons from our journey at Microsoft". Microsoft
@@ -2134,6 +2257,16 @@ sources:
       People Leaders*. O''Reilly Media, 2024.'
     year: 2024
     title: 'Platform Engineering: A Guide for Technical, Product, and People Leaders'
+  fowler-1999-refactoring-improving-design:
+    kind: book
+    citation: 'Fowler, M. *Refactoring: Improving the Design of Existing Code*. Addison-Wesley, 1999.'
+    year: 1999
+    title: 'Refactoring: Improving the Design of Existing Code'
+  fowler-2002-patterns-enterprise-application:
+    kind: book
+    citation: Fowler, M. *Patterns of Enterprise Application Architecture*. Addison-Wesley, 2002.
+    year: 2002
+    title: Patterns of Enterprise Application Architecture
   fowler-2005-event-sourcing:
     kind: web
     citation: Fowler, M. “Event Sourcing.” martinfowler.com, 2005.
@@ -2184,6 +2317,17 @@ sources:
       2014.
     year: 2014
     title: A Survey on Concept Drift Adaptation
+  gamma-1994-design-patterns-elements:
+    kind: book
+    citation: 'Gamma, E., Helm, R., Johnson, R. and Vlissides, J. *Design Patterns: Elements of Reusable
+      Object-Oriented Software*. Addison-Wesley, 1994.'
+    year: 1994
+    title: 'Design Patterns: Elements of Reusable Object-Oriented Software'
+  gandhi-2023-head-first-software:
+    kind: book
+    citation: Gandhi, R., Richards, M. and Ford, N. *Head First Software Architecture*. O’Reilly, 2023.
+    year: 2023
+    title: Head First Software Architecture
   garcia-molina-1987-sagas:
     kind: article
     citation: Garcia-Molina, H. and Salem, K. "Sagas". *ACM SIGMOD*, 1987.
@@ -2345,6 +2489,11 @@ sources:
     year: 2023
     title: 'Not What You''ve Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect
       Prompt Injection'
+  grigorik-2013-high-performance-browser:
+    kind: book
+    citation: Grigorik, I. *High Performance Browser Networking*. O’Reilly, 2013.
+    year: 2013
+    title: High Performance Browser Networking
   gtig-2026-gtig-ai-threat:
     kind: article
     citation: 'Google Threat Intelligence Group. "GTIG AI Threat Tracker: Agentic Threat Activity Crosses
@@ -2409,6 +2558,11 @@ sources:
       2006.'
     year: 2006
     title: 'ADKAR: A Model for Change in Business, Government and Our Community'
+  hidalgo-2020-implementing-service-level:
+    kind: book
+    citation: Hidalgo, A. *Implementing Service Level Objectives*. O’Reilly, 2020. Recommended reading.
+    year: 2020
+    title: Implementing Service Level Objectives
   hinton-2015-distilling-knowledge-neural:
     kind: article
     citation: Hinton, G., Vinyals, O. and Dean, J. "Distilling the Knowledge in a Neural Network". arXiv
@@ -2453,6 +2607,11 @@ sources:
       2014.'
     year: 2014
     title: 'Safety-I and Safety-II: The Past and Future of Safety Management'
+  hombergs-2023-get-your-hands:
+    kind: book
+    citation: Hombergs, T. *Get Your Hands Dirty on Clean Architecture*, 2nd ed. Packt, 2023.
+    year: 2023
+    title: Get Your Hands Dirty on Clean Architecture
   hong-2024-metagpt-meta-programming:
     kind: article
     citation: 'Hong, S. et al. "MetaGPT: Meta Programming for a Multi-Agent Collaborative Framework".
@@ -2570,6 +2729,11 @@ sources:
     citation: IMDA and AI Verify Foundation. *Model AI Governance Framework for Generative AI*. 2024.
     year: 2024
     title: Model AI Governance Framework for Generative AI
+  ibryam-2019-kubernetes-patterns:
+    kind: book
+    citation: Ibryam, B. and Huß, R. *Kubernetes Patterns*. O’Reilly, 2019.
+    year: 2019
+    title: Kubernetes Patterns
   ict-scrm-2024-software-acquisition-guide:
     kind: guideline
     citation: 'ICT Supply Chain Risk Management Task Force. *Software Acquisition Guide for Government
@@ -3169,6 +3333,11 @@ sources:
     kind: web
     citation: Jackson, C. “Micro Frontends.” martinfowler.com, 2019.
     year: 2019
+  jacobson-2012-apis-strategy:
+    kind: book
+    citation: 'Jacobson, D., Brail, G. and Woods, D. *APIs: A Strategy Guide*. O’Reilly, 2012.'
+    year: 2012
+    title: 'APIs: A Strategy Guide'
   janca-2020-alice-bob-learn:
     kind: book
     citation: Janca, T. *Alice and Bob Learn Application Security*. Wiley, 2020.
@@ -3213,6 +3382,11 @@ sources:
     citation: Jones, A. "How Does Agentic Commerce Work?". Agentic AI Foundation, 2026.
     year: 2026
     title: How Does Agentic Commerce Work?
+  joshi-2023-patterns-distributed-systems:
+    kind: book
+    citation: Joshi, U. *Patterns of Distributed Systems*. Addison-Wesley, 2023. Recommended reading.
+    year: 2023
+    title: Patterns of Distributed Systems
   json-schema-2020-json-schema-media:
     kind: book
     citation: 'JSON Schema. *JSON Schema: A Media Type for Describing JSON Documents*, Draft 2020-12.'
@@ -3224,6 +3398,13 @@ sources:
     year: 2020
     title: JSON Schema Specification
     label: JSON Schema
+  kaiser-2025-architecture-flow-adaptive:
+    kind: book
+    citation: 'Kaiser, S. *Architecture for Flow: Adaptive Systems with Domain-Driven Design, Wardley
+      Mapping, and Team Topologies*. Addison-Wesley, 2025. Recommended reading.'
+    year: 2025
+    title: 'Architecture for Flow: Adaptive Systems with Domain-Driven Design, Wardley Mapping, and Team
+      Topologies'
   kaplan-1996-balanced-scorecard-translating:
     kind: book
     citation: 'Kaplan, R. S. and Norton, D. P. *The Balanced Scorecard: Translating Strategy into Action*.
@@ -3297,6 +3478,11 @@ sources:
       Pipelines". *ICLR*, 2024.'
     year: 2024
     title: 'DSPy: Compiling Declarative Language Model Calls into State-of-the-Art Pipelines'
+  khononov-2022-learning-domain-driven:
+    kind: book
+    citation: Khononov, V. *Learning Domain-Driven Design*. O’Reilly, 2022.
+    year: 2022
+    title: Learning Domain-Driven Design
   khononov-2024-balancing-coupling-software:
     kind: book
     citation: Khononov, V. *Balancing Coupling in Software Design*. Addison-Wesley, 2024.
@@ -3329,6 +3515,23 @@ sources:
       Applications". arXiv 2609.31288, 2026.'
     year: 2026
     title: 'When the Model Retires: An Empirical Study of LLM Migration in Open-Source Applications'
+  kircher-2004-pattern-oriented-software:
+    kind: book
+    citation: 'Kircher, M. and Jain, P. *Pattern-Oriented Software Architecture, Volume 3: Patterns for
+      Resource Management*. Wiley, 2004.'
+    year: 2004
+    title: 'Pattern-Oriented Software Architecture, Volume 3: Patterns for Resource Management'
+  kleppmann-2017-designing-data-intensive:
+    kind: book
+    citation: Kleppmann, M. *Designing Data-Intensive Applications*. O’Reilly, 2017.
+    year: 2017
+    title: Designing Data-Intensive Applications
+  kleppmann-2019-local-first-software:
+    kind: article
+    citation: 'Kleppmann, M., Wiggins, A., van Hardenberg, P. and McGranaghan, M. "Local-First Software:
+      You Own Your Data, in Spite of the Cloud". Onward! 2019.'
+    year: 2019
+    title: 'Local-First Software: You Own Your Data, in Spite of the Cloud'
   kleppmann-2026-designing-data-intensive:
     kind: book
     citation: Kleppmann, M. and Riccomini, C. *Designing Data-Intensive Applications*, 2nd ed. O'Reilly
@@ -3380,6 +3583,12 @@ sources:
       Shops*. Study for the European Parliament, PE 772.655, July 2026.
     year: 2026
     title: Online Fraud and Fake Web Shops
+  kreps-2015-i-heart-logs:
+    kind: book
+    citation: 'Kreps, J. *I Heart Logs: Event Data, Stream Processing, and Data Integration*. O’Reilly,
+      2015.'
+    year: 2015
+    title: 'I Heart Logs: Event Data, Stream Processing, and Data Integration'
   kreuzberger-2023-machine-learning-operations:
     kind: article
     citation: 'Kreuzberger, D., Kühl, N. and Hirschl, S. "Machine Learning Operations (MLOps): Overview,
@@ -3475,6 +3684,11 @@ sources:
       Controls in CloudFormation and CDK". AWS DevOps Blog, 9 December 2026.'
     year: 2026
     title: 'Guardrails for AI Agents: AWS Managed Proactive Controls in CloudFormation and CDK'
+  lauret-2025-design-web-apis:
+    kind: book
+    citation: Lauret, A. *The Design of Web APIs*, 2nd ed. Manning, 2025.
+    year: 2025
+    title: The Design of Web APIs
   lee-2004-trust-automation-designing:
     kind: article
     citation: 'Lee, J. D. and See, K. A. "Trust in Automation: Designing for Appropriate Reliance". *Human
@@ -3493,6 +3707,11 @@ sources:
       IEEE*, 1980.
     year: 1980
     title: Programs, Life Cycles, and Laws of Software Evolution
+  lemaire-2021-refactoring-scale:
+    kind: book
+    citation: Lemaire, M. *Refactoring at Scale*. O’Reilly, 2021.
+    year: 2021
+    title: Refactoring at Scale
   leveson-2011-engineering-safer-world:
     kind: book
     citation: 'Leveson, N. *Engineering a Safer World: Systems Thinking Applied to Safety*. MIT Press,
@@ -3742,6 +3961,10 @@ sources:
     citation: 'Hosting and delivery platforms, from their documentation: Atlassian Bitbucket, Azure DevOps
       (Azure Pipelines and Azure Repos), Buildkite, CircleCI, GitHub (Actions, Advanced Security, Copilot,
       secret scanning), GitLab, Jenkins.'
+  market-front-end-frameworks-sw:
+    kind: documentation
+    citation: 'Front-end frameworks: Angular, Astro, Next.js, Nuxt, React, React Router, Solid and SolidStart,
+      Svelte and SvelteKit, Vue.'
   market-iac-state-documentation:
     kind: documentation
     citation: HashiCorp and OpenTofu project documentation on sensitive values and state, as labelled
@@ -3752,6 +3975,16 @@ sources:
       AWS CloudFormation, AWS Infrastructure Composer, Bicep and its Visualizer and MCP server (Microsoft),
       Cloudcraft (Datadog), Lucid Cloud Accelerator and diagram to code, OpenTofu, Pulumi and Pulumi Neo,
       Terraform and the Terraform MCP server (HashiCorp), TerraVision.'
+  market-local-first-sw:
+    kind: documentation
+    citation: 'Offline and local-first: Automerge, Couchbase Lite, ElectricSQL, PowerSync, Realm, SQLite,
+      Yjs.'
+  market-messaging-sw:
+    kind: documentation
+    citation: 'Messaging, from the projects'' and providers'' documentation: ActiveMQ Artemis, Amazon
+      Kinesis Data Streams, Amazon MSK, Amazon SQS and SNS, Apache Kafka, Apache Pulsar, Azure Event Hubs,
+      Azure Service Bus, Confluent Cloud, Google Cloud Managed Service for Apache Kafka, Google Cloud
+      Pub/Sub, NATS and JetStream, RabbitMQ, Redpanda.'
   market-model-application-libraries:
     kind: documentation
     citation: 'Libraries for applications with models, from their documentation: Haystack (deepset), LangChain
@@ -3795,11 +4028,18 @@ sources:
       Forensics (AXIOM, GrayKey), MSAB (XRY), OpenText (EnCase Forensic), Palo Alto Networks (Cortex XDR,
       Cortex XSOAR), SentinelOne (Singularity), Snowflake, Splunk (Enterprise Security, SOAR, SPL), Sumo
       Logic, Tines, Torq, Trend Micro (Vision One), X-Ways Forensics.'
+  market-specification-languages-sw:
+    kind: documentation
+    citation: 'Specification languages: Smithy, TypeSpec.'
   market-ssd-vendors:
     kind: documentation
     citation: 'Vendors, from their product documentation: Anthropic (Claude Code), Black Duck, Checkmarx,
       Cognition (Devin), Cursor, GitGuardian, Google (Gemini CLI, Jules), HashiCorp Sentinel, JetBrains,
       Mend, OpenAI (Codex CLI), Snyk, Sonatype, Veracode, Windsurf.'
+  market-tracking-tools-sw:
+    kind: documentation
+    citation: 'Tracking tools: Azure Boards, GitHub Issues and Projects, GitLab, Jira, Linear, OpenProject,
+      Plane, Redmine, Taiga, YouTrack.'
   market-vendors-sa:
     kind: documentation
     citation: 'Vendors, from their product documentation: Atlassian Bitbucket, Boomi, Cortex, Databricks,
@@ -3819,6 +4059,28 @@ sources:
     kind: documentation
     citation: 'Web crawling and extraction, from their documentation: Crawl4AI, Crawlee (Apify), Firecrawl,
       Scrapy, Trafilatura.'
+  market-workflow-engines-sw:
+    kind: documentation
+    citation: 'Workflow engines: AWS Step Functions, Azure Durable Functions and the Durable Task framework,
+      Cadence, Camunda, DBOS, Flowable, Google Cloud Workflows, Inngest, Restate, Temporal.'
+  martin-2002-agile-software-development:
+    kind: book
+    citation: 'Martin, R. C. *Agile Software Development: Principles, Patterns, and Practices*. Pearson,
+      first published 2002.'
+    year: 2002
+    title: 'Agile Software Development: Principles, Patterns, and Practices'
+  martin-2008-clean-code-handbook:
+    kind: book
+    citation: 'Martin, R. C. *Clean Code: A Handbook of Agile Software Craftsmanship*. Prentice Hall,
+      2008.'
+    year: 2008
+    title: 'Clean Code: A Handbook of Agile Software Craftsmanship'
+  martin-2011-clean-coder-code:
+    kind: book
+    citation: 'Martin, R. C. *The Clean Coder: A Code of Conduct for Professional Programmers*. Prentice
+      Hall, 2011.'
+    year: 2011
+    title: 'The Clean Coder: A Code of Conduct for Professional Programmers'
   martin-2013-value-stream-mapping:
     kind: web
     citation: Martin, K. and Osterling, M. *Value Stream Mapping*. McGraw-Hill, 2013.
@@ -3856,6 +4118,12 @@ sources:
       Engineering Conference*, 2009.
     year: 2009
     title: Easy Approach to Requirements Syntax (EARS)
+  mccabe-1976-ieee-transactions-software:
+    kind: article
+    citation: McCabe, T. J. “A Complexity Measure.” *IEEE Transactions on Software Engineering* SE-2(4),
+      1976, pp. 308–320.
+    year: 1976
+    title: IEEE Transactions on Software Engineering
   mccain-2026-measuring-ai-agent:
     kind: article
     citation: McCain, M. et al. "Measuring AI Agent Autonomy in Practice". Anthropic, 2026.
@@ -3924,6 +4192,11 @@ sources:
       29 October 2026.
     year: 2026
     title: When Malware Borrows Your AI Coding Agent to Find Your Secrets
+  mezzalira-2021-building-micro-frontends:
+    kind: book
+    citation: Mezzalira, L. *Building Micro-Frontends*. O’Reilly, 2021.
+    year: 2021
+    title: Building Micro-Frontends
   microsoft-2026-agentic-retrieval-azure:
     kind: article
     citation: Microsoft. "Agentic retrieval in Azure AI Search". Microsoft Learn, 2026.
@@ -3974,6 +4247,10 @@ sources:
     url: https://learn.microsoft.com/azure/cloud-adoption-framework/
     aliases:
     - 'Microsoft Cloud Adoption Framework'
+  microsoft-durable-functions-overview:
+    kind: web
+    citation: Microsoft. *Durable Functions Overview*. Microsoft Learn.
+    title: Durable Functions Overview
   microsoft-microsoft-cybersecurity-reference:
     kind: documentation
     citation: Microsoft. *Microsoft Cybersecurity Reference Architectures*; *Microsoft cloud security
@@ -4018,6 +4295,12 @@ sources:
       arXiv 2411.00640, 2024.'
     year: 2024
     title: 'Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations'
+  millett-2015-patterns-principles-practices:
+    kind: book
+    citation: Millett, S. and Tune, N. *Patterns, Principles, and Practices of Domain-Driven Design*.
+      Wiley, 2015.
+    year: 2015
+    title: Patterns, Principles, and Practices of Domain-Driven Design
   mitchell-2019-model-cards-model:
     kind: article
     citation: Mitchell, M. et al. "Model Cards for Model Reporting". *Proceedings of the Conference on
@@ -4080,6 +4363,11 @@ sources:
     citation: 'Mollick, E. *Co-Intelligence: Living and Working with AI*. Portfolio, 2024.'
     year: 2024
     title: 'Co-Intelligence: Living and Working with AI'
+  molyneaux-2009-art-application-performance:
+    kind: book
+    citation: Molyneaux, I. *The Art of Application Performance Testing*. O’Reilly, 2009.
+    year: 2009
+    title: The Art of Application Performance Testing
   morris-2023-text-embeddings-reveal:
     kind: article
     citation: Morris, J. X. et al. "Text Embeddings Reveal (Almost) As Much As Text". *EMNLP*, 2023.
@@ -4137,6 +4425,11 @@ sources:
       Can''t, and How to Tell the Difference*. Princeton University Press, 2024.'
     year: 2024
     title: 'AI Snake Oil: What Artificial Intelligence Can Do, What It Can''t, and How to Tell the Difference'
+  narkhede-2017-kafka-definitive:
+    kind: book
+    citation: 'Narkhede, N., Shapira, G. and Palino, T. *Kafka: The Definitive Guide*. O’Reilly, 2017.'
+    year: 2017
+    title: 'Kafka: The Definitive Guide'
   nasr-2025-attacker-moves-second:
     kind: article
     citation: 'Nasr, M. et al. "The Attacker Moves Second: Stronger Adaptive Attacks Bypass Defenses Against
@@ -4176,6 +4469,16 @@ sources:
     year: 2026
     title: 'nftables wiki'
     url: https://wiki.nftables.org/
+  nicieja-2018-writing-great-specifications:
+    kind: book
+    citation: Nicieja, K. *Writing Great Specifications*. Manning, 2018.
+    year: 2018
+    title: Writing Great Specifications
+  nickoloff-2016-docker-action:
+    kind: book
+    citation: Nickoloff, J. *Docker in Action*. Manning, 2016.
+    year: 2016
+    title: Docker in Action
   nielsen-1993-usability-engineering:
     kind: book
     citation: Nielsen, J. *Usability Engineering*. Morgan Kaufmann, 1993.
@@ -4776,6 +5079,14 @@ sources:
     kind: documentation
     citation: OpenAI. *Agents SDK* documentation.
     title: Agents SDK
+  openapi-3-2:
+    kind: standard
+    citation: OpenAPI Initiative. *OpenAPI Specification 3.2.0*. September 2025.
+    year: 2025
+    title: OpenAPI Specification 3.2.0
+    label: OpenAPI 3.2
+    aliases:
+    - OpenAPI 3.2.0
   openapi-initiative-openapi-specification:
     kind: specification
     citation: OpenAPI Initiative. *OpenAPI Specification*, version 3.1.
@@ -4875,6 +5186,11 @@ sources:
     kind: framework
     citation: Oracle. *Well-Architected Framework for Oracle Cloud Infrastructure*. docs.oracle.com/en/solutions/oci-best-practices.
     title: Well-Architected Framework for Oracle Cloud Infrastructure
+  orosz-2024-software-engineer-s:
+    kind: book
+    citation: Orosz, G. *The Software Engineer’s Guidebook*. Pragmatic Engineer, 2024.
+    year: 2024
+    title: The Software Engineer’s Guidebook
   osmani-2025-beyond-vibe-coding:
     kind: book
     citation: Osmani, A. *Beyond Vibe Coding*. O'Reilly Media, 2025.
@@ -5230,6 +5546,12 @@ sources:
       Assistants". arXiv 2602.00180, 2026.'
     year: 2026
     title: 'Spec-Driven Development: From Code to Contract in the Age of AI Coding Assistants'
+  poltorak-2025-architectural-metapatterns-pattern:
+    kind: book
+    citation: 'Poltorak, D. *Architectural Metapatterns: The Pattern Language of Software Architecture*.
+      Self-published, 2025.'
+    year: 2025
+    title: 'Architectural Metapatterns: The Pattern Language of Software Architecture'
   popescu-2026-investigating-autonomous-agent:
     kind: article
     citation: 'Popescu, R. M. et al. "Investigating Autonomous Agent Contributions in the Wild: Activity
@@ -5302,6 +5624,11 @@ sources:
       *ACM Conference on Fairness, Accountability, and Transparency (FAccT)*, 2022.
     year: 2022
     title: The Fallacy of AI Functionality
+  rajput-2018-hands-microservices-monitoring:
+    kind: book
+    citation: Rajput, D. *Hands-On Microservices — Monitoring and Testing*. Packt, 2018.
+    year: 2018
+    title: Hands-On Microservices — Monitoring and Testing
   ray-2024-policy-as-code:
     kind: book
     citation: 'Ray, J. *Policy as Code: Improving Cloud Native Security*. O''Reilly, 2024.'
@@ -5710,6 +6037,16 @@ sources:
       Applications*. O''Reilly, 2020.'
     year: 2020
     title: 'Container Security: Fundamental Technology Concepts that Protect Containerized Applications'
+  richards-2016-microservices-antipatterns-pitfalls:
+    kind: book
+    citation: Richards, M. *Microservices Antipatterns and Pitfalls*. O’Reilly, 2016.
+    year: 2016
+    title: Microservices Antipatterns and Pitfalls
+  richards-2020-fundamentals-software-architecture:
+    kind: book
+    citation: Richards, M. and Ford, N. *Fundamentals of Software Architecture*. O’Reilly, 2020.
+    year: 2020
+    title: Fundamentals of Software Architecture
   richards-2025-fundamentals-software-architecture:
     kind: book
     citation: Richards, M. and Ford, N. *Fundamentals of Software Architecture*, 2nd ed. O'Reilly Media,
@@ -5726,6 +6063,11 @@ sources:
     citation: Richer, J. and Sanso, A. *OAuth 2 in Action*. Manning, 2017.
     year: 2017
     title: OAuth 2 in Action
+  riedesel-2021-software-telemetry:
+    kind: book
+    citation: Riedesel, J. *Software Telemetry*. Manning, 2021.
+    year: 2021
+    title: Software Telemetry
   roberts-2023-intelligence-driven-incident:
     kind: web
     citation: 'Roberts, S. J. and Brown, R. *Intelligence-Driven Incident Response: Outwitting the Adversary*.
@@ -5833,6 +6175,12 @@ sources:
       in Neural Information Processing Systems 36*, 2023.'
     year: 2023
     title: 'Toolformer: Language Models Can Teach Themselves to Use Tools'
+  schmidt-2000-pattern-oriented-software:
+    kind: book
+    citation: 'Schmidt, D. C., Stal, M., Rohnert, H. and Buschmann, F. *Pattern-Oriented Software Architecture,
+      Volume 2: Patterns for Concurrent and Networked Objects*. Wiley, 2000.'
+    year: 2000
+    title: 'Pattern-Oriented Software Architecture, Volume 2: Patterns for Concurrent and Networked Objects'
   schnepp-2017-incident-management-operations:
     kind: web
     citation: Schnepp, R., Vidal, R. and Hawley, C. *Incident Management for Operations*. O'Reilly, 2017.
@@ -5844,6 +6192,14 @@ sources:
     citation: 'Schroeder, L. G. et al. "vCache: Verified Semantic Prompt Caching". arXiv 2502.03771, 2025.'
     year: 2025
     title: 'vCache: Verified Semantic Prompt Caching'
+  schwaber-2020-scrum-guide:
+    kind: guideline
+    citation: Schwaber, K. and Sutherland, J. *The Scrum Guide*. 2020.
+    year: 2020
+    title: The Scrum Guide
+    label: Scrum Guide
+    aliases:
+    - The Scrum Guide
   scim-2-0:
     kind: standard
     citation: IETF. RFC 7643 and RFC 7644, *System for Cross-domain Identity Management (SCIM) 2.0*, 2015.
@@ -5866,6 +6222,12 @@ sources:
     year: 2023
     title: Cybersecurity Risk Management, Strategy, Governance, and Incident Disclosure
     label: SEC cybersecurity disclosure rule
+  seemann-2022-code-that-fits:
+    kind: book
+    citation: 'Seemann, M. *Code That Fits in Your Head: Heuristics for Software Engineering*. Addison-Wesley,
+      2022.'
+    year: 2022
+    title: 'Code That Fits in Your Head: Heuristics for Software Engineering'
   sei-cert-coding-standards:
     kind: standard
     citation: Software Engineering Institute. *SEI CERT C Coding Standard* and *SEI CERT Oracle Coding
@@ -5940,6 +6302,11 @@ sources:
     citation: 'Open CSIRT Foundation. *SIM3: Security Incident Management Maturity Model*. Online documentation.'
     title: 'SIM3: Security Incident Management Maturity Model'
     label: SIM3
+  singer-2019-shape-up-stop:
+    kind: documentation
+    citation: 'Singer, R. *Shape Up: Stop Running in Circles and Ship Work that Matters*. Basecamp, 2019.'
+    year: 2019
+    title: 'Shape Up: Stop Running in Circles and Ship Work that Matters'
   siriwardena-2020-microservices-security-action:
     kind: book
     citation: Siriwardena, P. and Dias, N. *Microservices Security in Action*. Manning, 2020.
@@ -5981,6 +6348,11 @@ sources:
     year: 2025
     title: 'Supply-chain Levels for Software Artifacts (SLSA) Specification'
     url: https://slsa.dev/spec/v1.2/
+  smart-2015-bdd-action:
+    kind: book
+    citation: Smart, J. F. *BDD in Action*. Manning, 2015.
+    year: 2015
+    title: BDD in Action
   soc-cmm:
     kind: framework
     citation: 'van Os, R. *SOC-CMM: Security Operations Center Capability Maturity Model*. Current version.'
@@ -6041,6 +6413,12 @@ sources:
       2023.'
     year: 2023
     title: 'Cryptography and Network Security: Principles and Practice'
+  starke-2023-arc42-by-example:
+    kind: documentation
+    citation: Starke, G., Lösch, H., Simons, M., Müller, R. D. and Zörner, S. *arc42 by Example*. Leanpub,
+      2023.
+    year: 2023
+    title: arc42 by Example
   starke-arc42-architecture-documentation:
     kind: web
     citation: Starke, G. and Hruschka, P. *arc42 Architecture Documentation Template*. arc42.org.
@@ -6180,6 +6558,10 @@ sources:
     year: 2026
     title: Machine Payments Protocol
     label: Machine Payments Protocol
+  temporal-technologies-temporal-documentation-workflows:
+    kind: web
+    citation: 'Temporal Technologies. *Temporal Documentation: Workflows and Activities*. docs.temporal.io.'
+    title: 'Temporal Documentation: Workflows and Activities'
   thakur-2021-beir-heterogeneous-benchmark:
     kind: article
     citation: 'Thakur, N. et al. "BEIR: A Heterogeneous Benchmark for Zero-shot Evaluation of Information
@@ -6254,6 +6636,11 @@ sources:
     title: 'TIBER-EU Framework: How to implement the European framework for Threat Intelligence-based
       Ethical Red Teaming'
     label: TIBER-EU
+  tidwell-2011-designing-interfaces:
+    kind: book
+    citation: Tidwell, J. *Designing Interfaces*, 2nd ed. O’Reilly, 2011.
+    year: 2011
+    title: Designing Interfaces
   tiia-2024-artificial-intelligence-auditing:
     kind: framework
     citation: The Institute of Internal Auditors. *Artificial Intelligence Auditing Framework*. Updated
@@ -6354,6 +6741,18 @@ sources:
     year: 2024
     title: SEC Charges Two Investment Advisers with Making False and Misleading Statements about Their
       Use of Artificial Intelligence
+  van-deursen-2019-dependency-injection-principles:
+    kind: book
+    citation: 'van Deursen, S. and Seemann, M. *Dependency Injection: Principles, Practices, and Patterns*.
+      Manning, 2019.'
+    year: 2019
+    title: 'Dependency Injection: Principles, Practices, and Patterns'
+  van-kelle-2024-collaborative-software-design:
+    kind: book
+    citation: 'van Kelle, E., Verschatse, G. and Baas-Schwegler, K. *Collaborative Software Design: How
+      to Facilitate Domain Modeling Decisions*. Manning, 2024. Recommended reading.'
+    year: 2024
+    title: 'Collaborative Software Design: How to Facilitate Domain Modeling Decisions'
   vassilev-2025-adversarial-machine-learning:
     kind: report
     label: NIST AI 100-2
@@ -6467,6 +6866,11 @@ sources:
     citation: 'watchTowr. "PHP2Shell: PHP Remote Code Execution (CVE-2026-109618)". 2026.'
     year: 2026
     title: 'PHP2Shell: PHP Remote Code Execution (CVE-2026-109618)'
+  webassembly-community-group-2025-wasm-3-0:
+    kind: article
+    citation: WebAssembly Community Group. "Wasm 3.0 Completed". webassembly.org, 17 September 2025.
+    year: 2025
+    title: Wasm 3.0 Completed
   webauthn-ctap:
     kind: standard
     citation: FIDO Alliance and W3C. *Web Authentication (WebAuthn)* and *Client to Authenticator Protocol
@@ -6522,6 +6926,11 @@ sources:
       2020.
     year: 2020
     title: Software Engineering at Google
+  wlaschin-2018-domain-modeling-made:
+    kind: book
+    citation: Wlaschin, S. *Domain Modeling Made Functional*. Pragmatic Bookshelf, 2018. Recommended reading.
+    year: 2018
+    title: Domain Modeling Made Functional
   wmlcg-2026-webmcp:
     kind: specification
     citation: Web Machine Learning Community Group. *WebMCP*. Draft Community Group Report, December 2026.
@@ -6627,6 +7036,10 @@ sources:
     citation: Young, J. "Effective Harnesses for Long-Running Agents". Anthropic Engineering, 2025.
     year: 2025
     title: Effective Harnesses for Long-Running Agents
+  young-versioning-event-sourced-system:
+    kind: web
+    citation: Young, G. *Versioning in an Event Sourced System*. Leanpub. Recommended reading.
+    title: Versioning in an Event Sourced System
   zachman-zachman-framework-enterprise:
     kind: framework
     citation: Zachman, J. A. *The Zachman Framework for Enterprise Architecture*. Zachman International.

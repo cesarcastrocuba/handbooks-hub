@@ -42,6 +42,12 @@ terms:
     book_definitions:
       SA: 'Attribute-based access control: authorization decided from attributes of the principal, resource
         and context.'
+  abstraction:
+    term: Abstraction
+    definition: A simplified view of an entity that omits details irrelevant to a given purpose.
+    source: book:SW:2.3.3
+    areas:
+    - architecture
   abuse-case:
     term: Abuse case
     definition: A description of how a feature can be misused for gain or harm, used to design limits and
@@ -57,6 +63,8 @@ terms:
     - threat-model
     reviewed: 2026-12-29
     book_definitions:
+      SW: A description of how an actor could misuse a feature to cause harm, used to derive security acceptance
+        criteria.
       SSD: A description of how a feature can be misused for gain or harm, used to derive limits, controls and
         negative tests.
   acceptance-of-risk:
@@ -99,6 +107,13 @@ terms:
     note: A design constraint across interaction, content and error handling, measured against WCAG 2.2
       AA where obligations apply; not a final audit.
     reviewed: 2026-12-29
+  accidental-complexity:
+    term: Accidental complexity
+    definition: Complexity introduced by the chosen tools, structure or code rather than by the problem
+      itself.
+    source: book:SW:2.1.1
+    areas:
+    - architecture
   account-hierarchy:
     term: Account hierarchy
     definition: 'The grouping of a provider''s accounts, subscriptions or projects into units by environment and sensitivity, under which policies apply.'
@@ -208,6 +223,13 @@ terms:
     - trace
     - lineage
     reviewed: 2026-12-29
+  active-record:
+    term: Active record
+    definition: A data source pattern in which an object carries both its data and the logic to persist
+      it.
+    source: book:SW:7.4.1
+    areas:
+    - architecture
   activity-diagram:
     term: Activity diagram
     definition: A UML behavioral diagram showing the flow of actions and control or data through an activity;
@@ -221,6 +243,13 @@ terms:
     note: Shows control and data flow through one activity; a sequence diagram shows the messages between
       participants instead.
     reviewed: 2026-12-29
+  actor-model:
+    term: Actor model
+    definition: A concurrency model in which isolated actors hold private state and communicate only by
+      messages.
+    source: book:SW:19.2.3
+    areas:
+    - architecture
   adapter:
     term: Adapter
     definition: The component that translates between a port and one supplier or technology.
@@ -235,6 +264,8 @@ terms:
     not_confused_with:
     - port
     reviewed: 2026-12-29
+    book_definitions:
+      SW: A component that translates between an external technology or interface and a port of the application.
   add:
     term: ADD
     definition: 'Attribute-driven design: an iterative method that selects the quality attribute which most
@@ -303,6 +334,8 @@ terms:
     areas:
     - ai
     book_definitions:
+      SW: 'Architecture decision record: a short record of one significant decision with its context, alternatives,
+        consequences and revisit trigger.'
       SA: 'Architecture decision record: a short record of one significant decision with its context, alternatives,
         consequences and review trigger.'
   adr-lifecycle:
@@ -346,6 +379,13 @@ terms:
     broader:
     - session-token-theft
     reviewed: 2026-12-29
+  advice-process:
+    term: Advice process
+    definition: A decentralized decision practice in which anyone may decide after seeking advice from
+      those affected and those with expertise.
+    source: book:SW:24.5.2
+    areas:
+    - architecture
   affected-person:
     term: Affected person
     definition: Anybody on whom an AI system has an effect, whether that person uses it, knows about it
@@ -361,6 +401,12 @@ terms:
     not_confused_with:
     - deployer
     reviewed: 2026-12-28
+  afferent-coupling:
+    term: Afferent coupling
+    definition: The number of modules that depend on a given module.
+    source: book:SW:17.5.2
+    areas:
+    - architecture
   agent:
     term: Agent
     definition: An AI system that chooses its own steps towards a goal and causes effects through tools.
@@ -378,6 +424,8 @@ terms:
     - ai-system
     reviewed: 2026-12-28
     book_definitions:
+      SW: A loop in which a model chooses tools, observes their results and continues until a goal or a limit
+        is reached.
       AIS: A model with a goal, tools, a state, a control loop and limits, which chooses its own steps.
   agent-budget:
     term: Agent budget
@@ -477,6 +525,14 @@ terms:
     - agent
     note: The agent proposes; checks block, and the merge follows the class of risk.
     reviewed: 2026-12-29
+  agent-instruction-file:
+    term: Agent instruction file
+    definition: A file in the repository that gives AI coding assistants the system's structure, rules,
+      commands and conventions before they act.
+    source: book:SW:25.3.2
+    areas:
+    - architecture
+    - ai
   agent-payment-mandate:
     term: Mandate (agent payment)
     definition: A signed statement of what an agent may buy for a customer, with limits and an expiry date.
@@ -580,6 +636,13 @@ terms:
     note: An open format; the file is read by agents of several providers.
     not_confused_with:
     - skill
+  aggregate:
+    term: Aggregate
+    definition: A cluster of domain objects treated as one consistency boundary, changed only through
+      its root.
+    source: book:SW:9.3.1
+    areas:
+    - architecture
   ai:
     term: AI
     definition: 'Artificial intelligence: the broad field of systems that perform tasks associated with
@@ -615,6 +678,14 @@ terms:
     - ai
     note: Designs the system around the model, not the model itself.
     reviewed: 2026-12-29
+  ai-assisted-code-review:
+    term: AI-assisted code review
+    definition: Using a model to comment on a change before or alongside human review, with findings confirmed
+      by people.
+    source: book:SW:25.4.5
+    areas:
+    - architecture
+    - ai
   ai-bill-of-materials:
     term: AI bill of materials
     definition: A machine-readable list of all models, data sets, tools and libraries of a system with version
@@ -906,6 +977,13 @@ terms:
       text: 58 of 64 denied egress cases in a quarter were changes that had missed an allow list update.
     note: Each entry has an owner and an expiry, so exclusions do not become permanent blind spots.
     reviewed: 2026-12-29
+  ambassador:
+    term: Ambassador
+    definition: A helper process that handles outbound connectivity concerns, such as retries and routing,
+      on behalf of an application.
+    source: book:SW:15.6.2
+    areas:
+    - architecture
   ambition:
     term: Ambition
     definition: 'How far AI should change a capability: assist, redesign or reinvent.'
@@ -1022,6 +1100,19 @@ terms:
       text: Unassigned, responsibility falls on whoever touched the change last, or on the one who is absent.
     note: Assigned to a person before the change, never to the agent.
     reviewed: 2026-12-29
+  anti-corruption-layer:
+    term: Anti-corruption layer
+    definition: A translation layer that protects a model from the concepts of a foreign or legacy model.
+    source: book:SW:9.6.1
+    areas:
+    - architecture
+  anti-pattern:
+    term: Anti-pattern
+    definition: A commonly used structure that looks like a solution but produces more problems than it
+      solves in its context.
+    source: book:SW:7.1.3
+    areas:
+    - architecture
   anycast:
     term: 'Anycast'
     definition: 'A routing method in which the same address is announced from many locations, so that each user reaches the nearest one.'
@@ -1044,7 +1135,15 @@ terms:
     areas:
     - ai
     book_definitions:
+      SW: 'Application programming interface: the contract through which a component offers operations to other
+        software.'
       SA: 'Application programming interface: the contract through which one component calls another.'
+  api-composition:
+    term: API composition
+    definition: Assembling one response from several services in a composing component.
+    source: book:SW:13.3.2
+    areas:
+    - architecture
   api-contract:
     term: API contract
     definition: The machine-readable and human-readable description of what an interface accepts, returns
@@ -1202,6 +1301,13 @@ terms:
     note: Matches authority to risk; low-risk changes are pre-approved, high-risk ones need a named approver
       with evidence.
     reviewed: 2026-12-29
+  approval-testing:
+    term: Approval testing
+    definition: Testing output by comparing it with a previously reviewed and approved version, also called
+      snapshot testing.
+    source: book:SW:16.8.4
+    areas:
+    - architecture
   approximate-search:
     term: Approximate search
     definition: A method that finds most of the nearest vectors very quickly without comparing all of them.
@@ -1224,6 +1330,8 @@ terms:
     - architecture
     note: Sections that carry no risk are kept and marked not applicable rather than deleted.
     reviewed: 2026-12-29
+    book_definitions:
+      SW: A lightweight, open template for documenting software architecture in twelve sections.
   archimate:
     term: ArchiMate
     definition: A modeling language for relationships among business, application and technology elements.
@@ -1232,6 +1340,13 @@ terms:
     - architecture
     note: A modeling language; it does not prescribe a method or a template.
     reviewed: 2026-12-29
+  architectural-runway:
+    term: Architectural runway
+    definition: The existing structure and infrastructure needed to implement near-term features without
+      excessive redesign.
+    source: book:SW:1.5.2
+    areas:
+    - architecture
   architectural-significance:
     term: Architectural significance
     definition: The threshold that decides whether a choice must be explained by the architecture or can
@@ -1246,6 +1361,20 @@ terms:
     note: Hard to reverse, cross-cutting or constraining a quality attribute; the rest stays with engineering
       judgment.
     reviewed: 2026-12-29
+  architecturally-significant-decision:
+    term: Architecturally significant decision
+    definition: A decision about structure that is expensive to reverse or that strongly affects a priority
+      characteristic.
+    source: book:SW:1.2.1
+    areas:
+    - architecture
+  architecture-characteristic:
+    term: Architecture characteristic
+    definition: A quality the system must exhibit, such as performance or modifiability, defined with
+      a measure.
+    source: book:SW:1.3
+    areas:
+    - architecture
   architecture-contract:
     term: Architecture contract
     definition: A formal agreement between architecture governing bodies and delivery teams specifying the
@@ -1290,6 +1419,9 @@ terms:
         out of the checkout got a lightweight ATAM.
     note: Its weight follows the cost of being wrong, from a checklist to a full ATAM.
     reviewed: 2026-12-29
+    book_definitions:
+      SW: A structured check of whether a design is likely to meet its priority characteristics, by walking
+        scenarios through its structure.
   architecture-fitness-function:
     term: Architecture fitness function
     definition: An automated check that measures how well a system meets a chosen architectural characteristic,
@@ -1307,6 +1439,19 @@ terms:
       text: A check in the pipeline stops a change in which the pricing module uses the payment module.
     note: Turns an architectural decision into a test that agents meet in the pipeline.
     reviewed: 2026-12-29
+  architecture-kata:
+    term: Architecture kata
+    definition: A short practice exercise in which a small group designs a system for a brief and presents
+      its trade-offs for critique.
+    source: book:SW:24.5.5
+    areas:
+    - architecture
+  architecture-quantum:
+    term: Architecture quantum
+    definition: An independently deployable unit with high functional cohesion and its own characteristics.
+    source: book:SW:1.3.3
+    areas:
+    - architecture
   architecture-repository:
     term: Architecture repository
     definition: The linked record of why a system exists, who owns it, which interfaces it exposes and which
@@ -1372,6 +1517,8 @@ terms:
     - fitness-function
     note: A fitness function that runs in the pipeline and fails the build when the structure drifts.
     reviewed: 2026-12-29
+    book_definitions:
+      SW: An automated test that checks structural rules of the code, such as allowed dependencies.
   architecture-view:
     term: Architecture view
     definition: A representation of the system that answers one set of stakeholder concerns, within the
@@ -1523,6 +1670,8 @@ terms:
     areas:
     - ai
     book_definitions:
+      SW: 'Application Security Verification Standard: OWASP''s catalogue of verifiable application security
+        requirements, organized by level.'
       SA: 'OWASP Application Security Verification Standard: a catalog of verifiable security requirements for
         web applications and APIs.'
       SSD: 'OWASP Application Security Verification Standard: verification requirements for web applications
@@ -1549,6 +1698,13 @@ terms:
     note: Decouples availability and timing, at the cost of duplicates, ordering and eventual consistency
       to design for.
     reviewed: 2026-12-29
+  at-least-once-delivery:
+    term: At-least-once delivery
+    definition: A delivery guarantee under which a message may be delivered more than once but is not
+      lost.
+    source: book:SW:14.6.1
+    areas:
+    - architecture
   atam:
     term: ATAM
     definition: 'Architecture Tradeoff Analysis Method: an SEI method that evaluates an architecture against
@@ -1877,6 +2033,12 @@ terms:
       text: One backlog, an ADS-based template for every detection and an owner for each.
     note: Fed by the threat profile, incidents, hunts and exercises, and ranked by risk.
     reviewed: 2026-12-29
+  backpressure:
+    term: Backpressure
+    definition: A mechanism by which a consumer signals a producer to slow down when it cannot keep up.
+    source: book:SW:15.5.2
+    areas:
+    - architecture
   base-image:
     term: Base image
     definition: A standard, hardened image from which servers or containers are built.
@@ -1957,6 +2119,9 @@ terms:
     note: Examples written with the business become executable tests; it is a way to state requirements,
       not a test tool.
     reviewed: 2026-12-29
+    book_definitions:
+      SW: 'Behaviour-driven development: specifying behaviour with concrete examples in a shared language and
+        automating them as tests.'
   beaconing:
     term: Beaconing
     definition: Regular outbound connections from implanted malware to its command-and-control infrastructure.
@@ -1965,6 +2130,13 @@ terms:
     - security
     note: Detected by regular timing and size of outbound connections, even when the content is encrypted.
     reviewed: 2026-12-29
+  benchmark:
+    term: Benchmark
+    definition: A repeatable measurement of the performance of a small piece of code under controlled
+      conditions.
+    source: book:SW:19.5.2
+    areas:
+    - architecture
   benchmark-contamination:
     term: Benchmark contamination
     definition: The presence of the tasks of a benchmark in the training data of a model.
@@ -1997,6 +2169,8 @@ terms:
     - api-gateway
     note: Aggregates and reshapes; eligibility, pricing and state transitions stay in the owning services.
     reviewed: 2026-12-29
+    book_definitions:
+      SW: A server-side component dedicated to one client type that composes and adapts backend APIs for it.
   bia:
     term: BIA
     definition: 'Business impact analysis: the analysis that derives recovery objectives and maximum tolerable
@@ -2087,6 +2261,12 @@ terms:
     - autonomy-level
     - cumulative-limit
     reviewed: 2026-12-29
+  bounded-context:
+    term: Bounded context
+    definition: An explicit boundary within which a domain model and its language are consistent.
+    source: book:SW:8.3.1
+    areas:
+    - architecture
   bpmn:
     term: BPMN
     definition: 'Business Process Model and Notation: the standard notation for process and activity diagrams.'
@@ -2095,6 +2275,13 @@ terms:
     - architecture
     note: The standard notation for business processes; it complements UML activity diagrams.
     reviewed: 2026-12-29
+  branch-by-abstraction:
+    term: Branch by abstraction
+    definition: Replacing a component on the main branch by introducing an abstraction, building the new
+      implementation behind it and switching over.
+    source: book:SW:11.5.2
+    areas:
+    - architecture
   branch-protection:
     term: Branch protection
     definition: Rules on a source control branch, such as required reviews and checks, that prevent unreviewed
@@ -2243,6 +2430,13 @@ terms:
     - security
     - cloud-infrastructure
     note: Shared across trust zones, a poisoned cache entry reaches trusted builds.
+  bulkhead:
+    term: Bulkhead
+    definition: Isolation of resources so that a failure or overload in one part cannot exhaust the resources
+      of another.
+    source: book:SW:15.5.1
+    areas:
+    - architecture
   bundle:
     term: Bundle
     definition: Prompt, model version, parameters, schema and tools that are versioned and released together.
@@ -2266,6 +2460,16 @@ terms:
     - error-budget
     note: A rate of 1 spends the whole budget over the SLO window; alerts fire on fast burn over short windows.
     reviewed: 2026-12-29
+    book_definitions:
+      SW: The speed at which a component consumes its error budget relative to the rate that would exhaust it
+        exactly at the end of the window.
+  bus-factor:
+    term: Bus factor
+    definition: The number of people who would have to leave before a component could no longer be maintained
+      safely.
+    source: book:SW:24.3.5
+    areas:
+    - architecture
   business-attribute:
     term: Business attribute
     definition: A property the business needs from a service, such as available, accurate or auditable,
@@ -2348,6 +2552,13 @@ terms:
     note: Enforced wherever breaking it would matter, usually in the owning domain model, not in the user
       interface.
     reviewed: 2026-12-29
+  business-time:
+    term: Business time
+    definition: The time at which something happened or takes effect in the domain, as distinct from the
+      time the system recorded it.
+    source: book:SW:9.5.4
+    areas:
+    - architecture
   byol-acronym:
     term: BYOL
     definition: Bring your own licence
@@ -2365,6 +2576,9 @@ terms:
     note: Four levels of detail plus supplementary dynamic and deployment diagrams; most solutions need
       only the first two levels.
     reviewed: 2026-12-29
+    book_definitions:
+      SW: A hierarchical set of diagrams — context, container, component and code — for describing software
+        architecture.
   cab:
     term: CAB
     definition: 'Change advisory board: a group that reviews and authorizes higher-risk changes.'
@@ -2391,6 +2605,8 @@ terms:
     - architecture
     note: The application owns loading and invalidation; a write must also invalidate or update the entry.
     reviewed: 2026-12-29
+    book_definitions:
+      SW: A caching strategy in which the application reads from the cache and loads from the store on a miss.
   cache-eviction:
     term: Cache eviction
     definition: Removing cache entries to free capacity, whether or not the entries are still valid.
@@ -2416,6 +2632,9 @@ terms:
     - architecture
     note: Prevented with request coalescing, early refresh or jittered expiry.
     reviewed: 2026-12-29
+    book_definitions:
+      SW: A burst of requests that miss the cache for the same key at once, typically when a popular entry expires,
+        and overload the store.
   call-back:
     term: Call-back
     definition: Verification of a request by calling the requester on a number already on record, not one
@@ -2468,6 +2687,7 @@ terms:
     note: Assigned by customer, store or case, never by single request, because a conversation has a memory.
     reviewed: 2026-12-29
     book_definitions:
+      SW: Releasing a change to a small share of traffic and widening it as health signals confirm it.
       SSD: A release that exposes a new version to a small share of traffic first, with automated analysis before
         widening.
   canary-token:
@@ -2528,6 +2748,13 @@ terms:
     - regression-set
     note: Starts with a low value on purpose.
     reviewed: 2026-12-29
+  capacity-model:
+    term: Capacity model
+    definition: A quantitative description of how much work a component can do with given resources, derived
+      from measured service times.
+    source: book:SW:19.1.5
+    areas:
+    - architecture
   capacity-planning:
     term: Capacity planning
     definition: Sizing a system for its busiest and most degraded hours.
@@ -2536,6 +2763,13 @@ terms:
     - architecture
     note: Sized for the busiest and most degraded hours, with headroom for recovery, not for averages.
     reviewed: 2026-12-29
+  cardinality:
+    term: Cardinality
+    definition: The number of distinct label combinations of a metric; each combination becomes a separate
+      time series.
+    source: book:SW:20.1.5
+    areas:
+    - architecture
   casb:
     term: CASB
     definition: 'Cloud access security broker: a service that discovers and controls the use of cloud applications,
@@ -2609,6 +2843,8 @@ terms:
     note: Every verified change can be deployed; continuous deployment goes further and deploys every one
       automatically.
     reviewed: 2026-12-29
+    book_definitions:
+      SW: A practice in which every change is kept releasable through an automated deployment pipeline.
   cdc:
     term: CDC
     definition: 'Change data capture: publishing row-level changes from a database as a stream that downstream
@@ -2620,6 +2856,8 @@ terms:
     note: Publishes internal table structure unless the stream is mapped to a contract; an outbox publishes
       intended events instead.
     reviewed: 2026-12-29
+    book_definitions:
+      SW: 'Change data capture: reading committed changes from a database''s log to publish them elsewhere.'
   cell-based-architecture:
     term: Cell-based architecture
     definition: A workload divided into complete, independent instances, each serving a subset of customers
@@ -2697,6 +2935,13 @@ terms:
         normal, 3 high risk.'
     note: Replaced by risk classes computed in the pipeline, with approval only for high-risk changes.
     reviewed: 2026-12-29
+  change-coupling:
+    term: Change coupling
+    definition: The tendency of files or modules to be changed together in the same commits, also called
+      temporal coupling.
+    source: book:SW:17.5.3
+    areas:
+    - architecture
   change-data-capture:
     term: 'Change data capture'
     definition: 'The capture of changes from a database''s logs so that they can be applied to another system, keeping it current (CDC).'
@@ -2747,6 +2992,12 @@ terms:
     not_confused_with:
     - specification
     reviewed: 2026-12-29
+  characterization-test:
+    term: Characterization test
+    definition: A test that records the current behaviour of existing code so that it can be changed safely.
+    source: book:SW:23.3.2
+    areas:
+    - architecture
   chargeback:
     term: Chargeback
     definition: Charging each consuming team’s budget for the platform or cloud resources it consumes.
@@ -2770,6 +3021,12 @@ terms:
     not_confused_with:
     - durable-execution
     reviewed: 2026-12-29
+  choreography:
+    term: Choreography
+    definition: Coordination of a multi-step process through events, without a central coordinator.
+    source: book:SW:15.2.3
+    areas:
+    - architecture
   chunking:
     term: Chunking
     definition: The division of a document into passages that are embedded, found and shown to the model
@@ -2827,6 +3084,7 @@ terms:
     - model-fallback
     reviewed: 2026-12-29
     book_definitions:
+      SW: A mechanism that stops calls to a failing dependency for a period and fails fast instead.
       SA: A runtime control that stops calls to a failing dependency for a period, so callers fail fast instead
         of exhausting their own capacity.
   circularity:
@@ -2880,6 +3138,9 @@ terms:
     - architecture
     note: Dependencies point inward to the business rules; frameworks and databases are details at the edge.
     reviewed: 2026-12-29
+    book_definitions:
+      SW: A domain-centric structure of concentric rings with entities and use cases at the centre and the dependency
+        rule pointing inward.
   clean-recovery-room:
     term: Clean room (recovery)
     definition: An isolated recovery environment in which systems are rebuilt and checked before they return
@@ -2986,6 +3247,24 @@ terms:
       text: Changes to authorization, payment or refund paths required approval by a trained champion.
     note: Enforced by the platform, so the right reviewer is required rather than suggested.
     reviewed: 2026-12-29
+  code-review:
+    term: Code review
+    definition: Examination of a change by people other than its author before it is merged.
+    source: book:SW:17.3
+    areas:
+    - architecture
+  code-seam:
+    term: Seam
+    definition: A place where behaviour can be changed without editing the code at that place.
+    source: book:SW:16.1.1
+    areas:
+    - architecture
+  code-smell:
+    term: Code smell
+    definition: A surface symptom in code that usually indicates a deeper design problem.
+    source: book:SW:17.2.2
+    areas:
+    - architecture
   coding-agent:
     term: Coding agent
     definition: A program that reads and changes code, runs commands and uses the results in a loop.
@@ -3001,6 +3280,13 @@ terms:
     reviewed: 2026-12-29
     book_definitions:
       SSD: An AI system that plans and makes changes to code with some autonomy, such as opening pull requests.
+  cognitive-complexity:
+    term: Cognitive complexity
+    definition: A measure of how hard a function is for a person to follow, weighted for nesting and breaks
+      in linear flow.
+    source: book:SW:17.5.1
+    areas:
+    - architecture
   cognitive-debt:
     term: Cognitive debt
     definition: The gap between the code of a team and what its members understand of it.
@@ -3021,6 +3307,14 @@ terms:
     - architecture
     note: A limit on team scope; platforms exist partly to reduce it.
     reviewed: 2026-12-29
+    book_definitions:
+      SW: The amount of information a team must hold to deliver and operate its software.
+  cohesion:
+    term: Cohesion
+    definition: The degree to which the elements of a module belong together.
+    source: book:SW:2.2.1
+    areas:
+    - architecture
   colocation:
     term: Colocation
     definition: 'Space, power, cooling and connectivity rented in an operator''s facility, where the enterprise installs and runs its own equipment.'
@@ -3043,6 +3337,8 @@ terms:
     - event
     note: Addressed to one owner who may refuse it; an event reports a fact that already happened.
     reviewed: 2026-12-29
+    book_definitions:
+      SW: A message that asks a specific receiver to perform an action.
   common-control-framework:
     term: Common control framework
     definition: One set of controls, held as data, mapped to every obligation the organization must meet.
@@ -3104,6 +3400,12 @@ terms:
     - architecture
     note: Additive changes keep compatibility; removing or renaming a field breaks it.
     reviewed: 2026-12-29
+  compensating-action:
+    term: Compensating action
+    definition: A business action that semantically undoes the effect of an earlier saga step.
+    source: book:SW:15.2.4
+    areas:
+    - architecture
   compensating-control:
     term: Compensating control
     definition: A control that reduces the risk of a requirement that cannot be met as written.
@@ -3153,6 +3455,19 @@ terms:
     not_confused_with:
     - delegation-mode
     reviewed: 2026-12-29
+  composition-over-inheritance:
+    term: Composition over inheritance
+    definition: The guideline to obtain reuse and variation by combining collaborating objects rather
+      than by extending classes.
+    source: book:SW:2.4.4
+    areas:
+    - architecture
+  composition-root:
+    term: Composition root
+    definition: The single place at start-up where the object graph of an application is assembled.
+    source: book:SW:2.6.2
+    areas:
+    - architecture
   concentration:
     term: Concentration
     definition: Dependence of many uses on the same supplier, model, platform, region or person.
@@ -3240,6 +3555,13 @@ terms:
     source: book:AIG:21.2
     areas:
     - governance-compliance
+  connascence:
+    term: Connascence
+    definition: 'A measure of coupling: two elements are connascent if a change in one requires a change
+      in the other.'
+    source: book:SW:2.2.3
+    areas:
+    - architecture
   connector:
     term: Connector
     definition: A ready-made part of a platform that reads from or writes to another system.
@@ -3290,6 +3612,13 @@ terms:
     - data
     note: Ranges from linearizable to eventual; the application must handle what the chosen model allows.
     reviewed: 2026-12-29
+  consumer-driven-contract:
+    term: Consumer-driven contract
+    definition: A contract written by a consumer of an interface, stating what it needs, and verified
+      against the provider.
+    source: book:SW:16.5
+    areas:
+    - architecture
   container-orchestrator:
     term: Container orchestrator
     definition: A system that schedules containers across machines and continually reconciles them with
@@ -3450,6 +3779,8 @@ terms:
     - graph-engineering
     note: One of four layers (prompt, context, loop, graph) that help to place a fault.
     reviewed: 2026-12-29
+    book_definitions:
+      SW: Designing the instructions, files, examples and tools an AI assistant receives for a task.
   context-engineering-for-a-codebase:
     term: Context engineering for a codebase
     definition: The care for what agents find, read and are told in a repository.
@@ -3473,6 +3804,12 @@ terms:
     not_confused_with:
     - memory-poisoning
     reviewed: 2026-12-29
+  context-map:
+    term: Context map
+    definition: A description of the bounded contexts of a system and the relationships between them.
+    source: book:SW:8.4
+    areas:
+    - architecture
   context-window:
     term: Context window
     definition: The maximum amount of tokens that a model can take into account in one call, including input
@@ -3520,6 +3857,14 @@ terms:
     reviewed: 2026-12-29
     book_definitions:
       SSD: Automated testing of controls over complete populations on an ongoing basis.
+  continuous-deployment:
+    term: Continuous deployment
+    definition: Continuous delivery in which every change that passes the pipeline is deployed to production
+      automatically.
+    source: book:SW:21.4.3
+    areas:
+    - architecture
+    - cloud-infrastructure
   contract-at-the-edge-of-the-model:
     term: Contract at the edge of the model
     definition: The form and properties that an output must have before the system may use it.
@@ -3635,6 +3980,9 @@ terms:
     - architecture
     note: Used deliberately in the inverse Conway manoeuvre, shaping teams to get the intended structure.
     reviewed: 2026-12-29
+    book_definitions:
+      SW: The observation that systems tend to mirror the communication structures of the organizations that
+        design them.
   coordinated-vulnerability-disclosure:
     term: Coordinated vulnerability disclosure (CVD)
     definition: A process in which reporter and vendor agree that details are published once a fix is available.
@@ -3646,6 +3994,19 @@ terms:
       text: Acknowledgement within two working days, triage within ten, and a default disclosure deadline
         of 90 days.
     reviewed: 2026-12-29
+  core-domain:
+    term: Core domain
+    definition: The subdomain that differentiates the business and deserves the most design investment.
+    source: book:SW:8.1.2
+    areas:
+    - architecture
+  core-web-vitals:
+    term: Core Web Vitals
+    definition: Field metrics of user-perceived web performance, such as largest contentful paint and
+      interaction responsiveness.
+    source: book:SW:13.7.1
+    areas:
+    - architecture
   correlated-failure:
     term: Correlated failure
     definition: The simultaneous loss of several parts because they depend on the same thing.
@@ -3728,6 +4089,12 @@ terms:
     source: book:AIG:22.5.1
     areas:
     - governance-compliance
+  coupling:
+    term: Coupling
+    definition: The degree to which a change in one element forces changes in another.
+    source: book:SW:2.2.2
+    areas:
+    - architecture
   coverage-detection:
     term: Coverage (detection)
     definition: The share of relevant techniques or scenarios for which a validated detection exists.
@@ -3759,6 +4126,9 @@ terms:
     - event-sourcing
     note: Separate write and read models; it does not require event sourcing.
     reviewed: 2026-12-29
+    book_definitions:
+      SW: 'Command query responsibility segregation: separating the model that changes state from the models
+        used to read it.'
   cra-technical-documentation:
     term: Technical documentation (CRA)
     definition: Documents showing how a product meets the CRA essential requirements, kept for authorities.
@@ -3784,6 +4154,8 @@ terms:
     broader:
     - metric-gate
     reviewed: 2026-12-29
+    book_definitions:
+      SW: 'Change Risk Anti-Patterns: a method-level score combining cyclomatic complexity and test coverage.'
   credential-stuffing:
     term: Credential stuffing
     definition: Automated sign-in attempts with credentials leaked from other services.
@@ -4003,6 +4375,8 @@ terms:
     - epss
     - ssvc
     book_definitions:
+      SW: 'Common Vulnerability Scoring System: an open standard for rating the severity of a software vulnerability
+        on a scale from 0 to 10.'
       SA: 'Common Vulnerability Scoring System: a 0.0–10.0 rating of the technical severity of a vulnerability.'
   cwe:
     term: CWE
@@ -4043,6 +4417,12 @@ terms:
     - security
     note: Judged by the detections, hunts and control changes it produces, not by the volume of feeds.
     reviewed: 2026-12-29
+  cyclomatic-complexity:
+    term: Cyclomatic complexity
+    definition: The number of independent paths through a function, one plus its decision points.
+    source: book:SW:17.5.1
+    areas:
+    - architecture
   cyclonedx:
     term: CycloneDX
     definition: An SBOM and transparency specification, standardized as ECMA-424, also covering VEX and
@@ -4070,6 +4450,8 @@ terms:
     - iast
     reviewed: 2026-12-29
     book_definitions:
+      SW: Testing a running application by sending it crafted requests, ideally authenticated, to find exploitable
+        weaknesses.
       SA: 'Dynamic application security testing: testing a running application from the outside.'
   data-artifact:
     term: Data artifact
@@ -4231,6 +4613,13 @@ terms:
         SaaS.
     note: Starts in monitoring mode to learn real flows before blocking.
     reviewed: 2026-12-29
+  data-mapper:
+    term: Data mapper
+    definition: A data source pattern that moves data between objects and a database while keeping them
+      independent.
+    source: book:SW:7.4.2
+    areas:
+    - architecture
   data-migration:
     term: Data migration
     definition: The planned movement and transformation of persistent data from a source system to a target
@@ -4385,6 +4774,12 @@ terms:
     areas:
     - cloud-infrastructure
     - networking
+  data-transfer-object-dto:
+    term: Data transfer object (DTO)
+    definition: An object that carries data across a process boundary, with no behaviour.
+    source: book:SW:7.5.1
+    areas:
+    - architecture
   database-operator:
     term: 'Database operator'
     definition: 'Kubernetes controller that runs a database, handling deployment, replication, backup and failover.'
@@ -4401,6 +4796,13 @@ terms:
     - architecture
     note: Its strategic patterns, bounded contexts and context maps, matter most to solution architecture.
     reviewed: 2026-12-29
+  dead-letter-channel:
+    term: Dead-letter channel
+    definition: A channel to which messages that cannot be processed are moved for later inspection and
+      replay.
+    source: book:SW:14.6.4
+    areas:
+    - architecture
   dead-letter-queue:
     term: Dead-letter queue
     definition: A queue that holds messages which repeatedly failed so they can be inspected and replayed
@@ -4410,6 +4812,12 @@ terms:
     - architecture
     note: Needs an owner, alerting and a replay path; otherwise it is where messages go to be forgotten.
     reviewed: 2026-12-29
+  deadline:
+    term: Deadline
+    definition: The absolute time by which a request must complete, propagated across calls.
+    source: book:SW:15.4.1
+    areas:
+    - architecture
   deception:
     term: Deception
     definition: Planting decoys, such as honeytokens or fake systems, that legitimate users never touch,
@@ -4488,6 +4896,12 @@ terms:
     - security
     note: Needs a channel and a test schedule shared with the MDR provider and the on-call.
     reviewed: 2026-12-29
+  decorator:
+    term: Decorator
+    definition: A pattern that adds responsibilities to an object by wrapping it with the same interface.
+    source: book:SW:7.2.2
+    areas:
+    - architecture
   dedicated-interconnect:
     term: Dedicated interconnect
     definition: 'A private physical or virtual link between the enterprise''s network and a cloud provider''s network, outside the public internet.'
@@ -4506,6 +4920,12 @@ terms:
     - ml-acronym
     note: The basis of current language and vision models.
     reviewed: 2026-12-29
+  deep-module:
+    term: Deep module
+    definition: A module that hides much functionality behind a simple interface.
+    source: book:SW:2.1.3
+    areas:
+    - architecture
   deepfake:
     term: Deepfake
     definition: Synthetic audio, video or images that impersonate a real person.
@@ -4656,6 +5076,25 @@ terms:
     areas:
     - cloud-infrastructure
     - architecture
+  dependency-injection:
+    term: Dependency injection
+    definition: Supplying a component's dependencies from outside rather than having it create them.
+    source: book:SW:2.6.2
+    areas:
+    - architecture
+  dependency-inversion-principle:
+    term: Dependency inversion principle
+    definition: High-level policy and low-level detail both depend on abstractions owned by the policy.
+    source: book:SW:2.4.3
+    areas:
+    - architecture
+  dependency-rule:
+    term: Dependency rule
+    definition: The rule that source-code dependencies point only toward higher-level policy, never outward
+      to details.
+    source: book:SW:5.1.1
+    areas:
+    - architecture
   deployer:
     term: Deployer
     definition: The role under the AI Act of an organization that uses an AI system under its authority.
@@ -4688,6 +5127,12 @@ terms:
     - architecture
     note: A unit of scale and fault isolation; it also places tenants in a region.
     reviewed: 2026-12-29
+  deprecation:
+    term: Deprecation
+    definition: Announcing that an interface or feature will be removed, with a migration path and a date.
+    source: book:SW:23.5.2
+    areas:
+    - architecture
   derived-data:
     term: Derived data
     definition: Features, embeddings, summaries and caches that were created from original data.
@@ -4706,6 +5151,13 @@ terms:
     areas:
     - architecture
     - governance-compliance
+  design-system:
+    term: Design system
+    definition: A shared set of interface components, patterns and guidelines that gives clients a consistent
+      look and behaviour.
+    source: book:SW:13.4.2
+    areas:
+    - architecture
   detection-as-code:
     term: Detection as code
     definition: Managing detections as versioned, reviewed, tested and automatically deployed code.
@@ -4908,6 +5360,20 @@ terms:
     - tuning
     note: Trained only on cases in which the large model was verified to be right.
     reviewed: 2026-12-29
+  distributed-monolith:
+    term: Distributed monolith
+    definition: A set of services that must be changed and deployed together, combining the costs of distribution
+      and of a monolith.
+    source: book:SW:11.6.1
+    areas:
+    - architecture
+  distributed-tracing:
+    term: Distributed tracing
+    definition: Recording the path and timing of a request across components as a tree of spans linked
+      by a propagated context.
+    source: book:SW:20.1.3
+    areas:
+    - architecture
   distroless-image:
     term: Distroless image
     definition: A minimal image without package manager, shell or general-purpose utilities.
@@ -4971,6 +5437,12 @@ terms:
     - drift-between-text-and-code
     - drift
     reviewed: 2026-12-29
+  domain-event:
+    term: Domain event
+    definition: A record of a business fact that happened in the domain, named in the past tense.
+    source: book:SW:9.5.1
+    areas:
+    - architecture
   domain-model:
     term: Domain model
     definition: A domain model expresses business concepts and invariants, not database rows.
@@ -4983,6 +5455,15 @@ terms:
         records the duplicate and returns the current state.
     note: Holds invariants in code; a database schema alone cannot.
     reviewed: 2026-12-29
+    book_definitions:
+      SW: A domain logic pattern that expresses business rules in objects of the domain with behaviour and data.
+  domain-service:
+    term: Domain service
+    definition: A stateless operation of domain logic that does not belong to a single entity or value
+      object.
+    source: book:SW:9.4.1
+    areas:
+    - architecture
   dora-acronym:
     term: DORA
     definition: DevOps Research and Assessment; also the Digital Operational Resilience Act of the European
@@ -4997,6 +5478,14 @@ terms:
       DIR: EU Regulation 2022/2554 on digital operational resilience for financial entities; not applicable
         to the reference retailer.
       AIE: A research programme on software delivery at Google Cloud
+  dora-metrics:
+    term: DORA metrics
+    definition: 'Delivery performance measures in DORA''s current model: change lead time, deployment
+      frequency and failed deployment recovery time (throughput); change fail rate and deployment rework
+      rate (instability).'
+    source: book:SW:24.4.1
+    areas:
+    - architecture
   dpia-acronym:
     term: DPIA
     definition: Data protection impact assessment
@@ -5062,12 +5551,25 @@ terms:
     - bcp
     note: Restores technology; the business continuity plan covers the rest of the service.
     reviewed: 2026-12-29
+  dry:
+    term: DRY
+    definition: 'Don''t repeat yourself: each piece of knowledge should have one authoritative representation.'
+    source: book:SW:2.1.4
+    areas:
+    - architecture
   dual-stack:
     term: Dual stack
     definition: Running IPv4 and IPv6 side by side on the same networks and hosts.
     source: book:ECS:13.2.2
     areas:
     - networking
+  dual-write:
+    term: Dual write
+    definition: Writing to two systems, such as a database and a broker, without a shared transaction;
+      a source of inconsistency.
+    source: book:SW:15.3.1
+    areas:
+    - architecture
   due-diligence:
     term: Due diligence
     definition: The gathering of evidence on each selection criterion from documents, tests and references before a provider is chosen.
@@ -5087,6 +5589,9 @@ terms:
     not_confused_with:
     - idempotency
     reviewed: 2026-12-29
+    book_definitions:
+      SW: Running workflow code so that its progress is recorded step by step and it resumes from the last completed
+        step after a failure or a long wait.
   dwell-time:
     term: Dwell time
     definition: The time from an intruder's first access to their discovery.
@@ -5208,6 +5713,12 @@ terms:
     source: book:AIG:9.3.2
     areas:
     - governance-compliance
+  efferent-coupling:
+    term: Efferent coupling
+    definition: The number of modules that a given module depends on.
+    source: book:SW:17.5.2
+    areas:
+    - architecture
   efficiency:
     term: Efficiency
     definition: Efficient architecture aligns resource consumption with useful work.
@@ -5255,6 +5766,12 @@ terms:
     reviewed: 2026-12-29
     book_definitions:
       SA: The vector representation of content that makes semantic search possible.
+  encapsulation:
+    term: Encapsulation
+    definition: Bundling data with the operations on it and restricting direct access to the data.
+    source: book:SW:2.3.2
+    areas:
+    - architecture
   enclave-gateway:
     term: Enclave gateway
     definition: A policy enforcement point at a site, such as a store, that controls access to local systems
@@ -5264,6 +5781,12 @@ terms:
     - security
     - networking
     note: Keeps cached decisions, so a site can keep working when the central service is unreachable.
+  end-to-end-test:
+    term: End-to-end test
+    definition: A test that exercises a complete user journey through all deployed components.
+    source: book:SW:16.4.3
+    areas:
+    - architecture
   endpoint-management:
     term: Endpoint management
     definition: Central configuration, updating and securing of user devices across their lifecycle.
@@ -5282,6 +5805,12 @@ terms:
       text: Automatic enrichment of every alert with asset, identity and alert history.
     note: The first thing to automate; it saves analyst time on every alert.
     reviewed: 2026-12-29
+  entity:
+    term: Entity
+    definition: A domain object defined by its identity, which persists through changes to its attributes.
+    source: book:SW:9.2.1
+    areas:
+    - architecture
   envelope-encryption:
     term: 'Envelope encryption'
     definition: 'The encryption of data with a data key, which is itself encrypted with a master key held in a key service.'
@@ -5292,6 +5821,13 @@ terms:
     book_definitions:
       SEC: Encrypting data with data keys that are themselves encrypted by key-encryption keys held in a key
         management service.
+  environment-parity:
+    term: Environment parity
+    definition: Keeping development, test and production environments as similar as practical.
+    source: book:SW:21.2.2
+    areas:
+    - architecture
+    - cloud-infrastructure
   ephemeral-environment:
     term: 'Ephemeral environment'
     definition: 'A short-lived environment created from code for one test or change and destroyed afterwards.'
@@ -5299,6 +5835,8 @@ terms:
     areas:
     - cloud-infrastructure
     book_definitions:
+      SW: A short-lived, complete environment created on demand, for example per pull request, and destroyed
+        after use.
       SSD: A short-lived, automated environment created for a change or test run and destroyed afterwards.
   ephemeral-runner:
     term: Ephemeral runner
@@ -5376,6 +5914,8 @@ terms:
     - cloud-infrastructure
     - architecture
     book_definitions:
+      SW: The amount of unreliability that a service-level objective allows over its window, used to balance
+        change against stability.
       SA: The unreliability a service-level objective permits over its window, whether that objective is availability,
         latency or quality.
       AIS: The amount of failure or wrong results that a service level permits within a period.
@@ -5438,6 +5978,8 @@ terms:
       text: When the accidental part becomes cheap, the essential part becomes a larger share of the work.
     note: Brooks's distinction from accidental complexity.
     reviewed: 2026-12-29
+    book_definitions:
+      SW: Complexity inherent in the problem being solved.
   etsi-acronym:
     term: ETSI
     definition: European Telecommunications Standards Institute
@@ -5554,6 +6096,14 @@ terms:
     not_confused_with:
     - evaluation
     reviewed: 2026-12-28
+  evaluation-set:
+    term: Evaluation set
+    definition: Representative inputs with known expectations used to measure the output quality of a
+      model-backed component repeatably.
+    source: book:SW:25.2.1
+    areas:
+    - architecture
+    - ai
   evaluation-suite:
     term: Evaluation suite
     definition: A set of scored test prompts, including attacks, run against an AI feature whenever its
@@ -5586,6 +6136,8 @@ terms:
     - command
     note: A past fact that cannot be refused; a command asks for something to happen.
     reviewed: 2026-12-29
+    book_definitions:
+      SW: A message announcing that something has happened, published without knowledge of who will react.
   event-carried-state-transfer:
     term: Event-carried state transfer
     definition: An event that includes the data consumers need, so that they hold a copy and need not call
@@ -5597,6 +6149,8 @@ terms:
     - event-notification
     note: Consumers hold a copy that may be stale; the owner stays authoritative.
     reviewed: 2026-12-29
+    book_definitions:
+      SW: An event form that carries the state subscribers need, so they do not call back.
   event-driven-architecture:
     term: Event-driven architecture
     definition: A design that reacts to asynchronous facts or commands rather than only to direct requests.
@@ -5619,6 +6173,8 @@ terms:
     - event-carried-state-transfer
     note: Carries little data, so consumers call back; event-carried state transfer avoids the call.
     reviewed: 2026-12-29
+    book_definitions:
+      SW: An event form that signals a change and carries little data, so subscribers fetch details if needed.
   event-sourcing:
     term: Event sourcing
     definition: Storing each change as an immutable, ordered event and deriving current state by replay.
@@ -5629,6 +6185,8 @@ terms:
     - cqrs
     note: Used where history is a business requirement, such as ledgers; not a system-wide default.
     reviewed: 2026-12-29
+    book_definitions:
+      SW: Storing the state of an entity as the sequence of events that changed it and rebuilding state by replay.
   event-storming:
     term: Event Storming
     definition: A collaborative workshop for discovering domain events, commands, policies and boundaries.
@@ -5637,6 +6195,8 @@ terms:
     - architecture
     note: Finds domain events and boundaries with the people who know the business.
     reviewed: 2026-12-29
+    book_definitions:
+      SW: A collaborative workshop that models a domain by placing domain events on a timeline.
   event-streaming:
     term: Event streaming
     definition: The durable, ordered-by-partition log of facts that consumers read at their own offsets
@@ -5647,6 +6207,14 @@ terms:
     note: Consumers keep their own offsets and can replay within retention; a queue removes messages once
       processed.
     reviewed: 2026-12-29
+  eventual-consistency:
+    term: Eventual consistency
+    definition: A guarantee that replicas or derived data converge to the same state if no new updates
+      occur.
+    source: book:SW:10.3.3
+    areas:
+    - architecture
+    - data
   evidence-file:
     term: Evidence file
     definition: The ordered collection of claims about a system together with the proof for each claim,
@@ -5696,6 +6264,12 @@ terms:
     - architecture
     note: Expand and contract keeps old and new consumers working during a change.
     reviewed: 2026-12-29
+  evolutionary-architecture:
+    term: Evolutionary architecture
+    definition: An architecture that supports guided, incremental change across several dimensions.
+    source: book:SW:23.1
+    areas:
+    - architecture
   evolvability:
     term: Evolvability
     definition: The ability to change a system’s structure and suppliers without a rewrite.
@@ -5803,6 +6377,9 @@ terms:
     note: Old and new versions run against the expanded schema; the contract step waits until nothing uses
       the old shape.
     reviewed: 2026-12-29
+    book_definitions:
+      SW: 'Changing a schema or contract in compatible steps: add the new form, migrate users, then remove the
+        old form.'
   expected-behaviour-profile:
     term: Expected behaviour profile
     definition: A description of what a workload normally does at run time, used by runtime sensors.
@@ -5813,6 +6390,13 @@ terms:
     note: Generated in draft from manifests and observed behaviour, then reviewed.
     broader:
     - runtime-sensor
+  exploratory-testing:
+    term: Exploratory testing
+    definition: Simultaneous learning, test design and execution by a person investigating the behaviour
+      of a system.
+    source: book:SW:16.8.5
+    areas:
+    - architecture
   extended-support:
     term: Extended support
     definition: Paid support beyond the standard end date, offered by the vendor or a third party.
@@ -5826,6 +6410,13 @@ terms:
     areas:
     - architecture
     - ai
+  extreme-programming-xp:
+    term: Extreme Programming (XP)
+    definition: An agile method that combines short iterations with engineering practices such as pair
+      programming, test-driven development and continuous integration.
+    source: book:SW:24.4.5
+    areas:
+    - architecture
   facade:
     term: Facade
     definition: A layer in front of an old system behind which parts can be replaced.
@@ -5838,6 +6429,8 @@ terms:
     not_confused_with:
     - adapter
     reviewed: 2026-12-29
+    book_definitions:
+      SW: A pattern that provides a simple interface to a subsystem.
   fact-sheet-of-record:
     term: Fact sheet of record
     definition: The single, versioned statement of established facts about an incident that all notifications
@@ -5850,6 +6443,12 @@ terms:
       text: Every notification template cites the fact sheet version it was drafted from.
     note: One versioned set of facts, so notifications to different regimes do not contradict each other.
     reviewed: 2026-12-29
+  factory:
+    term: Factory
+    definition: A domain object or method responsible for creating valid aggregates or complex objects.
+    source: book:SW:9.4.2
+    areas:
+    - architecture
   fail-closed:
     term: Fail closed
     definition: A design in which an error or missing decision results in denial rather than access.
@@ -5914,6 +6513,12 @@ terms:
         annual loss.
     note: Expresses risk as loss frequency and magnitude in money, with calibrated ranges.
     reviewed: 2026-12-29
+  fake:
+    term: Fake
+    definition: A test double with a working but simplified implementation, such as an in-memory repository.
+    source: book:SW:16.2.4
+    areas:
+    - architecture
   fake-shop:
     term: Fake shop
     definition: A site that imitates a brand or invents one to collect payments or data without delivering.
@@ -5934,6 +6539,9 @@ terms:
     note: 'Each fallacy names a failure the design must handle: loss, latency, limited bandwidth, insecure
       networks and changing topology.'
     reviewed: 2026-12-29
+    book_definitions:
+      SW: False assumptions about networks, such as zero latency and reliability, that lead to fragile distributed
+        designs.
   fallback:
     term: Fallback
     definition: The way in which work continues when an AI system is wrong, limited or absent.
@@ -6005,6 +6613,13 @@ terms:
     - cloud-infrastructure
     note: Zones, regions, providers and shared control planes are all fault domains.
     reviewed: 2026-12-29
+  fault-injection:
+    term: Fault injection
+    definition: Deliberately introducing failures, such as latency or errors in a dependency, to verify
+      that a component handles them.
+    source: book:SW:16.8.2
+    areas:
+    - architecture
   fault-tolerance:
     term: Fault tolerance
     definition: The ability of a defined function to keep operating despite a specific component failure.
@@ -6041,6 +6656,7 @@ terms:
     - architecture
     note: Also a security control, since a flag can switch off a vulnerable feature in minutes.
     book_definitions:
+      SW: A runtime switch that enables or disables a code path without a deployment.
       SA: A runtime switch that decouples deployment from exposure, letting a change reach a chosen set of users,
         accounts or requests before it reaches everyone.
   feature-store:
@@ -6083,6 +6699,12 @@ terms:
         empty shelves.
     note: The system shapes the data from which it later learns or by which it is judged.
     reviewed: 2026-12-29
+  fencing-token:
+    term: Fencing token
+    definition: A monotonically increasing number that lets a resource reject requests from a former leader.
+    source: book:SW:15.6.3
+    areas:
+    - architecture
   findings-baseline:
     term: Baseline (findings)
     definition: The set of existing findings recorded when a check is introduced, so that only new findings
@@ -6130,6 +6752,8 @@ terms:
     - architecture
     note: Checks one architectural characteristic repeatably, ideally in the pipeline.
     reviewed: 2026-12-29
+    book_definitions:
+      SW: An objective, automated check of how well the architecture meets a characteristic.
   flaky-test:
     term: Flaky test
     definition: A test with changing results for the same code.
@@ -6242,6 +6866,13 @@ terms:
     areas:
     - ai
     - governance-compliance
+  functional-core-imperative-shell:
+    term: Functional core, imperative shell
+    definition: A structure that keeps decisions in pure functions and confines side effects to a thin
+      outer shell.
+    source: book:SW:5.5
+    areas:
+    - architecture
   fundamental-rights-impact-assessment-fria:
     term: Fundamental rights impact assessment (FRIA)
     definition: An assessment that Article 27 of the AI Act requires from certain deployers of high-risk
@@ -6289,6 +6920,12 @@ terms:
     areas:
     - networking
     - cloud-infrastructure
+  gateway-pattern:
+    term: Gateway
+    definition: An object that encapsulates access to an external system or resource.
+    source: book:SW:7.4.1
+    areas:
+    - architecture
   gdpr-acronym:
     term: GDPR
     definition: General Data Protection Regulation
@@ -6324,6 +6961,13 @@ terms:
     reviewed: 2026-12-28
     book_definitions:
       SA: AI that produces text, images, code or other content.
+  generic-subdomain:
+    term: Generic subdomain
+    definition: A subdomain that every business needs in a similar way, usually bought or reused rather
+      than built.
+    source: book:SW:8.1.2
+    areas:
+    - architecture
   gift-card-fraud:
     term: Gift card fraud
     definition: Abuse of gift card issuance, balance checks or refunds to extract value, a retail business
@@ -6333,6 +6977,22 @@ terms:
     - security
     note: A business abuse pattern that needs fraud and security data together.
     reviewed: 2026-12-29
+  gitflow:
+    term: GitFlow
+    definition: A branching strategy with long-lived develop and main branches and separate feature, release
+      and hotfix branches, suited to versioned releases.
+    source: book:SW:21.4.6
+    areas:
+    - architecture
+    - cloud-infrastructure
+  github-flow:
+    term: GitHub Flow
+    definition: A branching strategy with a single always-deployable main branch, short-lived branches
+      and review in pull requests.
+    source: book:SW:21.4.6
+    areas:
+    - architecture
+    - cloud-infrastructure
   gitops:
     term: 'GitOps'
     definition: 'An operating model in which systems are declared in Git and software agents continuously reconcile them to match.'
@@ -6409,6 +7069,8 @@ terms:
     - architecture
     note: Designed in advance; the critical path keeps working while optional features switch off.
     reviewed: 2026-12-29
+    book_definitions:
+      SW: Continuing to provide the core function with reduced capability when a part fails.
   graph-engineering:
     term: Graph engineering
     definition: Designing an agentic system as nodes, routes and checkpoints fixed in advance, so that the
@@ -6624,6 +7286,9 @@ terms:
     - clean-architecture
     note: Ports and adapters keep business rules testable without frameworks or providers.
     reviewed: 2026-12-29
+    book_definitions:
+      SW: A domain-centric structure that isolates the application behind ports, implemented by adapters for
+        each technology.
   hidden-cases:
     term: Hidden cases
     definition: Expectations that are applied to the result and not shown to the author.
@@ -6742,6 +7407,12 @@ terms:
     - security
     note: Tiers trade query speed for cost; retention follows how long intrusions go unnoticed.
     reviewed: 2026-12-29
+  hotspot:
+    term: Hotspot
+    definition: Code that is both complex and changed often, identified from version-control history.
+    source: book:SW:17.5.3
+    areas:
+    - architecture
   hsm:
     term: HSM
     definition: 'Hardware security module: a tamper-resistant device that generates, stores and uses keys.'
@@ -6950,6 +7621,14 @@ terms:
     broader:
     - idempotency
     reviewed: 2026-12-29
+    book_definitions:
+      SW: A client-supplied identifier that lets a server recognize and safely ignore a repeated request.
+  idempotent-consumer:
+    term: Idempotent consumer
+    definition: A message consumer that produces the same effect however many times a message is delivered.
+    source: book:SW:14.6.3
+    areas:
+    - architecture
   identity:
     term: Identity
     definition: A durable representation of a person, workload or external party that a system can authenticate
@@ -6968,6 +7647,12 @@ terms:
     note: Measures identity proofing at enrolment, not the strength of each later sign-in.
     not_confused_with:
     - authenticator-assurance-level
+  identity-map:
+    term: Identity map
+    definition: A pattern that ensures each object is loaded only once per transaction.
+    source: book:SW:7.4.3
+    areas:
+    - architecture
   identity-propagation:
     term: Identity propagation
     definition: Passing on who is acting, through application, gateway and tool to the system.
@@ -7072,6 +7757,14 @@ terms:
     - cloud-infrastructure
     note: A common target of server-side request forgery; requiring session tokens limits it.
     reviewed: 2026-12-29
+  immutable-artifact:
+    term: Immutable artifact
+    definition: A build output that is never modified after creation and is promoted unchanged through
+      environments.
+    source: book:SW:21.3.1
+    areas:
+    - architecture
+    - cloud-infrastructure
   immutable-backup:
     term: Immutable backup
     definition: A backup that cannot be changed or deleted before its retention ends, even by administrators.
@@ -7160,6 +7853,12 @@ terms:
     areas:
     - security
     note: The common envelope for provenance, SBOM and test attestations.
+  inbox:
+    term: Inbox
+    definition: A table recording processed message identifiers so that duplicate deliveries are ignored.
+    source: book:SW:15.3.4
+    areas:
+    - architecture
   incident:
     term: Incident
     definition: An event that actually or potentially jeopardizes the confidentiality, integrity or availability
@@ -7349,6 +8048,12 @@ terms:
     not_confused_with:
     - egress-control
     reviewed: 2026-12-29
+  information-hiding:
+    term: Information hiding
+    definition: Designing modules so that each hides a design decision likely to change.
+    source: book:SW:2.3.1
+    areas:
+    - architecture
   infrastructure-as-code:
     term: 'Infrastructure as code'
     definition: 'The practice of defining infrastructure in machine-readable files that tools apply to create and change it.'
@@ -7415,6 +8120,13 @@ terms:
     - security
     note: Involves human resources and employment law from the start.
     reviewed: 2026-12-29
+  instability:
+    term: Instability
+    definition: The ratio of efferent coupling to total coupling of a module, from 0 for stable to 1 for
+      unstable.
+    source: book:SW:17.5.2
+    areas:
+    - architecture
   install-script:
     term: Install script
     definition: Code that a package manager runs when installing a package; a common vector for malicious
@@ -7457,6 +8169,12 @@ terms:
     - architecture
     note: Behavior, failure modes and compatibility are stated and tested, not inferred from the implementation.
     reviewed: 2026-12-29
+  integration-event:
+    term: Integration event
+    definition: An event published across context or service boundaries as part of a stable contract.
+    source: book:SW:9.5.3
+    areas:
+    - architecture
   integration-security:
     term: Integration security
     definition: The controls that protect each crossing of a trust boundary.
@@ -7476,6 +8194,12 @@ terms:
     - architecture
     note: Chosen per interface from coupling, timing and failure needs.
     reviewed: 2026-12-29
+  integration-test:
+    term: Integration test
+    definition: A test that checks an adapter against the real technology it connects to.
+    source: book:SW:16.4.1
+    areas:
+    - architecture
   intelligence-requirement:
     term: Intelligence requirement
     definition: A question that decision-makers need intelligence to answer; priority intelligence requirements
@@ -7493,6 +8217,12 @@ terms:
     areas:
     - ai
     - governance-compliance
+  interface-segregation-principle:
+    term: Interface segregation principle
+    definition: Clients should not depend on operations they do not use.
+    source: book:SW:2.4.2
+    areas:
+    - architecture
   internal-platform:
     term: Internal platform
     definition: A curated set of capabilities offered to the teams that build and run solutions through
@@ -7542,6 +8272,12 @@ terms:
     source: book:ECS:11.1.2
     areas:
     - networking
+  invariant:
+    term: Invariant
+    definition: A business rule that must always hold for a consistency boundary.
+    source: book:SW:9.3.1
+    areas:
+    - architecture
   inventory:
     term: Inventory
     definition: The register of all AI uses with the facts needed for decisions.
@@ -7556,6 +8292,12 @@ terms:
     not_confused_with:
     - agent-registry
     reviewed: 2026-12-28
+  inverse-conway-maneuver:
+    term: Inverse Conway maneuver
+    definition: Shaping team structure deliberately so that the desired architecture emerges.
+    source: book:SW:24.1.2
+    areas:
+    - architecture
   investigation-case:
     term: Case
     definition: The record of an investigation in case management, holding the alerts, evidence, decisions
@@ -7688,6 +8430,12 @@ terms:
     - security
     note: Removes standing privileges that a stolen session could use.
     reviewed: 2026-12-29
+  kanban:
+    term: Kanban
+    definition: A work method that visualizes flow and limits work in progress, without fixed iterations.
+    source: book:SW:24.4.5
+    areas:
+    - architecture
   kev:
     term: KEV
     definition: 'Known Exploited Vulnerabilities catalogue: CISA''s list of vulnerabilities with evidence
@@ -7746,6 +8494,13 @@ terms:
     - att-ck
     - diamond-model
     reviewed: 2026-12-29
+  kill-switch:
+    term: Kill switch
+    definition: A flag that disables a feature or dependency at run time without a deployment.
+    source: book:SW:21.5.5
+    areas:
+    - architecture
+    - cloud-infrastructure
   kill-switch-ai-feature:
     term: Kill switch (AI feature)
     definition: A tested means of disabling an AI feature, or one of its capabilities, quickly during an
@@ -7792,6 +8547,12 @@ terms:
     source: book:INE:13.1.2
     areas:
     - cloud-infrastructure
+  lack-of-cohesion-in-methods-lcom:
+    term: Lack of cohesion in methods (LCOM)
+    definition: A class-level metric of how far the methods of a class use different data.
+    source: book:SW:17.5.2
+    areas:
+    - architecture
   landing-zone:
     term: Landing zone
     definition: A pre-configured cloud environment with the structure, identity, network, logging, security and policies that workloads need.
@@ -7854,6 +8615,18 @@ terms:
     - security
     note: Detected by unusual remote service creation and credential use between hosts.
     reviewed: 2026-12-29
+  law-of-demeter:
+    term: Law of Demeter
+    definition: A guideline that an object should talk only to its immediate collaborators.
+    source: book:SW:2.3.4
+    areas:
+    - architecture
+  layered-architecture:
+    term: Layered architecture
+    definition: A style that organizes code into horizontal layers, each depending only on the layer below.
+    source: book:SW:4.2
+    areas:
+    - architecture
   layered-safety:
     term: Layered safety
     definition: Several controls arranged so that the failure of one does not lead to the harm.
@@ -7868,6 +8641,12 @@ terms:
     not_confused_with:
     - guardrail
     reviewed: 2026-12-29
+  lazy-load:
+    term: Lazy load
+    definition: Deferring the loading of related data until it is accessed.
+    source: book:SW:7.4.3
+    areas:
+    - architecture
   lead-time:
     term: Lead time
     definition: The time from the commissioning of a change until it is in use. DORA measures a shorter
@@ -7880,6 +8659,12 @@ terms:
       text: The lead time of five checkout teams fell from 11 to 8.6 days.
     note: DORA's lead time for changes measures only the part from commit to production.
     reviewed: 2026-12-29
+  leader-election:
+    term: Leader election
+    definition: A mechanism that chooses one instance among several to perform a task.
+    source: book:SW:15.6.3
+    areas:
+    - architecture
   least-privilege:
     term: 'Least privilege'
     definition: 'The principle that each identity has only the permissions needed for its tasks, for as long as it needs them.'
@@ -7890,6 +8675,12 @@ terms:
     book_definitions:
       SSD: Granting an identity only the permissions its task requires.
       SEC: Granting each identity only the permissions needed for its task, for only as long as needed.
+  legacy-code:
+    term: Legacy code
+    definition: Code that the team must change but cannot change safely, often because it lacks tests.
+    source: book:SW:23.3
+    areas:
+    - architecture
   legacy-connectivity:
     term: Legacy connectivity
     definition: The techniques that let modern components exchange data with systems that cannot be changed
@@ -7974,6 +8765,25 @@ terms:
     - action-provenance
     - trace
     reviewed: 2026-12-29
+  liskov-substitution-principle:
+    term: Liskov substitution principle
+    definition: Subtypes must be usable wherever their base type is expected without altering correctness.
+    source: book:SW:2.4.2
+    areas:
+    - architecture
+  little-s-law:
+    term: Little's law
+    definition: The relation that the average number of requests in a system equals the arrival rate times
+      the average time each spends in it.
+    source: book:SW:19.1.5
+    areas:
+    - architecture
+  living-documentation:
+    term: Living documentation
+    definition: Documentation that evolves with the code, generated or checked automatically where possible.
+    source: book:SW:22.1.3
+    areas:
+    - architecture
   living-off-the-land:
     term: Living off the land
     definition: Using legitimate tools and features already present in the environment to avoid detection.
@@ -8044,6 +8854,22 @@ terms:
         SLO.
     note: Rejects lower-priority work early and explicitly, rather than letting everything slow down.
     reviewed: 2026-12-29
+    book_definitions:
+      SW: Rejecting low-priority work under overload to protect high-priority work.
+  load-test:
+    term: Load test
+    definition: A performance test that applies the expected production load to check response times and
+      resource use against objectives.
+    source: book:SW:16.7.1
+    areas:
+    - architecture
+  local-first-software:
+    term: Local-first software
+    definition: Software in which the copy on the device is primary and the server helps with synchronization,
+      backup and sharing.
+    source: book:SW:13.6.2
+    areas:
+    - architecture
   local-internet-breakout:
     term: Local internet breakout
     definition: Sending internet-bound traffic directly from a site rather than through a central data centre.
@@ -8094,6 +8920,13 @@ terms:
     areas:
     - cloud-infrastructure
     - data
+  long-running-operation:
+    term: Long-running operation
+    definition: A request whose work outlasts one connection; the API returns a reference to the work
+      and the outcome is retrieved later.
+    source: book:SW:12.3.5
+    areas:
+    - architecture
   long-running-workflow:
     term: Long-running workflow
     definition: A business process whose steps span several local transactions, may wait on external parties
@@ -8274,6 +9107,13 @@ terms:
     - architecture
     note: Point-to-point, hub, bus or mesh; each places routing and failure differently.
     reviewed: 2026-12-29
+  mediator:
+    term: Mediator
+    definition: A pattern that centralizes interaction among objects; also an event-driven topology with
+      a central coordinator.
+    source: book:SW:7.2.3
+    areas:
+    - architecture
   memory:
     term: Memory
     definition: All information that is stored outside the model and is available to it in later calls.
@@ -8422,6 +9262,8 @@ terms:
     - architecture
     note: Gives teams independent release; shared design and performance budgets keep the experience coherent.
     reviewed: 2026-12-29
+    book_definitions:
+      SW: A user interface composed of parts that are built and deployed independently by different teams.
   micro-virtual-machine:
     term: Micro virtual machine
     definition: A small virtual machine with its own kernel that starts in a fraction of a second; used
@@ -8441,6 +9283,12 @@ terms:
     book_definitions:
       SA: A lightweight virtual machine with its own minimal kernel that starts in under a second, used to isolate
         functions, sandboxes and untrusted code.
+  microkernel:
+    term: Microkernel
+    definition: A style with a minimal core extended by plug-ins.
+    source: book:SW:4.3.2
+    areas:
+    - architecture
   microsegmentation:
     term: Microsegmentation
     definition: Fine-grained segmentation that controls traffic between individual workloads rather than
@@ -8468,6 +9316,12 @@ terms:
     note: Extracted when a boundary justifies the distribution cost; a modular monolith is often the better
       start.
     reviewed: 2026-12-29
+  microservices:
+    term: Microservices
+    definition: A style of small, independently deployable services, each owning its data.
+    source: book:SW:4.6.1
+    areas:
+    - architecture
   microvm:
     term: 'MicroVM'
     definition: 'A lightweight virtual machine with a minimal device model that starts in a fraction of a second and gives each workload its own kernel.'
@@ -8543,6 +9397,12 @@ terms:
     - ai
     book_definitions:
       SA: The practices that automate evaluation, release, registry and monitoring for model-based systems.
+  mock:
+    term: Mock
+    definition: A test double that verifies the interactions made with it.
+    source: book:SW:16.2.4
+    areas:
+    - architecture
   mode-of-work:
     term: Mode of work
     definition: The way in which a person and an agent share a task.
@@ -8579,6 +9439,9 @@ terms:
     not_confused_with:
     - ai-system
     reviewed: 2026-12-29
+    book_definitions:
+      SW: A component whose behaviour depends on a learned model, usually reached through a remote inference
+        service.
   model-capability:
     term: Model capability
     definition: The degree to which a model meets a task’s acceptance criteria on representative, failure
@@ -8739,6 +9602,8 @@ terms:
     - microservice
     note: Module boundaries are enforced by tests; a module can later be extracted when it earns it.
     reviewed: 2026-12-29
+    book_definitions:
+      SW: A single deployment unit internally divided into enforced, domain-aligned modules.
   modularity:
     term: Modularity
     definition: The property that lets one part of a system change without forcing a change in the parts
@@ -8748,6 +9613,18 @@ terms:
     - architecture
     note: Comes from boundaries and contracts, not from the number of deployables.
     reviewed: 2026-12-29
+  module:
+    term: Module
+    definition: A unit of code with an interface that hides its implementation.
+    source: book:SW:6.1.1
+    areas:
+    - architecture
+  monorepo:
+    term: Monorepo
+    definition: A single repository holding the code of many components or teams.
+    source: book:SW:24.3.3
+    areas:
+    - architecture
   mpls-acronym:
     term: MPLS
     definition: Multiprotocol label switching
@@ -8837,6 +9714,9 @@ terms:
     - architecture
     note: 'Isolation is decided per layer: compute, data, keys and operations.'
     reviewed: 2026-12-29
+    book_definitions:
+      SW: 'Serving several customers (tenants) from one product, with their data and load separated by a chosen
+        model: pool, bridge or silo.'
   multicloud-network-platform:
     term: Multicloud network platform
     definition: A product that provides a common network overlay and management across several clouds.
@@ -8855,8 +9735,17 @@ terms:
     note: Shows weak assertions that coverage hides.
     reviewed: 2026-12-29
     book_definitions:
+      SW: Measuring test-suite strength by injecting small faults into the code and checking that some test
+        fails.
       SA: A technique that injects small faults into code or configuration and checks whether the test suite
         fails, measuring whether assertions would notice a wrong result.
+  n-1-query-problem:
+    term: N+1 query problem
+    definition: Issuing one query for a list and then one more for each item.
+    source: book:SW:10.2.2
+    areas:
+    - architecture
+    - data
   nac:
     term: NAC
     definition: 'Network access control: admission of devices to a network segment based on their identity
@@ -9075,6 +9964,15 @@ terms:
     - architecture
     note: Lets a team answer new questions from existing signals, not only predefined dashboards.
     reviewed: 2026-12-29
+    book_definitions:
+      SW: The ability to understand a system's internal state from its external outputs.
+  observability-driven-development:
+    term: Observability-driven development
+    definition: Deciding, as part of building a change, which signals will show that it works in production
+      and checking them after release.
+    source: book:SW:20.5.1
+    areas:
+    - architecture
   ocsf:
     term: OCSF
     definition: 'Open Cybersecurity Schema Framework: an open schema for normalizing security events.'
@@ -9152,6 +10050,13 @@ terms:
     reviewed: 2026-12-29
     book_definitions:
       SA: The rotation of engineers who are paged and able to act on alerts.
+  onion-architecture:
+    term: Onion architecture
+    definition: A domain-centric structure with the domain model at the centre and infrastructure in the
+      outer ring.
+    source: book:SW:5.3.1
+    areas:
+    - architecture
   online-evaluation:
     term: Online evaluation
     definition: The measurement of behavior in production, using canaries, sampled review, user feedback,
@@ -9164,6 +10069,12 @@ terms:
     - offline-evaluation
     note: Catches drift and real-world failure that a golden set cannot.
     reviewed: 2026-12-29
+  open-closed-principle:
+    term: Open–closed principle
+    definition: Software entities should be open for extension but closed for modification.
+    source: book:SW:2.4.1
+    areas:
+    - architecture
   open-table-format:
     term: Open table format
     definition: A file-based table format, such as Apache Iceberg, Delta Lake or Apache Hudi, that adds
@@ -9174,6 +10085,12 @@ terms:
     - data
     note: Gives warehouse behavior on object storage; engines must agree on the format version.
     reviewed: 2026-12-29
+  opentelemetry:
+    term: OpenTelemetry
+    definition: A vendor-neutral standard and toolkit for producing traces, metrics and logs.
+    source: book:SW:20.1.4
+    areas:
+    - architecture
   openvex:
     term: OpenVEX
     definition: A lightweight format for VEX statements.
@@ -9232,6 +10149,19 @@ terms:
       text: About 1,150 devices per distribution centre beyond tills, terminals and handhelds.
     note: Safety and availability come before confidentiality.
     reviewed: 2026-12-29
+  optimistic-concurrency:
+    term: Optimistic concurrency
+    definition: Detecting conflicting updates at write time with a version check rather than locking.
+    source: book:SW:9.3.4
+    areas:
+    - architecture
+  orchestration:
+    term: Orchestration
+    definition: Coordination of a multi-step process by a central coordinator that tells participants
+      what to do.
+    source: book:SW:15.2.2
+    areas:
+    - architecture
   orchestrator:
     term: Orchestrator
     definition: A main agent that divides a task and combines the results of others.
@@ -9253,6 +10183,13 @@ terms:
     - data
     note: Usually guaranteed only per key or partition; global order is costly.
     reviewed: 2026-12-29
+  orm:
+    term: ORM
+    definition: 'Object-relational mapping: translating between objects and relational tables.'
+    source: book:SW:10.2.1
+    areas:
+    - architecture
+    - data
   oscal:
     term: OSCAL
     definition: 'Open Security Controls Assessment Language: NIST formats for control catalogues, component
@@ -9309,6 +10246,8 @@ terms:
     - security
     full_name: Open Worldwide Application Security Project
     book_definitions:
+      SW: 'Open Worldwide Application Security Project: a community that publishes application security standards
+        and guides.'
       SA: 'Open Worldwide Application Security Project: the community that publishes the Top 10, ASVS, WSTG
         and related guidance.'
   p2pe:
@@ -9409,6 +10348,12 @@ terms:
     not_confused_with:
     - paired-comparison
     reviewed: 2026-12-29
+  parallel-run:
+    term: Parallel run
+    definition: Running old and new implementations side by side and comparing their results.
+    source: book:SW:11.5.2
+    areas:
+    - architecture
   parsing:
     term: Parsing
     definition: Extracting fields from raw events so that they can be searched and used by detections.
@@ -9417,6 +10362,12 @@ terms:
     - security
     note: A misparsed source looks collected but supports no detection.
     reviewed: 2026-12-29
+  partition:
+    term: Partition
+    definition: A subset of a log or data set; ordering is guaranteed within a partition, not across partitions.
+    source: book:SW:14.4.1
+    areas:
+    - architecture
   partitioning:
     term: Partitioning
     definition: The splitting of data across nodes to spread volume and load.
@@ -9493,6 +10444,12 @@ terms:
     reviewed: 2026-12-28
     book_definitions:
       AIS: A named structure of parts that solves a recurring task, with its conditions, weaknesses and checks.
+  pattern-language:
+    term: Pattern language
+    definition: A set of related patterns in which each pattern sets the context for others.
+    source: book:SW:7.1.2
+    areas:
+    - architecture
   paved-road:
     term: Paved road
     definition: A supported, secure-by-default way to build or run something, offered as a platform or template.
@@ -9574,6 +10531,12 @@ terms:
     - architecture
     note: Stated under a specified workload and percentile; averages hide the tail.
     reviewed: 2026-12-29
+  performance-budget:
+    term: Performance budget
+    definition: A limit on a measure, such as script size or latency, checked in the build.
+    source: book:SW:13.7.1
+    areas:
+    - architecture
   performance-testing:
     term: Performance testing
     definition: Testing that measures how a system behaves at and beyond its expected load.
@@ -9650,6 +10613,18 @@ terms:
     - security
     - cloud-infrastructure
     note: Runs with the pipeline's credentials, so a shared runner carries one job's compromise to the next.
+  pipes-and-filters:
+    term: Pipes and filters
+    definition: A style that processes data through a chain of independent processing steps.
+    source: book:SW:4.3.1
+    areas:
+    - architecture
+  pivot-step:
+    term: Pivot step
+    definition: The saga step after which the transaction can only move forward.
+    source: book:SW:15.2.4
+    areas:
+    - architecture
   pkce:
     term: PKCE
     definition: 'Proof Key for Code Exchange: an OAuth 2.0 extension that protects authorization-code flows
@@ -9693,6 +10668,14 @@ terms:
       text: Five conditions blocked merges, including public storage outside the website account and administrative
         ports open to the internet.
     reviewed: 2026-12-29
+  plan-then-execute:
+    term: Plan-then-execute
+    definition: A way of working in which an agent proposes a plan that a person approves before any code
+      is changed.
+    source: book:SW:25.4.3
+    areas:
+    - architecture
+    - ai
   planted-error:
     term: Planted error
     definition: A known mistake that is inserted into supervised work in order to measure whether it is
@@ -9855,6 +10838,8 @@ terms:
     not_confused_with:
     - adapter
     reviewed: 2026-12-29
+    book_definitions:
+      SW: An interface owned by the application through which it is driven or drives external technology.
   portability:
     term: Portability
     definition: The ability to move a use to another model with reasonable effort and known quality.
@@ -10144,6 +11129,12 @@ terms:
     - deterministic-part
     note: Its result is likely, not certain, to be suitable.
     reviewed: 2026-12-29
+  problem-details:
+    term: Problem details
+    definition: A standard, machine-readable format for HTTP API errors (RFC 9457).
+    source: book:SW:12.3.1
+    areas:
+    - architecture
   problem-management:
     term: Problem management
     definition: Finding and removing the underlying causes of recurring or significant incidents.
@@ -10185,6 +11176,12 @@ terms:
     source: book:AIG:1.3.2
     areas:
     - ai
+  profiling:
+    term: Profiling
+    definition: Measuring where a running program spends time or allocates memory, by sampling or instrumentation.
+    source: book:SW:19.5.1
+    areas:
+    - architecture
   programmatic-tool-calling:
     term: Programmatic tool calling
     definition: A way of working in which the model writes a program that calls tools and returns only the
@@ -10207,6 +11204,7 @@ terms:
     - cloud-infrastructure
     - architecture
     book_definitions:
+      SW: Releasing a change gradually to growing audiences, with automated checks and rollback.
       SA: The practice of exposing a release to a controlled and growing share of traffic while comparing its
         behavior with the version it replaces.
       SSD: Releasing a change gradually to increasing shares of users or traffic.
@@ -10217,6 +11215,21 @@ terms:
     areas:
     - ai
     - governance-compliance
+  projection:
+    term: Projection
+    definition: A process that builds a read model from a stream of events.
+    source: book:SW:10.5.2
+    areas:
+    - architecture
+    - data
+  promotion:
+    term: Promotion
+    definition: Moving the same immutable build artifact from one environment to the next as its evidence
+      accumulates.
+    source: book:SW:21.2.6
+    areas:
+    - architecture
+    - cloud-infrastructure
   prompt:
     term: Prompt
     definition: The instruction and context given to a generative model.
@@ -10245,6 +11258,14 @@ terms:
     note: Keeping instructions apart from data reduces prompt injection but does not eliminate it, so authority
       limits still apply.
     reviewed: 2026-12-29
+  prompt-contract:
+    term: Prompt contract
+    definition: The versioned definition of what a component sends to a model and of the structured output
+      it accepts back.
+    source: book:SW:25.1.2
+    areas:
+    - architecture
+    - ai
   prompt-injection:
     term: Prompt injection
     definition: The attempt to steer a model by text that it processes, written by the user (direct) or
@@ -10261,6 +11282,8 @@ terms:
     - memory-poisoning
     reviewed: 2026-12-29
     book_definitions:
+      SW: An attack in which text that reaches a model contains instructions that override the component's intended
+        behaviour.
       SSD: Instructions hidden in content an AI system processes that cause it to act against its user's intent.
       SEC: Instructions placed in input or retrieved content that cause an AI model to act against its intended
         use.
@@ -10302,6 +11325,8 @@ terms:
     - fuzzing
     - formal-verification
     reviewed: 2026-12-29
+    book_definitions:
+      SW: Testing that a stated property holds for many generated inputs, shrinking failures to minimal counterexamples.
   protect-surface:
     term: Protect surface
     definition: In zero trust, a small set of critical data, applications, assets and services around which
@@ -10377,6 +11402,12 @@ terms:
     areas:
     - cloud-infrastructure
     - ai
+  proxy:
+    term: Proxy
+    definition: A pattern that provides a placeholder controlling access to another object.
+    source: book:SW:7.2.1
+    areas:
+    - architecture
   prr:
     term: PRR
     definition: 'Production readiness review: a pre-deployment quality and operational gate assessing whether
@@ -10494,7 +11525,15 @@ terms:
     note: Triggered by any change to instructions, model, parameters, index, tools or guardrails.
     reviewed: 2026-12-29
     book_definitions:
+      SW: An automated pass-or-fail check that a change must meet before it can proceed.
       SA: An automated decision point that blocks promotion when defined evidence is missing or failing.
+  quality-ratchet:
+    term: Quality ratchet
+    definition: A gate that records the current level of a quality measure and fails the build if a change
+      makes it worse.
+    source: book:SW:17.4.5
+    areas:
+    - architecture
   quality-scenario:
     term: Quality scenario
     definition: A requirement stated as source, stimulus, conditions, part concerned, reaction and measure.
@@ -10506,6 +11545,9 @@ terms:
       text: '"Within 60 minutes after a change" raises the question of how the index learns about it.'
     note: Source, stimulus, conditions, part concerned, reaction and measure; five to ten are enough.
     reviewed: 2026-12-29
+    book_definitions:
+      SW: 'A structured statement of a quality requirement: source, stimulus, environment, artifact, response
+        and measure.'
   quota:
     term: Quota
     definition: A limit set by a provider for requests and tokens per unit of time.
@@ -10537,6 +11579,8 @@ terms:
     - data
     full_name: Retrieval-augmented generation
     book_definitions:
+      SW: Supplying a model with information retrieved at request time so that its answers are grounded in the
+        system's own data.
       SEC: Supplying an AI model with documents retrieved at query time, which makes retrieval a security boundary.
       AIS: Retrieval-augmented generation
   ransomware:
@@ -10554,6 +11598,8 @@ terms:
     areas:
     - networking
     - architecture
+    book_definitions:
+      SW: Restricting the number of requests a caller may make in a period.
   rbac:
     term: RBAC
     definition: 'Role-based access control: authorization decided from the roles assigned to a principal.'
@@ -10591,6 +11637,8 @@ terms:
         12 seconds ago".
     note: Stale by design; the screen states its freshness.
     reviewed: 2026-12-29
+    book_definitions:
+      SW: A data structure optimized for a specific query, derived from the system of record.
   read-through-cache:
     term: Read-through cache
     definition: A cache layer that loads an entry from the store itself on a miss.
@@ -10601,6 +11649,12 @@ terms:
     - cache-aside
     note: The cache loads from the store itself; cache-aside leaves loading to the application.
     reviewed: 2026-12-29
+  readiness-check:
+    term: Readiness check
+    definition: A signal that an instance is ready to receive traffic.
+    source: book:SW:20.2.1
+    areas:
+    - architecture
   readiness-forensic:
     term: Readiness (forensic)
     definition: Preparation that ensures the evidence needed for an investigation will exist and can be
@@ -10787,6 +11841,12 @@ terms:
       text: Security specialists, people from the business and somebody who knows customers search together.
     note: Time-limited, with a mandate, limits and an emergency contact.
     reviewed: 2026-12-29
+  refactoring:
+    term: Refactoring
+    definition: Changing the structure of code without changing its observable behaviour.
+    source: book:SW:17.2.1
+    areas:
+    - architecture
   reference-architecture:
     term: Reference architecture
     definition: A reusable description of building blocks, responsibilities and connections for a class
@@ -11035,6 +12095,12 @@ terms:
     source: book:ECS:9.1.4
     areas:
     - cloud-infrastructure
+  replay:
+    term: Replay
+    definition: Re-delivery of past events from a retained log, used to rebuild state or feed a new consumer.
+    source: book:SW:14.4.4
+    areas:
+    - architecture
   replication:
     term: Replication
     definition: The keeping of copies of data on several nodes for availability, locality and read scale.
@@ -11052,6 +12118,12 @@ terms:
     areas:
     - data
     - cloud-infrastructure
+  repository:
+    term: Repository
+    definition: A collection-like interface for loading and saving whole aggregates.
+    source: book:SW:9.4.3
+    areas:
+    - architecture
   reproducible-build:
     term: Reproducible build
     definition: A build that produces bit-for-bit identical output from the same inputs, allowing independent
@@ -11180,6 +12252,12 @@ terms:
     book_definitions:
       SA: The selection of content for the model’s context.
       AIS: The search for passages or data that a model needs for a request.
+  retry-budget:
+    term: Retry budget
+    definition: A limit on the share of requests that may be retried, to avoid amplifying an outage.
+    source: book:SW:15.4.2
+    areas:
+    - architecture
   return-path:
     term: Return path
     definition: The way in which a system continues after a person has decided or completed a step.
@@ -11420,6 +12498,13 @@ terms:
     - rpo
     note: Must be shorter than the maximum tolerable period of disruption.
     reviewed: 2026-12-29
+  rule-of-three:
+    term: Rule of three
+    definition: The heuristic to tolerate a second copy of similar code and abstract on the third, when
+      the variation is known.
+    source: book:SW:2.1.4
+    areas:
+    - architecture
   ruleset:
     term: Ruleset
     definition: A source control configuration applying protections to many repositories and branches by
@@ -11452,6 +12537,7 @@ terms:
     - cloud-infrastructure
     - architecture
     book_definitions:
+      SW: A documented procedure for diagnosing and responding to a specific alert or operational situation.
       DIR: Step-by-step technical instructions for one task, such as isolating a host, used within playbooks.
   runtime-of-an-agent:
     term: Runtime of an agent
@@ -11568,6 +12654,9 @@ terms:
     - architecture
     note: Compensations undo business effects; they are designed, not generated.
     reviewed: 2026-12-29
+    book_definitions:
+      SW: A sequence of local transactions with compensating actions that implements a business transaction
+        across boundaries.
   saml:
     term: SAML
     definition: 'Security Assertion Markup Language: an XML-based standard for exchanging authentication
@@ -11656,6 +12745,7 @@ terms:
     note: Requested from suppliers so that a new vulnerability can be traced to the products that contain
       it.
     book_definitions:
+      SW: 'Software bill of materials: an inventory of the components and dependencies in a software artifact.'
       SA: 'Software bill of materials: the inventory of components and dependencies in a build.'
       DIR: A list of the components in a piece of software, used during incidents to find what is affected.
       SSD: 'Software bill of materials: a formal inventory of the components of a piece of software.'
@@ -11700,6 +12790,12 @@ terms:
     - architecture
     note: Each release stays compatible with the one before and after, so rollback remains possible.
     reviewed: 2026-12-29
+  schema-registry:
+    term: Schema registry
+    definition: A service that stores message schemas and checks the compatibility of new versions.
+    source: book:SW:14.5.3
+    areas:
+    - architecture
   scim:
     term: SCIM
     definition: 'System for Cross-domain Identity Management: the standard API for provisioning and deprovisioning
@@ -11742,6 +12838,13 @@ terms:
     - agent
     note: The last choice, after an official interface, a file or event and a fixed script.
     reviewed: 2026-12-29
+  scrum:
+    term: Scrum
+    definition: A work method with fixed sprints, a product owner who orders the backlog, and planning,
+      review and retrospective events.
+    source: book:SW:24.4.5
+    areas:
+    - architecture
   sd-wan:
     term: SD-WAN
     definition: A software-defined overlay that builds encrypted tunnels over any transport and steers traffic by application policy from a central controller.
@@ -11808,6 +12911,21 @@ terms:
         approved by legal.
     note: Gives and receives; contribution earns earlier warning.
     reviewed: 2026-12-29
+  secure-by-design:
+    term: Secure by design
+    definition: Building security into the design of the domain and code rather than adding it afterwards.
+    source: book:SW:18.2.1
+    areas:
+    - architecture
+    - security
+  secure-coding-standard:
+    term: Secure coding standard
+    definition: A named, versioned set of rules for writing code that resists known classes of attack,
+      such as the SEI CERT standards.
+    source: book:SW:18.7.4
+    areas:
+    - architecture
+    - security
   security:
     term: Security
     definition: The quality attribute that protects specific assets against defined threats.
@@ -11884,6 +13002,8 @@ terms:
     note: Part of a delivery team, not of the security team.
     reviewed: 2026-12-29
     book_definitions:
+      SW: A developer in a team who receives deeper security training and acts as first reviewer for security-relevant
+        changes.
       SSD: An engineer in a delivery team who spends part of their time on security.
   security-chaos-engineering:
     term: Security chaos engineering
@@ -12129,6 +13249,8 @@ terms:
     - architecture
     note: Pays for use; limits on duration, concurrency and cold starts shape the design.
     reviewed: 2026-12-29
+    book_definitions:
+      SW: A deployment model in which functions run on demand without managed servers.
   service-account:
     term: Service account
     definition: A non-human account used by an application or automation, often over-privileged and rarely
@@ -12138,6 +13260,12 @@ terms:
     - security
     note: Non-human identities need owners and behaviour baselines.
     reviewed: 2026-12-29
+  service-based-architecture:
+    term: Service-based architecture
+    definition: A style of a few coarse-grained, separately deployed services, often sharing a database.
+    source: book:SW:4.4.2
+    areas:
+    - architecture
   service-catalog:
     term: Service catalog
     definition: The inventory of software components with their owners, lifecycle state, dependencies and
@@ -12156,6 +13284,12 @@ terms:
     - cloud-infrastructure
     note: DNS caching can keep traffic on instances that have gone.
     reviewed: 2026-12-29
+  service-layer:
+    term: Service layer
+    definition: A layer that defines an application's operations and coordinates the domain for each.
+    source: book:SW:7.3.3
+    areas:
+    - architecture
   service-level:
     term: Service level
     definition: The share of requests that receive a usable result within the agreed time.
@@ -12170,6 +13304,19 @@ terms:
     - error-budget
     note: A promise about shares of usable results, with a method of measurement.
     reviewed: 2026-12-29
+  service-level-indicator:
+    term: Service-level indicator
+    definition: A measured quantity of the service as its users experience it, such as the share of successful
+      requests.
+    source: book:SW:20.3.1
+    areas:
+    - architecture
+  service-level-objective:
+    term: Service-level objective
+    definition: A target value or range for a service-level indicator over a time window.
+    source: book:SW:20.3.2
+    areas:
+    - architecture
   service-level-soc:
     term: Service level (SOC)
     definition: A committed target for security operations, such as time to triage critical alerts.
@@ -12270,6 +13417,12 @@ terms:
         and 12 blocked.'
     note: Most of it is sanctioned or replaced once found; blocking is the smaller share.
     reviewed: 2026-12-29
+  shared-kernel:
+    term: Shared kernel
+    definition: A small part of a model shared by two contexts under joint ownership.
+    source: book:SW:6.2.3
+    areas:
+    - architecture
   shared-responsibility-model:
     term: 'Shared responsibility model'
     definition: 'The division of tasks between a cloud provider and its customer for each service, from facilities and platform to data, identity and configuration.'
@@ -12316,6 +13469,12 @@ terms:
     - chargeback
     note: Builds cost awareness before chargeback.
     reviewed: 2026-12-29
+  sidecar:
+    term: Sidecar
+    definition: A helper process deployed alongside an application to provide cross-cutting capabilities.
+    source: book:SW:15.6.1
+    areas:
+    - architecture
   siem:
     term: SIEM
     definition: 'Security information and event management: the platform that collects, correlates and alerts
@@ -12386,6 +13545,12 @@ terms:
     - architecture
     note: Fast after load, but needs care with token storage, accessibility and first load.
     reviewed: 2026-12-29
+  single-responsibility-principle:
+    term: Single responsibility principle
+    definition: A module should have one reason to change, that is, serve one actor.
+    source: book:SW:2.4.1
+    areas:
+    - architecture
   skill:
     term: Skill
     definition: A described procedure stored outside the instruction and loaded only when a case requires
@@ -12469,6 +13634,12 @@ terms:
         sum.
     note: Meets all requirements with a margin; found by searching from both ends.
     reviewed: 2026-12-29
+  smoke-test:
+    term: Smoke test
+    definition: A small, fast set of checks run after a deployment to confirm that the main paths work.
+    source: book:SW:16.8.5
+    areas:
+    - architecture
   snapshot:
     term: Snapshot
     definition: A point-in-time copy of a disk or volume, used to preserve cloud workload evidence.
@@ -12556,6 +13727,19 @@ terms:
       source: book:AIE:20.4.8
       text: Without approval of the plan, agents build the wrong thing quickly.
     reviewed: 2026-12-29
+  software-pattern:
+    term: Pattern
+    definition: A named, reusable solution to a recurring problem in a context.
+    source: book:SW:7.1.1
+    areas:
+    - architecture
+  solid:
+    term: SOLID
+    definition: 'Five class-level design principles: single responsibility, open–closed, Liskov substitution,
+      interface segregation and dependency inversion.'
+    source: book:SW:2.4
+    areas:
+    - architecture
   solution-infrastructure-design:
     term: 'Solution infrastructure design'
     definition: 'The set of decisions on where a solution runs, how its parts connect and how it meets its quality targets.'
@@ -12589,6 +13773,12 @@ terms:
     full_name: Satisfaction, performance, activity, communication and collaboration, efficiency
     areas:
     - ai
+  space-based-architecture:
+    term: Space-based architecture
+    definition: A style that removes the central database bottleneck with replicated in-memory data grids.
+    source: book:SW:4.5.2
+    areas:
+    - architecture
   span:
     term: Span
     definition: One unit of work within a distributed trace, with start time, duration, attributes and status.
@@ -12636,6 +13826,14 @@ terms:
     not_confused_with:
     - spec-anchored
     reviewed: 2026-12-29
+  spec-driven-development:
+    term: Spec-driven development
+    definition: A method in which a reviewed specification, refined into a plan and small tasks, is the
+      primary artifact from which coding agents implement code.
+    source: book:SW:25.4.1
+    areas:
+    - architecture
+    - ai
   spec-first:
     term: Spec-first
     definition: A level at which a specification is written before a task and serves only this task.
@@ -12669,6 +13867,13 @@ terms:
     not_confused_with:
     - characterization
     reviewed: 2026-12-29
+  specification-pattern:
+    term: Specification (pattern)
+    definition: An object that encapsulates a named business condition and can be combined with others
+      or translated into a query.
+    source: book:SW:7.4.4
+    areas:
+    - architecture
   spend-commitment:
     term: Enterprise spend commitment
     definition: A promise to spend a total amount with a provider over several years, in exchange for a discount on most services.
@@ -12987,6 +14192,8 @@ terms:
     - architecture
     note: Moves one capability at a time behind a routing façade, with parallel runs and reconciliation.
     reviewed: 2026-12-29
+    book_definitions:
+      SW: Replacing a system incrementally by routing functionality to a new implementation piece by piece.
   stream-aligned-team:
     term: Stream-aligned team
     definition: A team that owns the end-to-end flow of change for a product, journey or capability.
@@ -12999,6 +14206,12 @@ terms:
         no longer need three teams.
     note: Owns a flow of change end to end; platform and enabling teams reduce its load.
     reviewed: 2026-12-29
+  stream-processing:
+    term: Stream processing
+    definition: Continuous computation over unbounded streams of events.
+    source: book:SW:14.4.2
+    areas:
+    - architecture
   stressed-exit:
     term: Stressed exit
     definition: An exit forced by events, such as a provider failure or a sanction, carried out under time pressure.
@@ -13045,6 +14258,18 @@ terms:
       source: book:AIE:7.1.1
       text: Functions that removed "Here is your JSON:" from the beginning.
     reviewed: 2026-12-29
+  stub:
+    term: Stub
+    definition: A test double that returns predefined answers.
+    source: book:SW:16.2.4
+    areas:
+    - architecture
+  subdomain:
+    term: Subdomain
+    definition: A part of the business domain with its own concerns and rules.
+    source: book:SW:8.1.1
+    areas:
+    - architecture
   substantial-modification:
     term: Substantial modification
     definition: A change after introduction that was not planned in advance and affects compliance or the
@@ -13095,6 +14320,12 @@ terms:
     - security
     - governance-compliance
     note: Set per product and stated to buyers; vulnerability handling continues throughout.
+  supporting-subdomain:
+    term: Supporting subdomain
+    definition: A subdomain needed by the business but not a differentiator.
+    source: book:SW:8.1.2
+    areas:
+    - architecture
   sustainability:
     term: Sustainability
     definition: The environmental cost of running the solution, reasoned about alongside efficiency.
@@ -13168,6 +14399,13 @@ terms:
     - security
     note: A daily test event per source type that proves the source still arrives and parses.
     reviewed: 2026-12-29
+  synthetic-monitoring:
+    term: Synthetic monitoring
+    definition: Running scripted transactions against a deployed system at intervals to detect failures
+      before users do.
+    source: book:SW:16.8.5
+    areas:
+    - architecture
   system-boundary:
     term: System boundary
     definition: The line between what the team designs and answers for and what it takes as given.
@@ -13216,6 +14454,12 @@ terms:
     - exercise
     note: Tests decisions and roles without touching systems.
     reviewed: 2026-12-29
+  tactic:
+    term: Tactic
+    definition: A design decision that influences the response of a system to one quality attribute stimulus.
+    source: book:SW:3.1
+    areas:
+    - architecture
   tail-latency:
     term: Tail latency
     definition: The response time of the slowest cases, usually given as the value that 95% or 99% of requests
@@ -13284,6 +14528,12 @@ terms:
     - architecture
     note: The abbreviation is ambiguous; in testing it means test-driven development.
     reviewed: 2026-12-29
+  team-topologies:
+    term: Team Topologies
+    definition: A model of four team types and three interaction modes for designing teams around flow.
+    source: book:SW:24.2.1
+    areas:
+    - architecture
   technical-debt:
     term: Technical debt
     definition: The future cost or constraint created by a design choice.
@@ -13292,6 +14542,8 @@ terms:
     - architecture
     note: Recorded with interest and an owner; unrecorded debt is discovered as incidents.
     reviewed: 2026-12-29
+    book_definitions:
+      SW: The future cost of change caused by design or code choices that were expedient at the time.
   technological-sovereignty:
     term: Technological sovereignty
     definition: The ability to replace a technology or provider within an acceptable time and cost.
@@ -13399,6 +14651,19 @@ terms:
     - architecture
     note: Synthetic or masked; production personal data in tests is itself a privacy incident.
     reviewed: 2026-12-29
+  test-double:
+    term: Test double
+    definition: Any object that stands in for a real collaborator in a test.
+    source: book:SW:16.2.4
+    areas:
+    - architecture
+  test-driven-development:
+    term: TDD
+    definition: 'Test-driven development: writing a failing test before the code that makes it pass, then
+      refactoring.'
+    source: book:SW:16.3.1
+    areas:
+    - architecture
   test-environment:
     term: Test environment
     definition: The deployed configuration in which a test runs.
@@ -13436,6 +14701,13 @@ terms:
     - architecture
     note: Many fast tests low down and few slow ones at the top; each level gives different feedback.
     reviewed: 2026-12-29
+  test-pyramid:
+    term: Test pyramid
+    definition: A test portfolio with many fast unit tests, fewer integration tests and very few end-to-end
+      tests.
+    source: book:SW:16.4.3
+    areas:
+    - architecture
   test-strategy:
     term: Test strategy
     definition: A short living document that fixes what is verified, at which level, with which environments
@@ -13478,6 +14750,8 @@ terms:
     note: Composing models exposes assumptions that each one makes about the others.
     reviewed: 2026-12-29
     book_definitions:
+      SW: A structured analysis of what can go wrong with a design from a security perspective and what is done
+        about it.
       SSD: A structured analysis of what can go wrong with a system or change and what to do about it.
   threat-modeling:
     term: Threat modeling
@@ -13564,6 +14838,12 @@ terms:
       text: A structured timeline in the case from escalation, each event with its source and saved query.
     note: Built during the investigation, not reconstructed afterwards.
     reviewed: 2026-12-29
+  timeout:
+    term: Timeout
+    definition: The maximum time a caller waits for a response before treating the call as failed or unknown.
+    source: book:SW:15.4.1
+    areas:
+    - architecture
   tlp:
     term: TLP
     definition: 'Traffic Light Protocol: FIRST''s labels for how widely shared information may be passed
@@ -13740,6 +15020,8 @@ terms:
     note: Stated explicitly with the characteristic that pays; a decision that claims no cost has not been
       analyzed.
     reviewed: 2026-12-29
+    book_definitions:
+      SW: Accepting less of one quality to gain more of another.
   trade-off-point:
     term: Trade-off point
     definition: An architectural decision that moves several quality attributes in opposite directions.
@@ -13771,6 +15053,12 @@ terms:
     note: Weaker levels allow anomalies such as lost updates and write skew; the default level varies by
       database.
     reviewed: 2026-12-29
+  transaction-script:
+    term: Transaction script
+    definition: A domain logic pattern that organizes logic as one procedure per request.
+    source: book:SW:7.3.1
+    areas:
+    - architecture
   transactional-outbox:
     term: Transactional outbox
     definition: A pattern that makes publishing a fact atomic with the local transaction that created it.
@@ -13779,6 +15067,8 @@ terms:
     - architecture
     note: Delivery stays at least once, so consumers remain idempotent.
     reviewed: 2026-12-29
+    book_definitions:
+      SW: See outbox.
   transit-hub:
     term: Transit hub
     definition: A central routing service in a cloud region that connects workload networks, shared services and external links.
@@ -13839,6 +15129,14 @@ terms:
     note: A benign true positive is real activity that is authorized; it is tuned differently from a false
       positive.
     reviewed: 2026-12-29
+  trunk-based-development:
+    term: Trunk-based development
+    definition: A branching practice in which developers integrate small changes into the main branch
+      at least daily.
+    source: book:SW:21.4.1
+    areas:
+    - architecture
+    - cloud-infrastructure
   trust-boundary:
     term: Trust boundary
     definition: A point at which data or control passes between parties or components with different levels
@@ -13907,6 +15205,13 @@ terms:
     - architecture
     note: Business users confirm acceptance; it does not replace automated regression.
     reviewed: 2026-12-29
+  ubiquitous-language:
+    term: Ubiquitous language
+    definition: The shared language of domain experts and developers used consistently in conversation,
+      code and tests within a bounded context.
+    source: book:SW:8.2
+    areas:
+    - architecture
   ueba:
     term: UEBA
     definition: 'User and entity behaviour analytics: detection based on baselines of user and entity behaviour.'
@@ -13932,6 +15237,18 @@ terms:
     - architecture
     note: Cost per order, per tenant or per resolved question links architecture to the business model.
     reviewed: 2026-12-29
+  unit-of-work:
+    term: Unit of work
+    definition: A pattern that tracks changes during a business transaction and commits them together.
+    source: book:SW:7.4.3
+    areas:
+    - architecture
+  unit-test:
+    term: Unit test
+    definition: A fast, isolated test of a unit of behaviour.
+    source: book:SW:16.2.1
+    areas:
+    - architecture
   unreached-branch:
     term: Unreached branch
     definition: A part of old code that no recording has used, treated as "not yet seen".
@@ -13989,6 +15306,8 @@ terms:
       text: In the reference checkout, "place an order" is one use case traced across all five categories.
     note: Includes failure paths; the main path alone hides the design questions.
     reviewed: 2026-12-29
+    book_definitions:
+      SW: An application operation that coordinates the domain to fulfil one user goal.
   use-case-detection:
     term: Use case (detection)
     definition: A described scenario that a detection or group of detections addresses.
@@ -14025,6 +15344,12 @@ terms:
     areas:
     - ai
     - governance-compliance
+  value-object:
+    term: Value object
+    definition: An immutable domain object defined only by its attributes.
+    source: book:SW:9.2.2
+    areas:
+    - architecture
   value-stream:
     term: Value stream
     definition: The sequence of stages through which an organization creates a result for a customer or
@@ -14084,6 +15409,18 @@ terms:
     areas:
     - ai
     note: How a result will be proved is decided before an agent creates it.
+  versioning:
+    term: Versioning
+    definition: The policy for introducing breaking changes to a contract under a new identifier.
+    source: book:SW:12.4.2
+    areas:
+    - architecture
+  vertical-slice-architecture:
+    term: Vertical slice architecture
+    definition: Organizing code by feature, each slice containing everything needed for one request.
+    source: book:SW:5.4
+    areas:
+    - architecture
   vex:
     term: VEX
     definition: 'Vulnerability Exploitability eXchange: statements saying whether a product is affected
@@ -14111,6 +15448,9 @@ terms:
     not_confused_with:
     - delegation-mode
     reviewed: 2026-12-29
+    book_definitions:
+      SW: Iterating with an AI tool from conversational requests without a specification, suited to prototypes
+        and throwaway code.
   virtual-desktop:
     term: Virtual desktop
     definition: 'A user''s desktop run in a data centre or cloud and streamed to any device.'
@@ -14170,6 +15510,9 @@ terms:
     - security
     note: A published policy and security.txt give researchers a route to report.
     reviewed: 2026-12-29
+    book_definitions:
+      SW: Informing affected customers or the public of a confirmed vulnerability, its severity, affected versions
+        and fix.
   vulnerability-disclosure-policy:
     term: Vulnerability disclosure policy
     definition: A public statement of how an organization receives and handles vulnerability reports.
@@ -14232,6 +15575,8 @@ terms:
     - architecture
     note: Proves the deployment path and every layer early, before features fill them in.
     reviewed: 2026-12-29
+    book_definitions:
+      SW: A minimal end-to-end implementation that exercises the main architectural elements.
   warm-alternative:
     term: Warm alternative
     definition: A second model that carries a small share of real traffic, so that a switch is possible
@@ -14263,6 +15608,7 @@ terms:
     areas:
     - architecture
     book_definitions:
+      SW: 'Web Content Accessibility Guidelines: the W3C standard for accessible web content.'
       SA: 'Web Content Accessibility Guidelines: the W3C criteria for accessible web content and interfaces.'
   web-application-firewall:
     term: 'Web application firewall'
@@ -14452,6 +15798,12 @@ terms:
     - architecture
     note: Prevented by context-aware output encoding, supported by a content security policy.
     reviewed: 2026-12-29
+  yagni:
+    term: YAGNI
+    definition: 'You aren''t gonna need it: capability should not be built before it is needed.'
+    source: book:SW:2.1.4
+    areas:
+    - architecture
   zachman-framework:
     term: Zachman Framework
     definition: An ontology for classifying enterprise architecture descriptions by perspective and question.
