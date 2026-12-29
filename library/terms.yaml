@@ -27,6 +27,13 @@ terms:
     source: book:ECS:16.5.1
     areas:
     - cloud-infrastructure
+  acme:
+    term: 'ACME'
+    definition: 'Automatic Certificate Management Environment: protocol that automates issuing and renewing certificates by proving control of names.'
+    source: book:INE:17.4.2
+    areas:
+    - security
+    - networking
   address-plan:
     term: Address plan
     definition: The allocation of address space to regions, clouds, sites and environments in a hierarchy.
@@ -330,6 +337,13 @@ terms:
       source: book:AIG:4.1.3
     note: 'Not a target: the baseline is what was measured before the change.'
     reviewed: 2026-12-28
+  bastion-host:
+    term: 'Bastion host'
+    definition: 'A hardened server that administrators pass through to reach servers in a private network.'
+    source: book:INE:2.5.1
+    areas:
+    - cloud-infrastructure
+    - security
   benefits-owner:
     term: Benefits owner
     definition: The person who answers for turning a calculated benefit into a real one.
@@ -492,6 +506,12 @@ terms:
     source: book:ECS:15.4.3
     areas:
     - cloud-infrastructure
+  configuration-management:
+    term: 'Configuration management'
+    definition: 'The practice of declaring the desired configuration of servers and applying it repeatedly with a tool, so that servers stay consistent and drift is corrected.'
+    source: book:INE:7.1.1
+    areas:
+    - cloud-infrastructure
   configuration-record:
     term: Configuration record
     definition: A description of a component of a service and its relationships, often kept in a configuration management database.
@@ -506,6 +526,13 @@ terms:
     source: book:AIG:21.2
     areas:
     - governance-compliance
+  container-storage-interface:
+    term: 'Container Storage Interface'
+    definition: 'Standard API through which Kubernetes asks storage drivers to create, attach and snapshot volumes.'
+    source: book:INE:12.1.3
+    areas:
+    - cloud-infrastructure
+    - data
   content-delivery-network:
     term: 'Content delivery network'
     definition: 'A distributed set of edge caches that serve content to users from locations close to them (CDN).'
@@ -632,6 +659,13 @@ terms:
     areas:
     - cloud-infrastructure
     - networking
+  database-operator:
+    term: 'Database operator'
+    definition: 'Kubernetes controller that runs a database, handling deployment, replication, backup and failover.'
+    source: book:INE:12.2.2
+    areas:
+    - cloud-infrastructure
+    - data
   decision-list:
     term: Decision list
     definition: A list of recurring decisions with one decider, the roles to be heard, a maximum time
@@ -652,6 +686,12 @@ terms:
     source: book:ECS:15.5.5
     areas:
     - governance-compliance
+  declarative-infrastructure-code:
+    term: 'Declarative infrastructure code'
+    definition: 'Infrastructure code that describes the desired end state of resources and leaves the tool to work out the changes needed to reach it.'
+    source: book:INE:5.1.1
+    areas:
+    - cloud-infrastructure
   decommissioning:
     term: 'Decommissioning'
     definition: 'The planned removal of infrastructure, including its data, addresses, rules, records and contracts.'
@@ -701,6 +741,12 @@ terms:
     areas:
     - cloud-infrastructure
     - security
+  development-container:
+    term: 'Development container'
+    definition: 'A container image that packages the tools for working on a repository, so that engineers and pipelines use the same versions.'
+    source: book:INE:1.3.3
+    areas:
+    - cloud-infrastructure
   diagrams-as-code:
     term: 'Diagrams as code'
     definition: 'Diagrams described in text files that tools render, kept in version control.'
@@ -824,6 +870,12 @@ terms:
     source: book:CNA:19.4.3
     areas:
     - security
+    - cloud-infrastructure
+  ephemeral-environment:
+    term: 'Ephemeral environment'
+    definition: 'A short-lived environment created from code for one test or change and destroyed afterwards.'
+    source: book:INE:8.4.2
+    areas:
     - cloud-infrastructure
   error-budget:
     term: 'Error budget'
@@ -1040,6 +1092,18 @@ terms:
     broader:
     - ai-system
     reviewed: 2026-12-28
+  gitops:
+    term: 'GitOps'
+    definition: 'An operating model in which systems are declared in Git and software agents continuously reconcile them to match.'
+    source: book:INE:9.1.1
+    areas:
+    - cloud-infrastructure
+  golden-image:
+    term: 'Golden image'
+    definition: 'A pre-built server image with the operating system, hardening and common agents already installed and configured.'
+    source: book:INE:7.2.1
+    areas:
+    - cloud-infrastructure
   golden-path:
     term: Golden path
     definition: A supported, complete route from idea to operation in which the standards are already
@@ -1120,6 +1184,12 @@ terms:
     source: book:AIG:23.1
     areas:
     - governance-compliance
+  horizontal-pod-autoscaling:
+    term: 'Horizontal pod autoscaling'
+    definition: 'Kubernetes feature that changes the number of replicas of a workload based on observed metrics.'
+    source: book:INE:11.4.1
+    areas:
+    - cloud-infrastructure
   hub-and-spoke:
     term: 'Hub and spoke'
     definition: 'A network model that connects many spoke networks, one per account or solution, to a central hub that provides transit and shared services.'
@@ -1158,6 +1228,13 @@ terms:
     source: book:ECS:7.1.4
     areas:
     - cloud-infrastructure
+  idempotence:
+    term: 'Idempotence'
+    definition: 'The property of an operation that gives the same result whether it runs once or many times.'
+    source: book:INE:5.1.3
+    areas:
+    - cloud-infrastructure
+    - architecture
   iia-acronym:
     term: IIA
     definition: Institute of Internal Auditors
@@ -1165,6 +1242,12 @@ terms:
     areas:
     - governance-compliance
     full_name: Institute of Internal Auditors
+  image-based-operating-system:
+    term: 'Image-based operating system'
+    definition: 'An operating system installed and updated as a whole image with a read-only system partition, so that updates are atomic and can be rolled back.'
+    source: book:INE:3.2.1
+    areas:
+    - cloud-infrastructure
   imda-acronym:
     term: IMDA
     definition: Infocomm Media Development Authority, Singapore
@@ -1180,6 +1263,12 @@ terms:
     areas:
     - security
     - data
+  immutable-infrastructure:
+    term: 'Immutable infrastructure'
+    definition: 'The practice of replacing servers and containers with new ones built from updated images instead of changing them in place.'
+    source: book:INE:1.4.5
+    areas:
+    - cloud-infrastructure
   impact-assessment:
     term: Impact assessment
     definition: An examination of the effects of an AI system on individuals, groups and society.
@@ -1224,10 +1313,28 @@ terms:
     areas:
     - ai
     - cloud-infrastructure
+  infrastructure-as-code:
+    term: 'Infrastructure as code'
+    definition: 'The practice of defining infrastructure in machine-readable files that tools apply to create and change it.'
+    source: book:INE:1.4.1
+    areas:
+    - cloud-infrastructure
+  infrastructure-engineering:
+    term: 'Infrastructure engineering'
+    definition: 'The discipline of building, running and changing compute, storage, networks and platforms through repeatable, tested methods.'
+    source: book:INE:1.1.1
+    areas:
+    - cloud-infrastructure
   infrastructure-inventory:
     term: Infrastructure inventory
     definition: The record of sites, hosts, platforms, services, contracts and dependencies of the estate, each with an owner.
     source: book:ECS:2.1.6
+    areas:
+    - cloud-infrastructure
+  infrastructure-module:
+    term: 'Infrastructure module'
+    definition: 'A reusable package of infrastructure resources with defined inputs and outputs.'
+    source: book:INE:5.4.2
     areas:
     - cloud-infrastructure
   infrastructure-scorecard:
@@ -1237,6 +1344,12 @@ terms:
     areas:
     - cloud-infrastructure
     - governance-compliance
+  infrastructure-state:
+    term: 'Infrastructure state'
+    definition: 'The record a declarative infrastructure tool keeps of the resources it manages and their last known properties.'
+    source: book:INE:5.2.1
+    areas:
+    - cloud-infrastructure
   infrastructure-strategy:
     term: Infrastructure strategy
     definition: 'The enterprise''s decisions on the places, providers, networks and services on which its applications run, with principles and a roadmap.'
@@ -1298,6 +1411,12 @@ terms:
     source: book:AIG:17.3.2
     areas:
     - data
+  kubernetes-operator:
+    term: 'Kubernetes operator'
+    definition: 'Controller that manages an application or service through custom resources, encoding operational knowledge in code.'
+    source: book:INE:13.1.2
+    areas:
+    - cloud-infrastructure
   landing-zone:
     term: Landing zone
     definition: A pre-configured cloud environment with the structure, identity, network, logging, security and policies that workloads need.
@@ -1351,12 +1470,26 @@ terms:
     source: book:ECS:11.3.1
     areas:
     - networking
+  logical-volume-management:
+    term: 'Logical volume management'
+    definition: 'A storage layer that groups block devices and divides them into volumes that can be resized without repartitioning.'
+    source: book:INE:2.3.2
+    areas:
+    - cloud-infrastructure
+    - data
   managed-network-service:
     term: Managed network service
     definition: 'A contract under which a provider operates part or all of the enterprise''s network to agreed service levels.'
     source: book:ECS:14.2.1
     areas:
     - networking
+  managed-session:
+    term: 'Managed session'
+    definition: 'An administrative shell opened on a server through an outbound agent and a service, authorized by identity instead of keys.'
+    source: book:INE:2.5.2
+    areas:
+    - cloud-infrastructure
+    - security
   mandate-of-an-agent:
     term: Mandate (of an agent)
     definition: A one-page decision on what an agent may do, for whom, within which limits and until when.
@@ -1480,6 +1613,12 @@ terms:
     - security
     - ai
     - governance-compliance
+  network-address-translation:
+    term: 'Network address translation'
+    definition: 'Rewriting of packet addresses and ports as they cross a device, with state kept for each flow.'
+    source: book:INE:14.3.4
+    areas:
+    - networking
   network-as-a-service:
     term: Network as a service
     definition: Network equipment, software and operation delivered as a subscription, priced per site, user or port.
@@ -1577,6 +1716,12 @@ terms:
     term: Diversity
     definition: 'The property of a site''s links not sharing the same failure points, such as a cable route, exchange or provider.'
     source: book:ECS:11.1.4
+    areas:
+    - networking
+  path-mtu-discovery:
+    term: 'Path MTU discovery'
+    definition: 'Technique that finds the largest packet a network path can carry by using error messages from routers.'
+    source: book:INE:14.3.2
     areas:
     - networking
   pattern:
@@ -1713,6 +1858,13 @@ terms:
     source: book:AIG:1.3.2
     areas:
     - ai
+  progressive-delivery:
+    term: 'Progressive delivery'
+    definition: 'Releasing a change to a small share of users or capacity first and widening it as checks pass.'
+    source: book:INE:9.3.4
+    areas:
+    - cloud-infrastructure
+    - architecture
   prohibited-practice:
     term: Prohibited practice
     definition: A use of AI that Article 5 of the AI Act forbids.
@@ -1831,6 +1983,12 @@ terms:
     term: Reconciliation
     definition: The regular comparison of the inventory with what discovery finds, with the differences resolved by owners.
     source: book:ECS:2.5.2
+    areas:
+    - cloud-infrastructure
+  reconciliation-loop:
+    term: 'Reconciliation loop'
+    definition: 'The repeated comparison of desired and actual state, followed by actions that remove the differences.'
+    source: book:INE:9.1.2
     areas:
     - cloud-infrastructure
   recovery-point-objective:
@@ -2214,6 +2372,12 @@ terms:
     areas:
     - architecture
     full_name: The Open Group Architecture Framework
+  toil:
+    term: 'Toil'
+    definition: 'Manual, repetitive, automatable work that grows with the size of the estate and adds no lasting value.'
+    source: book:INE:1.1.4
+    areas:
+    - cloud-infrastructure
   token:
     term: Token
     definition: The unit in which language models process and bill text.

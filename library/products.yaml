@@ -1675,3 +1675,669 @@ products:
     category: diagrams-as-code
     licence: 'Apache-2.0 tooling; hosted service is commercial'
     status: active
+  chef:
+    name: 'Chef'
+    url: https://www.chef.io/
+    category: configuration-management
+    licence: 'Apache-2.0 and commercial'
+    status: active
+  puppet:
+    name: 'Puppet'
+    url: https://www.puppet.com/
+    category: configuration-management
+    licence: 'Apache-2.0 and commercial'
+    status: active
+  salt:
+    name: 'Salt'
+    url: https://saltproject.io/
+    category: configuration-management
+    licence: 'Apache-2.0'
+    status: active
+  coder:
+    name: 'Coder'
+    url: https://coder.com/
+    category: development-environments
+    licence: 'AGPL-3.0 and commercial'
+    status: active
+  dev-containers:
+    name: 'Dev Containers'
+    url: https://containers.dev/
+    category: development-environments
+    licence: 'open specification'
+    status: active
+  github-codespaces:
+    name: 'GitHub Codespaces'
+    url: https://github.com/features/codespaces
+    category: development-environments
+    licence: 'proprietary service'
+    status: active
+  k9s:
+    name: 'k9s'
+    url: https://k9scli.io/
+    category: kubernetes-clients
+    licence: 'Apache-2.0'
+    status: active
+  kubectl:
+    name: 'kubectl'
+    url: https://kubernetes.io/docs/reference/kubectl/
+    category: kubernetes-clients
+    licence: 'Apache-2.0'
+    status: active
+  lens:
+    name: 'Lens'
+    url: https://k8slens.dev/
+    category: kubernetes-clients
+    licence: 'proprietary'
+    status: active
+  aws-cli:
+    name: 'AWS CLI'
+    url: https://aws.amazon.com/cli/
+    category: cloud-command-lines
+    licence: 'Apache-2.0'
+    status: active
+  azure-cli:
+    name: 'Azure CLI'
+    url: https://learn.microsoft.com/cli/azure/
+    category: cloud-command-lines
+    licence: 'MIT'
+    status: active
+  google-cloud-cli:
+    name: 'Google Cloud CLI'
+    url: https://cloud.google.com/cli
+    category: cloud-command-lines
+    licence: 'Apache-2.0'
+    status: active
+  oci-cli:
+    name: 'OCI CLI'
+    url: https://docs.oracle.com/iaas/Content/API/Concepts/cliconcepts.htm
+    category: cloud-command-lines
+    licence: 'UPL-1.0 or Apache-2.0'
+    status: active
+  aws-systems-manager-session-manager:
+    name: 'AWS Systems Manager Session Manager'
+    url: https://docs.aws.amazon.com/systems-manager/latest/userguide/session-manager.html
+    category: managed-sessions
+    licence: 'proprietary service'
+    status: active
+  azure-bastion:
+    name: 'Azure Bastion'
+    url: https://learn.microsoft.com/azure/bastion/
+    category: managed-sessions
+    licence: 'proprietary service'
+    status: active
+  google-cloud-iap:
+    name: 'Google Cloud Identity-Aware Proxy'
+    url: https://cloud.google.com/iap
+    category: managed-sessions
+    licence: 'proprietary service'
+    status: active
+  hashicorp-boundary:
+    name: 'HashiCorp Boundary'
+    url: https://www.boundaryproject.io/
+    category: access-platforms
+    licence: 'BUSL-1.1 and commercial'
+    status: active
+  teleport:
+    name: 'Teleport'
+    url: https://goteleport.com/
+    category: access-platforms
+    licence: 'AGPL-3.0 community edition and commercial'
+    status: active
+  wolfi:
+    name: 'Wolfi'
+    url: https://github.com/wolfi-dev
+    category: open-source-minimal-images
+    licence: 'Apache-2.0'
+    status: active
+  bottlerocket:
+    name: 'Bottlerocket'
+    url: https://bottlerocket.dev/
+    category: container-optimized-hosts
+    licence: 'Apache-2.0 or MIT'
+    status: active
+  fedora-coreos:
+    name: 'Fedora CoreOS'
+    url: https://fedoraproject.org/coreos/
+    category: container-optimized-hosts
+    licence: 'open source (various)'
+    status: active
+  flatcar-container-linux:
+    name: 'Flatcar Container Linux'
+    url: https://www.flatcar.org/
+    category: container-optimized-hosts
+    licence: 'open source (various)'
+    status: active
+  talos-linux:
+    name: 'Talos Linux'
+    url: https://www.talos.dev/
+    category: container-optimized-hosts
+    licence: 'MPL-2.0'
+    status: active
+  buildkit:
+    name: 'BuildKit'
+    url: https://github.com/moby/buildkit
+    category: image-build-tools
+    licence: 'Apache-2.0'
+    status: active
+  buildah:
+    name: 'Buildah'
+    url: https://buildah.io/
+    category: image-build-tools
+    licence: 'Apache-2.0'
+    status: active
+  packer:
+    name: 'Packer'
+    url: https://www.packer.io/
+    category: image-build-tools
+    licence: 'BUSL-1.1'
+    status: active
+  grype:
+    name: 'Grype'
+    url: https://github.com/anchore/grype
+    category: image-scanners
+    licence: 'Apache-2.0'
+    status: active
+  syft:
+    name: 'Syft'
+    url: https://github.com/anchore/syft
+    category: image-scanners
+    licence: 'Apache-2.0'
+    status: active
+  trivy:
+    name: 'Trivy'
+    url: https://trivy.dev/
+    category: image-scanners
+    licence: 'Apache-2.0'
+    status: active
+  amazon-ecr:
+    name: 'Amazon ECR'
+    url: https://aws.amazon.com/ecr/
+    category: container-registries
+    licence: 'proprietary service'
+    status: active
+  azure-container-registry:
+    name: 'Azure Container Registry'
+    url: https://learn.microsoft.com/azure/container-registry/
+    category: container-registries
+    licence: 'proprietary service'
+    status: active
+  google-artifact-registry:
+    name: 'Google Artifact Registry'
+    url: https://cloud.google.com/artifact-registry
+    category: container-registries
+    licence: 'proprietary service'
+    status: active
+  harbor:
+    name: 'Harbor'
+    url: https://goharbor.io/
+    category: container-registries
+    licence: 'Apache-2.0'
+    status: active
+  aws-cloudformation:
+    name: 'AWS CloudFormation'
+    url: https://aws.amazon.com/cloudformation/
+    category: infrastructure-code
+    licence: 'proprietary service'
+    status: active
+  aws-cdk:
+    name: 'AWS CDK'
+    url: https://aws.amazon.com/cdk/
+    category: infrastructure-code
+    licence: 'Apache-2.0'
+    status: active
+  azure-bicep:
+    name: 'Azure Bicep'
+    url: https://learn.microsoft.com/azure/azure-resource-manager/bicep/
+    category: infrastructure-code
+    licence: 'MIT'
+    status: active
+  terragrunt:
+    name: 'Terragrunt'
+    url: https://terragrunt.gruntwork.io/
+    category: infrastructure-code-orchestration
+    licence: 'MIT'
+    status: active
+  terramate:
+    name: 'Terramate'
+    url: https://terramate.io/
+    category: infrastructure-code-orchestration
+    licence: 'MPL-2.0 and commercial'
+    status: active
+  terraform-docs:
+    name: 'terraform-docs'
+    url: https://terraform-docs.io/
+    category: infrastructure-code-documentation
+    licence: 'MIT'
+    status: active
+  gitleaks:
+    name: 'Gitleaks'
+    url: https://gitleaks.io/
+    category: secret-scanning
+    licence: 'MIT'
+    status: active
+  sops:
+    name: 'SOPS'
+    url: https://getsops.io/
+    category: encrypted-files
+    licence: 'MPL-2.0'
+    status: active
+  trufflehog:
+    name: 'TruffleHog'
+    url: https://trufflesecurity.com/trufflehog
+    category: secret-scanning
+    licence: 'AGPL-3.0'
+    status: active
+  aws-account-factory-for-terraform:
+    name: 'AWS Control Tower Account Factory for Terraform'
+    url: https://docs.aws.amazon.com/controltower/latest/userguide/aft-overview.html
+    category: account-vending
+    licence: 'Apache-2.0'
+    status: active
+  cloud-init:
+    name: 'cloud-init'
+    url: https://cloud-init.io/
+    category: first-boot-configuration
+    licence: 'Apache-2.0 or GPL-3.0'
+    status: active
+  aws-ec2-image-builder:
+    name: 'AWS EC2 Image Builder'
+    url: https://aws.amazon.com/image-builder/
+    category: machine-image-builders
+    licence: 'proprietary service'
+    status: active
+  azure-vm-image-builder:
+    name: 'Azure VM Image Builder'
+    url: https://learn.microsoft.com/azure/virtual-machines/image-builder-overview
+    category: machine-image-builders
+    licence: 'proprietary service'
+    status: active
+  bootc:
+    name: 'bootc'
+    url: https://bootc-dev.github.io/bootc/
+    category: bootable-container-tooling
+    licence: 'Apache-2.0 or MIT'
+    status: active
+  tflint:
+    name: 'TFLint'
+    url: https://github.com/terraform-linters/tflint
+    category: infrastructure-linters
+    licence: 'MPL-2.0'
+    status: active
+  checkov:
+    name: 'Checkov'
+    url: https://www.checkov.io/
+    category: infrastructure-security-scanners
+    licence: 'Apache-2.0'
+    status: active
+  kics:
+    name: 'KICS'
+    url: https://kics.io/
+    category: infrastructure-security-scanners
+    licence: 'Apache-2.0'
+    status: active
+  conftest:
+    name: 'Conftest'
+    url: https://www.conftest.dev/
+    category: policy-engines
+    licence: 'Apache-2.0'
+    status: active
+  kyverno:
+    name: 'Kyverno'
+    url: https://kyverno.io/
+    category: kubernetes-admission-policies
+    licence: 'Apache-2.0'
+    status: active
+  opa-gatekeeper:
+    name: 'OPA Gatekeeper'
+    url: https://open-policy-agent.github.io/gatekeeper/
+    category: kubernetes-admission-policies
+    licence: 'Apache-2.0'
+    status: active
+  azure-policy:
+    name: 'Azure Policy'
+    url: https://learn.microsoft.com/azure/governance/policy/
+    category: cloud-governance-rules
+    licence: 'proprietary service'
+    status: active
+  terratest:
+    name: 'Terratest'
+    url: https://terratest.gruntwork.io/
+    category: infrastructure-test-frameworks
+    licence: 'Apache-2.0'
+    status: active
+  atlantis:
+    name: 'Atlantis'
+    url: https://www.runatlantis.io/
+    category: infrastructure-code-run-controllers
+    licence: 'Apache-2.0'
+    status: active
+  hcp-terraform:
+    name: 'HCP Terraform'
+    url: https://www.hashicorp.com/products/terraform
+    category: infrastructure-code-run-controllers
+    licence: 'proprietary service'
+    status: active
+  spacelift:
+    name: 'Spacelift'
+    url: https://spacelift.io/
+    category: infrastructure-code-run-controllers
+    licence: 'proprietary service'
+    status: active
+  containerd:
+    name: 'containerd'
+    url: https://containerd.io/
+    category: container-runtimes
+    licence: 'Apache-2.0'
+    status: active
+  cri-o:
+    name: 'CRI-O'
+    url: https://cri-o.io/
+    category: container-runtimes
+    licence: 'Apache-2.0'
+    status: active
+  kubernetes-vertical-pod-autoscaler:
+    name: 'Vertical Pod Autoscaler'
+    url: https://github.com/kubernetes/autoscaler/tree/master/vertical-pod-autoscaler
+    category: pod-autoscalers
+    licence: 'Apache-2.0'
+    status: active
+  aws-controllers-for-kubernetes:
+    name: 'AWS Controllers for Kubernetes'
+    url: https://aws-controllers-k8s.github.io/community/
+    category: cloud-resources-from-kubernetes
+    licence: 'Apache-2.0'
+    status: active
+  azure-service-operator:
+    name: 'Azure Service Operator'
+    url: https://azure.github.io/azure-service-operator/
+    category: cloud-resources-from-kubernetes
+    licence: 'MIT'
+    status: active
+  config-connector:
+    name: 'Config Connector'
+    url: https://cloud.google.com/config-connector/docs/overview
+    category: cloud-resources-from-kubernetes
+    licence: 'Apache-2.0'
+    status: active
+  cert-manager:
+    name: 'cert-manager'
+    url: https://cert-manager.io/
+    category: certificate-management
+    licence: 'Apache-2.0'
+    status: active
+  externaldns:
+    name: 'ExternalDNS'
+    url: https://github.com/kubernetes-sigs/external-dns
+    category: kubernetes-dns
+    licence: 'Apache-2.0'
+    status: active
+  external-secrets-operator:
+    name: 'External Secrets Operator'
+    url: https://external-secrets.io/
+    category: secrets-management
+    licence: 'Apache-2.0'
+    status: active
+  secrets-store-csi-driver:
+    name: 'Secrets Store CSI Driver'
+    url: https://secrets-store-csi-driver.sigs.k8s.io/
+    category: secrets-management
+    licence: 'Apache-2.0'
+    status: active
+  antrea:
+    name: 'Antrea'
+    url: https://antrea.io/
+    category: kubernetes-network-plugins
+    licence: 'Apache-2.0'
+    status: active
+  flannel:
+    name: 'Flannel'
+    url: https://github.com/flannel-io/flannel
+    category: kubernetes-network-plugins
+    licence: 'Apache-2.0'
+    status: active
+  nornir:
+    name: 'Nornir'
+    url: https://nornir.tech/
+    category: network-automation
+    licence: 'Apache-2.0'
+    status: active
+  napalm:
+    name: 'NAPALM'
+    url: https://napalm-automation.net/
+    category: network-automation
+    licence: 'Apache-2.0'
+    status: active
+  nautobot:
+    name: 'Nautobot'
+    url: https://networktocode.com/nautobot/
+    category: network-source-of-truth
+    licence: 'Apache-2.0'
+    status: active
+  batfish:
+    name: 'Batfish'
+    url: https://www.batfish.org/
+    category: network-analysis
+    licence: 'Apache-2.0'
+    status: active
+  containerlab:
+    name: 'Containerlab'
+    url: https://containerlab.dev/
+    category: network-labs
+    licence: 'BSD-3-Clause'
+    status: active
+  bind9:
+    name: 'BIND 9'
+    url: https://www.isc.org/bind/
+    category: dns-servers
+    licence: 'MPL-2.0'
+    status: active
+  coredns:
+    name: 'CoreDNS'
+    url: https://coredns.io/
+    category: dns-servers
+    licence: 'Apache-2.0'
+    status: active
+  unbound:
+    name: 'Unbound'
+    url: https://nlnetlabs.nl/projects/unbound/about/
+    category: dns-servers
+    licence: 'BSD-3-Clause'
+    status: active
+  powerdns:
+    name: 'PowerDNS'
+    url: https://www.powerdns.com/
+    category: dns-servers
+    licence: 'GPL-2.0'
+    status: active
+  envoy:
+    name: 'Envoy'
+    url: https://www.envoyproxy.io/
+    category: proxies
+    licence: 'Apache-2.0'
+    status: active
+  haproxy:
+    name: 'HAProxy'
+    url: https://www.haproxy.org/
+    category: proxies
+    licence: 'GPL-2.0'
+    status: active
+  nginx:
+    name: 'NGINX'
+    url: https://nginx.org/
+    category: proxies
+    licence: 'BSD-2-Clause'
+    status: active
+  strongswan:
+    name: 'strongSwan'
+    url: https://www.strongswan.org/
+    category: vpn
+    licence: 'GPL-2.0'
+    status: active
+  wireguard:
+    name: 'WireGuard'
+    url: https://www.wireguard.com/
+    category: vpn
+    licence: 'GPL-2.0'
+    status: active
+  certbot:
+    name: 'Certbot'
+    url: https://certbot.eff.org/
+    category: certificate-management
+    licence: 'Apache-2.0'
+    status: active
+  step-ca:
+    name: 'step-ca'
+    url: https://smallstep.com/docs/step-ca/
+    category: certificate-authorities
+    licence: 'Apache-2.0'
+    status: active
+  tcpdump:
+    name: 'tcpdump'
+    url: https://www.tcpdump.org/
+    category: packet-tools
+    licence: 'BSD-3-Clause'
+    status: active
+  wireshark:
+    name: 'Wireshark'
+    url: https://www.wireshark.org/
+    category: packet-tools
+    licence: 'GPL-2.0'
+    status: active
+  mtr:
+    name: 'mtr'
+    url: https://github.com/traviscross/mtr
+    category: network-diagnostics
+    licence: 'GPL-2.0'
+    status: active
+  iperf3:
+    name: 'iperf3'
+    url: https://software.es.net/iperf/
+    category: network-diagnostics
+    licence: 'BSD-3-Clause'
+    status: active
+  zabbix:
+    name: 'Zabbix'
+    url: https://www.zabbix.com/
+    category: network-monitoring
+    licence: 'AGPL-3.0'
+    status: active
+  librenms:
+    name: 'LibreNMS'
+    url: https://www.librenms.org/
+    category: network-monitoring
+    licence: 'GPL-3.0'
+    status: active
+  fluent-bit:
+    name: 'Fluent Bit'
+    url: https://fluentbit.io/
+    category: telemetry
+    licence: 'Apache-2.0'
+    status: active
+  vector:
+    name: 'Vector'
+    url: https://vector.dev/
+    category: telemetry
+    licence: 'MPL-2.0'
+    status: active
+  grafana-loki:
+    name: 'Grafana Loki'
+    url: https://grafana.com/oss/loki/
+    category: log-stores
+    licence: 'AGPL-3.0'
+    status: active
+  jaeger:
+    name: 'Jaeger'
+    url: https://www.jaegertracing.io/
+    category: trace-stores
+    licence: 'Apache-2.0'
+    status: active
+  k8sgpt:
+    name: 'K8sGPT'
+    url: https://k8sgpt.ai/
+    category: ai-diagnosis
+    licence: 'Apache-2.0'
+    status: active
+  holmesgpt:
+    name: 'HolmesGPT'
+    url: https://github.com/robusta-dev/holmesgpt
+    category: ai-diagnosis
+    licence: 'MIT'
+    status: active
+  claude-code:
+    name: 'Claude Code'
+    url: https://www.anthropic.com/claude-code
+    category: coding-agents
+    licence: 'Commercial'
+    status: active
+  github-copilot-coding-agent:
+    name: 'GitHub Copilot coding agent'
+    url: https://docs.github.com/en/copilot/concepts/agents/coding-agent
+    category: coding-agents
+    licence: 'Commercial'
+    status: active
+  openai-codex:
+    name: 'OpenAI Codex'
+    url: https://openai.com/codex/
+    category: coding-agents
+    licence: 'Commercial; CLI Apache-2.0'
+    status: active
+  gemini-cli:
+    name: 'Gemini CLI'
+    url: https://github.com/google-gemini/gemini-cli
+    category: coding-agents
+    licence: 'Apache-2.0'
+    status: active
+  terraform-mcp-server:
+    name: 'Terraform MCP Server'
+    url: https://github.com/hashicorp/terraform-mcp-server
+    category: mcp-servers
+    licence: 'MPL-2.0'
+    status: active
+  aws-mcp-servers:
+    name: 'AWS MCP Servers'
+    url: https://github.com/awslabs/mcp
+    category: mcp-servers
+    licence: 'Apache-2.0'
+    status: active
+  azure-mcp-server:
+    name: 'Azure MCP Server'
+    url: https://github.com/microsoft/mcp
+    category: mcp-servers
+    licence: 'MIT'
+    status: active
+  nvidia-gpu-operator:
+    name: 'NVIDIA GPU Operator'
+    url: https://docs.nvidia.com/datacenter/cloud-native/gpu-operator/latest/index.html
+    category: accelerator-operators
+    licence: 'Apache-2.0'
+    status: active
+  kueue:
+    name: 'Kueue'
+    url: https://kueue.sigs.k8s.io/
+    category: batch-scheduling
+    licence: 'Apache-2.0'
+    status: active
+  llm-d:
+    name: 'llm-d'
+    url: https://llm-d.ai/
+    category: model-serving
+    licence: 'Apache-2.0'
+    status: active
+  kube-bench:
+    name: 'kube-bench'
+    url: https://github.com/aquasecurity/kube-bench
+    category: configuration-scanning
+    licence: 'Apache-2.0'
+    status: active
+  renovate:
+    name: 'Renovate'
+    url: https://docs.renovatebot.com/
+    category: dependency-updates
+    licence: 'AGPL-3.0'
+    status: active
+  dependabot:
+    name: 'Dependabot'
+    url: https://docs.github.com/en/code-security/dependabot
+    category: dependency-updates
+    licence: 'Commercial (included in GitHub)'
+    status: active
