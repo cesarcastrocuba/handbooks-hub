@@ -116,7 +116,7 @@ class PortalPagesWorkflowTests(unittest.TestCase):
         lines = build["run"].splitlines()
         self.assertEqual(lines[0], "python -m handbookforge.catalog_verification catalog/catalog.json")
         # The site on the common template of the forge sites (HUB-DEC-069).
-        for command in ("python -m docsite fetch-project", "python -m docsite build",
+        for command in ("python -m docsite fetch-project", "python -m docsite fetch-books", "python -m docsite build",
                         "python -m docsite check", "quarto render _docsite"):
             self.assertIn(command, lines)
         self.assertNotIn("handbookforge.portal", build["run"])

@@ -271,6 +271,7 @@ sources:
     year: 2024
     title: Opinion 28/2024 on Certain Data Protection Aspects Related to the Processing of Personal Data
       in the Context of AI Models
+    url: https://www.edpb.europa.eu/our-work-tools/our-documents/opinion-board-art-64/opinion-282024-certain-data-protection-aspects_en
   eitel-porter-2025-governing-machine-how:
     kind: web
     citation: 'Eitel-Porter, R., Dongha, P. and Vogel, M. *Governing the Machine: How to Navigate the
@@ -303,6 +304,7 @@ sources:
     year: 2025
     title: Securing Artificial Intelligence (SAI); Baseline Cyber Security Requirements for AI Models
       and Systems
+    url: https://www.etsi.org/deliver/etsi_en/304200_304299/304223/02.01.01_60/en_304223v020101p.pdf
   eu-directive-2019-790:
     kind: law
     citation: Directive (EU) 2019/790. *Directive on Copyright and Related Rights in the Digital Single
@@ -310,23 +312,27 @@ sources:
     label: Directive (EU) 2019/790
     year: 2019
     title: Directive on Copyright and Related Rights in the Digital Single Market
+    url: https://eur-lex.europa.eu/eli/dir/2019/790/oj
   eu-directive-2019-882:
     kind: law
     citation: Directive (EU) 2019/882 on the accessibility requirements for products and services (European
       Accessibility Act).
     label: Directive (EU) 2019/882
     year: 2019
+    url: https://eur-lex.europa.eu/eli/dir/2019/882/oj
   eu-directive-2022-2555:
     kind: law
     citation: Directive (EU) 2022/2555 on measures for a high common level of cybersecurity across the
       Union (NIS2).
     label: Directive (EU) 2022/2555
     year: 2022
+    url: https://eur-lex.europa.eu/eli/dir/2022/2555/oj
   eu-directive-2024-2853:
     kind: law
     citation: Directive (EU) 2024/2853 on liability for defective products. 2024.
     label: Directive (EU) 2024/2853
     year: 2024
+    url: https://eur-lex.europa.eu/eli/dir/2024/2853/oj
   eu-regulation-2016-679:
     kind: law
     citation: Regulation (EU) 2016/679 (General Data Protection Regulation). 2016.
@@ -334,17 +340,20 @@ sources:
     year: 2016
     aliases:
     - GDPR
+    url: https://eur-lex.europa.eu/eli/reg/2016/679/oj
   eu-regulation-2022-2554:
     kind: law
     citation: Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA).
     label: Regulation (EU) 2022/2554
     year: 2022
+    url: https://eur-lex.europa.eu/eli/reg/2022/2554/oj
   eu-regulation-2023-2854:
     kind: law
     citation: Regulation (EU) 2023/2854. *Data Act*. 2023.
     label: Regulation (EU) 2023/2854
     year: 2023
     title: Data Act
+    url: https://eur-lex.europa.eu/eli/reg/2023/2854/oj
   eu-regulation-2024-1689:
     kind: law
     citation: Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial
@@ -356,6 +365,7 @@ sources:
     - Artificial Intelligence Act
     - Regulation (EU) 2024/1689
     status: current
+    url: https://eur-lex.europa.eu/eli/reg/2024/1689/oj
   eu-regulation-2026-1744:
     kind: law
     citation: Regulation (EU) 2026/1744 of 8 July 2026 amending Regulations (EU) 2024/1689, (EU) 2018/1139
@@ -371,6 +381,7 @@ sources:
       elements (Cyber Resilience Act).
     label: Regulation (EU) 2024/2847
     year: 2024
+    url: https://eur-lex.europa.eu/eli/reg/2024/2847/oj
   european-commission-2025-general-purpose-ai:
     kind: guideline
     citation: European Commission. *The General-Purpose AI Code of Practice*. July 2025.
@@ -385,12 +396,14 @@ sources:
       (EU) 2024/1689 (AI Act)
     aliases:
     - guidelines on the definition
+    url: https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-ai-system-definition-facilitate-first-ai-acts-rules-application
   european-commission-2025-guidelines-scope-obligations:
     kind: guideline
     citation: European Commission. *Guidelines on the Scope of the Obligations for General-Purpose AI
       Models*. July 2025.
     year: 2025
     title: Guidelines on the Scope of the Obligations for General-Purpose AI Models
+    url: https://digital-strategy.ec.europa.eu/en/policies/guidelines-gpai-providers
   european-commission-2026-ai-literacy-questions:
     kind: web
     citation: 'European Commission. *AI Literacy: Questions and Answers*. Consulted December 2026.'
@@ -432,6 +445,7 @@ sources:
     year: 2002
     title: Directive 2002/14/EC Establishing a General Framework for Informing and Consulting Employees
       in the European Community
+    url: https://eur-lex.europa.eu/eli/dir/2002/14/oj
   federal-reserve-2026-revised-guidance-model:
     kind: framework
     citation: Federal Reserve, OCC and FDIC. *Revised Guidance on Model Risk Management* (SR 26-2). April
@@ -601,6 +615,7 @@ sources:
     edition: '2019'
     year: 2019
     title: Security and Resilience — Business Continuity Management Systems — Requirements
+    url: https://www.iso.org/standard/22301
   iso-22361:
     kind: standard
     citation: ISO 22361:2022. *Security and Resilience — Crisis Management — Guidelines*.
@@ -615,6 +630,7 @@ sources:
     edition: '2018'
     year: 2018
     title: Risk Management — Guidelines
+    url: https://www.iso.org/standard/31000
   iso-iec-22989:
     kind: standard
     citation: ISO/IEC 22989:2022. *Information technology — Artificial intelligence — Artificial intelligence
@@ -625,6 +641,7 @@ sources:
     title: Information technology — Artificial intelligence — Artificial intelligence concepts and terminology
     aliases:
     - ISO/IEC 22989
+    url: https://www.iso.org/standard/74296.html
   iso-iec-23894:
     kind: standard
     citation: ISO/IEC 23894:2023. *Information Technology — Artificial Intelligence — Guidance on Risk
@@ -646,6 +663,7 @@ sources:
       Systems — Requirements
     aliases:
     - ISO/IEC 27001
+    url: https://www.iso.org/standard/27001
   iso-iec-27002:
     kind: standard
     citation: ISO/IEC 27002:2022. *Information Security, Cybersecurity and Privacy Protection — Information
@@ -654,6 +672,7 @@ sources:
     edition: '2022'
     year: 2022
     title: Information Security, Cybersecurity and Privacy Protection — Information Security Controls
+    url: https://www.iso.org/standard/75652.html
   iso-iec-27005:
     kind: standard
     citation: ISO/IEC 27005:2022. *Guidance on Managing Information Security Risks*.
@@ -661,6 +680,7 @@ sources:
     edition: '2022'
     year: 2022
     title: Guidance on Managing Information Security Risks
+    url: https://www.iso.org/standard/80585.html
   iso-iec-27036-series:
     kind: standard
     citation: ISO/IEC 27036 series. *Cybersecurity — Supplier Relationships*.
@@ -702,6 +722,7 @@ sources:
     title: Information Technology — Artificial Intelligence — Management System
     aliases:
     - ISO/IEC 42001
+    url: https://www.iso.org/standard/42001
   iso-iec-42005:
     kind: standard
     citation: ISO/IEC 42005:2025. *Information Technology — Artificial Intelligence — AI System Impact
@@ -712,6 +733,7 @@ sources:
     title: Information Technology — Artificial Intelligence — AI System Impact Assessment
     aliases:
     - ISO/IEC 42005
+    url: https://www.iso.org/standard/42005
   iso-iec-42006:
     kind: standard
     citation: ISO/IEC 42006:2025. *Requirements for Bodies Providing Audit and Certification of Artificial
@@ -723,6 +745,7 @@ sources:
       Systems
     aliases:
     - ISO/IEC 42006
+    url: https://www.iso.org/standard/42006
   iso-iec-5259-series:
     kind: standard
     citation: ISO/IEC 5259 series. *Artificial intelligence — Data quality for analytics and machine learning
@@ -762,6 +785,7 @@ sources:
       and Regression Machine Learning Tasks
     aliases:
     - ISO/IEC TS 12791
+    url: https://www.iso.org/standard/84110.html
   jones-2020-oauth-2-0:
     kind: web
     citation: Jones, M., Nadalin, A., Campbell, B., Bradley, J. and Mortimore, C. *OAuth 2.0 Token Exchange*.
@@ -911,6 +935,7 @@ sources:
     - NIST AI RMF 1.0
     - NIST's AI Risk Management Framework
     - AI RMF 1.0
+    url: https://www.nist.gov/itl/ai-risk-management-framework
   nist-2024-artificial-intelligence-risk:
     kind: report
     label: NIST AI 600-1
@@ -966,6 +991,7 @@ sources:
     kind: framework
     citation: Object Management Group. *Business Process Model and Notation (BPMN)*.
     title: Business Process Model and Notation (BPMN)
+    url: https://www.omg.org/spec/BPMN/
   object-management-group-decision-model-notation:
     kind: framework
     citation: Object Management Group. *Decision Model and Notation (DMN)*.
@@ -1223,6 +1249,7 @@ sources:
     citation: W3C. *Web Content Accessibility Guidelines (WCAG) 2.2*. 2023.
     year: 2023
     title: Web Content Accessibility Guidelines (WCAG) 2.2
+    url: https://www.w3.org/TR/WCAG22/
   wardley-wardley-maps:
     kind: web
     citation: Wardley, S. *Wardley Maps*. Published online under a Creative Commons licence.

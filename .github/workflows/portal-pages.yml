@@ -74,6 +74,7 @@ jobs:
         run: |
           python -m handbookforge.catalog_verification catalog/catalog.json
           python -m docsite fetch-project
+          python -m docsite fetch-books
           python -m docsite build
           python -m docsite check
           quarto render _docsite

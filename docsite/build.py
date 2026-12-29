@@ -34,6 +34,8 @@ from coreforge.site import Link as LlmsLink
 from coreforge.site import llms_txt, robots_txt
 from coreforge.sitebuild import demote, header, page_description, slug
 
+from docsite import explore
+
 REPO = Path(__file__).resolve().parents[1]
 DOCS = REPO / "docs"
 OUT = REPO / "_docsite"
@@ -339,6 +341,17 @@ REFERENCE: list[Page] = [
 ]
 
 
+EXPLORE: list[Page] = [
+    ("explore/index.qmd", "Overview", "compass"),
+    ("explore/dictionary.qmd", "Dictionary", "alphabet"),
+    ("explore/standards.qmd", "Standards and laws", "bank"),
+    ("explore/references.qmd", "References", "bookmarks"),
+    ("explore/review-status.qmd", "Review status", "clipboard-check"),
+]
+EXPLORE_PAGES = (*(p for p, _, _ in EXPLORE), "project/review-work.qmd")
+LIBRARY = REPO / "library"
+
+
 def library_pages(catalog: dict[str, Any]) -> list[tuple[str, list[Page]]]:
     groups: list[tuple[str, list[Page]]] = [
         ("", [("library/index.qmd", "All handbooks", "collection")])
@@ -374,6 +387,7 @@ def generated_pages(catalog: dict[str, Any]) -> frozenset[str]:
             "reference/catalog-fields.qmd",
             "reference/toolkit.qmd",
             ps.DEPENDENCIES,
+            *EXPLORE_PAGES,
         }
         | project
         | library
@@ -501,7 +515,12 @@ def series_page(catalog: dict[str, Any], series: Series, hue: int) -> str:
     )
 
 
-def book_page(catalog: dict[str, Any], book: dict[str, Any], hue: int) -> str:
+def book_page(
+    catalog: dict[str, Any],
+    book: dict[str, Any],
+    hue: int,
+    counted: dict[str, Any] | None = None,
+) -> str:
     from designforge.quartosite import shelf
 
     release = book.get("latest_release") or {}
@@ -570,6 +589,7 @@ def book_page(catalog: dict[str, Any], book: dict[str, Any], hue: int) -> str:
         + "\n## Verify {#verify}\n\n"
         + verify
         + case_text
+        + explore.book_numbers_section(counted)
     )
     return generated_page(
         book["title"], book.get("summary", ""), body, "catalog/catalog.json"
@@ -743,7 +763,7 @@ def _mixed(catalog: dict[str, Any]) -> list[dict[str, Any]]:
     ]
 
 
-def home_page(catalog: dict[str, Any]) -> str:
+def home_page(catalog: dict[str, Any], read: Sequence[dict[str, Any]] = ()) -> str:
     from designforge.quartosite import (
         Cover,
         Door,
@@ -825,6 +845,7 @@ def home_page(catalog: dict[str, Any]) -> str:
             sb.html_block(top + routes),
             "\n## The library {#library}\n",
             shelves(catalog, "index.qmd", level=3),
+            explore.home_line(list(read)),
         ]
     )
 
@@ -866,11 +887,25 @@ def sections(catalog: dict[str, Any]) -> list[qs.Section]:
         "book",
         tuple(qs.Group(title, _links(pages)) for title, pages in GUIDES),
     )
+    explore_section = qs.Section(
+        "Explore", "compass", (qs.Group("", _links(EXPLORE)),)
+    )
     reference = qs.Section(
         "Reference", "journal-code", (qs.Group("", _links(REFERENCE)),)
     )
     project = qs.project_section(lambda p: p if _have(p) else None)
-    return [library, get_started, guides, reference, project]
+    project = qs.Section(
+        project.text,
+        project.icon,
+        project.groups
+        + (
+            qs.Group(
+                "Library upkeep",
+                (qs.Link("project/review-work.qmd", "Sections to review", "list-check"),),
+            ),
+        ),
+    )
+    return [library, explore_section, get_started, guides, reference, project]
 
 
 def footer() -> str:
@@ -966,7 +1001,9 @@ def _has_hero(html: str) -> bool:
 def apply_chrome(site: Path) -> int:
     from designforge.quartosite import apply_chrome as chrome
 
-    return int(chrome(Path(site), hero=_has_hero))
+    pages = int(chrome(Path(site), hero=_has_hero))
+    explore.apply_detail_chrome(Path(site))
+    return pages
 
 
 def llms(catalog: dict[str, Any], context: frozenset[str] = frozenset()) -> str:
@@ -1059,14 +1096,31 @@ def build_site(
     for cut in CUTS:
         pages[cut.path] = cut_page(cut, site)
     pages["library/index.qmd"] = library_index(catalog)
+    read = explore.load_books(out)
+    by_slug = {b["slug"]: b for b in read}
     for hue, series in enumerate(series_of(catalog)):
         pages[series.path] = series_page(catalog, series, hue)
         for book in series.books:
-            pages[book_path(book)] = book_page(catalog, book, hue)
+            pages[book_path(book)] = book_page(
+                catalog, book, hue, by_slug.get(book["slug"])
+            )
+    records = explore.load_records(LIBRARY)
+    for path, (title, description, body, source) in explore.pages(
+        records, read, REPO
+    ).items():
+        if path.startswith("explore/dictionary/"):
+            # A term opens on its definition; where the page comes from goes to its foot.
+            body += (
+                '\n```{=html}\n<p class="site-generated-note">Read from <a href="'
+                f'{REPOSITORY}/blob/main/{source}"><code>{escape(source)}</code></a> when the site '
+                "is built.</p>\n```\n"
+            )
+            source = ""
+        pages[path] = generated_page(title, description, body, source)
     pages["library/cases.qmd"] = cases_page(catalog)
     pages["reference/catalog-fields.qmd"] = catalog_fields_page()
     pages["reference/toolkit.qmd"] = toolkit_page()
-    pages["index.qmd"] = home_page(catalog)
+    pages["index.qmd"] = home_page(catalog, read)
     pages["404.qmd"] = NOT_FOUND
     project = {
         p.relative_to(out).as_posix(): text
@@ -1121,6 +1175,16 @@ def add_context(site: Path, catalog_path: Path = CATALOG) -> list[str]:
         llms(load_catalog(catalog_path), frozenset(slugs)), encoding="utf-8"
     )
     return slugs
+
+
+def fetch_books(
+    out: Path = OUT, catalog_path: Path = CATALOG, refs: dict[str, str] | None = None
+) -> dict[str, Any]:
+    """Each listed book's numbers and shared-record citations, read from its release source,
+    for the Explore pages (hub change 0189)."""
+    return explore.fetch_books(
+        out, load_catalog(catalog_path), REGISTRY, refs, library_folder=LIBRARY
+    )
 
 
 def fetch_project(out: Path = OUT) -> dict[str, Any]:
