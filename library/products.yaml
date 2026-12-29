@@ -666,6 +666,8 @@ products:
     category: security-service-edge-and-sase-platforms
     licence: proprietary service
     status: active
+    aliases:
+    - Netskope
   nokia-dac:
     name: Nokia Digital Automation Cloud
     url: https://www.nokia.com/private-wireless/
@@ -1461,11 +1463,13 @@ products:
     licence: 'proprietary service'
     status: active
   google-backup-and-dr:
-    name: 'Backup and DR Service'
+    name: Backup and DR Service
     url: https://cloud.google.com/backup-disaster-recovery
     category: disaster-recovery
-    licence: 'proprietary service'
+    licence: proprietary service
     status: active
+    aliases:
+    - Google Cloud Backup and DR Service
   velero:
     name: 'Velero'
     url: https://velero.io/
@@ -1613,11 +1617,13 @@ products:
     licence: 'proprietary service'
     status: active
   google-cloud-kms:
-    name: 'Cloud KMS'
+    name: Cloud KMS
     url: https://cloud.google.com/kms/docs
     category: key-management
-    licence: 'proprietary service'
+    licence: proprietary service
     status: active
+    aliases:
+    - Google Cloud Key Management Service
   aws-secrets-manager:
     name: 'AWS Secrets Manager'
     url: https://aws.amazon.com/secrets-manager/
@@ -4627,6 +4633,8 @@ products:
     category: integration-platforms
     licence: proprietary service
     status: active
+    aliases:
+    - Informatica
   kvm:
     name: KVM
     url: https://linux-kvm.org/
@@ -5192,4 +5200,757 @@ products:
     url: https://www.microsoft.com/en-us/industry/sovereignty/cloud
     category: sovereign-offerings-with-hyperscaler-technology
     licence: proprietary service
+    status: active
+  actian-nosql:
+    name: Actian NoSQL
+    url: https://www.actian.com/
+    category: databases
+    licence: proprietary
+    status: active
+    aliases:
+    - Versant Object Database
+  alation:
+    name: Alation
+    url: https://www.alation.com/
+    category: data-catalogs
+    licence: proprietary
+    status: active
+  amazon-aurora-dsql:
+    name: Amazon Aurora DSQL
+    url: https://aws.amazon.com/rds/aurora/dsql/
+    category: databases
+    licence: proprietary cloud service
+    status: active
+  amazon-bedrock-knowledge-bases:
+    name: Amazon Bedrock Knowledge Bases
+    url: https://aws.amazon.com/bedrock/knowledge-bases/
+    category: retrieval-services
+    licence: proprietary cloud service
+    status: active
+  amazon-dynamodb:
+    name: Amazon DynamoDB
+    url: https://aws.amazon.com/dynamodb/
+    category: databases
+    licence: proprietary cloud service
+    status: active
+  amazon-kendra:
+    name: Amazon Kendra
+    url: https://aws.amazon.com/kendra/
+    category: retrieval-services
+    licence: proprietary cloud service
+    status: active
+  amazon-macie:
+    name: Amazon Macie
+    url: https://aws.amazon.com/macie/
+    category: data-discovery
+    licence: proprietary cloud service
+    status: active
+  amazon-neptune:
+    name: Amazon Neptune
+    url: https://aws.amazon.com/neptune/
+    category: databases
+    licence: proprietary cloud service
+    status: active
+  amazon-sagemaker-catalog:
+    name: Amazon SageMaker Catalog
+    url: https://aws.amazon.com/sagemaker/catalog/
+    category: data-catalogs
+    licence: proprietary cloud service
+    status: active
+  apache-cassandra:
+    name: Apache Cassandra
+    url: https://cassandra.apache.org/
+    category: databases
+    licence: Apache-2.0
+    status: active
+  apache-ranger:
+    name: Apache Ranger
+    url: https://ranger.apache.org/
+    category: data-access-governance
+    licence: Apache-2.0
+    status: active
+  apache-superset:
+    name: Apache Superset
+    url: https://superset.apache.org/
+    category: bi-analytics
+    licence: Apache-2.0
+    status: active
+  apptio-cloudability:
+    name: Apptio Cloudability
+    url: https://www.apptio.com/products/cloudability/
+    category: cost-management
+    licence: proprietary
+    status: active
+  archer:
+    name: Archer
+    url: https://www.archerirm.com/
+    category: grc-platforms
+    licence: proprietary
+    status: active
+  archive360:
+    name: Archive360
+    url: https://www.archive360.com/
+    category: archiving-and-records
+    licence: proprietary
+    status: active
+  arx:
+    name: ARX
+    url: https://arx.deidentifier.org/
+    category: de-identification
+    licence: Apache-2.0
+    status: active
+  ataccama-one:
+    name: Ataccama ONE
+    url: https://www.ataccama.com/
+    category: data-quality
+    licence: proprietary
+    status: active
+  atlan:
+    name: Atlan
+    url: https://atlan.com/
+    category: data-catalogs
+    licence: proprietary
+    status: active
+  aws-backup:
+    name: AWS Backup
+    url: https://aws.amazon.com/backup/
+    category: backup-and-recovery
+    licence: proprietary cloud service
+    status: active
+  aws-cloudhsm:
+    name: AWS CloudHSM
+    url: https://aws.amazon.com/cloudhsm/
+    category: key-management
+    licence: proprietary cloud service
+    status: active
+  azure-backup:
+    name: Azure Backup
+    url: https://azure.microsoft.com/products/backup/
+    category: backup-and-recovery
+    licence: proprietary cloud service
+    status: active
+  azure-cosmos-db:
+    name: Azure Cosmos DB
+    url: https://azure.microsoft.com/products/cosmos-db/
+    category: databases
+    licence: proprietary cloud service
+    status: active
+  azure-managed-hsm:
+    name: Azure Managed HSM
+    url: https://learn.microsoft.com/azure/key-vault/managed-hsm/
+    category: key-management
+    licence: proprietary cloud service
+    status: active
+  bacula:
+    name: Bacula
+    url: https://www.bacula.org/
+    category: backup-and-recovery
+    licence: open source community edition and commercial enterprise edition
+    status: active
+  bigid:
+    name: BigID
+    url: https://bigid.com/
+    category: data-discovery
+    licence: proprietary
+    status: active
+  blancco-drive-eraser:
+    name: Blancco Drive Eraser
+    url: https://www.blancco.com/
+    category: media-sanitization
+    licence: proprietary
+    status: active
+  ciso-assistant:
+    name: CISO Assistant
+    url: https://intuitem.com/
+    category: grc-platforms
+    licence: open source community edition and commercial edition
+    status: active
+  cloudera-data-platform:
+    name: Cloudera Data Platform
+    url: https://www.cloudera.com/
+    category: data-processing
+    licence: proprietary
+    status: active
+  cloudzero:
+    name: CloudZero
+    url: https://www.cloudzero.com/
+    category: cost-management
+    licence: proprietary
+    status: active
+  cockroachdb:
+    name: CockroachDB
+    url: https://www.cockroachlabs.com/
+    category: databases
+    licence: source-available and commercial
+    status: active
+  cohesity:
+    name: Cohesity
+    url: https://www.cohesity.com/
+    category: backup-and-recovery
+    licence: proprietary
+    status: active
+    aliases:
+    - NetBackup
+  collibra:
+    name: Collibra
+    url: https://www.collibra.com/
+    category: data-catalogs
+    licence: proprietary
+    status: active
+  commvault:
+    name: Commvault
+    url: https://www.commvault.com/
+    category: backup-and-recovery
+    licence: proprietary
+    status: active
+  couchbase:
+    name: Couchbase
+    url: https://www.couchbase.com/
+    category: databases
+    licence: source-available and commercial
+    status: active
+  cyera:
+    name: Cyera
+    url: https://www.cyera.com/
+    category: data-discovery
+    licence: proprietary
+    status: active
+  unity-catalog:
+    name: Unity Catalog
+    url: https://www.unitycatalog.io/
+    category: data-catalogs
+    licence: Apache-2.0 open source core; commercial in Databricks
+    status: active
+    aliases:
+    - Databricks Unity Catalog
+  datagrail:
+    name: DataGrail
+    url: https://www.datagrail.io/
+    category: privacy-management
+    licence: proprietary
+    status: active
+  datahub:
+    name: DataHub
+    url: https://datahub.com/
+    category: data-catalogs
+    licence: Apache-2.0 open source and commercial cloud
+    status: active
+  didomi:
+    name: Didomi
+    url: https://www.didomi.io/
+    category: consent-management
+    licence: proprietary
+    status: active
+  drata:
+    name: Drata
+    url: https://drata.com/
+    category: grc-platforms
+    licence: proprietary
+    status: active
+  eclipse-dataspace-components:
+    name: Eclipse Dataspace Components
+    url: https://projects.eclipse.org/projects/technology.edc
+    category: data-sharing
+    licence: Apache-2.0
+    status: active
+  entrust-keycontrol:
+    name: Entrust KeyControl
+    url: https://www.entrust.com/
+    category: key-management
+    licence: proprietary
+    status: active
+  eramba:
+    name: Eramba
+    url: https://www.eramba.org/
+    category: grc-platforms
+    licence: no-cost community edition and commercial edition
+    status: active
+    aliases:
+    - Eramba Community
+  ethyca-fides:
+    name: Ethyca Fides
+    url: https://ethyca.com/
+    category: privacy-management
+    licence: open source core and commercial
+    status: active
+    aliases:
+    - Fides
+  everlaw:
+    name: Everlaw
+    url: https://www.everlaw.com/
+    category: ediscovery
+    licence: proprietary
+    status: active
+  exterro:
+    name: Exterro
+    url: https://www.exterro.com/
+    category: ediscovery
+    licence: proprietary
+    status: active
+  faiss:
+    name: FAISS
+    url: https://github.com/facebookresearch/faiss
+    category: vector-search
+    licence: MIT
+    status: active
+    aliases:
+    - Facebook AI Similarity Search
+  forcepoint:
+    name: Forcepoint
+    url: https://www.forcepoint.com/
+    category: data-loss-prevention
+    licence: proprietary
+    status: active
+  fortanix-dsm:
+    name: Fortanix Data Security Manager
+    url: https://www.fortanix.com/
+    category: key-management
+    licence: proprietary
+    status: active
+  gimmal:
+    name: Gimmal
+    url: https://www.gimmal.com/
+    category: archiving-and-records
+    licence: proprietary
+    status: active
+  google-cloud-bigtable:
+    name: Google Cloud Bigtable
+    url: https://cloud.google.com/bigtable
+    category: databases
+    licence: proprietary cloud service
+    status: active
+  google-cloud-hsm:
+    name: Google Cloud HSM
+    url: https://cloud.google.com/kms/docs/hsm
+    category: key-management
+    licence: proprietary cloud service
+    status: active
+  google-cloud-knowledge-catalog:
+    name: Google Cloud Knowledge Catalog
+    url: https://cloud.google.com/dataplex
+    category: data-catalogs
+    licence: proprietary cloud service
+    status: active
+    aliases:
+    - Dataplex Universal Catalog
+  google-cloud-spanner:
+    name: Google Cloud Spanner
+    url: https://cloud.google.com/spanner
+    category: databases
+    licence: proprietary cloud service
+    status: active
+  google-sensitive-data-protection:
+    name: Google Sensitive Data Protection
+    url: https://cloud.google.com/security/products/sensitive-data-protection
+    category: data-discovery
+    licence: proprietary cloud service
+    status: active
+    aliases:
+    - Sensitive Data Protection
+  google-vault:
+    name: Google Vault
+    url: https://workspace.google.com/products/vault/
+    category: archiving-and-records
+    licence: proprietary cloud service
+    status: active
+  great-expectations:
+    name: Great Expectations
+    url: https://greatexpectations.io/
+    category: data-quality
+    licence: Apache-2.0 open source and commercial cloud
+    status: active
+    aliases:
+    - GX
+  ibm-manta:
+    name: IBM Manta
+    url: https://www.ibm.com/products/manta-data-lineage
+    category: data-lineage
+    licence: proprietary
+    status: active
+    aliases:
+    - IBM Manta Data Lineage
+  immuta:
+    name: Immuta
+    url: https://www.immuta.com/
+    category: data-access-governance
+    licence: proprietary
+    status: active
+  informatica-cloud-data-quality:
+    name: Informatica Cloud Data Quality
+    url: https://www.informatica.com/
+    category: data-quality
+    licence: proprietary
+    status: active
+    aliases:
+    - Cloud Data Quality
+  informatica-mdm:
+    name: Informatica MDM
+    url: https://www.informatica.com/
+    category: master-data-management
+    licence: proprietary
+    status: active
+  intersystems-iris:
+    name: InterSystems IRIS
+    url: https://www.intersystems.com/
+    category: databases
+    licence: proprietary
+    status: active
+  janusgraph:
+    name: JanusGraph
+    url: https://janusgraph.org/
+    category: databases
+    licence: Apache-2.0
+    status: active
+  klaro:
+    name: Klaro
+    url: https://klaro.org/
+    category: consent-management
+    licence: open source and commercial service
+    status: active
+  looker:
+    name: Looker
+    url: https://cloud.google.com/looker
+    category: bi-analytics
+    licence: proprietary
+    status: active
+  marquez:
+    name: Marquez
+    url: https://marquezproject.ai/
+    category: data-lineage
+    licence: Apache-2.0
+    status: active
+  metabase:
+    name: Metabase
+    url: https://www.metabase.com/
+    category: bi-analytics
+    licence: open source edition and commercial editions
+    status: active
+  metricstream:
+    name: MetricStream
+    url: https://www.metricstream.com/
+    category: grc-platforms
+    licence: proprietary
+    status: active
+  microsoft-365-copilot:
+    name: Microsoft 365 Copilot
+    url: https://www.microsoft.com/microsoft-365/copilot
+    category: document-assistants
+    licence: proprietary cloud service
+    status: active
+  microsoft-power-bi:
+    name: Microsoft Power BI
+    url: https://www.microsoft.com/power-platform/products/power-bi
+    category: bi-analytics
+    licence: proprietary
+    status: active
+    aliases:
+    - Power BI
+  microsoft-presidio:
+    name: Microsoft Presidio
+    url: https://microsoft.github.io/presidio/
+    category: de-identification
+    licence: MIT
+    status: active
+    aliases:
+    - Presidio
+  microsoft-purview:
+    name: Microsoft Purview
+    url: https://www.microsoft.com/security/business/microsoft-purview
+    category: data-catalogs
+    licence: proprietary cloud service
+    status: active
+    aliases:
+    - Purview
+    - Microsoft Purview Data Lifecycle Management
+    - Microsoft Purview eDiscovery
+  mimecast:
+    name: Mimecast
+    url: https://www.mimecast.com/
+    category: archiving-and-records
+    licence: proprietary
+    status: active
+  mongodb:
+    name: MongoDB
+    url: https://www.mongodb.com/
+    category: databases
+    licence: SSPL community server and commercial
+    status: active
+  monte-carlo:
+    name: Monte Carlo
+    url: https://www.montecarlodata.com/
+    category: data-quality
+    licence: proprietary
+    status: active
+  mostly-ai:
+    name: MOSTLY AI
+    url: https://mostly.ai/
+    category: de-identification
+    licence: open-source SDK and commercial platform
+    status: active
+  neo4j:
+    name: Neo4j
+    url: https://neo4j.com/
+    category: databases
+    licence: GPL-3.0 community edition and commercial
+    status: active
+  netwrix:
+    name: Netwrix
+    url: https://www.netwrix.com/
+    category: data-discovery
+    licence: proprietary
+    status: active
+  nwipe:
+    name: nwipe
+    url: https://github.com/martijnvanbrummelen/nwipe
+    category: media-sanitization
+    licence: GPL-2.0
+    status: active
+  objectdb:
+    name: ObjectDB
+    url: https://www.objectdb.com/
+    category: databases
+    licence: proprietary
+    status: active
+  onetrust:
+    name: OneTrust
+    url: https://www.onetrust.com/
+    category: privacy-management
+    licence: proprietary
+    status: active
+  openmetadata:
+    name: OpenMetadata
+    url: https://open-metadata.org/
+    category: data-catalogs
+    licence: Apache-2.0
+    status: active
+  opentext-content-management:
+    name: OpenText Content Management
+    url: https://www.opentext.com/
+    category: archiving-and-records
+    licence: proprietary
+    status: active
+  opentext-infoarchive:
+    name: OpenText InfoArchive
+    url: https://www.opentext.com/
+    category: archiving-and-records
+    licence: proprietary
+    status: active
+  perforce-delphix:
+    name: Perforce Delphix
+    url: https://www.perforce.com/products/delphix
+    category: de-identification
+    licence: proprietary
+    status: active
+    aliases:
+    - Delphix
+  profisee:
+    name: Profisee
+    url: https://profisee.com/
+    category: master-data-management
+    licence: proprietary
+    status: active
+  proofpoint-archive:
+    name: Proofpoint Archive
+    url: https://www.proofpoint.com/
+    category: archiving-and-records
+    licence: proprietary
+    status: active
+  qlik-sense:
+    name: Qlik Sense
+    url: https://www.qlik.com/
+    category: bi-analytics
+    licence: proprietary
+    status: active
+  rag-engine-gemini-enterprise-agent-platform:
+    name: RAG Engine in Gemini Enterprise Agent Platform
+    url: https://cloud.google.com/
+    category: retrieval-services
+    licence: proprietary cloud service
+    status: active
+  redis:
+    name: Redis
+    url: https://redis.io/
+    category: databases
+    licence: AGPL-3.0
+    RSALv2 or SSPL for Redis Open Source; commercial: null
+    status: active
+  relativity:
+    name: Relativity
+    url: https://www.relativity.com/
+    category: ediscovery
+    licence: proprietary
+    status: active
+  reltio:
+    name: Reltio
+    url: https://www.reltio.com/
+    category: master-data-management
+    licence: proprietary
+    status: active
+  restic:
+    name: restic
+    url: https://restic.net/
+    category: backup-and-recovery
+    licence: BSD-2-Clause
+    status: active
+  reveal:
+    name: Reveal
+    url: https://www.revealdata.com/
+    category: ediscovery
+    licence: proprietary
+    status: active
+  rubrik:
+    name: Rubrik
+    url: https://www.rubrik.com/
+    category: backup-and-recovery
+    licence: proprietary
+    status: active
+  scylladb:
+    name: ScyllaDB
+    url: https://www.scylladb.com/
+    category: databases
+    licence: source-available and commercial
+    status: active
+  search-gemini-enterprise-agent-platform:
+    name: Search in Gemini Enterprise Agent Platform
+    url: https://cloud.google.com/
+    category: retrieval-services
+    licence: proprietary cloud service
+    status: active
+    aliases:
+    - Vertex AI Search
+  securiti:
+    name: Securiti
+    url: https://securiti.ai/
+    category: privacy-management
+    licence: proprietary
+    status: active
+  semarchy:
+    name: Semarchy
+    url: https://www.semarchy.com/
+    category: master-data-management
+    licence: proprietary
+    status: active
+  servicenow-irm:
+    name: ServiceNow Integrated Risk Management
+    url: https://www.servicenow.com/
+    category: grc-platforms
+    licence: proprietary
+    status: active
+  smarsh:
+    name: Smarsh
+    url: https://www.smarsh.com/
+    category: archiving-and-records
+    licence: proprietary
+    status: active
+  snowflake-horizon-catalog:
+    name: Snowflake Horizon Catalog
+    url: https://www.snowflake.com/
+    category: data-catalogs
+    licence: proprietary cloud service
+    status: active
+  soda:
+    name: Soda
+    url: https://www.soda.io/
+    category: data-quality
+    licence: open-source core and commercial
+    status: active
+  stibo-systems-step:
+    name: Stibo Systems STEP
+    url: https://www.stibosystems.com/
+    category: master-data-management
+    licence: proprietary
+    status: active
+    aliases:
+    - Stibo Systems
+  symantec-dlp:
+    name: Symantec Data Loss Prevention
+    url: https://www.broadcom.com/products/cybersecurity
+    category: data-loss-prevention
+    licence: proprietary
+    status: active
+    aliases:
+    - Symantec
+  tableau:
+    name: Tableau
+    url: https://www.tableau.com/
+    category: bi-analytics
+    licence: proprietary
+    status: active
+  thales-ciphertrust-manager:
+    name: Thales CipherTrust Manager
+    url: https://cpl.thalesgroup.com/
+    category: key-management
+    licence: proprietary
+    status: active
+  tidb:
+    name: TiDB
+    url: https://www.pingcap.com/
+    category: databases
+    licence: Apache-2.0 and commercial cloud
+    status: active
+  tigergraph:
+    name: TigerGraph
+    url: https://www.tigergraph.com/
+    category: databases
+    licence: proprietary
+    status: active
+  tonic-ai:
+    name: Tonic.ai
+    url: https://www.tonic.ai/
+    category: de-identification
+    licence: proprietary
+    status: active
+  trustarc:
+    name: TrustArc
+    url: https://trustarc.com/
+    category: privacy-management
+    licence: proprietary
+    status: active
+  usercentrics:
+    name: Usercentrics
+    url: https://usercentrics.com/
+    category: consent-management
+    licence: proprietary
+    status: active
+  valkey:
+    name: Valkey
+    url: https://valkey.io/
+    category: databases
+    licence: BSD-3-Clause
+    status: active
+  vanta:
+    name: Vanta
+    url: https://www.vanta.com/
+    category: grc-platforms
+    licence: proprietary
+    status: active
+  varonis:
+    name: Varonis
+    url: https://www.varonis.com/
+    category: data-discovery
+    licence: proprietary
+    status: active
+  veeam:
+    name: Veeam
+    url: https://www.veeam.com/
+    category: backup-and-recovery
+    licence: proprietary
+    status: active
+  whitecanyon-wipedrive:
+    name: WhiteCanyon WipeDrive
+    url: https://www.whitecanyon.com/
+    category: media-sanitization
+    licence: proprietary
+    status: active
+  yugabytedb:
+    name: YugabyteDB
+    url: https://www.yugabyte.com/
+    category: databases
+    licence: Apache-2.0 and commercial
+    status: active
+  zapproved:
+    name: Zapproved
+    url: https://www.zapproved.com/
+    category: ediscovery
+    licence: proprietary
     status: active
