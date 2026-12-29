@@ -11,6 +11,8 @@ extend-ignore-re = [
 hpe = "hpe"
 daa = "daa"
 caf = "caf"
+# Cloud and Network Architecture Handbook key.
+cna = "cna"
 # Recovery time objective, PDF and PNG terms, and names used across the books and tools.
 rto = "rto"
 pn = "pn"
