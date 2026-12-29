@@ -2333,10 +2333,6 @@ sources:
     citation: Garcia-Molina, H. and Salem, K. "Sagas". *ACM SIGMOD*, 1987.
     year: 1987
     title: Sagas
-  garcia-molina-1987-sagas:
-    kind: web
-    citation: Garcia-Molina, H. and Salem, K. “Sagas.” Proceedings of ACM SIGMOD, 1987.
-    year: 1987
   gawande-2009-checklist-manifesto:
     kind: book
     citation: Gawande, A. *The Checklist Manifesto*. Metropolitan Books, 2009.
