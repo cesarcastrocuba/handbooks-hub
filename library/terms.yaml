@@ -37,6 +37,9 @@ terms:
     broader:
     - threat-model
     reviewed: 2026-12-29
+    book_definitions:
+      SSD: A description of how a feature can be misused for gain or harm, used to derive limits, controls and
+        negative tests.
   acceptance-of-risk:
     term: Acceptance (of risk)
     definition: A recorded decision by an authorized person to carry a residual risk, with conditions
@@ -161,6 +164,9 @@ terms:
     note: Enforces at deployment what the pipeline already checked, so a skipped pipeline does not reach
       production.
     reviewed: 2026-12-29
+    book_definitions:
+      SSD: Policy evaluated when a workload is created in a cluster, rejecting images or settings that break
+        the standard.
   adoption:
     term: Adoption
     definition: Regular use of an AI function in the work for which it was intended, with a better result
@@ -642,6 +648,13 @@ terms:
     full_name: Application programming interface
     areas:
     - ai
+  api-inventory:
+    term: API inventory
+    definition: The list of all API operations a service exposes, compared with specifications and observed
+      traffic.
+    source: book:SSD:8.3.1
+    areas:
+    - security
   applicability-matrix:
     term: Applicability matrix
     definition: A table of rules that leads from facts about a use to duties, dates and controls.
@@ -731,6 +744,12 @@ terms:
       text: A check in the pipeline stops a change in which the pricing module uses the payment module.
     note: Turns an architectural decision into a test that agents meet in the pipeline.
     reviewed: 2026-12-29
+  artefact-attestation:
+    term: Attestation (artefact)
+    definition: A signed statement about a software artefact, such as its provenance, SBOM or test results.
+    source: book:SSD:13.3.1
+    areas:
+    - security
   assume-breach:
     term: Assume breach
     definition: A design stance that asks what an attacker who controls a component can reach next, and
@@ -768,6 +787,9 @@ terms:
     full_name: Application Security Verification Standard
     areas:
     - ai
+    book_definitions:
+      SSD: 'OWASP Application Security Verification Standard: verification requirements for web applications
+        and APIs.'
   attack-path:
     term: Attack path
     definition: A sequence of identities, permissions, hosts and weaknesses that leads an attacker from
@@ -797,6 +819,12 @@ terms:
     not_confused_with:
     - attack-path
     reviewed: 2026-12-29
+  attack-tree:
+    term: Attack tree
+    definition: A model that decomposes an attacker's goal into alternative and combined steps.
+    source: book:SSD:4.2.2
+    areas:
+    - security
   attestation:
     term: Attestation
     definition: Evidence, produced by hardware or a platform, that a workload or device is what it claims
@@ -844,6 +872,13 @@ terms:
     areas:
     - ai
     - governance-compliance
+  authorization-test-model:
+    term: Authorization test model
+    definition: A model of roles, operations and ownership from which tests call each operation as each
+      role.
+    source: book:SSD:8.5.1
+    areas:
+    - security
   automated-decision:
     term: Automated decision
     definition: A decision without meaningful human involvement that has legal or similarly significant
@@ -936,6 +971,8 @@ terms:
     areas:
     - cloud-infrastructure
     - security
+    book_definitions:
+      SSD: The image from which application images are built, providing operating system libraries and runtimes.
   base-rate:
     term: Base rate
     definition: The share of dangerous cases among all cases, which determines how many alarms are justified.
@@ -1018,6 +1055,8 @@ terms:
     - security
     note: The most common API flaw; fixed by authorization checks on each object in the service, not at
       the gateway.
+    book_definitions:
+      SSD: 'Broken object-level authorization: an API returns or changes objects the caller does not own.'
   bounded-authority:
     term: Bounded authority
     definition: Rights, amounts and quantities that are enforced by components which the model cannot influence.
@@ -1033,12 +1072,25 @@ terms:
     - autonomy-level
     - cumulative-limit
     reviewed: 2026-12-29
+  branch-protection:
+    term: Branch protection
+    definition: Rules on a source control branch, such as required reviews and checks, that prevent unreviewed
+      changes.
+    source: book:SSD:15.4.1
+    areas:
+    - security
   break-even-point:
     term: Break-even point
     definition: The rate of successful outcomes at which a use covers its cost.
     source: book:AIG:4.3.2
     areas:
     - governance-compliance
+  break-glass:
+    term: Break-glass
+    definition: An audited emergency path that bypasses a normal control for a limited time.
+    source: book:SSD:7.5.3
+    areas:
+    - security
   break-glass-access:
     term: Break-glass access
     definition: Emergency access used when normal privileged access fails, with sealed credentials, a two-person
@@ -1067,6 +1119,28 @@ terms:
       text: A model that has seen a secret can write it into a test, a comment, a log or a search query.
     note: The agent never sees the credential; the broker adds it to the request.
     reviewed: 2026-12-29
+  bsimm:
+    term: BSIMM
+    definition: 'Building Security In Maturity Model: a descriptive model of software security activities
+      observed across organizations.'
+    source: book:SSD:2.3.1
+    areas:
+    - security
+  bug-bounty:
+    term: Bug bounty
+    definition: A programme that rewards external researchers for reporting valid vulnerabilities within
+      a defined scope.
+    source: book:SSD:9.3.2
+    areas:
+    - security
+  build-cache:
+    term: Build cache
+    definition: Stored intermediate results reused between builds; a target for poisoning if shared across
+      trust zones.
+    source: book:SSD:13.1.4
+    areas:
+    - security
+    - cloud-infrastructure
   bundle:
     term: Bundle
     definition: Prompt, model version, parameters, schema and tools that are versioned and released together.
@@ -1135,6 +1209,9 @@ terms:
     - shadow-operation
     note: Assigned by customer, store or case, never by single request, because a conversation has a memory.
     reviewed: 2026-12-29
+    book_definitions:
+      SSD: A release that exposes a new version to a small share of traffic first, with automated analysis before
+        widening.
   capability-set:
     term: Capability set
     definition: Evaluation cases that the system does not yet solve reliably.
@@ -1230,6 +1307,13 @@ terms:
     areas:
     - governance-compliance
     full_name: Council of Europe Treaty Series
+  change-advisory-board:
+    term: Change advisory board (CAB)
+    definition: A group that reviews and approves planned production changes, usually in a regular meeting.
+    source: book:SSD:19.1.1
+    areas:
+    - security
+    - governance-compliance
   change-data-capture:
     term: 'Change data capture'
     definition: 'The capture of changes from a database''s logs so that they can be applied to another system, keeping it current (CDC).'
@@ -1237,6 +1321,19 @@ terms:
     areas:
     - data
     - cloud-infrastructure
+  change-risk-classification:
+    term: Risk classification (change)
+    definition: Assigning a change to a class from what it touches, so that review matches risk.
+    source: book:SSD:19.1.2
+    areas:
+    - security
+  change-type:
+    term: Change type
+    definition: A category of change, such as authentication or payments, that determines review questions
+      and depth.
+    source: book:SSD:6.1.2
+    areas:
+    - security
   characterization:
     term: Characterization
     definition: Recording what a system does today, right or wrong, as an expectation for changes.
@@ -1427,6 +1524,12 @@ terms:
     source: book:AIG:9.8
     areas:
     - governance-compliance
+  code-owners:
+    term: Code owners
+    definition: A file that names the people or teams whose review is required for changes to given paths.
+    source: book:SSD:6.2.2
+    areas:
+    - security
   coding-agent:
     term: Coding agent
     definition: A program that reads and changes code, runs commands and uses the results in a loop.
@@ -1440,6 +1543,8 @@ terms:
     - agent
     note: The feedback it receives decides more than the model.
     reviewed: 2026-12-29
+    book_definitions:
+      SSD: An AI system that plans and makes changes to code with some autonomy, such as opening pull requests.
   cognitive-debt:
     term: Cognitive debt
     definition: The gap between the code of a team and what its members understand of it.
@@ -1477,6 +1582,14 @@ terms:
         SP 800-53 and the CIS Controls.
     note: Held as data, so one piece of evidence serves several assessments.
     reviewed: 2026-12-29
+  common-control-set:
+    term: Common control set
+    definition: One list of the organization's delivery controls, each mapped to all external requirements
+      it satisfies.
+    source: book:SSD:22.1.2
+    areas:
+    - security
+    - governance-compliance
   common-deadline:
     term: Common deadline
     definition: One point in time for a whole operation, passed on through all layers.
@@ -1815,6 +1928,8 @@ terms:
         later 74% of controls had automated evidence.
     note: Tests the whole population instead of a sample.
     reviewed: 2026-12-29
+    book_definitions:
+      SSD: Automated testing of controls over complete populations on an ongoing basis.
   contract-at-the-edge-of-the-model:
     term: Contract at the edge of the model
     definition: The form and properties that an output must have before the system may use it.
@@ -1904,6 +2019,13 @@ terms:
     source: book:ECS:7.3.2
     areas:
     - cloud-infrastructure
+  coordinated-vulnerability-disclosure:
+    term: Coordinated vulnerability disclosure (CVD)
+    definition: A process in which reporter and vendor agree that details are published once a fix is
+      available.
+    source: book:SSD:21.2.1
+    areas:
+    - security
   correlated-failure:
     term: Correlated failure
     definition: The simultaneous loss of several parts because they depend on the same thing.
@@ -1977,6 +2099,13 @@ terms:
     source: book:AIG:22.5.1
     areas:
     - governance-compliance
+  cra-technical-documentation:
+    term: Technical documentation (CRA)
+    definition: Documents showing how a product meets the CRA essential requirements, kept for authorities.
+    source: book:SSD:22.2.3
+    areas:
+    - security
+    - governance-compliance
   crap-score:
     term: CRAP score
     definition: A measure of a function that combines its complexity with its coverage by tests.
@@ -2045,6 +2174,13 @@ terms:
       text: The first inventory found about 38,000 certificates and 1,260 keys in cloud key services.
     note: Built from several sources; no single scan finds everything.
     reviewed: 2026-12-29
+  csaf:
+    term: CSAF
+    definition: 'Common Security Advisory Framework: an OASIS standard for machine-readable advisories
+      and VEX.'
+    source: book:SSD:21.3.3
+    areas:
+    - security
   cspm:
     term: CSPM
     definition: 'Cloud security posture management: continuous checking of cloud configurations against
@@ -2082,6 +2218,54 @@ terms:
     source: book:ECS:9.2.4
     areas:
     - cloud-infrastructure
+  cve:
+    term: CVE
+    definition: 'Common Vulnerabilities and Exposures: the list of identifiers for publicly disclosed
+      vulnerabilities.'
+    source: book:SSD:21.3.2
+    areas:
+    - security
+  cve-numbering-authority:
+    term: CNA
+    definition: 'CVE numbering authority: an organization authorized to assign CVE identifiers within
+      its scope.'
+    source: book:SSD:21.3.2
+    areas:
+    - security
+  cvss:
+    term: CVSS
+    definition: 'Common Vulnerability Scoring System: the FIRST standard for rating the technical severity
+      of vulnerabilities.'
+    source: book:SSD:20.2.1
+    areas:
+    - security
+  cwe:
+    term: CWE
+    definition: 'Common Weakness Enumeration: the MITRE taxonomy of software and hardware weakness types.'
+    source: book:SSD:5.1.1
+    areas:
+    - security
+  cyber-resilience-act:
+    term: CRA
+    definition: 'Cyber Resilience Act: the EU regulation setting cybersecurity requirements for products
+      with digital elements.'
+    source: book:SSD:3.5.1
+    areas:
+    - security
+    - governance-compliance
+  cyclonedx:
+    term: CycloneDX
+    definition: An SBOM and transparency specification, standardized as ECMA-424, also covering VEX and
+      ML-BOM.
+    source: book:SSD:14.1.3
+    areas:
+    - security
+  dast:
+    term: Dynamic testing (DAST)
+    definition: Testing a running application from outside by sending requests and analysing responses.
+    source: book:SSD:8.1.1
+    areas:
+    - security
   data-boundary:
     term: Data boundary
     definition: 'A provider''s commitment to keep data, and some processing and support, within a geography such as the European Union.'
@@ -2210,6 +2394,13 @@ terms:
     areas:
     - architecture
     - ai
+  decision-record:
+    term: Decision record
+    definition: A short document recording a decision, its context, the options considered and its consequences.
+    source: book:SSD:Appendix F
+    areas:
+    - security
+    - architecture
   decision-rights:
     term: Decision rights
     definition: The written split of who proposes, decides and is consulted for each kind of decision.
@@ -2259,6 +2450,8 @@ terms:
       text: Agents say "completely finished and ready for production" and mean "I only have to …".
     note: The same conditions apply to people and agents.
     reviewed: 2026-12-29
+    book_definitions:
+      SSD: The shared criteria a backlog item must meet before it counts as complete, including security criteria.
   degradation-level:
     term: Degradation level
     definition: A prepared mode with less autonomy or scope into which a system can switch.
@@ -2306,6 +2499,19 @@ terms:
     - completion-mode
     - vibe-coding
     reviewed: 2026-12-29
+  delivery-gate:
+    term: Gate
+    definition: A check that blocks a change from progressing until a condition is met.
+    source: book:SSD:7.5.1
+    areas:
+    - security
+  dependency-confusion:
+    term: Dependency confusion
+    definition: An attack in which a public package with an internal package's name is installed instead
+      of the internal one.
+    source: book:SSD:12.4.1
+    areas:
+    - security
   dependency-graph:
     term: Dependency graph
     definition: The directed picture of which component uses which, and the basis for the order of changes.
@@ -2341,6 +2547,13 @@ terms:
     not_confused_with:
     - provider
     reviewed: 2026-12-28
+  deployment-context:
+    term: Deployment context
+    definition: Information about a running workload — owner, version, provenance, change — that responders
+      need.
+    source: book:SSD:18.5.3
+    areas:
+    - security
   derived-data:
     term: Derived data
     definition: Features, embeddings, summaries and caches that were created from original data.
@@ -2391,6 +2604,14 @@ terms:
     not_confused_with:
     - deterministic-part
     - harness
+  developer-experience:
+    term: Developer experience
+    definition: How engineers perceive and are affected by their tools and processes, including security
+      controls.
+    source: book:SSD:23.2.2
+    areas:
+    - security
+    - architecture
   development-container:
     term: 'Development container'
     definition: 'A container image that packages the tools for working on a repository, so that engineers and pipelines use the same versions.'
@@ -2427,6 +2648,12 @@ terms:
     areas:
     - cloud-infrastructure
     - governance-compliance
+  disclosure-embargo:
+    term: Embargo
+    definition: The agreed period during which vulnerability details are kept confidential until disclosure.
+    source: book:SSD:21.2.5
+    areas:
+    - security
   disposition:
     term: Disposition
     definition: 'The treatment chosen for an application in a migration: retire, retain, rehost, relocate, replatform, refactor or repurchase.'
@@ -2447,6 +2674,13 @@ terms:
     - tuning
     note: Trained only on cases in which the large model was verified to be right.
     reviewed: 2026-12-29
+  distroless-image:
+    term: Distroless image
+    definition: A minimal image without package manager, shell or general-purpose utilities.
+    source: book:SSD:18.1.2
+    areas:
+    - security
+    - cloud-infrastructure
   dmn-acronym:
     term: DMN
     definition: Decision Model and Notation
@@ -2509,6 +2743,7 @@ terms:
     - ai
     - data
     book_definitions:
+      SSD: A difference between infrastructure as defined in code and as it actually exists.
       AIS: The gradual or sudden change of conditions through which a system becomes worse without having
         been changed.
     not_confused_with:
@@ -2665,6 +2900,23 @@ terms:
     source: book:INE:8.4.2
     areas:
     - cloud-infrastructure
+    book_definitions:
+      SSD: A short-lived, automated environment created for a change or test run and destroyed afterwards.
+  ephemeral-runner:
+    term: Ephemeral runner
+    definition: A build runner created for a single job and destroyed afterwards, so no state survives
+      between jobs.
+    source: book:SSD:15.2.2
+    areas:
+    - security
+    - cloud-infrastructure
+  epss:
+    term: EPSS
+    definition: 'Exploit Prediction Scoring System: FIRST''s estimate of the probability that a vulnerability
+      will be exploited.'
+    source: book:SSD:20.2.2
+    areas:
+    - security
   erosion:
     term: Erosion
     definition: The gradual loss of a structure through individually sensible changes.
@@ -2743,6 +2995,12 @@ terms:
         issuer and the time.
     note: The relying party stores results, not the attributes presented.
     reviewed: 2026-12-29
+  euvd:
+    term: EUVD
+    definition: 'European Vulnerability Database: ENISA''s database of vulnerabilities, set up under NIS2.'
+    source: book:SSD:7.2.2
+    areas:
+    - security
   evaluation:
     term: Evaluation
     definition: Systematic testing of outputs against defined expectations, before release and in operation.
@@ -2812,6 +3070,14 @@ terms:
     not_confused_with:
     - evaluation
     reviewed: 2026-12-28
+  evaluation-suite:
+    term: Evaluation suite
+    definition: A set of scored test prompts, including attacks, run against an AI feature whenever its
+      model, prompt, sources or tools change.
+    source: book:SSD:8.3.4
+    areas:
+    - security
+    - ai
   evidence-file:
     term: Evidence file
     definition: The ordered collection of claims about a system together with the proof for each claim,
@@ -2828,6 +3094,14 @@ terms:
     - record
     note: Claims first, each with reasoning and a reference to its proof, for a given version.
     reviewed: 2026-12-29
+  evidence-store:
+    term: Evidence store
+    definition: The system that collects delivery records into tamper-evident, retained, queryable storage
+      for assurance.
+    source: book:SSD:22.3.2
+    areas:
+    - security
+    - governance-compliance
   exception:
     term: Exception
     definition: A limited, documented permission to deviate from a standard, with a compensating measure
@@ -2845,6 +3119,20 @@ terms:
     reviewed: 2026-12-28
     book_definitions:
       SEC: An approved, time-limited departure from a standard or control, with compensating controls.
+  exception-as-code:
+    term: Exception as code
+    definition: A policy or risk exception stored as structured data in a repository, with owner, scope
+      and expiry.
+    source: book:SSD:17.4.2
+    areas:
+    - security
+  excessive-agency:
+    term: Excessive agency
+    definition: Giving an AI agent more permissions, tools or autonomy than its task needs.
+    source: book:SSD:10.1.4
+    areas:
+    - security
+    - ai
   exclusion-criterion:
     term: Exclusion criterion
     definition: A condition that a model must meet regardless of its quality.
@@ -2872,6 +3160,13 @@ terms:
     areas:
     - governance-compliance
     - cloud-infrastructure
+  expected-behaviour-profile:
+    term: Expected behaviour profile
+    definition: A description of what a workload normally does at run time, used by runtime sensors.
+    source: book:SSD:18.5.2
+    areas:
+    - security
+    - cloud-infrastructure
   extended-support:
     term: Extended support
     definition: Paid support beyond the standard end date, offered by the vendor or a third party.
@@ -2897,6 +3192,12 @@ terms:
     not_confused_with:
     - adapter
     reviewed: 2026-12-29
+  fail-closed:
+    term: Fail closed
+    definition: A design in which an error or missing decision results in denial rather than access.
+    source: book:SSD:5.4.1
+    areas:
+    - security
   failing-closed:
     term: Failing closed
     definition: Refusing the operation when a protection is not available.
@@ -2955,6 +3256,12 @@ terms:
     - off-switch
     - warm-alternative
     reviewed: 2026-12-28
+  false-positive:
+    term: False positive
+    definition: A reported finding that is not a real vulnerability in the context where it was found.
+    source: book:SSD:7.4.3
+    areas:
+    - security
   fapi-2-0:
     term: FAPI 2.0
     definition: A high-assurance security profile of OAuth and OpenID Connect, originally for financial
@@ -2986,6 +3293,13 @@ terms:
     not_confused_with:
     - embedding
     reviewed: 2026-12-29
+  feature-flag:
+    term: Feature flag
+    definition: A run-time switch that enables or disables functionality for all or selected users.
+    source: book:SSD:19.2.4
+    areas:
+    - security
+    - architecture
   feature-store:
     term: Feature store
     definition: A service that supplies features for training with historical values and for operation with
@@ -3024,6 +3338,20 @@ terms:
         empty shelves.
     note: The system shapes the data from which it later learns or by which it is judged.
     reviewed: 2026-12-29
+  findings-baseline:
+    term: Baseline (findings)
+    definition: The set of existing findings recorded when a check is introduced, so that only new findings
+      block changes.
+    source: book:SSD:7.4.2
+    areas:
+    - security
+  findings-store:
+    term: Findings store
+    definition: The single system holding all vulnerability findings with a common schema, owners and
+      history.
+    source: book:SSD:20.1.2
+    areas:
+    - security
   finops:
     term: FinOps
     definition: The practice of making technology cost visible, assigning it and steering it together
@@ -3130,6 +3458,9 @@ terms:
     not_confused_with:
     - property-based-testing
     reviewed: 2026-12-29
+    book_definitions:
+      SSD: Testing by feeding large numbers of generated, often malformed inputs to find crashes and unexpected
+        behaviour.
   gateway:
     term: Gateway
     definition: The shared service through which uses reach models, with identity, limits, protection,
@@ -3189,6 +3520,9 @@ terms:
     source: book:INE:9.1.1
     areas:
     - cloud-infrastructure
+    book_definitions:
+      SSD: A deployment model in which an in-cluster agent applies the desired state from a version-controlled
+        repository.
   goal-for-an-agent:
     term: Goal (for an agent)
     definition: A condition with evidence and limits, towards which an agent continues to work without a
@@ -3216,6 +3550,8 @@ terms:
     source: book:AIG:20.3.1
     areas:
     - architecture
+    book_definitions:
+      SSD: See paved road.
   goodhart-s-law:
     term: Goodhart's law
     definition: A measure that becomes a target ceases to be a good measure.
@@ -3301,6 +3637,7 @@ terms:
     - control
     reviewed: 2026-12-28
     book_definitions:
+      SSD: A control that keeps teams within safe limits while letting them move fast, often automated.
       SEC: A preventive or detective control built into a platform, such as an organization policy in a landing
         zone.
       AIS: A check on inputs, outputs or actions that limits the consequences of errors of a model.
@@ -3393,6 +3730,14 @@ terms:
     source: book:CNA:2.2.4
     areas:
     - cloud-infrastructure
+  hermetic-build:
+    term: Hermetic build
+    definition: A build whose inputs are all declared and fetched before the build, which then runs without
+      network access.
+    source: book:SSD:13.1.2
+    areas:
+    - security
+    - cloud-infrastructure
   hidden-cases:
     term: Hidden cases
     definition: Expectations that are applied to the result and not shown to the author.
@@ -3451,6 +3796,8 @@ terms:
     - skill
     - plugin
     reviewed: 2026-12-29
+    book_definitions:
+      SSD: A command that runs automatically at a fixed point of an agent's work.
   horizon-scanning:
     term: Horizon scanning
     definition: Regular observation of technology, regulation and research, with a filter and a link to
@@ -3539,6 +3886,13 @@ terms:
     source: book:ECS:7.1.4
     areas:
     - cloud-infrastructure
+  iast:
+    term: Interactive testing (IAST)
+    definition: Testing with instrumentation inside the running application that observes data flows during
+      tests.
+    source: book:SSD:8.2.1
+    areas:
+    - security
   idempotence:
     term: 'Idempotence'
     definition: 'The property of an operation that gives the same result whether it runs once or many times.'
@@ -3701,6 +4055,13 @@ terms:
     - security
     - governance-compliance
     note: Each has an impact tolerance that recovery is designed and tested against.
+  in-toto:
+    term: in-toto
+    definition: A framework and format for signed attestations about the steps and artefacts of a software
+      supply chain.
+    source: book:SSD:13.3.2
+    areas:
+    - security
   incident-ai:
     term: Incident (AI)
     definition: An event in which an AI system caused or nearly caused harm, or acted outside its limits.
@@ -3770,6 +4131,9 @@ terms:
     source: book:INE:1.4.1
     areas:
     - cloud-infrastructure
+    book_definitions:
+      SSD: 'Defining infrastructure in declarative, version-controlled files applied
+        by tools.'
   infrastructure-engineering:
     term: 'Infrastructure engineering'
     definition: 'The discipline of building, running and changing compute, storage, networks and platforms through repeatable, tested methods.'
@@ -3808,6 +4172,13 @@ terms:
     areas:
     - cloud-infrastructure
     - architecture
+  install-script:
+    term: Install script
+    definition: Code that a package manager runs when installing a package; a common vector for malicious
+      packages.
+    source: book:SSD:12.4.3
+    areas:
+    - security
   instruction:
     term: Instruction
     definition: The versioned text that describes task, limits, behaviour and form of the answer for a component.
@@ -3829,6 +4200,13 @@ terms:
     areas:
     - ai
     - governance-compliance
+  internal-registry:
+    term: Internal registry
+    definition: An organization-controlled package or image registry that proxies, caches and filters
+      external sources.
+    source: book:SSD:12.2.3
+    areas:
+    - security
   internet-transport:
     term: Internet transport
     definition: Business broadband or fibre internet links used as the wide-area network, with encryption and overlay management.
@@ -3889,6 +4267,13 @@ terms:
     not_confused_with:
     - model-judge
     reviewed: 2026-12-29
+  kev:
+    term: KEV
+    definition: 'Known Exploited Vulnerabilities catalogue: CISA''s list of vulnerabilities with evidence
+      of exploitation.'
+    source: book:SSD:20.2.2
+    areas:
+    - security
   key-risk-indicator:
     term: Key risk indicator (KRI)
     definition: A measure that signals a change in the level of a risk, reported to executives and the board.
@@ -3902,6 +4287,13 @@ terms:
         and measured recovery time.
     note: Signals a change in risk; a performance indicator reports activity.
     reviewed: 2026-12-29
+  keyless-signing:
+    term: Keyless signing
+    definition: Signing with short-lived certificates bound to a workload identity, recorded in a transparency
+      log.
+    source: book:SSD:13.4.3
+    areas:
+    - security
   knowledge-graph:
     term: Knowledge graph
     definition: A store of objects and their named relationships, such as product, ingredient, supplier
@@ -3992,6 +4384,7 @@ terms:
     - security
     - cloud-infrastructure
     book_definitions:
+      SSD: Granting an identity only the permissions its task requires.
       SEC: Granting each identity only the permissions needed for its task, for only as long as needed.
   licence-metric:
     term: Licence metric
@@ -4035,6 +4428,12 @@ terms:
     - action-provenance
     - trace
     reviewed: 2026-12-29
+  living-threat-model:
+    term: Living threat model
+    definition: A threat model kept with the code and updated with each triggered change.
+    source: book:SSD:4.1.4
+    areas:
+    - security
   llm-acronym:
     term: LLM
     definition: Large language model
@@ -4054,6 +4453,12 @@ terms:
     source: book:ECS:11.3.1
     areas:
     - networking
+  lock-file:
+    term: Lock file
+    definition: A file recording the exact resolved versions and hashes of all dependencies.
+    source: book:SSD:12.2.2
+    areas:
+    - security
   logical-volume-management:
     term: 'Logical volume management'
     definition: 'A storage layer that groups block devices and divides them into volumes that can be resized without repartitioning.'
@@ -4188,6 +4593,12 @@ terms:
     book_definitions:
       SEC: Planting false or malicious content in an AI agent's stored memory or context so that it shapes later
         actions.
+  memory-safety:
+    term: Memory safety
+    definition: Protection against classes of bugs such as buffer overflows and use-after-free.
+    source: book:SSD:5.2.1
+    areas:
+    - security
   merge-queue:
     term: Merge queue
     definition: A mechanism that tests changes in the order and combination in which they will be merged.
@@ -4274,6 +4685,13 @@ terms:
     source: book:ECS:9.2.2
     areas:
     - cloud-infrastructure
+  minimum-release-age:
+    term: Minimum release age
+    definition: A delay before newly published package versions may be installed, giving time to detect
+      malicious releases.
+    source: book:SSD:12.3.3
+    areas:
+    - security
   minimum-viable-company:
     term: Minimum viable company
     definition: The smallest set of services and infrastructure the enterprise needs to keep trading after
@@ -4291,6 +4709,13 @@ terms:
     definition: Machine learning
     full_name: Machine learning
     areas:
+    - ai
+  ml-bom:
+    term: ML-BOM
+    definition: 'Machine learning bill of materials: an inventory of models, datasets and their provenance.'
+    source: book:SSD:10.5.4
+    areas:
+    - security
     - ai
   mlops-acronym:
     term: MLOps
@@ -4457,6 +4882,14 @@ terms:
     source: book:ECS:3.3.4
     areas:
     - cloud-infrastructure
+  multi-stage-build:
+    term: Multi-stage build
+    definition: A container build that compiles in one stage and copies only results into a minimal final
+      stage.
+    source: book:SSD:18.1.3
+    areas:
+    - security
+    - cloud-infrastructure
   multicloud-network-platform:
     term: Multicloud network platform
     definition: A product that provides a common network overlay and management across several clouds.
@@ -4523,6 +4956,8 @@ terms:
     areas:
     - networking
     - security
+    book_definitions:
+      SSD: A declaration of which pods may connect to which destinations in a cluster.
   network-service:
     term: Network service
     definition: A function the network offers its users, such as site connectivity, cloud connectivity, internet access or remote access.
@@ -4569,6 +5004,8 @@ terms:
     not_confused_with:
     - workload-identity
     reviewed: 2026-12-29
+    book_definitions:
+      SSD: An identity used by software, such as a pipeline, workload, bot or agent.
   notified-body:
     term: Notified body
     definition: An independent organization designated by a Member State to assess the conformity of certain
@@ -4611,6 +5048,12 @@ terms:
     areas:
     - networking
     - cloud-infrastructure
+  openvex:
+    term: OpenVEX
+    definition: A lightweight format for VEX statements.
+    source: book:SSD:14.3.2
+    areas:
+    - security
   operational-sovereignty:
     term: Operational sovereignty
     definition: 'Control over who operates, supports and updates the services that hold the enterprise''s data.'
@@ -4757,6 +5200,13 @@ terms:
     note: Bound to the site, so a fake site cannot relay it.
     broader:
     - phishing-resistant-authentication
+  patch-gap:
+    term: Patch gap
+    definition: The time between the publication of a fix and its installation, during which the fix shows
+      attackers where the flaw is.
+    source: book:SSD:20.3.6
+    areas:
+    - security
   patch-wave:
     term: Patch wave
     definition: A period in which many urgent updates arrive at once.
@@ -4807,6 +5257,8 @@ terms:
     not_confused_with:
     - golden-path
     reviewed: 2026-12-29
+    book_definitions:
+      SSD: A supported, opinionated path for a common engineering task that includes security controls by default.
   paw:
     term: PAW
     definition: 'Privileged access workstation: a dedicated, hardened device used only for administration.'
@@ -4831,6 +5283,12 @@ terms:
       text: The new refund policy ran in shadow mode for four weeks before enforcement.
     note: Separates the decision from enforcement, so policy changes without code changes.
     reviewed: 2026-12-29
+  penetration-test:
+    term: Penetration test
+    definition: A time-boxed attempt by skilled testers to find and exploit weaknesses within agreed rules.
+    source: book:SSD:9.1.1
+    areas:
+    - security
   permitted-act:
     term: Permitted act
     definition: 'What may be done with a source: read, search, summarize or quote.'
@@ -4860,6 +5318,19 @@ terms:
       source: book:AIE:9.4.2
       text: '"Always the newest" means that somebody else decides about your release date.'
     reviewed: 2026-12-29
+  pipeline:
+    term: Pipeline
+    definition: An automated sequence of jobs that builds, tests and deploys software.
+    source: book:SSD:1.2.1
+    areas:
+    - security
+  pipeline-runner:
+    term: Runner
+    definition: The machine or container that executes pipeline jobs.
+    source: book:SSD:15.2.1
+    areas:
+    - security
+    - cloud-infrastructure
   pki:
     term: PKI
     definition: 'Public key infrastructure: the hierarchy of certificate authorities, policies and services
@@ -4880,6 +5351,14 @@ terms:
     areas:
     - cloud-infrastructure
     - architecture
+  plan-based-check:
+    term: Plan-based check
+    definition: A policy check run against the planned changes of an infrastructure tool before they are
+      applied.
+    source: book:SSD:16.2.2
+    areas:
+    - security
+    - cloud-infrastructure
   planted-error:
     term: Planted error
     definition: A known mistake that is inserted into supervised work in order to measure whether it is
@@ -4915,6 +5394,20 @@ terms:
     not_confused_with:
     - hook
     - skill
+  pod-security-admission:
+    term: Pod Security Admission
+    definition: The Kubernetes mechanism that enforces the Pod Security Standards per namespace.
+    source: book:SSD:18.3.1
+    areas:
+    - security
+    - cloud-infrastructure
+  pod-security-standards:
+    term: Pod Security Standards
+    definition: Kubernetes profiles — privileged, baseline and restricted — for workload security settings.
+    source: book:SSD:18.3.1
+    areas:
+    - security
+    - cloud-infrastructure
   policy-as-code:
     term: Policy as code
     definition: Guardrails written as versioned code, tested and deployed through pipelines.
@@ -4923,7 +5416,14 @@ terms:
     - cloud-infrastructure
     - security
     book_definitions:
+      SSD: Expressing rules as code that engines evaluate automatically, with tests and versioning.
       SEC: Policies expressed in a machine-readable language, versioned, tested and enforced automatically.
+  policy-engine:
+    term: Policy engine
+    definition: A component that evaluates policies against inputs and returns decisions.
+    source: book:SSD:17.1.1
+    areas:
+    - security
   port:
     term: Port
     definition: An interface in the language of the domain, behind which a supplier or technology can be
@@ -4974,6 +5474,13 @@ terms:
     source: book:ECS:6.2.3
     areas:
     - cloud-infrastructure
+  practice-attestation:
+    term: Attestation (practice)
+    definition: A formal statement by a producer that its development practices meet defined requirements.
+    source: book:SSD:22.4.1
+    areas:
+    - security
+    - governance-compliance
   predictive-ai:
     term: Predictive AI
     definition: AI that estimates a value or a class, such as a demand forecast.
@@ -5082,6 +5589,21 @@ terms:
     - deterministic-part
     note: Its result is likely, not certain, to be suitable.
     reviewed: 2026-12-29
+  product-liability:
+    term: Product liability
+    definition: No-fault liability of a manufacturer for damage caused by a defective product, which under
+      Directive (EU) 2024/2853 includes software.
+    source: book:SSD:22.2.6
+    areas:
+    - security
+    - governance-compliance
+  product-with-digital-elements:
+    term: Product with digital elements
+    definition: Under the CRA, a software or hardware product and its remote data processing solutions.
+    source: book:SSD:3.5.1
+    areas:
+    - security
+    - governance-compliance
   productivity-j-curve:
     term: Productivity J-curve
     definition: The observation that a new general-purpose technology first costs productivity, because
@@ -5110,6 +5632,8 @@ terms:
     areas:
     - cloud-infrastructure
     - architecture
+    book_definitions:
+      SSD: Releasing a change gradually to increasing shares of users or traffic.
   prohibited-practice:
     term: Prohibited practice
     definition: A use of AI that Article 5 of the AI Act forbids.
@@ -5150,6 +5674,7 @@ terms:
     - memory-poisoning
     reviewed: 2026-12-29
     book_definitions:
+      SSD: Instructions hidden in content an AI system processes that cause it to act against its user's intent.
       SEC: Instructions placed in input or retrieved content that cause an AI model to act against its intended
         use.
   prompt-migration:
@@ -5199,6 +5724,12 @@ terms:
     source: book:ECS:13.3.4
     areas:
     - networking
+    - security
+  provenance:
+    term: Provenance
+    definition: 'A record of how an artefact was built: source, builder, inputs and process.'
+    source: book:SSD:13.3.1
+    areas:
     - security
   provenance-of-claims:
     term: Provenance of claims
@@ -5253,6 +5784,13 @@ terms:
     not_confused_with:
     - tokenization
     - differential-privacy
+  psirt:
+    term: PSIRT
+    definition: 'Product security incident response team: the function that handles vulnerabilities in
+      shipped products.'
+    source: book:SSD:21.1.1
+    areas:
+    - security
   pue-acronym:
     term: PUE
     definition: Power usage effectiveness
@@ -5359,6 +5897,12 @@ terms:
     areas:
     - ai
     - governance-compliance
+  reachability-analysis:
+    term: Reachability analysis
+    definition: Determining whether application code can call a vulnerable function in a dependency.
+    source: book:SSD:7.2.3
+    areas:
+    - security
   reasoning:
     term: Reasoning
     definition: Intermediate text that a model produces before its answer.
@@ -5400,6 +5944,12 @@ terms:
     not_confused_with:
     - abac
     reviewed: 2026-12-29
+  rebuild-chain:
+    term: Rebuild chain
+    definition: Pipeline logic that rebuilds, tests and redeploys dependent images when a base changes.
+    source: book:SSD:18.2.4
+    areas:
+    - security
   rebuild-test:
     term: Service rebuild test
     definition: A test that redeploys an important service in an alternative environment and checks that it works.
@@ -5590,6 +6140,18 @@ terms:
     not_confused_with:
     - index-version
     reviewed: 2026-12-29
+  release-record:
+    term: Release record
+    definition: A generated record listing a release's change, class, evidence and approvals.
+    source: book:SSD:19.1.3
+    areas:
+    - security
+  remediation-target:
+    term: Remediation target
+    definition: The maximum time allowed to fix or mitigate a finding of a given class.
+    source: book:SSD:20.3.1
+    areas:
+    - security
   renewal-calendar:
     term: Renewal calendar
     definition: A common view of model versions, product changes, contracts, laws and peak seasons.
@@ -5627,6 +6189,13 @@ terms:
     areas:
     - data
     - cloud-infrastructure
+  reproducible-build:
+    term: Reproducible build
+    definition: A build that produces bit-for-bit identical output from the same inputs, allowing independent
+      verification.
+    source: book:SSD:13.1.3
+    areas:
+    - security
   reranker:
     term: Reranker
     definition: A model that reads question and passage together and orders the candidates by how well they
@@ -5728,6 +6297,14 @@ terms:
     source: book:CNA:18.4.1
     areas:
     - cloud-infrastructure
+  risk-acceptance:
+    term: Risk acceptance
+    definition: A documented decision by an accountable person to leave a known risk untreated for a defined
+      period.
+    source: book:SSD:20.3.3
+    areas:
+    - security
+    - governance-compliance
   risk-appetite:
     term: Risk appetite
     definition: The amount and type of risk that the governing body will accept in pursuit of its goals.
@@ -5802,6 +6379,13 @@ terms:
       text: Half of the messages take a path that costs a tenth.
     note: An early, cheap classification by topic, risk or difficulty.
     reviewed: 2026-12-29
+  ruleset:
+    term: Ruleset
+    definition: A source control configuration applying protections to many repositories and branches
+      by pattern.
+    source: book:SSD:15.4.1
+    areas:
+    - security
   run:
     term: Run
     definition: One execution of an agent for one task, with its own environment and record.
@@ -5831,6 +6415,20 @@ terms:
     - agent-runtime
     broader:
     - harness
+  runtime-sensor:
+    term: Runtime sensor
+    definition: A component observing process, file and network behaviour of workloads to detect attacks.
+    source: book:SSD:18.5.1
+    areas:
+    - security
+    - cloud-infrastructure
+  s2c2f:
+    term: S2C2F
+    definition: 'Secure Supply Chain Consumption Framework: an OpenSSF maturity framework for consuming
+      open source.'
+    source: book:SSD:11.3.4
+    areas:
+    - security
   sabsa:
     term: SABSA
     definition: A business-driven method for security architecture that derives controls from business attributes
@@ -5856,6 +6454,12 @@ terms:
       text: For an assistant, a referral to a person and a stored request.
     note: Defined per function; doubts are part of normal operation for AI systems.
     reviewed: 2026-12-29
+  samm:
+    term: SAMM
+    definition: 'OWASP Software Assurance Maturity Model: a prescriptive maturity model for software security.'
+    source: book:SSD:2.2.1
+    areas:
+    - security
   sampling:
     term: Sampling
     definition: The random choice of the next token according to calculated probabilities.
@@ -5879,6 +6483,12 @@ terms:
     not_confused_with:
     - agent-sandbox
     reviewed: 2026-12-29
+  sarif:
+    term: SARIF
+    definition: 'Static Analysis Results Interchange Format: an OASIS format for analysis results.'
+    source: book:SSD:7.1.4
+    areas:
+    - security
   sase:
     term: SASE
     definition: 'Secure access service edge: wide-area connectivity and security services delivered together from the cloud; its security part is the security service edge.'
@@ -5888,6 +6498,12 @@ terms:
     - security
     book_definitions:
       SEC: 'Secure access service edge: networking and security services delivered together from the cloud.'
+  sast:
+    term: Static analysis (SAST)
+    definition: Analysing source or compiled code without running it to find weaknesses.
+    source: book:SSD:7.1.1
+    areas:
+    - security
   sbom:
     term: SBOM
     definition: 'Software bill of materials: an inventory of the components in a software product.'
@@ -5896,6 +6512,8 @@ terms:
     - security
     note: Requested from suppliers so that a new vulnerability can be traced to the products that contain
       it.
+    book_definitions:
+      SSD: 'Software bill of materials: a formal inventory of the components of a piece of software.'
   scim:
     term: SCIM
     definition: 'System for Cross-domain Identity Management: the standard API for provisioning and deprovisioning
@@ -5946,6 +6564,25 @@ terms:
       text: Secret scanning found 412 secrets in repositories and images, 37 of them valid production credentials.
     note: The last step of the elimination hierarchy, after workload identity and dynamic credentials.
     reviewed: 2026-12-29
+  secrets-scanning:
+    term: Secrets scanning
+    definition: Detecting credentials and keys in code, history, logs and artefacts.
+    source: book:SSD:7.3.3
+    areas:
+    - security
+  security-acceptance-criterion:
+    term: Acceptance criterion (security)
+    definition: A testable condition in the Definition of Done that shows a security requirement is met.
+    source: book:SSD:3.4.1
+    areas:
+    - security
+  security-advisory:
+    term: Advisory (security)
+    definition: A public notice describing a vulnerability, affected and fixed versions, impact and actions
+      for users.
+    source: book:SSD:21.3.1
+    areas:
+    - security
   security-architecture:
     term: Security architecture
     definition: 'The design of the controls an organization relies on: which risks they treat, where they
@@ -5971,6 +6608,21 @@ terms:
       text: 22 champions spent 10% of their time on the role and handled 64% of design questions.
     note: Part of a delivery team, not of the security team.
     reviewed: 2026-12-29
+    book_definitions:
+      SSD: An engineer in a delivery team who spends part of their time on security.
+  security-chaos-engineering:
+    term: Security chaos engineering
+    definition: Controlled experiments that introduce security failures to verify controls and responses.
+    source: book:SSD:19.4.1
+    areas:
+    - security
+  security-context:
+    term: Security context
+    definition: Pod and container settings controlling user, privileges, capabilities and file system.
+    source: book:SSD:18.3.1
+    areas:
+    - security
+    - cloud-infrastructure
   security-debt:
     term: Security debt
     definition: Known gaps between the security architecture as built and the target, recorded with risk,
@@ -5984,6 +6636,13 @@ terms:
       text: 63 items grouped into nine root causes; three of them accounted for 38 items.
     note: Recorded with risk, interest and a repayment plan, and repaid best with change already planned.
     reviewed: 2026-12-29
+  security-escape:
+    term: Escape
+    definition: A vulnerability found late, in production or by external parties, that an earlier control
+      should have caught.
+    source: book:SSD:6.5.2
+    areas:
+    - security
   security-level:
     term: Security level (SL)
     definition: In IEC 62443, the target strength of protection of a zone or conduit against attackers of
@@ -6009,6 +6668,12 @@ terms:
       text: A catalogue of eight shared security services, each with an owner and a service level.
     note: Provided once and reused, instead of each system building its own.
     reviewed: 2026-12-29
+  security-signal:
+    term: Security signal
+    definition: A runtime measure indicating whether a change has weakened security, used in canary analysis.
+    source: book:SSD:19.2.2
+    areas:
+    - security
   security-zone:
     term: Zone
     definition: A group of systems with similar risk, function and trust, separated from others by enforcement
@@ -6037,6 +6702,20 @@ terms:
       text: An assistant can be useless for food safety and still reach 90% because returns are 80% of questions.
     note: Each group has its own threshold, stricter where errors cost more.
     reviewed: 2026-12-29
+  segregation-of-duties:
+    term: Segregation of duties
+    definition: Ensuring no single person can make and release a change without independent review.
+    source: book:SSD:22.5.2
+    areas:
+    - security
+    - governance-compliance
+  self-spreading-package:
+    term: Self-spreading package
+    definition: A malicious package that steals publishing rights and uses them to publish infected versions
+      of other packages.
+    source: book:SSD:12.4.6
+    areas:
+    - security
   separation-of-duties:
     term: Separation of duties
     definition: Dividing tasks so that no single identity can complete a sensitive action alone.
@@ -6073,6 +6752,13 @@ terms:
     source: book:CNA:3.4.2
     areas:
     - cloud-infrastructure
+  service-tier:
+    term: Tier (service)
+    definition: A classification of services by business criticality that sets the depth of controls.
+    source: book:SSD:3.2.4
+    areas:
+    - security
+    - architecture
   shadow-ai:
     term: Shadow AI
     definition: AI tools that employees use for work without approval.
@@ -6121,6 +6807,18 @@ terms:
     - security
     book_definitions:
       SEC: The division of security responsibilities between a cloud or SaaS provider and its customer.
+  shift-left:
+    term: Shift left
+    definition: Moving security activities earlier in delivery, where feedback is cheaper.
+    source: book:SSD:1.3.1
+    areas:
+    - security
+  signature-verification:
+    term: Signature verification
+    definition: Checking that an artefact was signed by a trusted identity before using it.
+    source: book:SSD:13.5.1
+    areas:
+    - security
   skill:
     term: Skill
     definition: A described procedure stored outside the instruction and loaded only when a case requires
@@ -6137,6 +6835,7 @@ terms:
     - tool
     reviewed: 2026-12-29
     book_definitions:
+      SSD: A package of instructions, often with scripts, that an agent loads for a task.
       SEC: A package of instructions, often with scripts, that an agent loads for a task.
       AIE: A described procedure that an agent loads when a task requires it.
   slice:
@@ -6156,6 +6855,9 @@ terms:
     full_name: Supply-chain Levels for Software Artifacts
     areas:
     - ai
+    book_definitions:
+      SSD: 'Supply-chain Levels for Software Artifacts: an OpenSSF framework of levels for build and source
+        integrity.'
   smallest-sufficient-model:
     term: Smallest sufficient model
     definition: The cheapest and fastest model that meets all requirements with a margin.
@@ -6175,6 +6877,13 @@ terms:
     areas:
     - cloud-infrastructure
     - architecture
+  software-composition-analysis:
+    term: Composition analysis
+    definition: 'Software composition analysis (SCA): identifying components in software and matching
+      them with vulnerabilities and licences.'
+    source: book:SSD:7.2.1
+    areas:
+    - security
   software-factory:
     term: Software factory
     definition: A system that runs coding agents on a team's queue of work, from item to pull request, with
@@ -6226,6 +6935,8 @@ terms:
     areas:
     - security
     - governance-compliance
+    book_definitions:
+      SSD: 'Software Package Data Exchange: an SBOM specification, standardized as ISO/IEC 5962.'
   spec-anchored:
     term: Spec-anchored
     definition: A level at which the specification stays in the repository and is changed together with
@@ -6332,6 +7043,9 @@ terms:
     full_name: Secure Software Development Framework
     areas:
     - ai
+    book_definitions:
+      SSD: 'Secure Software Development Framework: NIST SP 800-218, a set of outcome-based secure development
+        practices.'
   sse-acronym:
     term: SSE
     definition: Security service edge
@@ -6356,6 +7070,13 @@ terms:
     not_confused_with:
     - cspm
     reviewed: 2026-12-29
+  ssvc:
+    term: SSVC
+    definition: 'Stakeholder-Specific Vulnerability Categorization: a decision-tree model mapping vulnerability
+      context to actions.'
+    source: book:SSD:20.2.4
+    areas:
+    - security
   stage-gate:
     term: Stage gate
     definition: A moment at which a use continues, changes or stops, based on agreed evidence.
@@ -6496,6 +7217,13 @@ terms:
     areas:
     - governance-compliance
     - cloud-infrastructure
+  stride:
+    term: STRIDE
+    definition: 'Threat categories: spoofing, tampering, repudiation, information disclosure, denial of
+      service, elevation of privilege.'
+    source: book:SSD:4.2.1
+    areas:
+    - security
   structured-memory:
     term: Structured memory
     definition: Lasting information in named fields with permitted values.
@@ -6533,6 +7261,20 @@ terms:
       text: Without a change plan, the system is either frozen or assessed as it was last year.
     note: Changes planned and described from the outset do not count as substantial.
     reviewed: 2026-12-29
+  supply-chain-attack:
+    term: Supply chain attack
+    definition: An attack that compromises software through its sources, dependencies, build or distribution.
+    source: book:SSD:11.1.1
+    areas:
+    - security
+  support-period:
+    term: Support period
+    definition: The time during which a manufacturer must handle vulnerabilities and provide security
+      updates.
+    source: book:SSD:3.5.5
+    areas:
+    - security
+    - governance-compliance
   switching:
     term: Switching
     definition: 'Moving workloads and data from one provider of data processing services to another, or to the enterprise''s own infrastructure.'
@@ -6553,6 +7295,13 @@ terms:
     - case
     note: Indispensable, but generated cases have a certain smoothness.
     reviewed: 2026-12-29
+  synthetic-data:
+    term: Synthetic data
+    definition: Generated test data that respects schemas and rules without containing real personal data.
+    source: book:SSD:19.5.3
+    areas:
+    - security
+    - data
   system-boundary:
     term: System boundary
     definition: The line between what the team designs and answers for and what it takes as given.
@@ -6691,6 +7440,8 @@ terms:
       text: Threat models of six services were composed at 14 shared components into one estate map.
     note: Composing models exposes assumptions that each one makes about the others.
     reviewed: 2026-12-29
+    book_definitions:
+      SSD: A structured analysis of what can go wrong with a system or change and what to do about it.
   three-lines-model:
     term: Three lines model
     definition: The distinction between managing risk, supporting and challenging it, and assuring independently.
@@ -6847,12 +7598,20 @@ terms:
     source: book:AIG:23.2.3
     areas:
     - architecture
+  transparency-log:
+    term: Transparency log
+    definition: An append-only public or private log of signatures or certificates that can be audited.
+    source: book:SSD:13.4.4
+    areas:
+    - security
   triage:
     term: Triage
     definition: The quick decision on what happens next with a proposal or a use.
     source: book:AIG:5.3
     areas:
     - governance-compliance
+    book_definitions:
+      SSD: The initial assessment of a finding to confirm validity, applicability and class.
   trigger:
     term: Trigger
     definition: An observable event that reopens a decision and belongs to a role.
@@ -6867,6 +7626,12 @@ terms:
     not_confused_with:
     - stop-criterion
     reviewed: 2026-12-28
+  trigger-question:
+    term: Trigger question
+    definition: A question whose yes answer means a change needs a threat model.
+    source: book:SSD:4.1.3
+    areas:
+    - security
   trust-boundary:
     term: Trust boundary
     definition: A point at which data or control passes between parties or components with different levels
@@ -6880,12 +7645,26 @@ terms:
       text: Three service models assumed the integration platform authenticated every caller; it did not.
     note: Where controls are placed; an unmarked boundary hides an assumption.
     reviewed: 2026-12-29
+  trust-policy:
+    term: Trust policy
+    definition: The conditions under which a cloud role accepts a federated token, such as repository
+      and branch.
+    source: book:SSD:15.3.2
+    areas:
+    - security
+    - cloud-infrastructure
   trust-zone:
     term: Trust zone
     definition: A class of content or components according to how far their origin can be trusted.
     source: book:AIG:15.4.2
     areas:
     - architecture
+    - security
+  trusted-build-template:
+    term: Trusted build template
+    definition: A reusable, platform-owned pipeline definition that builds, signs and attests artefacts.
+    source: book:SSD:13.6
+    areas:
     - security
   tuning:
     term: Tuning
@@ -6900,6 +7679,13 @@ terms:
     not_confused_with:
     - retrieval
     reviewed: 2026-12-29
+  typosquatting:
+    term: Typosquatting
+    definition: Publishing packages with names similar to popular ones to trick users into installing
+      them.
+    source: book:SSD:12.4.2
+    areas:
+    - security
   unit-cost:
     term: Unit cost
     definition: Cost divided by a business measure, such as an order, a store or an employee.
@@ -6992,6 +7778,13 @@ terms:
     areas:
     - ai
     note: How a result will be proved is decided before an agent creates it.
+  vex:
+    term: VEX
+    definition: 'Vulnerability Exploitability eXchange: statements saying whether a product is affected
+      by a vulnerability.'
+    source: book:SSD:14.3.1
+    areas:
+    - security
   vibe-coding:
     term: Vibe coding
     definition: Creating software by description without reading the code.
@@ -7010,6 +7803,12 @@ terms:
     source: book:ECS:8.4.3
     areas:
     - cloud-infrastructure
+  virtual-patch:
+    term: Virtual patch
+    definition: A runtime rule that blocks exploitation of a vulnerability until the code is fixed.
+    source: book:SSD:19.3.1
+    areas:
+    - security
   visual-platform:
     term: Visual platform
     definition: A product on which people draw flows of triggers, connectors, conditions and model steps
@@ -7037,6 +7836,18 @@ terms:
         for the answer.
     note: Built as a chain of models or with one direct speech model.
     reviewed: 2026-12-29
+  vulnerability-disclosure-policy:
+    term: Vulnerability disclosure policy
+    definition: A public statement of how an organization receives and handles vulnerability reports.
+    source: book:SSD:9.3.1
+    areas:
+    - security
+  vulnerability-mitigation:
+    term: Mitigation (vulnerability)
+    definition: A measure that reduces the likelihood or impact of exploitation without removing the vulnerability.
+    source: book:SSD:20.3.2
+    areas:
+    - security
   waap:
     term: WAAP
     definition: 'Web application and API protection: edge services that combine web application firewall,
@@ -7108,6 +7919,13 @@ terms:
     - agent
     note: Some steps use a model; the sequence is fixed in code.
     reviewed: 2026-12-29
+  workflow-injection:
+    term: Workflow injection
+    definition: Untrusted input interpolated into pipeline scripts, letting an attacker run commands in
+      the pipeline.
+    source: book:SSD:15.4.4
+    areas:
+    - security
   workload-identity:
     term: Workload identity
     definition: An identity given to an application or automation so that it can authenticate to services without stored secrets.
@@ -7116,7 +7934,16 @@ terms:
     - security
     - cloud-infrastructure
     book_definitions:
+      SSD: An identity bound to a running workload, used to call APIs and cloud services without stored keys.
       SEC: An identity issued by a platform to a running workload, used instead of static secrets.
+  workload-identity-federation:
+    term: Federation (workload identity)
+    definition: Exchanging a short-lived token issued to a job or workload for cloud credentials, replacing
+      stored keys.
+    source: book:SSD:15.3.1
+    areas:
+    - security
+    - cloud-infrastructure
   workload-placement:
     term: Workload placement
     definition: The decision on where a workload runs, from its data and legal constraints, latency and autonomy, cost, resilience and skills.

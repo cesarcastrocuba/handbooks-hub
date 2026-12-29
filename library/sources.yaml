@@ -12,6 +12,12 @@ sources:
       2026.'
     year: 2026
     title: 'Agentic Commerce: A Map of Protocols, 2024-2026'
+  adkins-2020-building-secure-reliable:
+    kind: book
+    citation: Adkins, H., Beyer, B., Blankinship, P., Lewandowski, P., Oprea, A. and Stubblefield, A.
+      *Building Secure and Reliable Systems*. O'Reilly, 2020. Recommended acquisition.
+    year: 2020
+    title: Building Secure and Reliable Systems
   adzic-2011-specification-example:
     kind: book
     citation: Adzic, G. *Specification by Example*. Manning, 2011.
@@ -266,6 +272,12 @@ sources:
     citation: Anthropic. "Programmatic tool calling". Claude Platform documentation, 2026.
     year: 2026
     title: Programmatic tool calling
+  asig-2026-mini-shai-hulud:
+    kind: article
+    citation: 'Akamai Security Intelligence Group. "Mini Shai-Hulud: The Worm Returns and Goes Public".
+      Akamai, 15 May 2026.'
+    year: 2026
+    title: 'Mini Shai-Hulud: The Worm Returns and Goes Public'
   assistants-over-documents:
     kind: documentation
     citation: 'Assistants over documents, from their documentation: AnythingLLM, Glean, Khoj, NotebookLM
@@ -349,6 +361,12 @@ sources:
       2022.'
     year: 2022
     title: 'Hacking APIs: Breaking Web Application Programming Interfaces'
+  bar-2025-s1ngularity-supply-chain:
+    kind: article
+    citation: 'Bar, M. and McCarthy, R. "s1ngularity: Supply Chain Attack Leaks Secrets on GitHub". Wiz,
+      27 August 2025, updated 29 August 2025.'
+    year: 2025
+    title: 's1ngularity: Supply Chain Attack Leaks Secrets on GitHub'
   barke-2023-grounded-copilot-how:
     kind: article
     citation: 'Barke, S., James, M. B. and Polikarpova, N. "Grounded Copilot: How Programmers Interact
@@ -407,6 +425,12 @@ sources:
       Coding Agents". AWS Security Blog, 30 July 2026.'
     year: 2026
     title: 'Balancing Speed and Safety: A Control Framework for AI Coding Agents'
+  bell-2017-agile-application-security:
+    kind: web
+    citation: Bell, L., Brunton-Spall, M., Smith, R. and Bird, J. *Agile Application Security*. O'Reilly,
+      2017.
+    year: 2017
+    title: Agile Application Security
   bellotti-2021-kill-it-fire:
     kind: book
     citation: 'Bellotti, M. *Kill It with Fire: Manage Aging Computer Systems*. No Starch Press, 2021.'
@@ -447,6 +471,12 @@ sources:
     citation: Beyer, B. et al. *Site Reliability Engineering*, 2nd ed. O'Reilly, 2026.
     year: 2026
     title: Site Reliability Engineering
+  birsan-2021-dependency-confusion-how:
+    kind: article
+    citation: 'Birsan, A. "Dependency Confusion: How I Hacked Into Apple, Microsoft and Dozens of Other
+      Companies". 2021.'
+    year: 2021
+    title: 'Dependency Confusion: How I Hacked Into Apple, Microsoft and Dozens of Other Companies'
   blackman-2022-ethical-machines:
     kind: book
     citation: Blackman, R. *Ethical Machines*. Harvard Business Review Press, 2022.
@@ -544,6 +574,14 @@ sources:
       Recent Employment Effects of Artificial Intelligence". Stanford Digital Economy Lab, revised 2026.
     year: 2026
     title: Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence
+  bsimm16:
+    kind: framework
+    citation: Black Duck. *Building Security In Maturity Model (BSIMM16)*. 2025.
+    year: 2025
+    title: Building Security In Maturity Model (BSIMM16)
+    label: BSIMM
+    aliases:
+    - BSIMM16
   bu-inca-2021-trust-or-think:
     kind: article
     citation: 'Buçinca, Z., Malaya, M. B. and Gajos, K. Z. "To Trust or to Think: Cognitive Forcing Functions
@@ -604,12 +642,29 @@ sources:
     label: C2PA Technical Specification
     aliases:
     - C2PA
+  cedar-documentation:
+    kind: documentation
+    citation: Cedar policy language. *Cedar documentation*.
+    title: Cedar documentation
+  cel-spec:
+    kind: specification
+    citation: Common Expression Language project. *CEL specification*. Current version.
+    title: CEL specification
+    label: CEL
+    aliases:
+    - Common Expression Language
   cemri-2025-why-do-multi:
     kind: article
     citation: Cemri, M. et al. "Why Do Multi-Agent LLM Systems Fail?". *Advances in Neural Information
       Processing Systems 38*, 2025.
     year: 2025
     title: Why Do Multi-Agent LLM Systems Fail?
+  chandramouli-2024-strategies-integration-software:
+    kind: report
+    citation: Chandramouli, R. and others. *Strategies for the Integration of Software Supply Chain Security
+      in DevSecOps CI/CD Pipelines*. NIST SP 800-204D, 2024.
+    year: 2024
+    title: Strategies for the Integration of Software Supply Chain Security in DevSecOps CI/CD Pipelines
   chang-2024-leveling-up-fuzzing:
     kind: article
     citation: 'Chang, O., Liu, D. and Metzman, J. "Leveling Up Fuzzing: Finding more vulnerabilities with
@@ -683,6 +738,86 @@ sources:
     label: CIS Critical Security Controls
     aliases:
     - CIS Controls
+  cisa-2023-case-memory-safe:
+    kind: guideline
+    citation: CISA, NSA and international partners. *The Case for Memory Safe Roadmaps*. 2023.
+    year: 2023
+    title: The Case for Memory Safe Roadmaps
+  cisa-2023-sbom-types:
+    kind: guideline
+    citation: CISA. *Types of Software Bill of Materials (SBOM) Documents*. 2023.
+    year: 2023
+    title: Types of Software Bill of Materials (SBOM) Documents
+  cisa-2023-secure-by-design:
+    kind: guideline
+    citation: 'Cybersecurity and Infrastructure Security Agency and partner agencies. *Secure by Design:
+      Shifting the Balance of Cybersecurity Risk*. 2023.'
+    year: 2023
+    title: 'Secure by Design: Shifting the Balance of Cybersecurity Risk'
+  cisa-2023-vex-minimum-requirements:
+    kind: guideline
+    citation: CISA. *Minimum Requirements for Vulnerability Exploitability eXchange (VEX)*. 2023.
+    year: 2023
+    title: Minimum Requirements for Vulnerability Exploitability eXchange (VEX)
+  cisa-2024-framing-sbom:
+    kind: guideline
+    citation: 'Cybersecurity and Infrastructure Security Agency. *Framing Software Component Transparency:
+      Establishing a Common Software Bill of Materials (SBOM)*. 3rd edition, CISA, 2024.'
+    year: 2024
+    title: 'Framing Software Component Transparency: Establishing a Common Software Bill of Materials
+      (SBOM)'
+  cisa-2025-memory-safe-languages:
+    kind: guideline
+    citation: 'CISA and NSA. *Memory Safe Languages: Reducing Vulnerabilities in Modern Software Development*.
+      2025.'
+    year: 2025
+    title: 'Memory Safe Languages: Reducing Vulnerabilities in Modern Software Development'
+  cisa-2025-widespread-supply-chain:
+    kind: article
+    citation: Cybersecurity and Infrastructure Security Agency. "Widespread Supply Chain Compromise Impacting
+      npm Ecosystem". CISA alert, 23 September 2025.
+    year: 2025
+    title: Widespread Supply Chain Compromise Impacting npm Ecosystem
+  cisa-fbi-2024-secure-by-demand:
+    kind: guideline
+    citation: 'Cybersecurity and Infrastructure Security Agency and Federal Bureau of Investigation. *Secure
+      by Demand Guide: How Software Customers Can Drive a Secure Technology Ecosystem*. CISA, 2024.'
+    year: 2024
+    title: 'Secure by Demand Guide: How Software Customers Can Drive a Secure Technology Ecosystem'
+  cisa-fbi-2025-product-security-bad-practices:
+    kind: guideline
+    citation: Cybersecurity and Infrastructure Security Agency and Federal Bureau of Investigation. *Product
+      Security Bad Practices*. Version 2, CISA, 2025.
+    year: 2025
+    title: Product Security Bad Practices
+  cisa-kev:
+    kind: web
+    citation: Cybersecurity and Infrastructure Security Agency. *Known Exploited Vulnerabilities Catalog*.
+      Continuously updated.
+    title: Known Exploited Vulnerabilities Catalog
+    label: Known Exploited Vulnerabilities Catalog
+    aliases:
+    - KEV catalog
+    - KEV
+  cisa-secure-software-attestation-form:
+    kind: web
+    citation: Cybersecurity and Infrastructure Security Agency. *Secure Software Development Attestation
+      Form*. CISA, 2024.
+    year: 2024
+    title: Secure Software Development Attestation Form
+  cisa-ssvc:
+    kind: guideline
+    citation: Cybersecurity and Infrastructure Security Agency. *Stakeholder-Specific Vulnerability Categorization
+      Guide*. CISA, 2022.
+    year: 2022
+    title: Stakeholder-Specific Vulnerability Categorization Guide
+    label: SSVC
+    aliases:
+    - Stakeholder-Specific Vulnerability Categorization
+  cisa-vulnerability-disclosure-policy:
+    kind: web
+    citation: CISA. *Vulnerability Disclosure Policy Template*. CISA, current version.
+    title: Vulnerability Disclosure Policy Template
   cisa-zero-trust-maturity-model-2:
     kind: framework
     citation: Cybersecurity and Infrastructure Security Agency. *Zero Trust Maturity Model*, Version 2.0,
@@ -811,6 +946,11 @@ sources:
       GitHub Blog, 9 March 2026.'
     year: 2026
     title: 'Under the hood: Security architecture of GitHub Agentic Workflows'
+  crossley-2024-software-supply-chain:
+    kind: book
+    citation: Crossley, C. *Software Supply Chain Security*. O'Reilly, 2024.
+    year: 2024
+    title: Software Supply Chain Security
   crtbc-2024-moffatt-v-air:
     kind: web
     citation: Civil Resolution Tribunal of British Columbia. *Moffatt v. Air Canada*, 2024 BCCRT 149.
@@ -823,6 +963,12 @@ sources:
     year: 2024
     title: Security Guidance for Critical Areas of Focus in Cloud Computing, Version 5
     label: CSA Security Guidance
+  csaf-2-0:
+    kind: standard
+    citation: OASIS. *Common Security Advisory Framework (CSAF) Version 2.0*. OASIS Standard, 2022.
+    year: 2022
+    title: Common Security Advisory Framework (CSAF) Version 2.0
+    label: CSAF
   ctad-2023-cncf-platforms-white:
     kind: web
     citation: CNCF TAG App Delivery. *CNCF Platforms White Paper*. Cloud Native Computing Foundation,
@@ -848,14 +994,32 @@ sources:
       1992.
     year: 1992
     title: The WyCash Portfolio Management System
+  cve-cna-rules:
+    kind: guideline
+    citation: CVE Program. *CVE Numbering Authority (CNA) Operational Rules*. Current version.
+    title: CVE Numbering Authority (CNA) Operational Rules
+    label: CNA Operational Rules
+  cvss-4-0:
+    kind: specification
+    citation: FIRST. *Common Vulnerability Scoring System Version 4.0 Specification*. FIRST, 2023.
+    year: 2023
+    title: Common Vulnerability Scoring System Version 4.0 Specification
+    label: CVSS v4.0
+    aliases:
+    - CVSS 4.0
+    - CVSS
+  cwe-top-25-2025:
+    kind: guideline
+    citation: MITRE. *CWE Top 25 Most Dangerous Software Weaknesses*. MITRE, 2025.
+    year: 2025
+    title: CWE Top 25 Most Dangerous Software Weaknesses
+    label: CWE Top 25
   cyclonedx-machine-learning-bill:
     kind: specification
     citation: CycloneDX. *Machine Learning Bill of Materials (ML-BOM)*. CycloneDX specification, version
       1.5 and later.
     title: Machine Learning Bill of Materials (ML-BOM)
     label: CycloneDX ML-BOM
-    aliases:
-    - CycloneDX
   dahlquist-2022-principles-finance:
     kind: web
     citation: Dahlquist, J. and Knight, R. *Principles of Finance*. OpenStax, 2022.
@@ -945,6 +1109,10 @@ sources:
       An Exploratory Empirical Study". arXiv 2403.01709, 2024.
     year: 2024
     title: Can LLMs Generate Architectural Design Decisions? An Exploratory Empirical Study
+  disclose-io-vulnerability-disclosure-policy:
+    kind: web
+    citation: disclose.io. *Vulnerability disclosure policy templates*. Current version.
+    title: Vulnerability disclosure policy templates
   dissanayake-2026-looks-fine-me:
     kind: article
     citation: 'Dissanayake, D. et al. "Looks Fine to Me: Understanding Oversight in Agentic Interactions".
@@ -1019,6 +1187,15 @@ sources:
     year: 2026
     title: 'What is eBPF?'
     url: https://ebpf.io/what-is-ebpf/
+  ecma-424:
+    kind: standard
+    citation: 'Ecma International. *ECMA-424: CycloneDX Bill of Materials Specification*. 1st edition,
+      2024.'
+    year: 2024
+    title: 'ECMA-424: CycloneDX Bill of Materials Specification'
+    label: ECMA-424
+    aliases:
+    - CycloneDX
   edge-2024-local-global-graph:
     kind: article
     citation: 'Edge, D. et al. "From Local to Global: A Graph RAG Approach to Query-Focused Summarization".
@@ -1096,6 +1273,22 @@ sources:
       ENISA, 2019.
     year: 2019
     title: Pseudonymisation Techniques and Best Practices
+  enisa-2021-supply-chain-threat-landscape:
+    kind: report
+    citation: ENISA. *Threat Landscape for Supply Chain Attacks*. ENISA, 2021.
+    year: 2021
+    title: Threat Landscape for Supply Chain Attacks
+  enisa-2023-supply-chain-good-practices:
+    kind: guideline
+    citation: ENISA. *Good Practices for Supply Chain Cybersecurity*. ENISA, 2023.
+    year: 2023
+    title: Good Practices for Supply Chain Cybersecurity
+  enisa-2026-frontier-ai-view:
+    kind: report
+    citation: European Union Agency for Cybersecurity (ENISA). *ENISA View on Cybersecurity in the Frontier
+      AI Era*. July 2026.
+    year: 2026
+    title: ENISA View on Cybersecurity in the Frontier AI Era
   enisa-ecsf:
     kind: framework
     citation: European Union Agency for Cybersecurity. *European Cybersecurity Skills Framework (ECSF)*.
@@ -1105,6 +1298,14 @@ sources:
     label: European Cybersecurity Skills Framework
     aliases:
     - ECSF
+  enisa-euvd:
+    kind: web
+    citation: ENISA. *European Vulnerability Database (EUVD)*. euvd.enisa.europa.eu, since 2025.
+    year: 2025
+    title: European Vulnerability Database (EUVD)
+    label: EUVD
+    aliases:
+    - European Vulnerability Database
   ericsson-1993-role-deliberate-practice:
     kind: article
     citation: Ericsson, K. A., Krampe, R. T. and Tesch-Römer, C. "The Role of Deliberate Practice in the
@@ -1282,6 +1483,8 @@ sources:
     label: Regulation (EU) 2024/2847
     year: 2024
     url: https://eur-lex.europa.eu/eli/reg/2024/2847/oj
+    aliases:
+    - Cyber Resilience Act
   european-commission-2025-general-purpose-ai:
     kind: guideline
     citation: European Commission. *The General-Purpose AI Code of Practice*. July 2025.
@@ -1488,6 +1691,17 @@ sources:
     label: FIPS 205
     aliases:
     - SLH-DSA
+  first-epss:
+    kind: specification
+    citation: FIRST. *Exploit Prediction Scoring System (EPSS)*. FIRST, current version.
+    title: Exploit Prediction Scoring System (EPSS)
+    label: EPSS
+  first-psirt-services-framework:
+    kind: framework
+    citation: FIRST. *PSIRT Services Framework*. Version 1.1, FIRST, 2020.
+    year: 2020
+    title: PSIRT Services Framework
+    label: PSIRT Services Framework
   fleck-2026-governing-ai-agents:
     kind: article
     citation: 'Fleck, A. "Governing AI agents at scale: Lessons from our journey at Microsoft". Microsoft
@@ -1525,6 +1739,13 @@ sources:
       SPACE of Developer Productivity". *ACM Queue*, 19(1), 2021.
     year: 2021
     title: The SPACE of Developer Productivity
+  forsgren-2025-frictionless-7-steps:
+    kind: book
+    citation: 'Forsgren, N. and Noda, A. *Frictionless: 7 Steps to Remove Barriers, Unlock Value, and
+      Outpace Your Competition in the AI Era*. Shift Key Press, 2025. Recommended acquisition.'
+    year: 2025
+    title: 'Frictionless: 7 Steps to Remove Barriers, Unlock Value, and Outpace Your Competition in the
+      AI Era'
   fournier-2024-platform-engineering:
     kind: book
     citation: Fournier, C. and Nowland, I. *Platform Engineering*. O'Reilly Media, 2024.
@@ -1575,6 +1796,11 @@ sources:
     citation: Garcia-Molina, H. and Salem, K. "Sagas". *ACM SIGMOD*, 1987.
     year: 1987
     title: Sagas
+  gawande-2009-checklist-manifesto:
+    kind: book
+    citation: Gawande, A. *The Checklist Manifesto*. Metropolitan Books, 2009.
+    year: 2009
+    title: The Checklist Manifesto
   gebru-2021-datasheets-datasets:
     kind: article
     citation: Gebru, T. et al. "Datasheets for Datasets". *Communications of the ACM*, 64(12), 2021.
@@ -1672,6 +1898,10 @@ sources:
     kind: framework
     citation: 'Google Cloud. *Well-Architected Framework: AI and ML Perspective*. Google Cloud documentation.'
     title: 'Well-Architected Framework: AI and ML Perspective'
+  google-oss-fuzz-documentation:
+    kind: documentation
+    citation: Google. *OSS-Fuzz documentation*. Current version.
+    title: OSS-Fuzz documentation
   google-pair-people-ai-guidebook:
     kind: guideline
     citation: Google PAIR. *People + AI Guidebook*.
@@ -1703,6 +1933,12 @@ sources:
     year: 2023
     title: 'Not What You''ve Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect
       Prompt Injection'
+  gtig-2026-gtig-ai-threat:
+    kind: article
+    citation: 'Google Threat Intelligence Group. "GTIG AI Threat Tracker: Agentic Threat Activity Crosses
+      a Significant Threshold". 16 November 2026.'
+    year: 2026
+    title: 'GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold'
   gu-2025-auditing-prompt-caching:
     kind: article
     citation: Gu, C. et al. "Auditing Prompt Caching in Language Model APIs". arXiv 2502.07776, 2025.
@@ -1809,6 +2045,18 @@ sources:
       Wiley, 2023.
     year: 2023
     title: How to Measure Anything in Cybersecurity Risk
+  hughes-2023-software-transparency-supply:
+    kind: book
+    citation: 'Hughes, C. and Turner, T. *Software Transparency: Supply Chain Security in an Era of a
+      Software-Driven Society*. Wiley, 2023. Recommended acquisition.'
+    year: 2023
+    title: 'Software Transparency: Supply Chain Security in an Era of a Software-Driven Society'
+  hughes-2024-effective-vulnerability-management:
+    kind: book
+    citation: 'Hughes, C. and Robinson, N. *Effective Vulnerability Management: Managing Risk in the Vulnerable
+      Digital Ecosystem*. Wiley, 2024. Recommended acquisition.'
+    year: 2024
+    title: 'Effective Vulnerability Management: Managing Risk in the Vulnerable Digital Ecosystem'
   hulten-2018-building-intelligent-systems:
     kind: book
     citation: 'Hulten, G. *Building Intelligent Systems: A Guide to Machine Learning Engineering*. Apress,
@@ -1862,6 +2110,14 @@ sources:
     citation: IMDA and AI Verify Foundation. *Model AI Governance Framework for Generative AI*. 2024.
     year: 2024
     title: Model AI Governance Framework for Generative AI
+  ict-scrm-2024-software-acquisition-guide:
+    kind: guideline
+    citation: 'ICT Supply Chain Risk Management Task Force. *Software Acquisition Guide for Government
+      Enterprise Consumers: Software Assurance in the Cyber-Supply Chain Risk Management (C-SCRM) Lifecycle*.
+      CISA, 2024.'
+    year: 2024
+    title: 'Software Acquisition Guide for Government Enterprise Consumers: Software Assurance in the
+      Cyber-Supply Chain Risk Management (C-SCRM) Lifecycle'
   iec-61508:
     kind: standard
     citation: IEC 61508:2010. *Functional safety of electrical/electronic/programmable electronic safety-related
@@ -1924,6 +2180,13 @@ sources:
     label: Model AI Governance Framework for Agentic AI
     aliases:
     - '*Model AI Governance Framework for Agentic AI*'
+  in-toto-attestation-framework:
+    kind: specification
+    citation: in-toto project. *in-toto Attestation Framework*. Current specification.
+    title: in-toto Attestation Framework
+    label: in-toto
+    aliases:
+    - in-toto attestation
   info-tech-research-group-2026-overlapping-ai-outages:
     kind: article
     citation: Info-Tech Research Group. "Overlapping AI Outages Expose an Enterprise Resilience Gap".
@@ -2169,6 +2432,21 @@ sources:
     edition: '2025'
     year: 2025
     title: Privacy Information Management Systems — Requirements and Guidance
+  iso-iec-29147:
+    kind: standard
+    citation: ISO/IEC 29147:2018. *Information technology — Security techniques — Vulnerability disclosure*.
+    label: ISO/IEC 29147
+    edition: '2018'
+    year: 2018
+    title: Information technology — Security techniques — Vulnerability disclosure
+  iso-iec-30111:
+    kind: standard
+    citation: ISO/IEC 30111:2019. *Information technology — Security techniques — Vulnerability handling
+      processes*.
+    label: ISO/IEC 30111
+    edition: '2019'
+    year: 2019
+    title: Information technology — Security techniques — Vulnerability handling processes
   iso-iec-30134-2:
     kind: standard
     citation: 'ISO/IEC 30134-2:2016. *Information Technology — Data Centres — Key Performance Indicators — Part 2: Power Usage Effectiveness (PUE)*.'
@@ -2351,6 +2629,16 @@ sources:
     citation: 'Isolation and terminals, from their documentation: Daytona, Development Containers specification,
       Docker and Docker Sandboxes, E2B, Firecracker, GitHub Codespaces, gVisor, Herdr, Kata Containers,
       Modal Sandboxes, Podman, tmux, Zellij.'
+  janca-2020-alice-bob-learn:
+    kind: book
+    citation: Janca, T. *Alice and Bob Learn Application Security*. Wiley, 2020.
+    year: 2020
+    title: Alice and Bob Learn Application Security
+  janca-2025-alice-bob-learn:
+    kind: book
+    citation: Janca, T. *Alice and Bob Learn Secure Coding*. Wiley, 2025. Recommended acquisition.
+    year: 2025
+    title: Alice and Bob Learn Secure Coding
   jia-2011-analysis-survey-development:
     kind: article
     citation: Jia, Y. and Harman, M. "An Analysis and Survey of the Development of Mutation Testing".
@@ -2450,6 +2738,12 @@ sources:
     citation: Khorikov, V. *Unit Testing Principles, Practices, and Patterns*. Manning, 2020.
     year: 2020
     title: Unit Testing Principles, Practices, and Patterns
+  kim-2021-devops-handbook:
+    kind: book
+    citation: Kim, G., Humble, J., Debois, P., Willis, J. and Forsgren, N. *The DevOps Handbook*. 2nd
+      edition, IT Revolution, 2021. Recommended acquisition.
+    year: 2021
+    title: The DevOps Handbook
   kim-2025-towards-science-scaling:
     kind: article
     citation: Kim, Y. et al. "Towards a Science of Scaling Agent Systems". arXiv 2512.08296, 2025.
@@ -2478,6 +2772,12 @@ sources:
       Press, 2020.
     year: 2020
     title: Trustworthy Online Controlled Experiments
+  kohnfelder-2021-designing-secure-software:
+    kind: book
+    citation: 'Kohnfelder, L. *Designing Secure Software: A Guide for Developers*. No Starch Press, 2021.
+      Recommended acquisition.'
+    year: 2021
+    title: 'Designing Secure Software: A Guide for Developers'
   kotter-1996-leading-change:
     kind: book
     citation: Kotter, J. P. *Leading Change*. Harvard Business School Press, 1996.
@@ -2495,6 +2795,11 @@ sources:
       Definition, and Architecture". *IEEE Access*, 2023.'
     year: 2023
     title: 'Machine Learning Operations (MLOps): Overview, Definition, and Architecture'
+  kubernetes-admission-control-docs:
+    kind: documentation
+    citation: Kubernetes project. *Admission Control* and *Validating Admission Policy* documentation.
+      Current version.
+    title: Admission Control
   kubernetes-documentation:
     kind: web
     citation: 'The Kubernetes Authors. *Kubernetes Documentation*. kubernetes.io, consulted December 2026.'
@@ -2509,6 +2814,11 @@ sources:
     year: 2026
     title: 'Gateway API'
     url: https://gateway-api.sigs.k8s.io/
+  kubernetes-pod-security-standards:
+    kind: specification
+    citation: Kubernetes project. *Pod Security Standards* and *Pod Security Admission*. Current versions.
+    title: Pod Security Standards
+    label: Pod Security Standards
   kuntz-2025-os-harm-benchmark:
     kind: article
     citation: 'Kuntz, T. et al. "OS-Harm: A Benchmark for Measuring Safety of Computer Use Agents". arXiv
@@ -2706,6 +3016,12 @@ sources:
     kind: web
     citation: MADR contributors. *Markdown Architectural Decision Records (MADR)*, version 4.0.0.
     title: Markdown Architectural Decision Records (MADR)
+  magnusson-2020-practical-vulnerability-management:
+    kind: book
+    citation: 'Magnusson, A. *Practical Vulnerability Management: A Strategic Approach to Managing Cyber
+      Risk*. No Starch Press, 2020. Recommended acquisition.'
+    year: 2020
+    title: 'Practical Vulnerability Management: A Strategic Approach to Managing Cyber Risk'
   majors-2026-observability-engineering:
     kind: book
     citation: Majors, C. et al. *Observability Engineering*, 2nd ed. O'Reilly, 2026.
@@ -2725,14 +3041,40 @@ sources:
     year: 2020
     title: Efficient and Robust Approximate Nearest Neighbor Search Using Hierarchical Navigable Small
       World Graphs
+  mandiant-2026-m-trends-2026:
+    kind: web
+    citation: Mandiant. *M-Trends 2026*. Google Cloud, 2026.
+    year: 2026
+    title: M-Trends 2026
   market-agent-applications:
     kind: documentation
     citation: 'Applications for agents of several makers, from their documentation: Conductor (conductor.build),
       Emdash (General Action), Orca (Stably AI), Paradev, formerly Superset.'
+  market-ai-code-review:
+    kind: documentation
+    citation: 'Review of pull requests by AI, from their documentation: CodeRabbit, Codex (OpenAI), Copilot
+      code review (GitHub), Devin (Cognition), Greptile, PR-Agent. Shares of review events by bot accounts:
+      Star History, "The Year in AI Code Review", December 2026.'
+    year: 2026
+    title: The Year in AI Code Review
+  market-cncf-open-source-projects:
+    kind: documentation
+    citation: 'Cloud Native Computing Foundation and open-source projects: Argo CD, cdxgen, Checkov, CodeQL,
+      Conftest, Dependabot, Flux, Gatekeeper, Gitleaks, Grype, KICS, Kyverno, Open Policy Agent, OSV-Scanner,
+      OWASP Dependency-Check, Renovate, Semgrep, SonarQube, Syft, Tekton, Trivy, TruffleHog.'
   market-coding-agent-layers:
     kind: documentation
     citation: 'Layers over coding agents, from their documentation: Agent OS (Builder Methods), ECC and
       AgentShield (ecc.tools), Gentle AI (Gentleman Programming), gstack, SuperClaude Framework, Superpowers.'
+  market-delivery-platforms:
+    kind: documentation
+    citation: 'Hosting and delivery platforms, from their documentation: Atlassian Bitbucket, Azure DevOps
+      (Azure Pipelines and Azure Repos), Buildkite, CircleCI, GitHub (Actions, Advanced Security, Copilot,
+      secret scanning), GitLab, Jenkins.'
+  market-iac-state-documentation:
+    kind: documentation
+    citation: HashiCorp and OpenTofu project documentation on sensitive values and state, as labelled
+      examples. Current versions.
   market-model-application-libraries:
     kind: documentation
     citation: 'Libraries for applications with models, from their documentation: Haystack (deepset), LangChain
@@ -2742,6 +3084,11 @@ sources:
     kind: documentation
     citation: 'Serving software for models, from their documentation: Docker Model Runner, KServe, llama.cpp,
       LM Studio, Ollama, RamaLama, SGLang, TensorRT-LLM (NVIDIA), vLLM.'
+  market-security-agents:
+    kind: documentation
+    citation: 'Security agents and skill packs, from their documentation: Anthropic Claude Security, Google
+      CodeMender, OpenAI Codex Security; Anthropic-Cybersecurity-Skills (community project on GitHub,
+      not affiliated with Anthropic).'
   market-security-open-source-projects:
     kind: documentation
     citation: 'Open-source projects, from their repositories: Calico, Cilium, Cloud Hypervisor, containerd,
@@ -2753,6 +3100,11 @@ sources:
       Cato Networks, Check Point, Cisco, Cloudflare, CyberArk, Delinea, F5, Fastly, Fortinet, HashiCorp
       Vault, Imperva, JumpCloud, Juniper Networks, Netskope, Okta, Omada, Palo Alto Networks, Ping Identity,
       SailPoint, Saviynt, Teleport, Zscaler.'
+  market-ssd-vendors:
+    kind: documentation
+    citation: 'Vendors, from their product documentation: Anthropic (Claude Code), Black Duck, Checkmarx,
+      Cognition (Devin), Cursor, GitGuardian, Google (Gemini CLI, Jules), HashiCorp Sentinel, JetBrains,
+      Mend, OpenAI (Codex CLI), Snyk, Sonatype, Veracode, Windsurf.'
   market-visual-flow-agent-platforms:
     kind: documentation
     citation: 'Visual platforms for flows and agents, from their documentation: Boomi, Copilot Studio
@@ -2808,6 +3160,11 @@ sources:
     citation: McCain, M. et al. "Measuring AI Agent Autonomy in Practice". Anthropic, 2026.
     year: 2026
     title: Measuring AI Agent Autonomy in Practice
+  mcgraw-2006-software-security-building:
+    kind: book
+    citation: 'McGraw, G. *Software Security: Building Security In*. Addison-Wesley, 2006.'
+    year: 2006
+    title: 'Software Security: Building Security In'
   mcintosh-2014-impact-code-review:
     kind: article
     citation: McIntosh, S. et al. "The Impact of Code Review Coverage and Code Review Participation on
@@ -3029,6 +3386,12 @@ sources:
     citation: Newman, S. *Building Microservices*, 2nd ed. O'Reilly Media, 2021.
     year: 2021
     title: Building Microservices
+  newman-2022-sigstore-software-signing:
+    kind: article
+    citation: 'Newman, Z., Meyers, J. S. and Torres-Arias, S. "Sigstore: Software Signing for Everybody".
+      *ACM Conference on Computer and Communications Security*, 2022.'
+    year: 2022
+    title: 'Sigstore: Software Signing for Everybody'
   nftables-wiki:
     kind: web
     citation: 'Netfilter project. *nftables wiki*. Consulted December 2026.'
@@ -3174,6 +3537,15 @@ sources:
     label: NIST SP 800-111
     aliases:
     - SP 800-111
+  nist-sp-800-115:
+    kind: guideline
+    citation: Scarfone, K. and others. *Technical Guide to Information Security Testing and Assessment*.
+      NIST SP 800-115, 2008.
+    year: 2008
+    title: Technical Guide to Information Security Testing and Assessment
+    label: NIST SP 800-115
+    aliases:
+    - SP 800-115
   nist-sp-800-123:
     kind: guideline
     citation: 'NIST SP 800-123. *Guide to General Server Security*. National Institute of Standards and Technology, 2008.'
@@ -3263,6 +3635,15 @@ sources:
     year: 2022
     title: Guide to a Secure Enterprise Network Landscape
     url: https://doi.org/10.6028/NIST.SP.800-215
+  nist-sp-800-218r1-ipd:
+    kind: framework
+    citation: National Institute of Standards and Technology. *Secure Software Development Framework (SSDF)
+      Version 1.2*. NIST Special Publication 800-218r1, initial public draft, 2025.
+    year: 2025
+    title: Secure Software Development Framework (SSDF) Version 1.2
+    label: SSDF 1.2
+    aliases:
+    - SSDF Version 1.2
   nist-sp-800-30r1:
     kind: guideline
     citation: Joint Task Force Transformation Initiative. *Guide for Conducting Risk Assessments*. NIST
@@ -3361,11 +3742,24 @@ sources:
     label: NIST SP 800-88
     aliases:
     - SP 800-88
+  nistir-8397:
+    kind: guideline
+    citation: Black, P. E., Guttman, B. and Okun, V. *Guidelines on Minimum Standards for Developer Verification
+      of Software*. NIST Interagency Report 8397, 2021.
+    year: 2021
+    title: Guidelines on Minimum Standards for Developer Verification of Software
+    label: NISTIR 8397
   noda-2023-devex-what-actually:
     kind: article
     citation: 'Noda, A. et al. "DevEx: What Actually Drives Productivity". *ACM Queue*, 2023.'
     year: 2023
     title: 'DevEx: What Actually Drives Productivity'
+  nsa-cisa-2023-defending-ci-cd:
+    kind: guideline
+    citation: NSA and CISA. *Defending Continuous Integration/Continuous Delivery (CI/CD) Environments*.
+      2023.
+    year: 2023
+    title: Defending Continuous Integration/Continuous Delivery (CI/CD) Environments
   nsa-cisa-kubernetes-hardening-guide:
     kind: guideline
     citation: National Security Agency and Cybersecurity and Infrastructure Security Agency. *Kubernetes
@@ -3373,6 +3767,13 @@ sources:
     year: 2022
     title: Kubernetes Hardening Guide
     label: Kubernetes Hardening Guide
+  ntia-2021-sbom-minimum-elements:
+    kind: guideline
+    citation: National Telecommunications and Information Administration. *The Minimum Elements for a
+      Software Bill of Materials (SBOM)*. 2021.
+    year: 2021
+    title: The Minimum Elements for a Software Bill of Materials (SBOM)
+    label: NTIA minimum elements
   nygard-2011-documenting-architecture-decisions:
     kind: article
     citation: Nygard, M. "Documenting Architecture Decisions". Cognitect blog, 2011.
@@ -3462,6 +3863,11 @@ sources:
       2024.'
     year: 2024
     title: 'RouteLLM: Learning to Route LLMs with Preference Data'
+  opa-documentation:
+    kind: documentation
+    citation: Open Policy Agent project. *Open Policy Agent documentation*, as a labelled example. Current
+      version.
+    title: Open Policy Agent documentation
   open-weight-model-families:
     kind: documentation
     citation: 'Open-weight model families, from their model cards and licences: Gemma (Google), gpt-oss
@@ -3506,11 +3912,44 @@ sources:
     year: 2021
     title: 'GitOps Principles'
     url: https://opengitops.dev/
+  openssf-2023-concise-guide-developing:
+    kind: guideline
+    citation: Open Source Security Foundation. *Concise Guide for Developing More Secure Software*. OpenSSF,
+      2023.
+    year: 2023
+    title: Concise Guide for Developing More Secure Software
+  openssf-2023-concise-guide-evaluating:
+    kind: guideline
+    citation: Open Source Security Foundation. *Concise Guide for Evaluating Open Source Software*. OpenSSF,
+      2023.
+    year: 2023
+    title: Concise Guide for Evaluating Open Source Software
   openssf-2025-security-focused-ai:
     kind: guideline
     citation: OpenSSF. *Security-Focused Guide for AI Code Assistant Instructions*. 2025.
     year: 2025
     title: Security-Focused Guide for AI Code Assistant Instructions
+  openssf-ai-code-assistant-guide:
+    kind: guideline
+    citation: Open Source Security Foundation. Guidance on secure use of AI code assistants. OpenSSF,
+      current edition.
+  openssf-cisa-2024-package-repository-security:
+    kind: guideline
+    citation: Open Source Security Foundation Securing Software Repositories Working Group and CISA. *Principles
+      for Package Repository Security*. OpenSSF, 2024.
+    year: 2024
+    title: Principles for Package Repository Security
+  openssf-s2c2f:
+    kind: framework
+    citation: Open Source Security Foundation. *Secure Supply Chain Consumption Framework (S2C2F)*. Current
+      version.
+    title: Secure Supply Chain Consumption Framework (S2C2F)
+    label: S2C2F
+  openssf-scorecard:
+    kind: web
+    citation: Open Source Security Foundation. *OpenSSF Scorecard*. OpenSSF, current version.
+    title: OpenSSF Scorecard
+    label: OpenSSF Scorecard
   opentelemetry-2026-semantic-conventions-genai:
     kind: article
     citation: OpenTelemetry. "Semantic Conventions for GenAI agent and framework spans". Consulted December
@@ -3582,6 +4021,15 @@ sources:
     citation: OWASP Foundation. *OWASP Automated Threats to Web Applications*. OWASP, current version.
     title: OWASP Automated Threats to Web Applications
     label: OWASP Automated Threats to Web Applications
+  owasp-cheat-sheet-series:
+    kind: guideline
+    citation: OWASP Foundation. *OWASP Cheat Sheet Series*. OWASP, current edition.
+    title: OWASP Cheat Sheet Series
+  owasp-code-review-guide-2:
+    kind: guideline
+    citation: OWASP Foundation. *OWASP Code Review Guide*, version 2.0. OWASP, 2017.
+    year: 2017
+    title: OWASP Code Review Guide
   owasp-core-rule-set:
     kind: specification
     citation: OWASP Foundation. *OWASP Core Rule Set*. OWASP, current version.
@@ -3589,6 +4037,10 @@ sources:
     label: OWASP Core Rule Set
     aliases:
     - Core Rule Set
+  owasp-dependency-track:
+    kind: documentation
+    citation: OWASP Foundation. *OWASP Dependency-Track*. OWASP, current version.
+    title: OWASP Dependency-Track
   owasp-foundation-2025-agentic-ai-threats:
     kind: web
     citation: 'OWASP Foundation. *Agentic AI: Threats and Mitigations*. OWASP GenAI Security Project,
@@ -3620,6 +4072,26 @@ sources:
     label: MASVS
     aliases:
     - Mobile Application Security Verification Standard
+  owasp-samm-2:
+    kind: framework
+    citation: OWASP Foundation. *Software Assurance Maturity Model (SAMM) version 2*. OWASP, 2020 and
+      later updates.
+    year: 2020
+    title: Software Assurance Maturity Model (SAMM) version 2
+    label: OWASP SAMM
+    aliases:
+    - SAMM
+  owasp-scvs:
+    kind: standard
+    citation: OWASP Foundation. *Software Component Verification Standard (SCVS)*. Version 1.0, OWASP,
+      2020.
+    year: 2020
+    title: Software Component Verification Standard (SCVS)
+    label: SCVS
+  owasp-source-code-analysis-tools:
+    kind: web
+    citation: OWASP Foundation. *Source Code Analysis Tools*. OWASP, current edition.
+    title: Source Code Analysis Tools
   owasp-top-10-2025:
     kind: guideline
     citation: OWASP Foundation. *OWASP Top 10:2025*. OWASP, 2025.
@@ -3628,6 +4100,20 @@ sources:
     label: OWASP Top 10:2025
     aliases:
     - OWASP Top 10
+  owasp-top-10-ci-cd-2022:
+    kind: guideline
+    citation: OWASP Foundation. *OWASP Top 10 CI/CD Security Risks*. OWASP, 2022.
+    year: 2022
+    title: OWASP Top 10 CI/CD Security Risks
+    label: OWASP Top 10 CI/CD Security Risks
+  owasp-wstg-4-2:
+    kind: guideline
+    citation: OWASP Foundation. *OWASP Web Security Testing Guide*, version 4.2. OWASP, 2020.
+    year: 2020
+    title: OWASP Web Security Testing Guide
+    label: OWASP Web Security Testing Guide
+    aliases:
+    - WSTG
   ozkaya-2020-what-is-really:
     kind: article
     citation: Ozkaya, I. "What Is Really Different in Engineering AI-Enabled Systems?". *IEEE Software*,
@@ -3792,6 +4278,12 @@ sources:
     citation: Petrović, G. and Ivanković, M. "State of Mutation Testing at Google". *ICSE-SEIP*, 2018.
     year: 2018
     title: State of Mutation Testing at Google
+  php-foundation-2026-today-s-php:
+    kind: article
+    citation: PHP Foundation. "Today's PHP Security Release and How We're Strengthening PHP Security".
+      21 October 2026.
+    year: 2026
+    title: Today's PHP Security Release and How We're Strengthening PHP Security
   php-group-2026-security-advisory-critical:
     kind: article
     citation: 'PHP Group. "Security Advisory: Critical Remote Code Execution Vulnerabilities, Update Now".
@@ -3828,6 +4320,12 @@ sources:
     citation: Preston-Werner, T. *Semantic Versioning*, version 2.0.0.
     title: Semantic Versioning
     label: Semantic Versioning
+  ptes:
+    kind: framework
+    citation: PTES Technical Guidelines working group. *Penetration Testing Execution Standard*. Current
+      version.
+    title: Penetration Testing Execution Standard
+    label: PTES
   public-buyers-community-2025-eu-model-contractual:
     kind: framework
     citation: Public Buyers Community. *EU Model Contractual Clauses for the Procurement of AI*, updated
@@ -3919,6 +4417,10 @@ sources:
     citation: 'Repository context, diagrams and documentation, from their documentation: Aider (repository
       map), Archify, Code Wiki (Google), DeepWiki (Cognition), DeepWiki-Open, draw.io MCP server (JGraph),
       Fern, GitBook, Gitingest, Mintlify, ReadMe, Repomix.'
+  reproducible-builds:
+    kind: documentation
+    citation: Reproducible Builds project. *Reproducible Builds documentation*. Current version.
+    title: Reproducible Builds documentation
   republic-of-korea-2026-framework-act-development:
     kind: framework
     citation: Republic of Korea. *Framework Act on the Development of Artificial Intelligence and Establishment
@@ -4113,6 +4615,13 @@ sources:
     year: 2020
     title: OAuth 2.0 Mutual-TLS Client Authentication and Certificate-Bound Access Tokens
     label: RFC 8705
+  rfc-8725:
+    kind: standard
+    citation: Sheffer, Y., Hardt, D. and Jones, M. *JSON Web Token Best Current Practices*. RFC 8725,
+      IETF, 2020.
+    year: 2020
+    title: JSON Web Token Best Current Practices
+    label: RFC 8725
   rfc-9000:
     kind: standard
     citation: 'Iyengar, J. and Thomson, M. (eds.). *QUIC: A UDP-Based Multiplexed and Secure Transport*. RFC 9000. IETF, 2021.'
@@ -4141,6 +4650,15 @@ sources:
     year: 2022
     title: 'RFC 9111: HTTP Caching'
     url: https://www.rfc-editor.org/rfc/rfc9111
+  rfc-9116:
+    kind: standard
+    citation: Foudil, E. and Shafranovich, Y. *A File Format to Aid in Security Vulnerability Disclosure*.
+      RFC 9116, IETF, 2022.
+    year: 2022
+    title: A File Format to Aid in Security Vulnerability Disclosure
+    label: RFC 9116
+    aliases:
+    - security.txt
   rfc-9293:
     kind: standard
     citation: 'Eddy, W. (ed.). *Transmission Control Protocol (TCP)*. RFC 9293. IETF, 2022.'
@@ -4177,6 +4695,12 @@ sources:
       *ACL*, 2020.'
     year: 2020
     title: 'Beyond Accuracy: Behavioral Testing of NLP Models with CheckList'
+  rice-2020-container-security-fundamental:
+    kind: book
+    citation: 'Rice, L. *Container Security: Fundamental Technology Concepts that Protect Containerized
+      Applications*. O''Reilly, 2020.'
+    year: 2020
+    title: 'Container Security: Fundamental Technology Concepts that Protect Containerized Applications'
   richards-2025-fundamentals-software-architecture:
     kind: book
     citation: Richards, M. and Ford, N. *Fundamentals of Software Architecture*, 2nd ed. O'Reilly Media,
@@ -4253,6 +4777,13 @@ sources:
       Cascades in High-Stakes AI". *CHI Conference on Human Factors in Computing Systems*, 2021.'
     year: 2021
     title: '''Everyone Wants to Do the Model Work, Not the Data Work'': Data Cascades in High-Stakes AI'
+  sarif-2-1-0:
+    kind: standard
+    citation: OASIS. *Static Analysis Results Interchange Format (SARIF) Version 2.1.0*. OASIS Standard,
+      2020.
+    year: 2020
+    title: Static Analysis Results Interchange Format (SARIF) Version 2.1.0
+    label: SARIF
   savoia-2007-crap-metric-crap4j:
     kind: web
     citation: Savoia, A. and Evans, B. *CRAP metric and Crap4j*. 2007.
@@ -4275,6 +4806,12 @@ sources:
       Information Processing Systems* 28, 2015.
     year: 2015
     title: Hidden Technical Debt in Machine Learning Systems
+  sei-cert-coding-standards:
+    kind: standard
+    citation: Software Engineering Institute. *SEI CERT C Coding Standard* and *SEI CERT Oracle Coding
+      Standard for Java*. Carnegie Mellon University, current editions.
+    title: SEI CERT C Coding Standard
+    label: SEI CERT coding standards
   sekaran-2026-why-microvms-architecture:
     kind: article
     citation: 'Sekaran, S. and Gumbley, C. "Why MicroVMs: The Architecture Behind Docker Sandboxes". Docker
@@ -4303,6 +4840,12 @@ sources:
       Approach*. CRC Press, 2005.'
     year: 2005
     title: 'Enterprise Security Architecture: A Business-Driven Approach'
+  shortridge-2023-security-chaos-engineering:
+    kind: book
+    citation: 'Shortridge, K. with Rinehart, A. *Security Chaos Engineering: Sustaining Resilience in
+      Software and Systems*. O''Reilly, 2023.'
+    year: 2023
+    title: 'Security Chaos Engineering: Sustaining Resilience in Software and Systems'
   shostack-2014-threat-modeling-designing:
     kind: book
     citation: 'Shostack, A. *Threat Modeling: Designing for Security*. Wiley, 2014.'
@@ -4334,6 +4877,11 @@ sources:
     citation: Siriwardena, P. *OpenID Connect in Action*. Manning, 2023.
     year: 2023
     title: OpenID Connect in Action
+  skelton-2019-team-topologies:
+    kind: book
+    citation: Skelton, M. and Pais, M. *Team Topologies*. IT Revolution, 2019.
+    year: 2019
+    title: Team Topologies
   skelton-2025-team-topologies-organizing:
     kind: book
     citation: 'Skelton, M. and Pais, M. *Team Topologies: Organizing Business and Technology Teams for
@@ -4462,6 +5010,12 @@ sources:
     citation: Strengholt, P. *Data Management at Scale*, 2nd ed. O'Reilly Media, 2023.
     year: 2023
     title: Data Management at Scale
+  sutton-2007-fuzzing-brute-force:
+    kind: book
+    citation: 'Sutton, M., Greene, A. and Amini, P. *Fuzzing: Brute Force Vulnerability Discovery*. Addison-Wesley,
+      2007.'
+    year: 2007
+    title: 'Fuzzing: Brute Force Vulnerability Discovery'
   systemd-documentation:
     kind: web
     citation: 'systemd project. *systemd System and Service Manager*, documentation. Consulted December 2026.'
@@ -4538,6 +5092,12 @@ sources:
     kind: web
     citation: 'The Open Group. *TOGAF Series Guide: Value Streams*. The TOGAF Standard, 10th Edition.'
     title: 'TOGAF Series Guide: Value Streams'
+  the-record-2025-cisa-extends-cve:
+    kind: article
+    citation: The Record. "CISA extends CVE program contract with MITRE for 11 months amid alarm over
+      potential lapse". April 2025.
+    year: 2025
+    title: CISA extends CVE program contract with MITRE for 11 months amid alarm over potential lapse
   thomas-2019-pragmatic-programmer:
     kind: book
     citation: Thomas, D. and Hunt, A. *The Pragmatic Programmer*, 20th anniversary ed. Addison-Wesley,
@@ -4561,11 +5121,22 @@ sources:
       September 2024.
     year: 2024
     title: Artificial Intelligence Auditing Framework
+  tmm-2020-threat-modeling-manifesto:
+    kind: web
+    citation: Threat Modeling Manifesto working group. *Threat Modeling Manifesto*. 2020.
+    year: 2020
+    title: Threat Modeling Manifesto
   tornhill-2024-your-code-as:
     kind: book
     citation: Tornhill, A. *Your Code as a Crime Scene*, 2nd ed. Pragmatic Bookshelf, 2024.
     year: 2024
     title: Your Code as a Crime Scene
+  torres-arias-2019-toto-providing-farm:
+    kind: article
+    citation: 'Torres-Arias, S. and others. "in-toto: Providing Farm-to-Table Guarantees for Bits and
+      Bytes". *USENIX Security Symposium*, 2019.'
+    year: 2019
+    title: 'in-toto: Providing Farm-to-Table Guarantees for Bits and Bytes'
   trail-of-bits-2025-weaponizing-image-scaling:
     kind: article
     citation: Trail of Bits. "Weaponizing Image Scaling Against Production AI Systems". August 2025.
@@ -4635,6 +5206,12 @@ sources:
     citation: Vernon, V. *Implementing Domain-Driven Design*. Addison-Wesley, 2013.
     year: 2013
     title: Implementing Domain-Driven Design
+  vijayan-2026-ai-led-remediation:
+    kind: article
+    citation: Vijayan, J. "AI-Led Remediation Crisis Prompts HackerOne to Pause Bug Bounties". *Dark Reading*,
+      8 April 2026.
+    year: 2026
+    title: AI-Led Remediation Crisis Prompts HackerOne to Pause Bug Bounties
   visa-2025-trusted-agent-protocol:
     kind: specification
     citation: Visa. *Trusted Agent Protocol*. 2025.
@@ -4785,6 +5362,12 @@ sources:
       in Parallel LLM-Agent Development". arXiv 2609.25396, 2026.'
     year: 2026
     title: 'Passes Alone, Fails Together: Benchmarking Semantic Coordination in Parallel LLM-Agent Development'
+  xiao-2026-measuring-llms-impact:
+    kind: article
+    citation: Xiao, W., Abbott, T., Carlini, N. et al. "Measuring LLMs' Impact on N-Day Exploits". Anthropic,
+      8 June 2026.
+    year: 2026
+    title: Measuring LLMs' Impact on N-Day Exploits
   xu-2025-openrca-can-large:
     kind: article
     citation: 'Xu, J. et al. "OpenRCA: Can Large Language Models Locate the Root Cause of Software Failures?"

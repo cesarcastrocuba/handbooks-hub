@@ -1997,11 +1997,13 @@ products:
     licence: 'Apache-2.0'
     status: active
   opa-gatekeeper:
-    name: 'OPA Gatekeeper'
+    name: OPA Gatekeeper
     url: https://open-policy-agent.github.io/gatekeeper/
     category: kubernetes-admission-policies
-    licence: 'Apache-2.0'
+    licence: Apache-2.0
     status: active
+    aliases:
+    - Gatekeeper
   azure-policy:
     name: 'Azure Policy'
     url: https://learn.microsoft.com/azure/governance/policy/
@@ -2281,11 +2283,13 @@ products:
     aliases:
     - Claude Code on the web
   github-copilot-coding-agent:
-    name: 'GitHub Copilot coding agent'
+    name: GitHub Copilot coding agent
     url: https://docs.github.com/en/copilot/concepts/agents/coding-agent
     category: coding-agents
-    licence: 'Commercial'
+    licence: Commercial
     status: active
+    aliases:
+    - Copilot coding agent
   openai-codex:
     name: OpenAI Codex
     url: https://openai.com/codex/
@@ -2295,6 +2299,7 @@ products:
     aliases:
     - Codex CLI
     - Codex cloud
+    - Codex
   gemini-cli:
     name: 'Gemini CLI'
     url: https://github.com/google-gemini/gemini-cli
@@ -3669,4 +3674,226 @@ products:
     url: https://www.squid-cache.org/
     category: forward-proxy
     licence: GPL-2.0-or-later
+    status: active
+  black-duck:
+    name: Black Duck
+    url: https://www.blackduck.com/
+    category: application-security-testing
+    licence: proprietary
+    status: active
+  checkmarx-one:
+    name: Checkmarx One
+    url: https://checkmarx.com/
+    category: application-security-testing
+    licence: proprietary service
+    status: active
+  claude-security:
+    name: Claude Security
+    url: https://claude.com/solutions/cybersecurity
+    category: security-agents
+    licence: proprietary service
+    status: active
+  codemender:
+    name: CodeMender
+    url: https://blog.google/technology/safety-security/ai-security-frontier-strategy-tools/
+    category: security-agents
+    licence: proprietary
+    status: active
+  codex-security:
+    name: Codex Security
+    url: https://openai.com/codex/
+    category: security-agents
+    licence: proprietary service
+    status: active
+  codeql:
+    name: CodeQL
+    url: https://codeql.github.com/
+    category: application-security-testing
+    licence: MIT (queries and libraries); CodeQL CLI under GitHub terms
+    free for public code: null
+    status: active
+  coderabbit:
+    name: CodeRabbit
+    url: https://www.coderabbit.ai/
+    category: ai-code-review
+    licence: proprietary service
+    status: active
+  copilot-code-review:
+    name: Copilot code review
+    url: https://docs.github.com/en/copilot/concepts/agents/code-review
+    category: ai-code-review
+    licence: proprietary service
+    status: active
+  gitguardian:
+    name: GitGuardian
+    url: https://www.gitguardian.com/
+    category: secrets-detection
+    licence: proprietary service
+    status: active
+  github-advanced-security:
+    name: GitHub Advanced Security
+    url: https://github.com/security/advanced-security
+    category: application-security-testing
+    licence: proprietary service
+    status: active
+  github-secret-scanning:
+    name: GitHub secret scanning
+    url: https://docs.github.com/en/code-security/secret-scanning
+    category: secrets-detection
+    licence: proprietary service
+    status: active
+  greptile:
+    name: Greptile
+    url: https://www.greptile.com/
+    category: ai-code-review
+    licence: proprietary service
+    status: active
+  mend:
+    name: Mend
+    url: https://www.mend.io/
+    category: application-security-testing
+    licence: proprietary
+    status: active
+  osv-scanner:
+    name: OSV-Scanner
+    url: https://github.com/google/osv-scanner
+    category: application-security-testing
+    licence: Apache-2.0
+    status: active
+  owasp-dependency-check:
+    name: OWASP Dependency-Check
+    url: https://github.com/jeremylong/DependencyCheck
+    category: application-security-testing
+    licence: Apache-2.0
+    status: active
+  pr-agent:
+    name: PR-Agent
+    url: https://github.com/qodo-ai/pr-agent
+    category: ai-code-review
+    licence: MIT
+    status: active
+  semgrep-ce:
+    name: Semgrep Community Edition
+    url: https://github.com/semgrep/semgrep
+    category: application-security-testing
+    licence: LGPL-2.1
+    status: active
+  snyk-code:
+    name: Snyk Code
+    url: https://snyk.io/product/snyk-code/
+    category: application-security-testing
+    licence: proprietary service
+    status: active
+  snyk-open-source:
+    name: Snyk Open Source
+    url: https://snyk.io/product/open-source-security-management/
+    category: application-security-testing
+    licence: proprietary service
+    status: active
+  sonarqube-community-build:
+    name: SonarQube Community Build
+    url: https://github.com/SonarSource/sonarqube
+    category: application-security-testing
+    licence: LGPL-3.0
+    status: active
+  sonatype-lifecycle:
+    name: Sonatype Lifecycle
+    url: https://www.sonatype.com/products/sonatype-lifecycle
+    category: application-security-testing
+    licence: proprietary
+    status: active
+  veracode:
+    name: Veracode
+    url: https://www.veracode.com/
+    category: application-security-testing
+    licence: proprietary service
+    status: active
+  cdxgen:
+    name: cdxgen
+    url: https://github.com/CycloneDX/cdxgen
+    category: sbom-tools
+    licence: Apache-2.0
+    status: active
+  cedar:
+    name: Cedar
+    url: https://www.cedarpolicy.com/
+    category: policy-engines
+    licence: Apache-2.0
+    status: active
+  hashicorp-sentinel:
+    name: HashiCorp Sentinel
+    url: https://developer.hashicorp.com/sentinel
+    category: policy-engines
+    licence: proprietary
+    status: active
+    aliases:
+    - Sentinel
+  azure-pipelines:
+    name: Azure Pipelines
+    url: https://azure.microsoft.com/en-us/products/devops/pipelines
+    category: delivery-platforms
+    licence: proprietary service
+    status: active
+    aliases:
+    - Azure DevOps (Azure Pipelines)
+    - Azure DevOps
+  azure-repos:
+    name: Azure Repos
+    url: https://azure.microsoft.com/en-us/products/devops/repos
+    category: delivery-platforms
+    licence: proprietary service
+    status: active
+  bitbucket:
+    name: Bitbucket
+    url: https://bitbucket.org/
+    category: delivery-platforms
+    licence: proprietary service
+    status: active
+  github:
+    name: GitHub
+    url: https://github.com/
+    category: delivery-platforms
+    licence: proprietary service
+    status: active
+  gitlab:
+    name: GitLab
+    url: https://about.gitlab.com/
+    category: delivery-platforms
+    licence: MIT (Community Edition); enterprise editions are commercial
+    status: active
+  github-actions:
+    name: GitHub Actions
+    url: https://github.com/features/actions
+    category: delivery-platforms
+    licence: proprietary service
+    status: active
+  gitlab-ci-cd:
+    name: GitLab CI/CD
+    url: https://docs.gitlab.com/ci/
+    category: delivery-platforms
+    licence: MIT (Community Edition); enterprise editions are commercial
+    status: active
+  jenkins:
+    name: Jenkins
+    url: https://www.jenkins.io/
+    category: delivery-platforms
+    licence: MIT
+    status: active
+  buildkite:
+    name: Buildkite
+    url: https://buildkite.com/
+    category: delivery-platforms
+    licence: proprietary service
+    status: active
+  circleci:
+    name: CircleCI
+    url: https://circleci.com/
+    category: delivery-platforms
+    licence: proprietary service
+    status: active
+  tekton:
+    name: Tekton
+    url: https://tekton.dev/
+    category: delivery-platforms
+    licence: Apache-2.0
     status: active
