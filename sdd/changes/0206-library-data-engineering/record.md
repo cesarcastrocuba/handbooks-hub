@@ -19,6 +19,8 @@ merge-on-read, batch and micro-batch, the two watermarks, static and dynamic mas
 surrogate keys, valid and transaction time. The library now has 956 terms with an example, out of
 2,102.
 
+Also fixed: `iso-iec-ieee-42010` carries year 2022, the edition its citation and URL name (it said 2010).
+
 ## Evidence
 
 - `make check PYTHON=/tmp/hfv314/bin/python` (Python 3.14, HandbookForge 0.53.0): OK; verify 3 checks, 0 problems.
