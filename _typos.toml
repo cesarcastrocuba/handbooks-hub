@@ -31,6 +31,9 @@ skelton = "skelton"
 weill = "weill"
 aks = "aks"
 packt = "packt"
+dentifiers = "dentifiers"
+hdinsight = "hdinsight"
+vertica = "vertica"
 technics = "technics"
 
 # Quoted owner messages in Spanish (decision history).
