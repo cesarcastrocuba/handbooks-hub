@@ -1462,8 +1462,10 @@ sources:
     label: ISO/IEC 25059:2023
     edition: '2023'
     year: 2023
-    title: Software engineering — Systems and software Quality Requirements and Evaluation (SQuaRE) —
-      Quality model for AI systems
+    title: Software engineering — Systems and software Quality Requirements and Evaluation (SQuaRE) — Quality
+      model for AI systems
+    aliases:
+    - ISO/IEC 25059
   iso-iec-27001:
     kind: standard
     citation: ISO/IEC 27001:2022. *Information Security, Cybersecurity and Privacy Protection — Information
@@ -2956,6 +2958,7 @@ sources:
     label: WCAG 2.2
     aliases:
     - WCAG
+    - Web Content Accessibility Guidelines
   wardley-wardley-maps:
     kind: web
     citation: Wardley, S. *Wardley Maps*. Published online under a Creative Commons licence.

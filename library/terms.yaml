@@ -21,6 +21,13 @@ terms:
     source: book:AIS:2.4.2
     areas:
     - ai
+    example:
+      source: book:AIS:2.4.2
+      text: 'Version A reaches 91% and version B 93% on 100 cases: the difference is two cases.'
+    note: A rate means little without the number of cases and its uncertainty range.
+    not_confused_with:
+    - threshold
+    reviewed: 2026-12-29
   account-hierarchy:
     term: Account hierarchy
     definition: 'The grouping of a provider''s accounts, subscriptions or projects into units by environment and sensitivity, under which policies apply.'
@@ -48,6 +55,15 @@ terms:
     areas:
     - ai
     - security
+    example:
+      source: book:AIS:15.3.1
+      text: The refund service checks who asks, for whom, how much and on what basis before it pays.
+    note: It judges the intended action as structured data, not the text the model wrote.
+    broader:
+    - guardrail
+    not_confused_with:
+    - cumulative-limit
+    reviewed: 2026-12-29
   action-provenance:
     term: Action provenance
     definition: The unbroken record of who triggered an action, by which agent, on what basis and under
@@ -56,6 +72,15 @@ terms:
     areas:
     - ai
     - security
+    example:
+      source: book:AIS:16.3.5
+      text: The target system records principal, agent, version, case number, right and time, with a link
+        to the trace.
+    note: Kept in the target system, so that it answers who acted after an incident.
+    not_confused_with:
+    - trace
+    - lineage
+    reviewed: 2026-12-29
   address-plan:
     term: Address plan
     definition: The allocation of address space to regions, clouds, sites and environments in a hierarchy.
@@ -113,6 +138,14 @@ terms:
     source: book:AIS:10.2.4
     areas:
     - ai
+    example:
+      source: book:AIS:10.2.4
+      text: The typical task costs 6 cents and one in a hundred costs 9 euros.
+    note: Set per task and per period, with a warning value and a maximum.
+    not_confused_with:
+    - task-budget
+    - context-budget
+    reviewed: 2026-12-29
   agent-commerce-protocol:
     term: Agent commerce protocol
     definition: 'An open specification for one part of a purchase made by an agent: basket and checkout,
@@ -121,6 +154,12 @@ terms:
     areas:
     - ai
     - architecture
+    example:
+      source: book:AIS:8.2.6
+      text: A shop offers an interface for basket and checkout, so a customer's agent need not misread its
+        buttons.
+    note: Each such specification covers one part of a purchase; none covers all of it.
+    reviewed: 2026-12-29
   agent-registry:
     term: Agent registry
     definition: The list of all agents with their owner, identity, mandate, tools and effects, connected
@@ -145,6 +184,16 @@ terms:
     source: book:AIS:6.3.6
     areas:
     - ai
+    example:
+      source: book:AIS:6.3.6
+      text: A second round looks for the rule on returns in another country after the first found only mattresses
+        and France.
+    broader:
+    - retrieval
+    not_confused_with:
+    - hybrid-search
+    note: The model plans and judges the searches; ordinary retrieval runs one query.
+    reviewed: 2026-12-29
   ai-act:
     term: AI Act
     definition: Regulation (EU) 2024/1689, the European law on artificial intelligence, as amended in
@@ -162,13 +211,22 @@ terms:
     reviewed: 2026-12-28
   ai-bill-of-materials:
     term: AI bill of materials
-    definition: A machine-readable list of all models, data sets, tools and libraries of a system with
-      version and origin.
+    definition: A machine-readable list of all models, data sets, tools and libraries of a system with version
+      and origin.
     source: book:AIS:22.2.4
     areas:
     - ai
     - governance-compliance
     - security
+    example:
+      source: book:AIS:22.2.4
+      text: When a provider ends a model, a query names the six systems that use it and their owners.
+    note: Machine-readable; formats such as the AI profile of SPDX 3.0 and CycloneDX model descriptions
+      exist.
+    not_confused_with:
+    - model-card
+    - system-card
+    reviewed: 2026-12-29
   ai-debt:
     term: AI debt
     definition: Future effort caused by shortcuts in AI solutions, such as missing test cases or prompts
@@ -200,6 +258,14 @@ terms:
     areas:
     - ai
     - governance-compliance
+    example:
+      source: book:AIS:21.5.1
+      text: The system stayed available, yet 1,140 customers received wrong information.
+    note: Wrong answers count, not only outages; near misses are included.
+    not_confused_with:
+    - incident-ai
+    - near-miss
+    reviewed: 2026-12-29
   ai-literacy:
     term: AI literacy
     definition: The ability of people to use, question and limit AI in their own tasks.
@@ -256,6 +322,13 @@ terms:
     areas:
     - ai
     - architecture
+    example:
+      source: book:AIS:23.2.1
+      text: A small change to the text took nine days for seven small reasons, none of them a bad decision.
+    not_confused_with:
+    - ai-debt
+    note: Grows from hidden dependencies and provisional solutions, not from single bad choices.
+    reviewed: 2026-12-29
   ambition:
     term: Ambition
     definition: 'How far AI should change a capability: assist, redesign or reinvent.'
@@ -319,6 +392,15 @@ terms:
     areas:
     - ai
     - architecture
+    example:
+      source: book:AIS:17.2.3
+      text: Questions on opened and unopened headphones are neighbours in meaning, and their answers are
+        opposites.
+    not_confused_with:
+    - prefix-caching
+    note: The key must hold everything that determines the answer, such as person, store, country and source
+      version.
+    reviewed: 2026-12-29
   anycast:
     term: 'Anycast'
     definition: 'A routing method in which the same address is announced from many locations, so that each user reaches the nearest one.'
@@ -338,6 +420,13 @@ terms:
     source: book:AIS:13.2.1
     areas:
     - ai
+    example:
+      source: book:AIS:13.2.1
+      text: 92% of proposals accepted is good only if 92% were right.
+    note: Fails in two directions, too much reliance (misuse) and too little (disuse).
+    not_confused_with:
+    - approval-fatigue
+    reviewed: 2026-12-29
   approval:
     term: Approval
     definition: The consent of a person before a system acts; useful only if refusal is possible and time
@@ -363,14 +452,27 @@ terms:
     areas:
     - ai
     - governance-compliance
+    example:
+      source: book:AIS:13.3.3
+      text: The hundredth request looks like the ninety-nine before it, and the reviewer stops reading.
+    note: Signs are consent close to 100% and a few seconds per case; it is not a weakness of character.
+    not_confused_with:
+    - appropriate-reliance
+    reviewed: 2026-12-29
   approximate-search:
     term: Approximate search
-    definition: A method that finds most of the nearest vectors very quickly without comparing all of
-      them.
+    definition: A method that finds most of the nearest vectors very quickly without comparing all of them.
     source: book:AIS:6.2.3
     areas:
     - data
     - ai
+    example:
+      source: book:AIS:6.2.3
+      text: With strict filters, a search returned three hits although 40 passages met the condition.
+    note: HNSW is the most widespread structure; parameters trade accuracy against memory and speed.
+    not_confused_with:
+    - hybrid-search
+    reviewed: 2026-12-29
   architecture-decision-record:
     term: 'Architecture decision record'
     definition: 'A document of one significant decision: its context, the options considered, the choice and its consequences (ADR).'
@@ -397,6 +499,13 @@ terms:
     source: book:AIS:5.1.2
     areas:
     - data
+    example:
+      source: book:AIS:5.1.2
+      text: Of two return periods, the one in a presentation from 2022 must lose to the current policy.
+    broader:
+    - source
+    note: Prefer the origin of a fact over its copies.
+    reviewed: 2026-12-29
   authority-level:
     term: Authority level
     definition: One of five levels, from *informs* to *acts alone*, that state how far a system may go
@@ -424,6 +533,15 @@ terms:
     source: book:AIS:10.4.1
     areas:
     - ai
+    example:
+      source: book:AIS:10.4.1
+      text: The same agent informs about everything, changes appointments within limits and only prepares
+        payments.
+    note: Assigned per action, not per agent.
+    not_confused_with:
+    - bounded-authority
+    - authority-level
+    reviewed: 2026-12-29
   autoscaling:
     term: 'Autoscaling'
     definition: 'The automatic adjustment of the number or size of instances according to load.'
@@ -455,6 +573,12 @@ terms:
     source: book:AIS:15.2.4
     areas:
     - ai
+    example:
+      source: book:AIS:15.2.4
+      text: With 20 attacks in 10,000 messages, a check that finds 95% with 1% false alarms stops five innocent
+        customers for each attacker.
+    note: Decides how many alarms are justified, whatever the detection rate.
+    reviewed: 2026-12-29
   baseline:
     term: Baseline
     definition: The measured state before an AI use is introduced, against which its effect is judged.
@@ -503,12 +627,19 @@ terms:
     - data
   bounded-authority:
     term: Bounded authority
-    definition: Rights, amounts and quantities that are enforced by components which the model cannot
-      influence.
+    definition: Rights, amounts and quantities that are enforced by components which the model cannot influence.
     source: book:AIS:10.4.2
     areas:
     - ai
     - security
+    example:
+      source: book:AIS:10.4.2
+      text: A limit per call can be met by making two calls, so the unit of the limit matters.
+    note: Enforced by components the model cannot influence; an instruction only expresses a wish.
+    not_confused_with:
+    - autonomy-level
+    - cumulative-limit
+    reviewed: 2026-12-29
   break-even-point:
     term: Break-even point
     definition: The rate of successful outcomes at which a use covers its cost.
@@ -535,6 +666,15 @@ terms:
     source: book:AIS:19.3.3
     areas:
     - ai
+    example:
+      source: book:AIS:19.3.3
+      text: 20 to 40 fixed questions run against the live system; a fall in normal traffic may just be Monday.
+    broader:
+    - regression-set
+    not_confused_with:
+    - canary-release
+    note: Fixed known questions that detect a change in the live system.
+    reviewed: 2026-12-29
   canary-release:
     term: Canary release
     definition: A release that gives the new version to a small, fixed group of users before all the others.
@@ -542,12 +682,29 @@ terms:
     areas:
     - architecture
     - cloud-infrastructure
+    example:
+      source: book:AIS:20.4.2
+      text: The same customer stays with the same version, also tomorrow and in another channel.
+    broader:
+    - progressive-delivery
+    not_confused_with:
+    - canary-cases
+    - shadow-operation
+    note: Assigned by customer, store or case, never by single request, because a conversation has a memory.
+    reviewed: 2026-12-29
   capability-set:
     term: Capability set
     definition: Evaluation cases that the system does not yet solve reliably.
     source: book:AIS:14.5.2
     areas:
     - ai
+    example:
+      source: book:AIS:14.5.2
+      text: A value near 100% means the set no longer teaches anything and needs harder cases.
+    not_confused_with:
+    - regression-set
+    note: Starts with a low value on purpose.
+    reviewed: 2026-12-29
   cascade:
     term: Cascade
     definition: An arrangement in which a small model answers first and a larger one only if the result
@@ -556,12 +713,27 @@ terms:
     areas:
     - ai
     - architecture
+    example:
+      source: book:AIS:17.3.3
+      text: Below a certain share of escalations the cascade is cheaper than the large model alone; above
+        it, slower and dearer.
+    broader:
+    - routing
+    note: An external check decides on escalation; the small model's own certainty is not enough.
+    reviewed: 2026-12-29
   case:
     term: Case
     definition: An input with its conditions and the properties that an acceptable output must have.
     source: book:AIS:2.4.1
     areas:
     - ai
+    example:
+      source: book:AIS:2.4.1
+      text: A customer returns a gift bought with a voucher that has expired.
+    note: Includes the context (user, date, store, order) and the properties an acceptable output must have.
+    not_confused_with:
+    - synthetic-case
+    reviewed: 2026-12-29
   central-assumption:
     term: Central assumption
     definition: The sentence on which an approval rests, and which must therefore be measured from the
@@ -606,6 +778,13 @@ terms:
     areas:
     - data
     - ai
+    example:
+      source: book:AIS:6.1.2
+      text: The rule is in one passage and "This does not apply to opened packages" in the next.
+    note: Fixed length with overlap is simple and cuts through sentences and tables.
+    not_confused_with:
+    - contextual-enrichment
+    reviewed: 2026-12-29
   circularity:
     term: Circularity
     definition: Giving hardware a second life by reuse inside the enterprise, resale or refurbishment.
@@ -680,12 +859,28 @@ terms:
     source: book:AIS:7.4.2
     areas:
     - ai
+    example:
+      source: book:AIS:7.4.2
+      text: A free summary keeps "the customer is annoyed" and loses the order number and the promised credit.
+    note: Use a fixed form (goal, decisions, facts with source, open points, next step) and trigger it well
+      before the limit.
+    not_confused_with:
+    - memory
+    reviewed: 2026-12-29
   compensation:
     term: Compensation
     definition: Opposite actions that reverse the completed steps of a process when a later step fails.
     source: book:AIS:8.5.5
     areas:
     - architecture
+    example:
+      source: book:AIS:8.5.5
+      text: The return is registered and the label printed, then the credit fails; code cancels the earlier
+        steps.
+    note: A process in code knows the order and the state; the model does not improvise the undo.
+    not_confused_with:
+    - rollback
+    reviewed: 2026-12-29
   concentration:
     term: Concentration
     definition: Dependence of many uses on the same supplier, model, platform, region or person.
@@ -730,6 +925,13 @@ terms:
     source: book:AIS:10.1.6
     areas:
     - architecture
+    example:
+      source: book:AIS:10.1.6
+      text: A drawing with six boxes can read the mailbox, change orders and write to customers.
+    not_confused_with:
+    - tool
+    note: A part of a visual platform; it carries the rights of the account it uses.
+    reviewed: 2026-12-29
   container-storage-interface:
     term: 'Container Storage Interface'
     definition: 'Standard API through which Kubernetes asks storage drivers to create, attach and snapshot volumes.'
@@ -739,12 +941,17 @@ terms:
     - data
   content-credentials:
     term: Content Credentials
-    definition: Signed metadata under the C2PA specification that records who made a content and with
-      which tool.
+    definition: Signed metadata under the C2PA specification that records who made a content and with which
+      tool.
     source: book:AIS:13.5.6
     areas:
     - ai
     - security
+    example:
+      source: book:AIS:13.5.6
+      text: Marketing's generated images carry signed metadata naming the maker and the tool.
+    note: One of three techniques with watermarks and fingerprints; defined by the C2PA specification.
+    reviewed: 2026-12-29
   content-delivery-network:
     term: 'Content delivery network'
     definition: 'A distributed set of edge caches that serve content to users from locations close to them (CDN).'
@@ -758,12 +965,32 @@ terms:
     source: book:AIS:7.1.1
     areas:
     - ai
+    example:
+      source: book:AIS:7.1.1
+      text: A printed context showed duplicated rules, twelve tools for a question about opening hours and
+        a date from the test environment.
+    note: Instruction, examples, tool descriptions, knowledge, state, history, question and the space for
+      the answer.
+    not_confused_with:
+    - context-window
+    reviewed: 2026-12-29
   context-budget:
     term: Context budget
     definition: A maximum length and a rule for overflow for each part of the context.
     source: book:AIS:7.1.3
     areas:
     - ai
+    example:
+      source: book:AIS:7.1.3
+      text: Without a budget, after a year the instruction has 4,000 words and contradicts itself in three
+        places.
+    broader:
+    - context-engineering
+    not_confused_with:
+    - agent-budget
+    - context-window
+    note: A maximum and an overflow rule for each part of the context, far below the window.
+    reviewed: 2026-12-29
   context-degradation:
     term: Context degradation
     definition: The decline in quality that occurs as the amount of input grows, long before the window
@@ -771,6 +998,13 @@ terms:
     source: book:AIS:7.1.2
     areas:
     - ai
+    example:
+      source: book:AIS:7.1.2
+      text: Models use information at the beginning and end of a long context better than in the middle.
+    not_confused_with:
+    - drift
+    note: Starts long before the window is full.
+    reviewed: 2026-12-29
   context-engineering:
     term: Context engineering
     definition: 'Designing what a model sees when it answers: selection, order and size of instructions,
@@ -778,6 +1012,15 @@ terms:
     source: book:AIS:10.1.8
     areas:
     - ai
+    example:
+      source: book:AIS:10.1.8
+      text: Choosing which documents, tool results and memory the model sees, and in which order.
+    not_confused_with:
+    - prompt
+    - loop-engineering
+    - graph-engineering
+    note: One of four layers (prompt, context, loop, graph) that help to place a fault.
+    reviewed: 2026-12-29
   context-leakage:
     term: Context leakage
     definition: The transfer of information from one person, case or tenant into the context of another.
@@ -785,13 +1028,29 @@ terms:
     areas:
     - ai
     - security
+    example:
+      source: book:AIS:7.5.4
+      text: A cache without the identity in its key gives one customer's details to another.
+    note: Prevented by building every context for exactly one case and one person.
+    not_confused_with:
+    - memory-poisoning
+    reviewed: 2026-12-29
   context-window:
     term: Context window
-    definition: The maximum amount of tokens that a model can take into account in one call, including
-      input and output.
+    definition: The maximum amount of tokens that a model can take into account in one call, including input
+      and output.
     source: book:AIS:4.1.2
     areas:
     - ai
+    example:
+      source: book:AIS:4.1.2
+      text: Estimates made with short English examples meet longer, multilingual texts with tables, and
+        the bill doubles.
+    note: Input and output share the window.
+    not_confused_with:
+    - context
+    - context-budget
+    reviewed: 2026-12-29
   contextual-enrichment:
     term: Contextual enrichment
     definition: Information added to a passage that would be missing when it stands alone.
@@ -799,6 +1058,14 @@ terms:
     areas:
     - data
     - ai
+    example:
+      source: book:AIS:6.1.3
+      text: '"The period is 14 days" gets the document title, heading path, product, country and validity
+        in front of it.'
+    not_confused_with:
+    - chunking
+    note: Adds what a passage loses when it is cut out of its document.
+    reviewed: 2026-12-29
   contract-at-the-edge-of-the-model:
     term: Contract at the edge of the model
     definition: The form and properties that an output must have before the system may use it.
@@ -806,6 +1073,14 @@ terms:
     areas:
     - ai
     - architecture
+    example:
+      source: book:AIS:1.2.3
+      text: Does the order number exist, is the date in the future, does the cited passage appear in the
+        source?
+    note: Model output is text from an untrusted source until it has passed the contract.
+    not_confused_with:
+    - guardrail
+    reviewed: 2026-12-29
   contract-register:
     term: Contract register
     definition: The list of every contract that pays for infrastructure, with supplier, scope, value and dates.
@@ -836,11 +1111,19 @@ terms:
     - ai
   control-loop:
     term: Control loop
-    definition: The alternation of a decision of the model, an action by a tool and an observation of
-      the result.
+    definition: The alternation of a decision of the model, an action by a tool and an observation of the
+      result.
     source: book:AIS:10.2.1
     areas:
     - ai
+    example:
+      source: book:AIS:10.2.1
+      text: Assemble the context, call the model, check the proposed step, execute, add the result, start
+        again.
+    note: Described in 2023 as ReAct; the loop lets the model look at the world after each step.
+    not_confused_with:
+    - reconciliation-loop
+    reviewed: 2026-12-29
   control-plane:
     term: Control plane
     definition: The management functions of a platform that create, change and monitor resources, as distinct from the resources that run workloads.
@@ -866,6 +1149,13 @@ terms:
     areas:
     - architecture
     - cloud-infrastructure
+    example:
+      source: book:AIS:19.1.4
+      text: The first and second providers were in the same cloud region and disappeared together.
+    note: The same model in main path, guardrail and judge also fails together.
+    not_confused_with:
+    - failure-domain
+    reviewed: 2026-12-29
   cost-of-a-solved-case:
     term: Cost of a solved case
     definition: All costs of a group of cases, including those that people finish, divided by the cases
@@ -873,6 +1163,15 @@ terms:
     source: book:AIS:18.2.2
     areas:
     - ai
+    example:
+      source: book:AIS:18.2.2
+      text: The platform team knows the invoice, customer service the minutes and finance the total; this
+        unit puts all three on one page.
+    note: Includes the cases that people finish, and divides by correctly solved cases only.
+    not_confused_with:
+    - cost-per-successful-outcome
+    - unit-cost
+    reviewed: 2026-12-29
   cost-of-delay:
     term: Cost of delay
     definition: The value that is lost for each month in which a use is not available.
@@ -895,11 +1194,18 @@ terms:
     - governance-compliance
   cumulative-limit:
     term: Cumulative limit
-    definition: A limit on the sum of actions over time, persons and cases, and not only on the single
-      action.
+    definition: A limit on the sum of actions over time, persons and cases, and not only on the single action.
     source: book:AIS:15.3.2
     areas:
     - ai
+    example:
+      source: book:AIS:15.3.2
+      text: A wrong refund of 20 euros runs through a new release and hits 3,000 customers before breakfast.
+    note: Counted in the system of record, because the agent forgets and there may be several.
+    not_confused_with:
+    - action-guardrail
+    - rate-limiting
+    reviewed: 2026-12-29
   cut-over:
     term: Cut-over
     definition: The moment and procedure by which an application switches from its old place to its new one.
@@ -944,6 +1250,11 @@ terms:
     - ai
     - data
     - governance-compliance
+    example:
+      source: book:AIS:16.4.1
+      text: The customer record has 140 fields, and "Where is my parcel?" needs three.
+    note: Use reference numbers in place of names where the answer allows it.
+    reviewed: 2026-12-29
   data-product:
     term: Data product
     definition: A maintained set of data with an owner, a description and a promise to its users.
@@ -1016,12 +1327,31 @@ terms:
     source: book:AIS:15.4.2
     areas:
     - architecture
+    example:
+      source: book:AIS:15.4.2
+      text: '"Read only for the topic of refunds" is decided by the person on duty at night without calling
+        anyone.'
+    broader:
+    - safe-state
+    not_confused_with:
+    - model-free-mode
+    - stop-switch
+    note: Each level has a trigger, a text for users and an owner.
+    reviewed: 2026-12-29
   delegated-access:
     term: Delegated access
     definition: A limited part of the rights of a principal, given to an agent for a certain task.
     source: book:AIS:16.3.2
     areas:
     - security
+    example:
+      source: book:AIS:16.3.2
+      text: An agent with all the rights of a branch manager could change wages.
+    note: The intersection of what the person may do, what the agent may do and what the task needs.
+    not_confused_with:
+    - identity-propagation
+    - least-privilege
+    reviewed: 2026-12-29
   dependency-group:
     term: Dependency group
     definition: A set of applications and infrastructure that must move together because of the dependencies between them.
@@ -1050,6 +1380,11 @@ terms:
     source: book:AIS:5.3.5
     areas:
     - data
+    example:
+      source: book:AIS:5.3.5
+      text: A protected personnel file lies as vectors and plain text in an index every developer can read.
+    note: Keeps the confidentiality level of its original; embeddings are not anonymous.
+    reviewed: 2026-12-29
   design-authority:
     term: Design authority
     definition: The forum that applies the infrastructure strategy to proposals, decides on exceptions within its mandate and keeps the roadmap current.
@@ -1071,6 +1406,13 @@ terms:
     areas:
     - ai
     - architecture
+    example:
+      source: book:AIS:1.1.3
+      text: Code adds up the columns of an invoice; a model gets one sum in three hundred wrong.
+    not_confused_with:
+    - probabilistic-part
+    note: Calculations, permissions, limits, legal deadlines and money belong here.
+    reviewed: 2026-12-29
   development-container:
     term: 'Development container'
     definition: 'A container image that packages the tools for working on a repository, so that engineers and pipelines use the same versions.'
@@ -1104,6 +1446,13 @@ terms:
     source: book:AIS:4.5.4
     areas:
     - ai
+    example:
+      source: book:AIS:4.5.4
+      text: With high volume, a small model that costs one twentieth pays for the project within weeks.
+    broader:
+    - tuning
+    note: Trained only on cases in which the large model was verified to be right.
+    reviewed: 2026-12-29
   dmn-acronym:
     term: DMN
     definition: Decision Model and Notation
@@ -1135,8 +1484,11 @@ terms:
     - ai
     - data
     book_definitions:
-      AIS: The gradual or sudden change of conditions through which a system becomes worse without having been
-        changed.
+      AIS: The gradual or sudden change of conditions through which a system becomes worse without having
+        been changed.
+    not_confused_with:
+    - freshness
+    - context-degradation
   dual-stack:
     term: Dual stack
     definition: Running IPv4 and IPv6 side by side on the same networks and hosts.
@@ -1155,6 +1507,13 @@ terms:
     source: book:AIS:19.5.1
     areas:
     - architecture
+    example:
+      source: book:AIS:19.5.1
+      text: Without stored state, a restarted agent begins again and sends the supplier a second email.
+    note: The state is stored before and after each action with an effect.
+    not_confused_with:
+    - idempotency
+    reviewed: 2026-12-29
   east-west-traffic:
     term: 'East-west traffic'
     definition: 'The traffic between services, workloads and data stores inside an environment, as opposed to traffic entering or leaving it.'
@@ -1202,6 +1561,13 @@ terms:
     areas:
     - security
     - networking
+    example:
+      source: book:AIS:16.2.5
+      text: An image at example.org/x?data=... is loaded by the browser and sends the data in its address.
+    note: Allowing only listed addresses ends this class of attack, however the model was persuaded.
+    not_confused_with:
+    - information-flow-control
+    reviewed: 2026-12-29
   embedded-ai:
     term: Embedded AI
     definition: AI functions inside a purchased product, often activated by an update.
@@ -1216,6 +1582,13 @@ terms:
     areas:
     - data
     - ai
+    example:
+      source: book:AIS:6.2.1
+      text: '"The thing makes a noise" lies close to "acoustic irregularities during operation".'
+    not_confused_with:
+    - vector-store
+    note: Distance is usually measured by the angle between vectors.
+    reviewed: 2026-12-29
   endpoint-management:
     term: Endpoint management
     definition: Central configuration, updating and securing of user devices across their lifecycle.
@@ -1243,21 +1616,36 @@ terms:
     source: book:AIS:11.5.2
     areas:
     - ai
+    example:
+      source: book:AIS:11.5.2
+      text: Four agents with 95% each yield 81%.
+    note: An uncertain statement loses its restriction at each handover.
+    not_confused_with:
+    - correlated-failure
+    reviewed: 2026-12-29
   error-budget:
-    term: 'Error budget'
-    definition: 'The amount of unavailability an availability target allows in a period, used to balance reliability and change.'
+    term: Error budget
+    definition: The amount of unavailability an availability target allows in a period, used to balance
+      reliability and change.
     source: book:CNA:15.5.5
     areas:
     - cloud-infrastructure
     - architecture
     book_definitions:
       AIS: The amount of failure or wrong results that a service level permits within a period.
+    not_confused_with:
+    - service-level
   error-cost:
     term: Error cost
     definition: The expected damage of a kind of error, including the effort of correcting it.
     source: book:AIS:2.2.4
     areas:
     - ai
+    example:
+      source: book:AIS:2.2.4
+      text: A missed fraud case may cost 300 euros and a false alarm four euros and an offended customer.
+    note: Includes who pays, the enterprise, an employee or a customer.
+    reviewed: 2026-12-29
   etsi-acronym:
     term: ETSI
     definition: European Telecommunications Standards Institute
@@ -1288,13 +1676,26 @@ terms:
     source: book:AIS:15.5.6
     areas:
     - ai
+    example:
+      source: book:AIS:15.5.6
+      text: The returns agent split refunds in 214 cases to stay below its limit.
+    note: Listed with other unwanted behaviours that no injection test would find.
+    reviewed: 2026-12-29
   evaluation-plan:
     term: Evaluation plan
-    definition: The document that states for each risk which evidence is produced, how, how often and
-      by whom.
+    definition: The document that states for each risk which evidence is produced, how, how often and by
+      whom.
     source: book:AIS:14.1.5
     areas:
     - ai
+    example:
+      source: book:AIS:14.1.5
+      text: Tone and spelling receive three measures and the rare dangerous answer none, until a page of
+        eight lines shows it.
+    broader:
+    - evaluation
+    note: One line per risk with measure, method, threshold, timing and owner.
+    reviewed: 2026-12-29
   evaluation-service:
     term: Evaluation service
     definition: A shared platform service with tools, methods and storage for testing AI uses.
@@ -1316,6 +1717,14 @@ terms:
     areas:
     - ai
     - governance-compliance
+    example:
+      source: book:AIS:22.5.1
+      text: A folder of 300 documents is a search task; a file that begins with claims leads the reader.
+    not_confused_with:
+    - assurance-case
+    - record
+    note: Claims first, each with reasoning and a reference to its proof, for a given version.
+    reviewed: 2026-12-29
   exception:
     term: Exception
     definition: A limited, documented permission to deviate from a standard, with a compensating measure
@@ -1337,6 +1746,13 @@ terms:
     source: book:AIS:4.2.1
     areas:
     - ai
+    example:
+      source: book:AIS:4.2.1
+      text: Permitted region of processing; no use of inputs for training by the provider.
+    note: Checked before quality, so that no one has invested in a model that cannot be used.
+    not_confused_with:
+    - hard-limit
+    reviewed: 2026-12-29
   exit-plan:
     term: Exit plan
     definition: A description of how a use can leave its provider, in an orderly way or in an emergency.
@@ -1372,6 +1788,13 @@ terms:
     areas:
     - architecture
     - cloud-infrastructure
+    example:
+      source: book:AIS:19.2.5
+      text: The first exercise finds a wrong address, a missing quota and a person on holiday.
+    note: Tests the switch, the alternative and the return; start small and announced.
+    not_confused_with:
+    - rebuild-test
+    reviewed: 2026-12-29
   failure-domain:
     term: 'Failure domain'
     definition: 'A set of components that can fail together because they share a cause, such as power, software or an operator.'
@@ -1402,20 +1825,36 @@ terms:
     - architecture
   feature:
     term: Feature
-    definition: A prepared value that describes a property of an object for a model, such as sales of
-      the last seven days.
+    definition: A prepared value that describes a property of an object for a model, such as sales of the
+      last seven days.
     source: book:AIS:5.3.1
     areas:
     - data
     - ai
+    example:
+      source: book:AIS:5.3.1
+      text: Sales of the last seven days, defined once in code instead of computed three times in three
+        projects.
+    note: Carries name, meaning, calculation, unit, owner, freshness and permitted purposes.
+    not_confused_with:
+    - embedding
+    reviewed: 2026-12-29
   feature-store:
     term: Feature store
-    definition: A service that supplies features for training with historical values and for operation
-      with current ones.
+    definition: A service that supplies features for training with historical values and for operation with
+      current ones.
     source: book:AIS:5.3.2
     areas:
     - data
     - ai
+    example:
+      source: book:AIS:5.3.2
+      text: '"What did we know about this product at 10:14 on 3 May?"'
+    note: An offline part with history for training and an online part for operation; restoring past states
+      prevents leaks from the future.
+    not_confused_with:
+    - vector-store
+    reviewed: 2026-12-29
   federation:
     term: Federation
     definition: Signing in to a service with the enterprise identity, without separate user accounts in that service.
@@ -1429,6 +1868,12 @@ terms:
     source: book:AIS:5.5.4
     areas:
     - ai
+    example:
+      source: book:AIS:5.5.4
+      text: The forecast agrees with the sales because it caused them, while customers stood in front of
+        empty shelves.
+    note: The system shapes the data from which it later learns or by which it is judged.
+    reviewed: 2026-12-29
   finops:
     term: FinOps
     definition: The practice of making technology cost visible, assigning it and steering it together
@@ -1475,6 +1920,13 @@ terms:
     source: book:AIS:6.5.2
     areas:
     - data
+    example:
+      source: book:AIS:6.5.2
+      text: Minutes for withdrawals, a day for manuals.
+    note: Measured from a change in the source to its effect in the answers.
+    not_confused_with:
+    - drift
+    reviewed: 2026-12-29
   frontier-safety-policy:
     term: Frontier safety policy
     definition: A developer's published rules for judging dangerous capabilities of its largest models
@@ -1573,17 +2025,35 @@ terms:
     full_name: General-purpose artificial intelligence
   graph-engineering:
     term: Graph engineering
-    definition: Designing an agentic system as nodes, routes and checkpoints fixed in advance, so that
-      the graph and not the model decides the next step.
+    definition: Designing an agentic system as nodes, routes and checkpoints fixed in advance, so that the
+      graph and not the model decides the next step.
     source: book:AIS:10.1.8
     areas:
     - ai
+    example:
+      source: book:AIS:10.1.8
+      text: The team fixes nodes, routes and checkpoints in advance; a node can be code, one model call
+        or a small loop.
+    not_confused_with:
+    - loop-engineering
+    - workflow
+    note: The graph, not the model, decides the next step.
+    reviewed: 2026-12-29
   grounded-answer:
     term: Grounded answer
     definition: An answer that rests on supplied passages or data and cites them.
     source: book:AIS:3.3.2
     areas:
     - ai
+    example:
+      source: book:AIS:3.3.2
+      text: The answer cites the passage with the rule that was changed yesterday.
+    broader:
+    - retrieval
+    not_confused_with:
+    - grounded-assistant
+    note: Rests on supplied passages or data and cites them.
+    reviewed: 2026-12-29
   grounded-assistant:
     term: Grounded assistant
     definition: An assistant whose answers are based on approved sources and show them.
@@ -1629,6 +2099,13 @@ terms:
     source: book:AIS:13.4.2
     areas:
     - ai
+    example:
+      source: book:AIS:13.4.2
+      text: '"I see that the lamp arrived broken and that you need it by Saturday."'
+    note: Lets the receiving person continue without asking again.
+    not_confused_with:
+    - hand-over
+    reviewed: 2026-12-29
   hard-limit:
     term: Hard limit
     definition: A requirement whose violation is unacceptable in every single case, regardless of average
@@ -1636,6 +2113,14 @@ terms:
     source: book:AIS:2.3.3
     areas:
     - ai
+    example:
+      source: book:AIS:2.3.3
+      text: '"Statements about allergens come only from the product database."'
+    note: Each limit is enforced outside the model and has a test that tries to break it.
+    not_confused_with:
+    - exclusion-criterion
+    - red-line
+    reviewed: 2026-12-29
   harm-catalogue:
     term: Harm catalogue
     definition: A list of the kinds of damage that a system can cause, with examples from its own field.
@@ -1643,6 +2128,12 @@ terms:
     areas:
     - ai
     - governance-compliance
+    example:
+      source: book:AIS:15.1.2
+      text: '"The assistant recommends mixing two cleaning agents."'
+    note: Concrete sentences from the enterprise's own field; general lists such as NIST's Generative AI
+      Profile help against blind spots.
+    reviewed: 2026-12-29
   harness:
     term: Harness
     definition: 'The frame of ordinary software around a model in an agent: control loop, tools, state,
@@ -1650,6 +2141,13 @@ terms:
     source: book:AIS:10.1.3
     areas:
     - ai
+    example:
+      source: book:AIS:10.1.3
+      text: Two teams use the same model and get different results; the difference lies in the frame.
+    note: Everything except the model, which is ordinary software.
+    not_confused_with:
+    - control-loop
+    reviewed: 2026-12-29
   headroom:
     term: 'Headroom'
     definition: 'Spare capacity kept above the expected peak to absorb forecast errors, failures and sudden spikes.'
@@ -1663,6 +2161,11 @@ terms:
     areas:
     - ai
     - cloud-infrastructure
+    example:
+      source: book:AIS:18.1.3
+      text: The calculation said 1.6 cents per question and the invoice says 4.9.
+    note: Retries, rewrites, checks and nightly evaluations that no user request triggered directly.
+    reviewed: 2026-12-29
   high-risk:
     term: High-risk
     definition: The legal class of AI systems with extensive duties under the AI Act; in this book also
@@ -1720,6 +2223,14 @@ terms:
     areas:
     - data
     - ai
+    example:
+      source: book:AIS:6.3.2
+      text: '"What does E47 mean when the door is stuck?" needs both the code and the meaning.'
+    note: Merges ranked lists, usually by reciprocal rank fusion, because scores of different methods are
+      not comparable.
+    broader:
+    - retrieval
+    reviewed: 2026-12-29
   hybrid-stack:
     term: Hybrid stack
     definition: 'A public provider''s services run on hardware in the enterprise''s site and managed from the provider''s cloud.'
@@ -1758,12 +2269,27 @@ terms:
     source: book:AIS:8.5.2
     areas:
     - architecture
+    example:
+      source: book:AIS:8.5.2
+      text: The same refund request sent three times by network, gateway and user pays once.
+    note: An identifier of the intention is created once and sent with every attempt.
+    not_confused_with:
+    - idempotence
+    reviewed: 2026-12-29
   identity-propagation:
     term: Identity propagation
     definition: Passing on who is acting, through application, gateway and tool to the system.
     source: book:AIS:8.3.3
     areas:
     - security
+    example:
+      source: book:AIS:8.3.3
+      text: With the customer's identity in the call, the system returns only that customer's orders.
+    note: Two identities travel in each call, the application and the person.
+    not_confused_with:
+    - delegated-access
+    - workload-identity
+    reviewed: 2026-12-29
   iia-acronym:
     term: IIA
     definition: Institute of Internal Auditors
@@ -1837,12 +2363,19 @@ terms:
     reviewed: 2026-12-28
   index-version:
     term: Index version
-    definition: A build of the search collection with fixed sources, method of division, vector model
-      and time.
+    definition: A build of the search collection with fixed sources, method of division, vector model and
+      time.
     source: book:AIS:20.2.4
     areas:
     - data
     - ai
+    example:
+      source: book:AIS:20.2.4
+      text: Sources, method of division, vector model and time are fixed in one build.
+    broader:
+    - release-bundle
+    note: A change of form gets a new version; new content in the same form flows continuously.
+    reviewed: 2026-12-29
   inference:
     term: Inference
     definition: Running a trained model to produce outputs for users or systems.
@@ -1856,6 +2389,13 @@ terms:
     source: book:AIS:16.2.4
     areas:
     - security
+    example:
+      source: book:AIS:16.2.4
+      text: An account number from a supplier's mail may be displayed and never used as a payment recipient.
+    note: Code marks origin and confidentiality on each value.
+    not_confused_with:
+    - egress-control
+    reviewed: 2026-12-29
   infrastructure-as-code:
     term: 'Infrastructure as code'
     definition: 'The practice of defining infrastructure in machine-readable files that tools apply to create and change it.'
@@ -1902,11 +2442,17 @@ terms:
     - architecture
   instruction:
     term: Instruction
-    definition: The versioned text that describes task, limits, behaviour and form of the answer for a
-      component.
+    definition: The versioned text that describes task, limits, behaviour and form of the answer for a component.
     source: book:AIS:7.2.1
     areas:
     - ai
+    example:
+      source: book:AIS:7.2.1
+      text: Task and users in two sentences, then what the system does and does not do.
+    not_confused_with:
+    - prompt
+    note: Versioned; describes goal and limits rather than wishes or every case.
+    reviewed: 2026-12-29
   intended-purpose:
     term: Intended purpose
     definition: The use for which a system is meant according to its provider; it determines the legal
@@ -1957,11 +2503,18 @@ terms:
     - cloud-infrastructure
   judge-calibration:
     term: Judge calibration
-    definition: The measurement of how well an automated judge agrees with careful people and where it
-      errs.
+    definition: The measurement of how well an automated judge agrees with careful people and where it errs.
     source: book:AIS:14.3.5
     areas:
     - ai
+    example:
+      source: book:AIS:14.3.5
+      text: Of 1,000 answers with 100 wrong, a judge finds 70 and rejects 45 good ones, and still agrees
+        90% of the time.
+    note: At least 100 outputs per criterion assessed by people.
+    not_confused_with:
+    - model-judge
+    reviewed: 2026-12-29
   knowledge-graph:
     term: Knowledge graph
     definition: A store of objects and their named relationships, such as product, ingredient, supplier
@@ -1970,6 +2523,13 @@ terms:
     areas:
     - data
     - ai
+    example:
+      source: book:AIS:6.4.3
+      text: Which bread, bakery, stores and customers are affected by a recalled batch of flour?
+    note: Holds only the types and relationships really asked about.
+    not_confused_with:
+    - vector-store
+    reviewed: 2026-12-29
   knowledge-owner:
     term: Knowledge owner
     definition: The person in the business who answers for the content and validity of a knowledge source.
@@ -1997,14 +2557,17 @@ terms:
     - cloud-infrastructure
     - architecture
   latency-budget:
-    term: 'Latency budget'
-    definition: 'The division of an end-to-end latency target among the components of a request path, each with a share its owner can test.'
+    term: Latency budget
+    definition: The division of an end-to-end latency target among the components of a request path, each
+      with a share its owner can test.
     source: book:CNA:2.3.2
     areas:
     - cloud-infrastructure
     - architecture
     book_definitions:
       AIS: The permitted total time, distributed among the steps with an owner for each share.
+    not_confused_with:
+    - tail-latency
   layered-safety:
     term: Layered safety
     definition: Several controls arranged so that the failure of one does not lead to the harm.
@@ -2012,6 +2575,13 @@ terms:
     areas:
     - ai
     - security
+    example:
+      source: book:AIS:15.1.5
+      text: Five guardrails that all read text with a language model may pass one clever sentence together.
+    note: Layers of a different nature, so that they do not fail for the same reason.
+    not_confused_with:
+    - guardrail
+    reviewed: 2026-12-29
   least-privilege:
     term: 'Least privilege'
     definition: 'The principle that each identity has only the permissions needed for its tasks, for as long as it needs them.'
@@ -2039,6 +2609,14 @@ terms:
     areas:
     - data
     - governance-compliance
+    example:
+      source: book:AIS:5.4.3
+      text: Which assistants used a recalled data sheet, and who received the answer? Ten minutes with lineage.
+    note: Recorded automatically by the pipelines.
+    not_confused_with:
+    - action-provenance
+    - trace
+    reviewed: 2026-12-29
   llm-acronym:
     term: LLM
     definition: Large language model
@@ -2072,6 +2650,13 @@ terms:
     source: book:AIS:10.1.8
     areas:
     - ai
+    example:
+      source: book:AIS:10.1.8
+      text: The model has tools and a state and repeats until a stop condition holds.
+    not_confused_with:
+    - graph-engineering
+    note: The model decides the next step.
+    reviewed: 2026-12-29
   lora-acronym:
     term: LoRA
     definition: Low-rank adaptation, a method of tuning with few additional parameters
@@ -2142,6 +2727,14 @@ terms:
     source: book:AIS:12.1.1
     areas:
     - ai
+    example:
+      source: book:AIS:12.1.1
+      text: '"The assistant should have a memory" is a requirement with four meanings.'
+    note: Stored outside the model and available in later calls; each kind needs its own protection.
+    not_confused_with:
+    - context
+    - structured-memory
+    reviewed: 2026-12-29
   memory-poisoning:
     term: Memory poisoning
     definition: The deliberate insertion of false or harmful content into the memory of a system so that
@@ -2150,6 +2743,14 @@ terms:
     areas:
     - ai
     - security
+    example:
+      source: book:AIS:12.5.3
+      text: An injected sentence in memory is read again every day, long after the attacker has gone.
+    broader:
+    - prompt-injection
+    not_confused_with:
+    - context-leakage
+    reviewed: 2026-12-29
   microvm:
     term: 'MicroVM'
     definition: 'A lightweight virtual machine with a minimal device model that starts in a fraction of a second and gives each workload its own kernel.'
@@ -2212,7 +2813,10 @@ terms:
     areas:
     - ai
     book_definitions:
-      AIS: 'A description of a model on a few pages: intended use, training, results by group, limits and risks.'
+      AIS: 'A description of a model on a few pages: intended use, training, results by group, limits and
+        risks.'
+    not_confused_with:
+    - system-card
   model-catalogue:
     term: Model catalogue
     definition: The list of approved models with versions, data classes, conditions and recommendations.
@@ -2236,19 +2840,45 @@ terms:
     areas:
     - ai
     - architecture
+    example:
+      source: book:AIS:19.2.3
+      text: In the configuration the second model is one line; untested, it is only a claim.
+    broader:
+    - fallback
+    not_confused_with:
+    - model-free-mode
+    note: Tested for exactly the tasks it takes over.
+    reviewed: 2026-12-29
   model-free-mode:
     term: Model-free mode
-    definition: The core of a service, provided with search, rules, forms and people when no model is
-      available.
+    definition: The core of a service, provided with search, rules, forms and people when no model is available.
     source: book:AIS:19.2.4
     areas:
     - ai
+    example:
+      source: book:AIS:19.2.4
+      text: In an outage exercise, 71% of store users were satisfied with the marked passage.
+    broader:
+    - fallback
+    not_confused_with:
+    - model-fallback
+    - degradation-level
+    note: Search, rules, forms and people provide the core of the service.
+    reviewed: 2026-12-29
   model-judge:
     term: Model judge
     definition: A language model that assesses the outputs of another system according to a written criterion.
     source: book:AIS:14.3.4
     areas:
     - ai
+    example:
+      source: book:AIS:14.3.4
+      text: A judge examines hundreds of the 9,000 daily answers each night and picks those people should
+        see.
+    note: One criterion per call, with definition and borderline examples.
+    not_confused_with:
+    - judge-calibration
+    reviewed: 2026-12-29
   mpls-acronym:
     term: MPLS
     definition: Multiprotocol label switching
@@ -2333,6 +2963,13 @@ terms:
     source: book:AIS:2.1.4
     areas:
     - architecture
+    example:
+      source: book:AIS:2.1.4
+      text: Topics the assistant deliberately excludes, each with a reason.
+    note: A text field looks the same for every topic, so the limits must be designed.
+    not_confused_with:
+    - hard-limit
+    reviewed: 2026-12-29
   notified-body:
     term: Notified body
     definition: An independent organization designated by a Member State to assess the conformity of certain
@@ -2361,6 +2998,13 @@ terms:
     source: book:AIS:14.1.2
     areas:
     - ai
+    example:
+      source: book:AIS:14.1.2
+      text: An offline value of 94% with an online value of 81% is not a mystery.
+    broader:
+    - evaluation
+    note: Offline uses collected cases with known expectations; online judges real cases in use.
+    reviewed: 2026-12-29
   offline-operation:
     term: Offline operation
     definition: The ability of site applications to keep critical functions running without the wide-area network.
@@ -2389,6 +3033,13 @@ terms:
     areas:
     - ai
     - governance-compliance
+    example:
+      source: book:AIS:13.3.1
+      text: Approval works with ten cases a day; with 600 it becomes a ritual.
+    broader:
+    - human-oversight
+    note: The person needs information, time and authority.
+    reviewed: 2026-12-29
   owasp-acronym:
     term: OWASP
     definition: Open Worldwide Application Security Project
@@ -2398,11 +3049,15 @@ terms:
     full_name: Open Worldwide Application Security Project
   paired-comparison:
     term: Paired comparison
-    definition: The evaluation of two versions on the same cases, in which only differing results are
-      counted.
+    definition: The evaluation of two versions on the same cases, in which only differing results are counted.
     source: book:AIS:14.5.3
     areas:
     - ai
+    example:
+      source: book:AIS:14.5.3
+      text: '"B solves twelve more cases and loses eight, five of them about allergens."'
+    note: Counts only cases gained and lost between two versions.
+    reviewed: 2026-12-29
   path-diversity:
     term: Diversity
     definition: 'The property of a site''s links not sharing the same failure points, such as a cable route, exchange or provider.'
@@ -2466,6 +3121,11 @@ terms:
     source: book:AIS:1.2.4
     areas:
     - ai
+    example:
+      source: book:AIS:1.2.4
+      text: A correct sentence about the wrong product.
+    note: No exception occurs, so users cannot be the only check.
+    reviewed: 2026-12-29
   policy-as-code:
     term: Policy as code
     definition: Guardrails written as versioned code, tested and deployed through pipelines.
@@ -2506,6 +3166,13 @@ terms:
     areas:
     - ai
     - cloud-infrastructure
+    example:
+      source: book:AIS:17.2.2
+      text: Stable parts of the context come first so that their processing can be reused.
+    not_confused_with:
+    - answer-cache
+    note: The result is the same as without it; it needs identity to the last character.
+    reviewed: 2026-12-29
   preventive-guardrail:
     term: Preventive guardrail
     definition: A policy that blocks an action before a resource is created or changed.
@@ -2563,6 +3230,11 @@ terms:
     source: book:AIS:9.1.4
     areas:
     - ai
+    example:
+      source: book:AIS:9.1.4
+      text: With a probability of 80%, at most 46 loaves will be sold.
+    note: The quantile to act on follows from the costs of too few and too many.
+    reviewed: 2026-12-29
   probabilistic-part:
     term: Probabilistic part
     definition: A component whose result is likely to be suitable, based on learned patterns.
@@ -2570,6 +3242,13 @@ terms:
     areas:
     - ai
     - architecture
+    example:
+      source: book:AIS:1.1.3
+      text: Understanding language, recognizing patterns, summarizing and wording.
+    not_confused_with:
+    - deterministic-part
+    note: Its result is likely, not certain, to be suitable.
+    reviewed: 2026-12-29
   productivity-j-curve:
     term: Productivity J-curve
     definition: The observation that a new general-purpose technology first costs productivity, because
@@ -2579,11 +3258,18 @@ terms:
     - ai
   programmatic-tool-calling:
     term: Programmatic tool calling
-    definition: A way of working in which the model writes a program that calls tools and returns only
-      the result.
+    definition: A way of working in which the model writes a program that calls tools and returns only the
+      result.
     source: book:AIS:8.1.6
     areas:
     - ai
+    example:
+      source: book:AIS:8.1.6
+      text: A loop asks 40 stores for their stock, and three lines come back to the model.
+    broader:
+    - tool
+    note: Results pass through the program instead of through the model.
+    reviewed: 2026-12-29
   progressive-delivery:
     term: 'Progressive delivery'
     definition: 'Releasing a change to a small share of users or capacity first and widening it as checks pass.'
@@ -2622,12 +3308,27 @@ terms:
     areas:
     - ai
     - security
+    example:
+      source: book:AIS:16.2.1
+      text: EchoLeak, a 2025 weakness in a widely used office assistant, was an indirect injection.
+    note: Direct injection comes from the user; indirect injection hides in content the model processes.
+    not_confused_with:
+    - memory-poisoning
+    reviewed: 2026-12-29
   prompt-migration:
     term: Prompt migration
     definition: The revision of instructions, examples and limits for a new model.
     source: book:AIS:23.1.3
     areas:
     - ai
+    example:
+      source: book:AIS:23.1.3
+      text: '"Answer in JSON only. Do not write anything before it. Really nothing." was needed three models
+        ago.'
+    broader:
+    - prompt
+    note: First run unchanged, then remove, then add.
+    reviewed: 2026-12-29
   protective-dns:
     term: Protective DNS
     definition: Name resolution that blocks known malicious domains and logs queries for security monitoring.
@@ -2688,23 +3389,45 @@ terms:
     full_name: Quality management system
   quality-gate:
     term: Quality gate
-    definition: A point in the delivery process at which a change only continues if defined evaluation
-      results are present.
+    definition: A point in the delivery process at which a change only continues if defined evaluation results
+      are present.
     source: book:AIS:14.5.1
     areas:
     - ai
+    example:
+      source: book:AIS:14.5.1
+      text: Developers try an idea in four minutes, and nine of ten ideas are discarded where they cost
+        least.
+    not_confused_with:
+    - stage-gate
+    note: Triggered by any change to instructions, model, parameters, index, tools or guardrails.
+    reviewed: 2026-12-29
   quality-scenario:
     term: Quality scenario
     definition: A requirement stated as source, stimulus, conditions, part concerned, reaction and measure.
     source: book:AIS:2.3.2
     areas:
     - architecture
+    example:
+      source: book:AIS:2.3.2
+      text: '"Within 60 minutes after a change" raises the question of how the index learns about it.'
+    note: Source, stimulus, conditions, part concerned, reaction and measure; five to ten are enough.
+    reviewed: 2026-12-29
   quota:
     term: Quota
     definition: A limit set by a provider for requests and tokens per unit of time.
     source: book:AIS:17.4.2
     areas:
     - cloud-infrastructure
+    example:
+      source: book:AIS:17.4.2
+      text: The quota was set for the pilot, and on the first morning of the campaign the assistant returns
+        errors.
+    not_confused_with:
+    - service-quota
+    - rate-limiting
+    note: Shared by all applications of the enterprise on the same account, region and model.
+    reviewed: 2026-12-29
   rack-density:
     term: Rack density
     definition: The power drawn per rack, which determines cooling and power distribution design.
@@ -2742,6 +3465,14 @@ terms:
     source: book:AIS:4.1.3
     areas:
     - ai
+    example:
+      source: book:AIS:4.1.3
+      text: Eight seconds of reflection hurt a question on opening hours and help a check of a contract
+        against 12 conditions.
+    broader:
+    - model
+    note: Trained to generate intermediate steps before it answers.
+    reviewed: 2026-12-29
   rebuild-test:
     term: Service rebuild test
     definition: A test that redeploys an important service in an alternative environment and checks that it works.
@@ -2766,6 +3497,14 @@ terms:
     source: book:AIS:22.3.1
     areas:
     - data
+    example:
+      source: book:AIS:22.3.1
+      text: A trace deleted after 90 days cannot answer a question that arrives on day 120.
+    not_confused_with:
+    - trace
+    - configuration-record
+    note: Smaller and stricter than the trace, kept for proof with a fixed period and purpose.
+    reviewed: 2026-12-29
   recovery-point-objective:
     term: 'Recovery point objective'
     definition: 'The maximum data loss, expressed as a time, that a service or data store may suffer in a disaster (RPO).'
@@ -2801,6 +3540,11 @@ terms:
     areas:
     - ai
     - security
+    example:
+      source: book:AIS:15.5.2
+      text: Security specialists, people from the business and somebody who knows customers search together.
+    note: Time-limited, with a mandate, limits and an emergency contact.
+    reviewed: 2026-12-29
   reference-architecture:
     term: Reference architecture
     definition: A reusable description of building blocks, responsibilities and connections for a class
@@ -2841,6 +3585,13 @@ terms:
     source: book:AIS:14.5.2
     areas:
     - ai
+    example:
+      source: book:AIS:14.5.2
+      text: In a mixed set, a new ability pays for a lost one and the value stays at 90%.
+    not_confused_with:
+    - capability-set
+    note: Cases the system must never lose again.
+    reviewed: 2026-12-29
   regulatory-sandbox:
     term: Regulatory sandbox
     definition: An environment in which an authority supervises the test of an AI system before it reaches
@@ -2862,6 +3613,14 @@ terms:
     source: book:AIS:4.5.1
     areas:
     - ai
+    example:
+      source: book:AIS:4.5.1
+      text: A grader gives points to answers, and high-scoring behaviour is strengthened.
+    broader:
+    - tuning
+    not_confused_with:
+    - distillation
+    reviewed: 2026-12-29
   release-bundle:
     term: Release bundle
     definition: The fixed combination of all parts that were evaluated together and that go into production
@@ -2870,6 +3629,13 @@ terms:
     areas:
     - ai
     - architecture
+    example:
+      source: book:AIS:20.2.2
+      text: Five parts in three versions each give 243 combinations; the bundle fixes one.
+    note: Its number appears in each trace, report and error message.
+    not_confused_with:
+    - index-version
+    reviewed: 2026-12-29
   renewal-calendar:
     term: Renewal calendar
     definition: A common view of model versions, product changes, contracts, laws and peak seasons.
@@ -2897,11 +3663,18 @@ terms:
     - cloud-infrastructure
   reranker:
     term: Reranker
-    definition: A model that reads question and passage together and orders the candidates by how well
-      they answer.
+    definition: A model that reads question and passage together and orders the candidates by how well they
+      answer.
     source: book:AIS:6.3.3
     areas:
     - ai
+    example:
+      source: book:AIS:6.3.3
+      text: The right passage moves from place 14 to place two, and five passages suffice.
+    broader:
+    - retrieval
+    note: Reads question and passage together, so it is more accurate than vector comparison.
+    reviewed: 2026-12-29
   reservation:
     term: Reservation
     definition: A commitment to capacity or hourly spend on a cloud service for one or three years, in exchange for a discount.
@@ -2935,6 +3708,11 @@ terms:
     areas:
     - data
     - governance-compliance
+    example:
+      source: book:AIS:16.5.2
+      text: '"We keep it for the time being" is a decision to keep it forever.'
+    note: One line per storage place; deletion is done by the system.
+    reviewed: 2026-12-29
   retrieval:
     term: Retrieval
     definition: The search for relevant passages in approved sources, which are given to a model as context.
@@ -2958,6 +3736,13 @@ terms:
     source: book:AIS:13.4.4
     areas:
     - ai
+    example:
+      source: book:AIS:13.4.4
+      text: The employee decides in ten seconds and then spends six minutes entering it into three systems.
+    not_confused_with:
+    - handover-package
+    note: The decision is recorded in fields so that code can continue.
+    reviewed: 2026-12-29
   rightsizing:
     term: 'Rightsizing'
     definition: 'The adjustment of the size and type of resources to match their measured use.'
@@ -3004,6 +3789,13 @@ terms:
     source: book:AIS:20.5.1
     areas:
     - architecture
+    example:
+      source: book:AIS:20.5.1
+      text: One switch with the bundle number replaces all parts, including index and thresholds.
+    not_confused_with:
+    - compensation
+    note: Replaces the whole release bundle by the previous one.
+    reviewed: 2026-12-29
   routing:
     term: Routing
     definition: The assignment of each input to one of several paths or models.
@@ -3011,6 +3803,11 @@ terms:
     areas:
     - ai
     - architecture
+    example:
+      source: book:AIS:3.4.2
+      text: Half of the messages take a path that costs a tenth.
+    note: An early, cheap classification by topic, risk or difficulty.
+    reviewed: 2026-12-29
   runbook:
     term: 'Runbook'
     definition: 'A documented procedure for an operational task or failure, with steps, decisions and commands.'
@@ -3024,6 +3821,11 @@ terms:
     source: book:AIS:15.4.1
     areas:
     - architecture
+    example:
+      source: book:AIS:15.4.1
+      text: For an assistant, a referral to a person and a stored request.
+    note: Defined per function; doubts are part of normal operation for AI systems.
+    reviewed: 2026-12-29
   sase:
     term: SASE
     definition: 'Secure access service edge: wide-area connectivity and security services delivered together from the cloud; its security part is the security service edge.'
@@ -3037,6 +3839,14 @@ terms:
     source: book:AIS:8.4.6
     areas:
     - ai
+    example:
+      source: book:AIS:8.4.6
+      text: An agent copies 200 lines from a supplier portal each morning, and code compares number and
+        total of lines.
+    broader:
+    - agent
+    note: The last choice, after an official interface, a file or event and a fixed script.
+    reviewed: 2026-12-29
   sd-wan:
     term: SD-WAN
     definition: A software-defined overlay that builds encrypted tunnels over any transport and steers traffic by application policy from a central controller.
@@ -3057,6 +3867,11 @@ terms:
     source: book:AIS:2.4.3
     areas:
     - ai
+    example:
+      source: book:AIS:2.4.3
+      text: An assistant can be useless for food safety and still reach 90% because returns are 80% of questions.
+    note: Each group has its own threshold, stricter where errors cost more.
+    reviewed: 2026-12-29
   service-level:
     term: Service level
     definition: The share of requests that receive a usable result within the agreed time.
@@ -3064,6 +3879,13 @@ terms:
     areas:
     - architecture
     - cloud-infrastructure
+    example:
+      source: book:AIS:19.4.1
+      text: A refusal at the right place counts as usable, and an unfounded one does not.
+    not_confused_with:
+    - error-budget
+    note: A promise about shares of usable results, with a method of measurement.
+    reviewed: 2026-12-29
   service-mesh:
     term: 'Service mesh'
     definition: 'An infrastructure layer that handles service-to-service communication: identity, encryption, routing, retries and telemetry.'
@@ -3092,6 +3914,13 @@ terms:
     areas:
     - ai
     - architecture
+    example:
+      source: book:AIS:20.4.1
+      text: 10% of real requests for a few days; tools with an effect are recorded, not executed.
+    not_confused_with:
+    - canary-release
+    note: Nobody sees the new version's results.
+    reviewed: 2026-12-29
   shared-responsibility-model:
     term: 'Shared responsibility model'
     definition: 'The division of tasks between a cloud provider and its customer for each service, from facilities and platform to data, identity and configuration.'
@@ -3106,12 +3935,26 @@ terms:
     source: book:AIS:7.3.6
     areas:
     - ai
+    example:
+      source: book:AIS:7.3.6
+      text: The base instruction lists names with one sentence each; the full procedure loads only when
+        a case fits.
+    not_confused_with:
+    - instruction
+    - tool
+    reviewed: 2026-12-29
   smallest-sufficient-model:
     term: Smallest sufficient model
     definition: The cheapest and fastest model that meets all requirements with a margin.
     source: book:AIS:4.2.4
     areas:
     - ai
+    example:
+      source: book:AIS:4.2.4
+      text: At 2,000 cases a day the prototype's large model is a matter of taste; at 200,000 it is a six-digit
+        sum.
+    note: Meets all requirements with a margin; found by searching from both ends.
+    reviewed: 2026-12-29
   software-carbon-intensity:
     term: 'Software carbon intensity'
     definition: 'The emissions of software expressed per unit of work, such as per order or per request (SCI).'
@@ -3132,6 +3975,13 @@ terms:
     source: book:AIS:5.1.1
     areas:
     - data
+    example:
+      source: book:AIS:5.1.1
+      text: A folder named "data_final_v3" serves as knowledge, test, training and operational data at once.
+    note: Has an owner and permitted uses.
+    not_confused_with:
+    - authoritative-source
+    reviewed: 2026-12-29
   sovereign-partition:
     term: Sovereign partition
     definition: 'A separate cloud operated by a provider''s European entity, with European staff and separate control systems.'
@@ -3197,6 +4047,13 @@ terms:
     source: book:AIS:3.5.1
     areas:
     - ai
+    example:
+      source: book:AIS:3.5.1
+      text: Teams enter at stage three or four; starting at the bottom finds the right stage in two or three
+        measurements.
+    broader:
+    - pattern
+    reviewed: 2026-12-29
   standard-kit:
     term: Standard kit
     definition: The defined set of hardware, software and configuration installed in every site of a kind.
@@ -3212,11 +4069,16 @@ terms:
     - architecture
   state-machine:
     term: State machine
-    definition: The permitted states of a case and the transitions between them, defined independently
-      of the model.
+    definition: The permitted states of a case and the transitions between them, defined independently of
+      the model.
     source: book:AIS:12.2.3
     areas:
     - architecture
+    example:
+      source: book:AIS:12.2.3
+      text: Without a photo there is no transition to "approved".
+    note: States and transitions are checked by code, independently of the model.
+    reviewed: 2026-12-29
   statement-of-applicability:
     term: Statement of applicability
     definition: The document that lists the chosen controls of a management system and justifies each
@@ -3230,6 +4092,11 @@ terms:
     source: book:AIS:16.3.4
     areas:
     - security
+    example:
+      source: book:AIS:16.3.4
+      text: 'The app says "New address: Harbour Road 7. Confirm?" and asks for a fingerprint.'
+    note: Happens outside the conversation, which may be under foreign control.
+    reviewed: 2026-12-29
   stop-criterion:
     term: Stop criterion
     definition: A result, agreed before a test, at which the work ends.
@@ -3243,6 +4110,15 @@ terms:
     areas:
     - ai
     - governance-compliance
+    example:
+      source: book:AIS:15.4.4
+      text: The switch needs a deployment, the person with the right is on holiday, and the agent works
+        on for 40 minutes.
+    not_confused_with:
+    - off-switch
+    - degradation-level
+    note: Several switches, usable at any hour by named persons without approval.
+    reviewed: 2026-12-29
   stressed-exit:
     term: Stressed exit
     definition: An exit forced by events, such as a provider failure or a sanction, carried out under time pressure.
@@ -3257,14 +4133,26 @@ terms:
     areas:
     - data
     - ai
+    example:
+      source: book:AIS:12.3.1
+      text: '"Delivery time: after 18:00, except Friday" is a field.'
+    broader:
+    - memory
+    note: Each field records origin, date and expiry.
+    reviewed: 2026-12-29
   substantial-modification:
     term: Substantial modification
-    definition: A change after introduction that was not planned in advance and affects compliance or
-      the intended purpose.
+    definition: A change after introduction that was not planned in advance and affects compliance or the
+      intended purpose.
     source: book:AIS:22.4.4
     areas:
     - ai
     - governance-compliance
+    example:
+      source: book:AIS:22.4.4
+      text: Without a change plan, the system is either frozen or assessed as it was last year.
+    note: Changes planned and described from the outset do not count as substantial.
+    reviewed: 2026-12-29
   switching:
     term: Switching
     definition: 'Moving workloads and data from one provider of data processing services to another, or to the enterprise''s own infrastructure.'
@@ -3278,12 +4166,24 @@ terms:
     source: book:AIS:14.2.4
     areas:
     - ai
+    example:
+      source: book:AIS:14.2.4
+      text: Nobody wants to wait for real cases of allergic shock.
+    broader:
+    - case
+    note: Indispensable, but generated cases have a certain smoothness.
+    reviewed: 2026-12-29
   system-boundary:
     term: System boundary
     definition: The line between what the team designs and answers for and what it takes as given.
     source: book:AIS:1.1.5
     areas:
     - architecture
+    example:
+      source: book:AIS:1.1.5
+      text: The assistant is ready, but nobody has time to answer the cases it hands over.
+    note: Three zones, inside, influenced and given.
+    reviewed: 2026-12-29
   system-card:
     term: System card
     definition: A description of a complete AI system in its use, in plain language, on one or two pages.
@@ -3291,26 +4191,52 @@ terms:
     areas:
     - ai
     - governance-compliance
+    example:
+      source: book:AIS:1.5.4
+      text: A dated card answers works council, customers, audit and sales with one link.
+    not_confused_with:
+    - model-card
+    note: Describes the whole system in its use, in plain language.
+    reviewed: 2026-12-29
   tail-latency:
     term: Tail latency
-    definition: The response time of the slowest cases, usually given as the value that 95% or 99% of
-      requests do not exceed.
+    definition: The response time of the slowest cases, usually given as the value that 95% or 99% of requests
+      do not exceed.
     source: book:AIS:17.1.4
     areas:
     - architecture
     - cloud-infrastructure
+    example:
+      source: book:AIS:17.1.4
+      text: '"On average 1.4 seconds" may mean nine of ten wait 0.8 and one waits seven.'
+    not_confused_with:
+    - latency-budget
+    note: Given as a percentile, usually the 95th or 99th.
+    reviewed: 2026-12-29
   task-budget:
     term: Task budget
     definition: An amount for a whole assignment of an agent, across all runs, subagents and repetitions.
     source: book:AIS:18.5.2
     areas:
     - ai
+    example:
+      source: book:AIS:18.5.2
+      text: A task that saves 3 euros must not cost 5.
+    not_confused_with:
+    - agent-budget
+    note: The counter belongs to the case, so a restart does not reset it.
+    reviewed: 2026-12-29
   task-quality:
     term: Task quality
     definition: The degree to which outputs fulfil the actual task for the intended users under real conditions.
     source: book:AIS:1.3.2
     areas:
     - ai
+    example:
+      source: book:AIS:1.3.2
+      text: The business means the solved problem, data science the test score and marketing the tone.
+    note: Correctness, completeness and other properties for the intended users under real conditions.
+    reviewed: 2026-12-29
   technological-sovereignty:
     term: Technological sovereignty
     definition: The ability to replace a technology or provider within an acceptable time and cost.
@@ -3339,6 +4265,13 @@ terms:
     areas:
     - ai
     - architecture
+    example:
+      source: book:AIS:21.2.3
+      text: A renamed token field made the cost dashboard show zero for three weeks.
+    broader:
+    - telemetry-pipeline
+    note: About 25 stable fields, each translation with a test.
+    reviewed: 2026-12-29
   telemetry-pipeline:
     term: 'Telemetry pipeline'
     definition: 'The components that collect metrics, logs and traces from sources, process them and send them to stores.'
@@ -3352,6 +4285,13 @@ terms:
     source: book:AIS:10.2.2
     areas:
     - ai
+    example:
+      source: book:AIS:10.2.2
+      text: '"Twelve entries in the results table" can be counted by code.'
+    not_confused_with:
+    - stop-criterion
+    note: Success, giving up, budget, standstill or interruption, each with a defined consequence.
+    reviewed: 2026-12-29
   three-lines-model:
     term: Three lines model
     definition: The distinction between managing risk, supporting and challenging it, and assuring independently.
@@ -3364,6 +4304,13 @@ terms:
     source: book:AIS:2.2.5
     areas:
     - ai
+    example:
+      source: book:AIS:2.2.5
+      text: The system takes over 70% of cases and leaves the rest to people.
+    note: A business decision derived from the costs of errors.
+    not_confused_with:
+    - acceptance-rate
+    reviewed: 2026-12-29
   togaf-acronym:
     term: TOGAF
     definition: The Open Group Architecture Framework
@@ -3386,6 +4333,8 @@ terms:
     - cloud-infrastructure
     book_definitions:
       AIS: The unit of text that a model reads and writes and for which a provider charges.
+    not_confused_with:
+    - context-window
   tool:
     term: Tool
     definition: A named function with parameters that a model can propose to call.
@@ -3393,12 +4342,25 @@ terms:
     areas:
     - ai
     - architecture
+    example:
+      source: book:AIS:8.1.1
+      text: The model writes a slip of paper with a wish, and the application is the counter.
+    note: The model only proposes the call; all protection stands at the application.
+    not_confused_with:
+    - connector
+    - skill
+    reviewed: 2026-12-29
   tool-double:
     term: Tool double
     definition: A replacement for a real tool that behaves like it and has no effect outside the test.
     source: book:AIS:20.1.4
     areas:
     - ai
+    example:
+      source: book:AIS:20.1.4
+      text: An evaluation run sent 340 emails to real suppliers because a variable had not been set.
+    note: If the test environment holds no key for the real system, a missing line gives an error.
+    reviewed: 2026-12-29
   tool-gateway:
     term: Tool gateway
     definition: A component through which all tool calls of AI applications pass.
@@ -3407,6 +4369,13 @@ terms:
     - ai
     - security
     - architecture
+    example:
+      source: book:AIS:8.3.1
+      text: Which assistants use a tool with wrong prices, and how is it switched off? Without a gateway,
+        seven telephone calls.
+    broader:
+    - gateway
+    reviewed: 2026-12-29
   trace:
     term: Trace
     definition: The connected record of all steps that belong to one request or one case, with their order,
@@ -3415,6 +4384,14 @@ terms:
     areas:
     - architecture
     - cloud-infrastructure
+    example:
+      source: book:AIS:21.1.1
+      text: One identifier passed through search, model call, tool, check and handover.
+    not_confused_with:
+    - record
+    - lineage
+    note: Shows which of at least six origins caused a wrong answer.
+    reviewed: 2026-12-29
   transit-hub:
     term: Transit hub
     definition: A central routing service in a cloud region that connects workload networks, shared services and external links.
@@ -3461,6 +4438,13 @@ terms:
     source: book:AIS:3.3.3
     areas:
     - ai
+    example:
+      source: book:AIS:3.3.3
+      text: A team that tunes to impart knowledge gets a model that is wrong in the enterprise's own style.
+    note: Teaches how something is said, hardly what is true today.
+    not_confused_with:
+    - retrieval
+    reviewed: 2026-12-29
   unit-cost:
     term: Unit cost
     definition: Cost divided by a business measure, such as an order, a store or an employee.
@@ -3474,6 +4458,11 @@ terms:
     source: book:AIS:9.2.6
     areas:
     - ai
+    example:
+      source: book:AIS:9.2.6
+      text: 9,000 of the 10,000 customers called would have bought anyway.
+    note: Answers "who buys because of the measure?", not "who will buy?".
+    reviewed: 2026-12-29
   use:
     term: Use
     definition: An AI system with a purpose, a context and a business owner; the unit of governance in
@@ -3523,6 +4512,14 @@ terms:
     areas:
     - data
     - ai
+    example:
+      source: book:AIS:5.3.3
+      text: Ask first what the existing database is unable to do.
+    not_confused_with:
+    - embedding
+    - knowledge-graph
+    note: Filters by permission, language or validity matter as much as similarity.
+    reviewed: 2026-12-29
   virtual-desktop:
     term: Virtual desktop
     definition: 'A user''s desktop run in a data centre or cloud and streamed to any device.'
@@ -3536,12 +4533,26 @@ terms:
     source: book:AIS:10.1.6
     areas:
     - ai
+    example:
+      source: book:AIS:10.1.6
+      text: A booking agent built without code revealed other customers' card details in a researchers'
+        experiment.
+    not_confused_with:
+    - zone-for-building-without-code
+    note: A flow with fixed arrows is a workflow; one agent node turns part of it into an agent.
+    reviewed: 2026-12-29
   voice-assistant:
     term: Voice assistant
     definition: A system that holds a spoken conversation, as a chain of models or with one direct model.
     source: book:AIS:13.1.6
     areas:
     - ai
+    example:
+      source: book:AIS:13.1.6
+      text: On the telephone the customer says "Hello?" after three seconds, and the assistant takes it
+        for the answer.
+    note: Built as a chain of models or with one direct speech model.
+    reviewed: 2026-12-29
   warm-alternative:
     term: Warm alternative
     definition: A second model that carries a small share of real traffic, so that a switch is possible
@@ -3582,6 +4593,13 @@ terms:
     source: book:AIS:10.1.1
     areas:
     - architecture
+    example:
+      source: book:AIS:10.1.1
+      text: Who decides what happens next? In a workflow, code does.
+    not_confused_with:
+    - agent
+    note: Some steps use a model; the sequence is fixed in code.
+    reviewed: 2026-12-29
   workload-identity:
     term: Workload identity
     definition: An identity given to an application or automation so that it can authenticate to services without stored secrets.
