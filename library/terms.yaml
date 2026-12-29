@@ -5868,15 +5868,10 @@ terms:
     - clean-recovery-room
     note: A privacy-enhancing technique for partner analysis.
     reviewed: 2026-12-29
-  data-clean-rooms:
-    term: Data Clean Rooms
-    definition: A data clean room is a controlled environment where two or more parties combine data for
-      agreed analyses without seeing each other's raw records.
-    source: book:DG:11.5.2
-    areas:
-    - data
-    note: Output controls and approved templates keep results aggregate.
-    reviewed: 2026-12-29
+    book_definitions:
+      DG: A data clean room is a controlled environment where two or more parties combine data for agreed
+        analyses without seeing each other's raw records.
+
   data-cleansing:
     term: Data Cleansing
     definition: Data cleansing is the correction or removal of inaccurate, incomplete or duplicate data
@@ -6404,6 +6399,8 @@ terms:
         for a year with a recorded decision.
     note: Set by the board; risks above it need treatment or an explicit, dated acceptance.
     reviewed: 2026-12-29
+    broader:
+    - risk-appetite
   data-risk-indicators:
     term: Data Risk Indicators
     definition: A data risk indicator is a measure that signals a change in the likelihood or impact of
