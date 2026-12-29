@@ -81,6 +81,12 @@ terms:
     - trace
     - lineage
     reviewed: 2026-12-29
+  adapter:
+    term: Adapter
+    definition: The component that translates between a port and one supplier or technology.
+    source: book:AIE:5.2.2
+    areas:
+    - ai
   address-plan:
     term: Address plan
     definition: The allocation of address space to regions, clouds, sites and environments in a hierarchy.
@@ -99,6 +105,12 @@ terms:
       source: book:AIG:8.5.4
     note: 'Not access or occasional use: adoption is regular use with a better result.'
     reviewed: 2026-12-28
+  adr-acronym:
+    term: ADR
+    definition: Architecture decision record
+    full_name: Architecture decision record
+    areas:
+    - ai
   affected-person:
     term: Affected person
     definition: Anybody on whom an AI system has an effect, whether that person uses it, knows about it
@@ -146,6 +158,12 @@ terms:
     - task-budget
     - context-budget
     reviewed: 2026-12-29
+  agent-client-protocol:
+    term: Agent Client Protocol
+    definition: An open standard that connects coding agents of different providers with editors.
+    source: book:AIE:20.2.6
+    areas:
+    - ai
   agent-commerce-protocol:
     term: Agent commerce protocol
     definition: 'An open specification for one part of a purchase made by an agent: basket and checkout,
@@ -160,6 +178,26 @@ terms:
         buttons.
     note: Each such specification covers one part of a purchase; none covers all of it.
     reviewed: 2026-12-29
+  agent-identity:
+    term: Agent identity
+    definition: A technical identity of an agent, separate from the person who commissioned the run.
+    source: book:AIE:19.2.1
+    areas:
+    - ai
+  agent-in-operation:
+    term: Agent in operation
+    definition: An agent that examines disturbances of running software and proposes or carries out a
+      remedy within limits.
+    source: book:AIE:20.4.6
+    areas:
+    - ai
+  agent-in-the-pipeline:
+    term: Agent in the pipeline
+    definition: An agent that runs as a step of continuous integration and proposes, while checks can
+      block and the merge follows the class of risk.
+    source: book:AIE:20.3.6
+    areas:
+    - ai
   agent-registry:
     term: Agent registry
     definition: The list of all agents with their owner, identity, mandate, tools and effects, connected
@@ -169,6 +207,13 @@ terms:
     - security
     - ai
     - governance-compliance
+  agent-runtime:
+    term: Agent runtime
+    definition: A tool that keeps agent sessions running on a server, restores them and shows whether
+      each agent is working, blocked or idle.
+    source: book:AIE:20.1.6
+    areas:
+    - ai
   agent-sandbox:
     term: 'Agent sandbox'
     definition: 'An isolated environment where an agent runs code or commands without access to systems outside the allowed scope.'
@@ -194,6 +239,12 @@ terms:
     - hybrid-search
     note: The model plans and judges the searches; ordinary retrieval runs one query.
     reviewed: 2026-12-29
+  agents-md:
+    term: AGENTS.md
+    definition: An open format for a file with instructions for coding agents in a repository.
+    source: book:AIE:13.1
+    areas:
+    - ai
   ai-act:
     term: AI Act
     definition: Regulation (EU) 2024/1689, the European law on artificial intelligence, as amended in
@@ -343,6 +394,12 @@ terms:
     not_confused_with:
     - maturity-level
     reviewed: 2026-12-28
+  amplifier:
+    term: Amplifier
+    definition: The finding that AI strengthens existing strengths and weaknesses of an organization.
+    source: book:AIE:3.4.2
+    areas:
+    - ai
   ann-acronym:
     term: ANN
     definition: Approximate nearest neighbour search
@@ -401,12 +458,24 @@ terms:
     note: The key must hold everything that determines the answer, such as person, store, country and source
       version.
     reviewed: 2026-12-29
+  answerability:
+    term: Answerability
+    definition: The duty of a person to explain a change and to bear its consequences.
+    source: book:AIE:4.1.1
+    areas:
+    - ai
   anycast:
     term: 'Anycast'
     definition: 'A routing method in which the same address is announced from many locations, so that each user reaches the nearest one.'
     source: book:CNA:13.2.1
     areas:
     - networking
+  api-acronym:
+    term: API
+    definition: Application programming interface
+    full_name: Application programming interface
+    areas:
+    - ai
   applicability-matrix:
     term: Applicability matrix
     definition: A table of rules that leads from facts about a use to duties, dates and controls.
@@ -486,6 +555,12 @@ terms:
     areas:
     - architecture
     - cloud-infrastructure
+  assumption-list:
+    term: Assumption list
+    definition: The statements an agent has added where its task was silent, handed in for approval.
+    source: book:AIE:12.6
+    areas:
+    - ai
   assurance-case:
     term: Assurance case
     definition: A structured argument, supported by evidence, that a use is acceptable for a defined purpose
@@ -493,6 +568,12 @@ terms:
     source: book:AIG:21.1
     areas:
     - governance-compliance
+  asvs-acronym:
+    term: ASVS
+    definition: Application Security Verification Standard
+    full_name: Application Security Verification Standard
+    areas:
+    - ai
   authoritative-source:
     term: Authoritative source
     definition: The system or document whose statement counts if several sources contradict each other.
@@ -519,6 +600,12 @@ terms:
     definition: A decision without meaningful human involvement that has legal or similarly significant
       effects on a person.
     source: book:AIG:11.3.3
+    areas:
+    - ai
+  automation-bias:
+    term: Automation bias
+    definition: The tendency to follow a proposal of a machine without examining it.
+    source: book:AIE:15.3.5
     areas:
     - ai
   autonomy:
@@ -560,6 +647,12 @@ terms:
     source: book:ECS:19.2.1
     areas:
     - cloud-infrastructure
+  background-agent:
+    term: Background agent
+    definition: An agent that starts by schedule or event and works without a waiting person.
+    source: book:AIE:11.1.4
+    areas:
+    - ai
   base-image:
     term: Base image
     definition: A standard, hardened image from which servers or containers are built.
@@ -591,6 +684,7 @@ terms:
     note: 'Not a target: the baseline is what was measured before the change.'
     reviewed: 2026-12-28
     book_definitions:
+      AIE: The state before a change, measured in the same way as the state after it.
       AIS: The present process or a simple method, with measured results, against which a system is compared.
   bastion-host:
     term: 'Bastion host'
@@ -599,6 +693,12 @@ terms:
     areas:
     - cloud-infrastructure
     - security
+  benchmark-contamination:
+    term: Benchmark contamination
+    definition: The presence of the tasks of a benchmark in the training data of a model.
+    source: book:AIE:2.5.2
+    areas:
+    - ai
   benefits-owner:
     term: Benefits owner
     definition: The person who answers for turning a calculated benefit into a real one.
@@ -653,6 +753,18 @@ terms:
     areas:
     - cloud-infrastructure
     - governance-compliance
+  broker-for-credentials:
+    term: Broker for credentials
+    definition: An intermediary that adds a credential to a request, so that the agent never sees it.
+    source: book:AIE:19.2.3
+    areas:
+    - ai
+  bundle:
+    term: Bundle
+    definition: Prompt, model version, parameters, schema and tools that are versioned and released together.
+    source: book:AIE:6.1.2
+    areas:
+    - ai
   byol-acronym:
     term: BYOL
     definition: Bring your own licence
@@ -770,6 +882,18 @@ terms:
     areas:
     - data
     - cloud-infrastructure
+  characterization:
+    term: Characterization
+    definition: Recording what a system does today, right or wrong, as an expectation for changes.
+    source: book:AIE:18.2.1
+    areas:
+    - ai
+  checkpoint:
+    term: Checkpoint
+    definition: The stored state of a process from which it can continue after an interruption.
+    source: book:AIE:8.2.2
+    areas:
+    - ai
   chunking:
     term: Chunking
     definition: The division of a document into passages that are embedded, found and shown to the model
@@ -785,12 +909,36 @@ terms:
     not_confused_with:
     - contextual-enrichment
     reviewed: 2026-12-29
+  ci-acronym:
+    term: CI
+    definition: Continuous integration
+    full_name: Continuous integration
+    areas:
+    - ai
+  circuit-breaker:
+    term: Circuit breaker
+    definition: A switch that stops calls to a failing dependency for a while.
+    source: book:AIE:9.3.3
+    areas:
+    - ai
   circularity:
     term: Circularity
     definition: Giving hardware a second life by reuse inside the enterprise, resale or refurbishment.
     source: book:ECS:21.4.2
     areas:
     - cloud-infrastructure
+  class-of-effect:
+    term: Class of effect
+    definition: The division of tools into reading, changing and irreversible ones.
+    source: book:AIE:7.3.4
+    areas:
+    - ai
+  class-of-risk:
+    term: Class of risk
+    definition: The division of code changes by possible damage, with matching proof and attention.
+    source: book:AIE:15.1.4
+    areas:
+    - ai
   closing-question:
     term: Closing question
     definition: A yes-or-no question that can end the assessment of a proposal at once.
@@ -841,6 +989,18 @@ terms:
     source: book:AIG:9.8
     areas:
     - governance-compliance
+  coding-agent:
+    term: Coding agent
+    definition: A program that reads and changes code, runs commands and uses the results in a loop.
+    source: book:AIE:2.4.1
+    areas:
+    - ai
+  cognitive-debt:
+    term: Cognitive debt
+    definition: The gap between the code of a team and what its members understand of it.
+    source: book:AIE:15.5.2
+    areas:
+    - ai
   colocation:
     term: Colocation
     definition: 'Space, power, cooling and connectivity rented in an operator''s facility, where the enterprise installs and runs its own equipment.'
@@ -853,6 +1013,12 @@ terms:
     source: book:ECS:12.2.1
     areas:
     - networking
+  common-deadline:
+    term: Common deadline
+    definition: One point in time for a whole operation, passed on through all layers.
+    source: book:AIE:9.3.1
+    areas:
+    - ai
   compaction:
     term: Compaction
     definition: The replacement of older parts of a history with a summary with which the work continues.
@@ -881,6 +1047,14 @@ terms:
     not_confused_with:
     - rollback
     reviewed: 2026-12-29
+    book_definitions:
+      AIE: An opposite action that reverses a completed step.
+  completion-mode:
+    term: Completion (mode)
+    definition: Working with suggestions that a person accepts or rejects while writing.
+    source: book:AIE:11.1.1
+    areas:
+    - ai
   concentration:
     term: Concentration
     definition: Dependence of many uses on the same supplier, model, platform, region or person.
@@ -974,6 +1148,8 @@ terms:
     not_confused_with:
     - context-window
     reviewed: 2026-12-29
+    book_definitions:
+      AIE: Everything a model receives for one call.
   context-budget:
     term: Context budget
     definition: A maximum length and a rule for overflow for each part of the context.
@@ -991,6 +1167,12 @@ terms:
     - context-window
     note: A maximum and an overflow rule for each part of the context, far below the window.
     reviewed: 2026-12-29
+  context-builder:
+    term: Context builder
+    definition: Code that assembles the context from typed facts, within a budget.
+    source: book:AIE:6.3.1
+    areas:
+    - ai
   context-degradation:
     term: Context degradation
     definition: The decline in quality that occurs as the amount of input grows, long before the window
@@ -1021,6 +1203,12 @@ terms:
     - graph-engineering
     note: One of four layers (prompt, context, loop, graph) that help to place a fault.
     reviewed: 2026-12-29
+  context-engineering-for-a-codebase:
+    term: Context engineering for a codebase
+    definition: The care for what agents find, read and are told in a repository.
+    source: book:AIE:13
+    areas:
+    - ai
   context-leakage:
     term: Context leakage
     definition: The transfer of information from one person, case or tenant into the context of another.
@@ -1087,6 +1275,12 @@ terms:
     source: book:ECS:2.2.1
     areas:
     - governance-compliance
+  contract-test:
+    term: Contract test
+    definition: A test that checks whether both sides of an interface have the same understanding.
+    source: book:AIE:7.5.3
+    areas:
+    - ai
   control:
     term: Control
     definition: A safeguard with a testable sentence, a performer and evidence.
@@ -1178,6 +1372,12 @@ terms:
     source: book:AIG:6.1.2
     areas:
     - governance-compliance
+  cost-per-lasting-change:
+    term: Cost per lasting change
+    definition: All costs of development in a period, divided by the changes that are still in place later.
+    source: book:AIE:21.4
+    areas:
+    - ai
   cost-per-successful-outcome:
     term: Cost per successful outcome
     definition: Total cost divided by the number of results that achieved the purpose, with failed attempts
@@ -1186,12 +1386,30 @@ terms:
     areas:
     - ai
     - cloud-infrastructure
+  counterpart:
+    term: Counterpart
+    definition: A second figure that gets worse when the first is improved at its expense.
+    source: book:AIE:21.1.4
+    areas:
+    - ai
   counterpart-measure:
     term: Counterpart measure
     definition: A second measure that would become worse if somebody only optimized the first one.
     source: book:AIG:22.5.1
     areas:
     - governance-compliance
+  crap-score:
+    term: CRAP score
+    definition: A measure of a function that combines its complexity with its coverage by tests.
+    source: book:AIE:14.3.6
+    areas:
+    - ai
+  critical-case:
+    term: Critical case
+    definition: An evaluation case of which a single failure blocks the release.
+    source: book:AIE:10.4.2
+    areas:
+    - ai
   cumulative-limit:
     term: Cumulative limit
     definition: A limit on the sum of actions over time, persons and cases, and not only on the single action.
@@ -1321,6 +1539,12 @@ terms:
     areas:
     - networking
     - cloud-infrastructure
+  definition-of-done:
+    term: Definition of done
+    definition: The conditions under which a change counts as complete, for people and agents alike.
+    source: book:AIE:14.5.1
+    areas:
+    - ai
   degradation-level:
     term: Degradation level
     definition: A prepared mode with less autonomy or scope into which a system can switch.
@@ -1352,6 +1576,18 @@ terms:
     - identity-propagation
     - least-privilege
     reviewed: 2026-12-29
+  delegation-mode:
+    term: Delegation (mode)
+    definition: Handing over a complete task whose result is checked afterwards.
+    source: book:AIE:11.1.3
+    areas:
+    - ai
+  dependency-graph:
+    term: Dependency graph
+    definition: The directed picture of which component uses which, and the basis for the order of changes.
+    source: book:AIE:20.3.4
+    areas:
+    - ai
   dependency-group:
     term: Dependency group
     definition: A set of applications and infrastructure that must move together because of the dependencies between them.
@@ -1413,6 +1649,12 @@ terms:
     - probabilistic-part
     note: Calculations, permissions, limits, legal deadlines and money belong here.
     reviewed: 2026-12-29
+  deterministic-shell:
+    term: Deterministic shell
+    definition: Ordinary code around a model that prepares its input and checks its output.
+    source: book:AIE:5.4
+    areas:
+    - ai
   development-container:
     term: 'Development container'
     definition: 'A container image that packages the tools for working on a repository, so that engineers and pipelines use the same versions.'
@@ -1460,6 +1702,12 @@ terms:
     areas:
     - architecture
     full_name: Decision Model and Notation
+  documentation-drift:
+    term: Documentation drift
+    definition: Code that has changed while the text describing it has not.
+    source: book:AIE:16.3.6
+    areas:
+    - ai
   dora-acronym:
     term: DORA
     definition: DevOps Research and Assessment; also the Digital Operational Resilience Act of the European
@@ -1468,6 +1716,8 @@ terms:
     areas:
     - security
     - governance-compliance
+    book_definitions:
+      AIE: A research programme on software delivery at Google Cloud
   dpia-acronym:
     term: DPIA
     definition: Data protection impact assessment
@@ -1489,6 +1739,12 @@ terms:
     not_confused_with:
     - freshness
     - context-degradation
+  drift-between-text-and-code:
+    term: Drift between text and code
+    definition: A specification or instruction that no longer describes what the code does.
+    source: book:AIE:12.4.3
+    areas:
+    - ai
   dual-stack:
     term: Dual stack
     definition: Running IPv4 and IPv6 side by side on the same networks and hosts.
@@ -1514,6 +1770,12 @@ terms:
     not_confused_with:
     - idempotency
     reviewed: 2026-12-29
+  ears-acronym:
+    term: EARS
+    definition: Easy Approach to Requirements Syntax
+    full_name: Easy Approach to Requirements Syntax
+    areas:
+    - ai
   east-west-traffic:
     term: 'East-west traffic'
     definition: 'The traffic between services, workloads and data stores inside an environment, as opposed to traffic entering or leaving it.'
@@ -1609,6 +1871,12 @@ terms:
     source: book:INE:8.4.2
     areas:
     - cloud-infrastructure
+  erosion:
+    term: Erosion
+    definition: The gradual loss of a structure through individually sensible changes.
+    source: book:AIE:17.1
+    areas:
+    - ai
   error-amplification:
     term: Error amplification
     definition: The growth of an error as it passes through several agents that each trust the previous
@@ -1646,6 +1914,12 @@ terms:
       text: A missed fraud case may cost 300 euros and a false alarm four euros and an offended customer.
     note: Includes who pays, the enterprise, an employee or a customer.
     reviewed: 2026-12-29
+  essential-complexity:
+    term: Essential complexity
+    definition: The difficulty that lies in the problem itself and that no tool removes.
+    source: book:AIE:1.2.1
+    areas:
+    - ai
   etsi-acronym:
     term: ETSI
     definition: European Telecommunications Standards Institute
@@ -1669,6 +1943,7 @@ terms:
     - evaluation-service
     reviewed: 2026-12-28
     book_definitions:
+      AIE: The measurement of the behaviour of a model-backed component with cases and rates.
       AIS: The planned proof, with cases, of how well a system does its task and where it does not.
   evaluation-awareness:
     term: Evaluation awareness
@@ -1681,6 +1956,12 @@ terms:
       text: The returns agent split refunds in 214 cases to stay below its limit.
     note: Listed with other unwanted behaviours that no injection test would find.
     reviewed: 2026-12-29
+  evaluation-gate:
+    term: Evaluation gate
+    definition: A rule in the pipeline that blocks a change when evaluation results fall below thresholds.
+    source: book:AIE:10.4.2
+    areas:
+    - ai
   evaluation-plan:
     term: Evaluation plan
     definition: The document that states for each risk which evidence is produced, how, how often and by
@@ -1779,6 +2060,18 @@ terms:
     source: book:AIG:19.4.7
     areas:
     - architecture
+    - ai
+  facade:
+    term: Facade
+    definition: A layer in front of an old system behind which parts can be replaced.
+    source: book:AIE:18.4.1
+    areas:
+    - ai
+  failing-closed:
+    term: Failing closed
+    definition: Refusing the operation when a protection is not available.
+    source: book:AIE:19.6
+    areas:
     - ai
   failover-exercise:
     term: Failover exercise
@@ -1887,6 +2180,18 @@ terms:
     source: book:AIG:17.5.1
     areas:
     - data
+  fitness-function:
+    term: Fitness function
+    definition: An automated check of an architectural property.
+    source: book:AIE:14.3.1
+    areas:
+    - ai
+  flaky-test:
+    term: Flaky test
+    definition: A test with changing results for the same code.
+    source: book:AIE:10.5.1
+    areas:
+    - ai
   fleet-management:
     term: 'Fleet management'
     definition: 'Managing many clusters or sites as one estate, with shared configuration, policies and staged upgrades.'
@@ -1899,6 +2204,13 @@ terms:
     full_name: FinOps Open Cost and Usage Specification
     areas:
     - cloud-infrastructure
+  formal-verification:
+    term: Formal verification
+    definition: A mathematical proof, checked by a machine, that code fulfils a formal specification for
+      all inputs.
+    source: book:AIE:14.4.7
+    areas:
+    - ai
   foundation-increment:
     term: Foundation increment
     definition: A limited improvement of a shared ability, delivered together with the first use that
@@ -1944,6 +2256,13 @@ terms:
     - ai
     - governance-compliance
     abbreviation: FRIA
+  fuzzing:
+    term: Fuzzing
+    definition: Feeding a program with many unexpected and broken inputs to find crashes and violated
+      limits.
+    source: book:AIE:14.4.6
+    areas:
+    - ai
   gateway:
     term: Gateway
     definition: The shared service through which uses reach models, with identity, limits, protection,
@@ -2003,6 +2322,13 @@ terms:
     source: book:INE:9.1.1
     areas:
     - cloud-infrastructure
+  goal-for-an-agent:
+    term: Goal (for an agent)
+    definition: A condition with evidence and limits, towards which an agent continues to work without
+      a prompt for each round.
+    source: book:AIE:20.4.7
+    areas:
+    - ai
   golden-image:
     term: 'Golden image'
     definition: 'A pre-built server image with the operating system, hardening and common agents already installed and configured.'
@@ -2016,6 +2342,12 @@ terms:
     source: book:AIG:20.3.1
     areas:
     - architecture
+  goodhart-s-law:
+    term: Goodhart's law
+    definition: A measure that becomes a target ceases to be a good measure.
+    source: book:AIE:21.5.1
+    areas:
+    - ai
   gpai-acronym:
     term: GPAI
     definition: General-purpose artificial intelligence
@@ -2060,6 +2392,12 @@ terms:
     source: book:AIG:15.1.4
     areas:
     - architecture
+    - ai
+  grounding:
+    term: Grounding
+    definition: The comparison of statements in an output with the data on which they should rest.
+    source: book:AIE:7.2.4
+    areas:
     - ai
   guardrail:
     term: Guardrail
@@ -2148,12 +2486,20 @@ terms:
     not_confused_with:
     - control-loop
     reviewed: 2026-12-29
+    book_definitions:
+      AIE: Everything around a model that turns it into a working agent, such as loop, tools, context and checks.
   headroom:
     term: 'Headroom'
     definition: 'Spare capacity kept above the expected peak to absorb forecast errors, failures and sudden spikes.'
     source: book:CNA:2.2.4
     areas:
     - cloud-infrastructure
+  hidden-cases:
+    term: Hidden cases
+    definition: Expectations that are applied to the result and not shown to the author.
+    source: book:AIE:14.6
+    areas:
+    - ai
   hidden-consumption:
     term: Hidden consumption
     definition: Calls that are not triggered directly by a user request, or that lead to no useful result.
@@ -2188,6 +2534,12 @@ terms:
     full_name: Hierarchical navigable small world, a graph structure for approximate search
     areas:
     - data
+    - ai
+  hook:
+    term: Hook
+    definition: A program that runs at a fixed event in the work of an agent and can refuse the step.
+    source: book:AIE:13.4.6
+    areas:
     - ai
   horizon-scanning:
     term: Horizon scanning
@@ -2276,6 +2628,12 @@ terms:
     not_confused_with:
     - idempotence
     reviewed: 2026-12-29
+  idempotency-key:
+    term: Idempotency key
+    definition: An identifier by which a receiver recognizes the repetition of the same action.
+    source: book:AIE:8.4.2
+    areas:
+    - ai
   identity-propagation:
     term: Identity propagation
     definition: Passing on who is acting, through application, gateway and tool to the system.
@@ -2376,6 +2734,12 @@ terms:
     - release-bundle
     note: A change of form gets a new version; new content in the same form flows continuously.
     reviewed: 2026-12-29
+  indirect-prompt-injection:
+    term: Indirect prompt injection
+    definition: Instructions for a model that are hidden in content it reads.
+    source: book:AIE:15.4.5
+    areas:
+    - ai
   inference:
     term: Inference
     definition: Running a trained model to produce outputs for users or systems.
@@ -2501,6 +2865,18 @@ terms:
     areas:
     - security
     - cloud-infrastructure
+  json-acronym:
+    term: JSON
+    definition: JavaScript Object Notation
+    full_name: JavaScript Object Notation
+    areas:
+    - ai
+  judge:
+    term: Judge
+    definition: A model that evaluates outputs by stated criteria.
+    source: book:AIE:10.3.3
+    areas:
+    - ai
   judge-calibration:
     term: Judge calibration
     definition: The measurement of how well an automated judge agrees with careful people and where it errs.
@@ -2582,6 +2958,13 @@ terms:
     not_confused_with:
     - guardrail
     reviewed: 2026-12-29
+  lead-time:
+    term: Lead time
+    definition: The time from the commissioning of a change until it is in use. DORA measures a shorter
+      part, from commit to production.
+    source: book:AIE:21.2
+    areas:
+    - ai
   least-privilege:
     term: 'Least privilege'
     definition: 'The principle that each identity has only the permissions needed for its tasks, for as long as it needs them.'
@@ -2657,10 +3040,22 @@ terms:
     - graph-engineering
     note: The model decides the next step.
     reviewed: 2026-12-29
+  loop-scheduled:
+    term: Loop (scheduled)
+    definition: The repetition of a task at an interval until it is stopped or expires.
+    source: book:AIE:20.4.7
+    areas:
+    - ai
   lora-acronym:
     term: LoRA
     definition: Low-rank adaptation, a method of tuning with few additional parameters
     full_name: Low-rank adaptation, a method of tuning with few additional parameters
+    areas:
+    - ai
+  madr-acronym:
+    term: MADR
+    definition: Markdown Architectural Decision Records
+    full_name: Markdown Architectural Decision Records
     areas:
     - ai
   managed-network-service:
@@ -2751,6 +3146,37 @@ terms:
     not_confused_with:
     - context-leakage
     reviewed: 2026-12-29
+  merge-queue:
+    term: Merge queue
+    definition: A mechanism that tests changes in the order and combination in which they will be merged.
+    source: book:AIE:20.3.2
+    areas:
+    - ai
+  metamodel:
+    term: Metamodel
+    definition: The elements of a practice and the relations between them.
+    source: book:AIE:C.1
+    areas:
+    - ai
+  metr-acronym:
+    term: METR
+    definition: An independent organization that evaluates AI systems
+    full_name: An independent organization that evaluates AI systems
+    areas:
+    - ai
+  metric-gate:
+    term: Metric gate
+    definition: A check that stops a change when a measured property of the code crosses an agreed limit.
+    source: book:AIE:14.3.6
+    areas:
+    - ai
+  micro-virtual-machine:
+    term: Micro virtual machine
+    definition: A small virtual machine with its own kernel that starts in a fraction of a second; used
+      to isolate single agent runs.
+    source: book:AIE:19.1.1
+    areas:
+    - ai
   microvm:
     term: 'MicroVM'
     definition: 'A lightweight virtual machine with a minimal device model that starts in a fraction of a second and gives each workload its own kernel.'
@@ -2789,6 +3215,12 @@ terms:
     full_name: Machine learning operations
     areas:
     - ai
+  mode-of-work:
+    term: Mode of work
+    definition: The way in which a person and an agent share a task.
+    source: book:AIE:11.1
+    areas:
+    - ai
   model:
     term: Model
     definition: The trained component that turns inputs into outputs; one part of an AI system.
@@ -2806,6 +3238,12 @@ terms:
     broader:
     - ai-system
     reviewed: 2026-12-28
+  model-backed-component:
+    term: Model-backed component
+    definition: A component whose behaviour depends partly on a model.
+    source: book:AIE:1.1.1
+    areas:
+    - ai
   model-card:
     term: Model card
     definition: A short document on the purpose, results and limits of a model.
@@ -2898,6 +3336,12 @@ terms:
     source: book:ECS:12.4.3
     areas:
     - networking
+  mutation-testing:
+    term: Mutation testing
+    definition: Introducing small errors into code to see whether the tests notice them.
+    source: book:AIE:14.4.3
+    areas:
+    - ai
   near-miss:
     term: Near miss
     definition: An event that could have caused harm and did not, reported for the sake of learning.
@@ -3019,6 +3463,12 @@ terms:
     areas:
     - governance-compliance
     - cloud-infrastructure
+  orchestrator:
+    term: Orchestrator
+    definition: A main agent that divides a task and combines the results of others.
+    source: book:AIE:20.2.2
+    areas:
+    - ai
   outcome-indicator:
     term: Outcome indicator
     definition: A measure of a result that matters to the business, as distinct from an activity indicator that measures work done.
@@ -3047,6 +3497,12 @@ terms:
     areas:
     - security
     full_name: Open Worldwide Application Security Project
+  package-hallucination:
+    term: Package hallucination
+    definition: A dependency that a model invents and that an attacker may register.
+    source: book:AIE:2.3.5
+    areas:
+    - ai
   paired-comparison:
     term: Paired comparison
     definition: The evaluation of two versions on the same cases, in which only differing results are counted.
@@ -3058,6 +3514,13 @@ terms:
       text: '"B solves twelve more cases and loses eight, five of them about allergens."'
     note: Counts only cases gained and lost between two versions.
     reviewed: 2026-12-29
+  parallel-comparison:
+    term: Parallel comparison
+    definition: 'Shadow operation during a replacement: old and new run side by side, and their results
+      are compared.'
+    source: book:AIE:5.5.4
+    areas:
+    - ai
   path-diversity:
     term: Diversity
     definition: 'The property of a site''s links not sharing the same failure points, such as a cable route, exchange or provider.'
@@ -3094,6 +3557,12 @@ terms:
     areas:
     - ai
     - data
+  pinned-version:
+    term: Pinned version
+    definition: An exact version of a model or tool that changes only by a deliberate decision.
+    source: book:AIE:9.4.2
+    areas:
+    - ai
   placement-policy:
     term: Placement policy
     definition: 'The rules that decide where each type of workload runs: defaults, tests, exceptions and records.'
@@ -3126,6 +3595,12 @@ terms:
       text: A correct sentence about the wrong product.
     note: No exception occurs, so users cannot be the only check.
     reviewed: 2026-12-29
+  plugin:
+    term: Plugin
+    definition: A package that installs several extensions of a coding agent together, with a version.
+    source: book:AIE:13.4.6
+    areas:
+    - ai
   policy-as-code:
     term: Policy as code
     definition: Guardrails written as versioned code, tested and deployed through pipelines.
@@ -3133,6 +3608,13 @@ terms:
     areas:
     - cloud-infrastructure
     - security
+  port:
+    term: Port
+    definition: An interface in the language of the domain, behind which a supplier or technology can
+      be exchanged.
+    source: book:AIE:5.2.1
+    areas:
+    - ai
   portability:
     term: Portability
     definition: The ability to move a use to another model with reasonable effort and known quality.
@@ -3299,6 +3781,7 @@ terms:
     - retrieval
     reviewed: 2026-12-28
     book_definitions:
+      AIE: The instructions and materials that are given to a model in text.
       AIS: The input of a model for one call; in this book mostly divided into instruction and other context.
   prompt-injection:
     term: Prompt injection
@@ -3329,6 +3812,12 @@ terms:
     - prompt
     note: First run unchanged, then remove, then add.
     reviewed: 2026-12-29
+  property-based-testing:
+    term: Property-based testing
+    definition: Testing general statements with many generated inputs.
+    source: book:AIE:14.4.1
+    areas:
+    - ai
   protective-dns:
     term: Protective DNS
     definition: Name resolution that blocks known malicious domains and logs queries for security monitoring.
@@ -3336,6 +3825,12 @@ terms:
     areas:
     - networking
     - security
+  provenance-of-claims:
+    term: Provenance of claims
+    definition: The marking of a statement as measured, taken from a source or assumed.
+    source: book:AIE:16.2.2
+    areas:
+    - ai
   provider:
     term: Provider
     definition: The role under the AI Act of an organization that develops an AI system, or has it developed,
@@ -3459,6 +3954,12 @@ terms:
     areas:
     - ai
     - governance-compliance
+  reasoning:
+    term: Reasoning
+    definition: Intermediate text that a model produces before its answer.
+    source: book:AIE:2.1.5
+    areas:
+    - ai
   reasoning-model:
     term: Reasoning model
     definition: A model that generates intermediate steps before it answers and was trained to use them.
@@ -3648,6 +4149,12 @@ terms:
     source: book:ECS:5.4.1
     areas:
     - cloud-infrastructure
+  replacement-for-a-model:
+    term: Replacement for a model
+    definition: A simple object in tests that returns prepared answers and failures.
+    source: book:AIE:10.2.1
+    areas:
+    - ai
   replatform:
     term: Replatform
     definition: Moving an application while changing some parts to use cloud services, such as a managed database.
@@ -3743,6 +4250,12 @@ terms:
     - handover-package
     note: The decision is recorded in fields so that code can continue.
     reviewed: 2026-12-29
+  rework:
+    term: Rework
+    definition: The share of code that is changed again shortly after it was written.
+    source: book:AIE:21.2.4
+    areas:
+    - ai
   rightsizing:
     term: 'Rightsizing'
     definition: 'The adjustment of the size and type of resources to match their measured use.'
@@ -3763,6 +4276,13 @@ terms:
     not_confused_with:
     - residual-risk
     reviewed: 2026-12-28
+  risk-score-of-a-change:
+    term: Risk score of a change
+    definition: An estimate of the probability that a change will cause an incident, used to choose its
+      path.
+    source: book:AIE:20.3.7
+    areas:
+    - ai
   risk-statement:
     term: Risk statement
     definition: A description of a risk as a chain of cause, behaviour, effect and affected person.
@@ -3808,6 +4328,12 @@ terms:
       text: Half of the messages take a path that costs a tenth.
     note: An early, cheap classification by topic, risk or difficulty.
     reviewed: 2026-12-29
+  run:
+    term: Run
+    definition: One execution of an agent for one task, with its own environment and record.
+    source: book:AIE:19.5.1
+    areas:
+    - ai
   runbook:
     term: 'Runbook'
     definition: 'A documented procedure for an operational task or failure, with steps, decisions and commands.'
@@ -3815,6 +4341,12 @@ terms:
     areas:
     - cloud-infrastructure
     - architecture
+  runtime-of-an-agent:
+    term: Runtime of an agent
+    definition: The code that runs the loop, stores the state and enforces limits.
+    source: book:AIE:8.1
+    areas:
+    - ai
   safe-state:
     term: Safe state
     definition: The condition in which a system causes no harm, even if it no longer fulfils its task.
@@ -3826,6 +4358,18 @@ terms:
       text: For an assistant, a referral to a person and a stored request.
     note: Defined per function; doubts are part of normal operation for AI systems.
     reviewed: 2026-12-29
+  sampling:
+    term: Sampling
+    definition: The random choice of the next token according to calculated probabilities.
+    source: book:AIE:2.1.3
+    areas:
+    - ai
+  sandbox:
+    term: Sandbox
+    definition: An isolated environment that limits what executed code can reach.
+    source: book:AIE:8.3.2
+    areas:
+    - ai
   sase:
     term: SASE
     definition: 'Secure access service edge: wide-area connectivity and security services delivered together from the cloud; its security part is the security service edge.'
@@ -3899,6 +4443,12 @@ terms:
     source: book:CNA:3.4.2
     areas:
     - cloud-infrastructure
+  shadow:
+    term: Shadow
+    definition: A new version that receives real inputs without its output taking effect.
+    source: book:AIE:5.5.4
+    areas:
+    - ai
   shadow-ai:
     term: Shadow AI
     definition: AI tools that employees use for work without approval.
@@ -3943,6 +4493,20 @@ terms:
     - instruction
     - tool
     reviewed: 2026-12-29
+    book_definitions:
+      AIE: A described procedure that an agent loads when a task requires it.
+  slice:
+    term: Slice
+    definition: One use of an old system that is completely replaced and switched over.
+    source: book:AIE:18.4.2
+    areas:
+    - ai
+  slsa-acronym:
+    term: SLSA
+    definition: Supply-chain Levels for Software Artifacts
+    full_name: Supply-chain Levels for Software Artifacts
+    areas:
+    - ai
   smallest-sufficient-model:
     term: Smallest sufficient model
     definition: The cheapest and fastest model that meets all requirements with a margin.
@@ -3962,6 +4526,13 @@ terms:
     areas:
     - cloud-infrastructure
     - architecture
+  software-factory:
+    term: Software factory
+    definition: A system that runs coding agents on a team's queue of work, from item to pull request,
+      with human approval of plan and merge.
+    source: book:AIE:20.4.8
+    areas:
+    - ai
   solution-infrastructure-design:
     term: 'Solution infrastructure design'
     definition: 'The set of decisions on where a solution runs, how its parts connect and how it meets its quality targets.'
@@ -3989,6 +4560,12 @@ terms:
     areas:
     - cloud-infrastructure
     - governance-compliance
+  space-acronym:
+    term: SPACE
+    definition: Satisfaction, performance, activity, communication and collaboration, efficiency
+    full_name: Satisfaction, performance, activity, communication and collaboration, efficiency
+    areas:
+    - ai
   spdx-acronym:
     term: SPDX
     definition: System Package Data Exchange, a standard format for lists of software parts
@@ -3996,12 +4573,37 @@ terms:
     areas:
     - security
     - governance-compliance
+  spec-anchored:
+    term: Spec-anchored
+    definition: A level at which the specification stays in the repository and is changed together with
+      the code.
+    source: book:AIE:12.1.3
+    areas:
+    - ai
+  spec-as-source:
+    term: Spec-as-source
+    definition: A level at which people edit only the specification and the code is generated from it.
+    source: book:AIE:12.1.4
+    areas:
+    - ai
+  spec-first:
+    term: Spec-first
+    definition: A level at which a specification is written before a task and serves only this task.
+    source: book:AIE:12.1.2
+    areas:
+    - ai
   specialized-gpu-cloud:
     term: Specialized GPU cloud
     definition: A provider focused on renting accelerators, often with newer hardware or lower prices than general clouds.
     source: book:ECS:22.3.1
     areas:
     - cloud-infrastructure
+    - ai
+  specification:
+    term: Specification
+    definition: A description of intended behaviour that can be violated by an implementation.
+    source: book:AIE:12.1.1
+    areas:
     - ai
   spend-commitment:
     term: Enterprise spend commitment
@@ -4021,6 +4623,18 @@ terms:
     source: book:ECS:22.2.2
     areas:
     - cloud-infrastructure
+  sql-acronym:
+    term: SQL
+    definition: Structured Query Language
+    full_name: Structured Query Language
+    areas:
+    - ai
+  ssdf-acronym:
+    term: SSDF
+    definition: Secure Software Development Framework
+    full_name: Secure Software Development Framework
+    areas:
+    - ai
   sse-acronym:
     term: SSE
     definition: Security service edge
@@ -4034,6 +4648,12 @@ terms:
     source: book:AIG:6.3.1
     areas:
     - governance-compliance
+  stage-of-adoption:
+    term: Stage of adoption
+    definition: One of four stages, from assistants for individuals to parallel and scheduled agents.
+    source: book:AIE:23.1.1
+    areas:
+    - ai
   staged-rollout:
     term: Staged rollout
     definition: Applying a change to a few sites first and then to larger groups, with checks between stages.
@@ -4054,6 +4674,12 @@ terms:
     broader:
     - pattern
     reviewed: 2026-12-29
+  stance:
+    term: Stance
+    definition: A short set of rules, with reasons, by which engineers use AI.
+    source: book:AIE:4.2
+    areas:
+    - ai
   standard-kit:
     term: Standard kit
     definition: The defined set of hardware, software and configuration installed in every site of a kind.
@@ -4119,6 +4745,12 @@ terms:
     - degradation-level
     note: Several switches, usable at any hour by named persons without approval.
     reviewed: 2026-12-29
+  stopping-point:
+    term: Stopping point
+    definition: A situation, named in the task, in which an agent returns with a question.
+    source: book:AIE:11.3.3
+    areas:
+    - ai
   stressed-exit:
     term: Stressed exit
     definition: An exit forced by events, such as a provider failure or a sanction, carried out under time pressure.
@@ -4140,6 +4772,12 @@ terms:
     - memory
     note: Each field records origin, date and expiry.
     reviewed: 2026-12-29
+  structured-output:
+    term: Structured output
+    definition: An output of a model in a form that is defined by a schema.
+    source: book:AIE:7.1.1
+    areas:
+    - ai
   substantial-modification:
     term: Substantial modification
     definition: A change after introduction that was not planned in advance and affects compliance or the
@@ -4279,6 +4917,12 @@ terms:
     areas:
     - cloud-infrastructure
     - architecture
+  temporary-line:
+    term: Temporary line
+    definition: An instruction with a date and a condition for its removal.
+    source: book:AIE:13.6
+    areas:
+    - ai
   termination-condition:
     term: Termination condition
     definition: A rule that ends the work of an agent because it has finished, cannot go on or must not.
@@ -4311,6 +4955,12 @@ terms:
     not_confused_with:
     - acceptance-rate
     reviewed: 2026-12-29
+  time-horizon:
+    term: Time horizon
+    definition: The length of tasks, in human time, that a model solves with a stated probability.
+    source: book:AIE:2.5
+    areas:
+    - ai
   togaf-acronym:
     term: TOGAF
     definition: The Open Group Architecture Framework
@@ -4332,6 +4982,7 @@ terms:
     - ai
     - cloud-infrastructure
     book_definitions:
+      AIE: The unit of text in which models read, write and are billed.
       AIS: The unit of text that a model reads and writes and for which a provider charges.
     not_confused_with:
     - context-window
@@ -4350,6 +5001,8 @@ terms:
     - connector
     - skill
     reviewed: 2026-12-29
+    book_definitions:
+      AIE: A function that a model can propose and that code executes.
   tool-double:
     term: Tool double
     definition: A replacement for a real tool that behaves like it and has no effect outside the test.
@@ -4452,6 +5105,12 @@ terms:
     areas:
     - cloud-infrastructure
     - governance-compliance
+  unreached-branch:
+    term: Unreached branch
+    definition: A part of old code that no recording has used, treated as "not yet seen".
+    source: book:AIE:18.2.3
+    areas:
+    - ai
   uplift-model:
     term: Uplift model
     definition: A model that estimates how much a measure changes the behaviour of a person.
@@ -4520,6 +5179,18 @@ terms:
     - knowledge-graph
     note: Filters by permission, language or validity matter as much as similarity.
     reviewed: 2026-12-29
+  verification-first-development:
+    term: Verification-first development
+    definition: Deciding how a result will be proved before it is created.
+    source: book:AIE:14
+    areas:
+    - ai
+  vibe-coding:
+    term: Vibe coding
+    definition: Creating software by description without reading the code.
+    source: book:AIE:11.5.2
+    areas:
+    - ai
   virtual-desktop:
     term: Virtual desktop
     definition: 'A user''s desktop run in a data centre or cloud and streamed to any device.'
@@ -4567,6 +5238,12 @@ terms:
     areas:
     - cloud-infrastructure
     - architecture
+  wave:
+    term: Wave
+    definition: A group of teams or repositories that changes at the same time, after conditions are met.
+    source: book:AIE:20.6
+    areas:
+    - ai
   wcag-acronym:
     term: WCAG
     definition: Web Content Accessibility Guidelines

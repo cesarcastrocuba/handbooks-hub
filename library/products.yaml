@@ -54,6 +54,9 @@ products:
     licence: commercial service
     status: active
     reviewed: 2026-12-28
+    aliases:
+    - Anthropic Claude API
+    - Claude API
   cohere:
     name: Cohere
     url: https://docs.cohere.com/
@@ -2268,11 +2271,13 @@ products:
     licence: 'MIT'
     status: active
   claude-code:
-    name: 'Claude Code'
+    name: Claude Code
     url: https://www.anthropic.com/claude-code
     category: coding-agents
-    licence: 'Commercial'
+    licence: Commercial
     status: active
+    aliases:
+    - Claude Code on the web
   github-copilot-coding-agent:
     name: 'GitHub Copilot coding agent'
     url: https://docs.github.com/en/copilot/concepts/agents/coding-agent
@@ -2280,11 +2285,14 @@ products:
     licence: 'Commercial'
     status: active
   openai-codex:
-    name: 'OpenAI Codex'
+    name: OpenAI Codex
     url: https://openai.com/codex/
     category: coding-agents
-    licence: 'Commercial; CLI Apache-2.0'
+    licence: Commercial; CLI Apache-2.0
     status: active
+    aliases:
+    - Codex CLI
+    - Codex cloud
   gemini-cli:
     name: 'Gemini CLI'
     url: https://github.com/google-gemini/gemini-cli
@@ -2431,6 +2439,8 @@ products:
     category: evaluation
     licence: commercial service
     status: active
+    aliases:
+    - Microsoft Foundry evaluations
   deepeval:
     name: DeepEval
     url: https://github.com/confident-ai/deepeval
@@ -2932,4 +2942,465 @@ products:
     url: https://wandb.ai/site/weave/
     category: llm-observability
     licence: Apache-2.0 (SDK); hosted service is commercial
+    status: active
+  # AI Software Engineering market examples (AIE 2, 8, 10-13, 16, 19, 20). Licences of open-source
+  # projects read from each repository's LICENSE file on 2026-12-29; not yet reviewed by a person.
+  agent-os:
+    name: Agent OS
+    url: https://github.com/buildermethods/agent-os
+    category: coding-agent-layers
+    licence: MIT
+    status: active
+  aider:
+    name: Aider
+    url: https://github.com/Aider-AI/aider
+    category: coding-agents
+    licence: Apache-2.0
+    status: active
+  amp:
+    name: Amp
+    url: https://ampcode.com/
+    category: coding-agents
+    licence: commercial service
+    status: active
+  archify:
+    name: Archify
+    url: https://github.com/tt-a1i/archify
+    category: diagrams-as-code
+    licence: Apache-2.0
+    status: active
+  bluefin:
+    name: Bluefin
+    url: https://github.com/ublue-os/bluefin
+    category: desktop-operating-systems
+    licence: Apache-2.0
+    status: active
+  bmad-method:
+    name: BMad Method
+    url: https://github.com/bmad-code-org/BMAD-METHOD
+    category: spec-driven-tools
+    licence: MIT
+    status: active
+  braintrust:
+    name: Braintrust
+    url: https://www.braintrust.dev/
+    category: llm-observability
+    licence: commercial service
+    status: active
+  cline:
+    name: Cline
+    url: https://github.com/cline/cline
+    category: coding-agents
+    licence: Apache-2.0
+    status: active
+  conductor-build:
+    name: Conductor
+    url: https://conductor.build/
+    category: agent-desktop-apps
+    licence: proprietary
+    status: active
+  continue-dev:
+    name: Continue
+    url: https://github.com/continuedev/continue
+    category: coding-agents
+    licence: Apache-2.0
+    status: active
+  cursor:
+    name: Cursor
+    url: https://cursor.com/
+    category: coding-agents
+    licence: proprietary
+    status: active
+    aliases:
+    - Cursor CLI
+    - Cursor background agents
+  deepin:
+    name: deepin
+    url: https://www.deepin.org/
+    category: desktop-operating-systems
+    licence: GPL-3.0 (desktop environment)
+    status: active
+  deepwiki:
+    name: DeepWiki
+    url: https://deepwiki.com/
+    category: repository-context
+    licence: commercial service
+    status: active
+  deepwiki-open:
+    name: DeepWiki-Open
+    url: https://github.com/AsyncFuncAI/deepwiki-open
+    category: repository-context
+    licence: MIT
+    status: active
+  devin:
+    name: Devin
+    url: https://devin.ai/
+    category: coding-agents
+    licence: commercial service
+    status: active
+  docker:
+    name: Docker
+    url: https://www.docker.com/
+    category: container-runtime
+    licence: Apache-2.0 (Moby engine); Docker Desktop under its own terms
+    status: active
+  drawio:
+    name: draw.io
+    url: https://github.com/jgraph/drawio
+    category: diagrams-as-code
+    licence: Apache-2.0
+    status: active
+  emdash:
+    name: Emdash
+    url: https://github.com/generalaction/emdash
+    category: agent-desktop-apps
+    licence: Apache-2.0
+    status: active
+  everything-claude-code:
+    name: ECC
+    url: https://github.com/affaan-m/everything-claude-code
+    category: coding-agent-layers
+    licence: MIT
+    status: active
+    aliases:
+    - AgentShield
+  factory-ai:
+    name: Factory
+    url: https://factory.ai/
+    category: software-factory
+    licence: commercial service
+    status: active
+  fern:
+    name: Fern
+    url: https://buildwithfern.com/
+    category: documentation-platforms
+    licence: commercial service
+    status: active
+  gentle-ai:
+    name: Gentle AI
+    url: https://github.com/Gentleman-Programming/gentle-ai
+    category: coding-agent-layers
+    licence: MIT
+    status: active
+  gitbook:
+    name: GitBook
+    url: https://www.gitbook.com/
+    category: documentation-platforms
+    licence: commercial service
+    status: active
+  github-copilot:
+    name: GitHub Copilot
+    url: https://github.com/features/copilot
+    category: coding-agents
+    licence: commercial service
+    status: active
+    aliases:
+    - GitHub Copilot CLI
+    - GitHub Copilot cloud agent
+  gitingest:
+    name: Gitingest
+    url: https://github.com/coderamp-labs/gitingest
+    category: repository-context
+    licence: MIT
+    status: active
+  google-antigravity:
+    name: Google Antigravity
+    url: https://antigravity.google/
+    category: coding-agents
+    licence: proprietary
+    status: active
+    aliases:
+    - Antigravity
+    - Antigravity CLI
+  google-code-wiki:
+    name: Code Wiki
+    url: https://codewiki.google/
+    category: repository-context
+    licence: commercial service
+    status: active
+  google-jules:
+    name: Google Jules
+    url: https://jules.google/
+    category: coding-agents
+    licence: commercial service
+    status: active
+    aliases:
+    - Jules
+  goose:
+    name: Goose
+    url: https://github.com/block/goose
+    category: coding-agents
+    licence: Apache-2.0
+    status: active
+  gstack:
+    name: gstack
+    url: https://github.com/garrytan/gstack
+    category: coding-agent-layers
+    licence: MIT
+    status: active
+  harness-cosmos:
+    name: Harness Cosmos
+    url: https://www.harness.io/products/cosmos-software-factory-agent
+    category: software-factory
+    licence: commercial service
+    status: active
+  haystack:
+    name: Haystack
+    url: https://github.com/deepset-ai/haystack
+    category: llm-app-framework
+    licence: Apache-2.0
+    status: active
+  herdr:
+    name: Herdr
+    url: https://github.com/ogulcancelik/herdr
+    category: terminals-for-agents
+    licence: Apache-2.0
+    status: active
+  inspect-ai:
+    name: Inspect
+    url: https://github.com/UKGovernmentBEIS/inspect_ai
+    category: evaluation
+    licence: MIT
+    status: active
+    aliases:
+    - Inspect AI
+  jetbrains-ai-assistant:
+    name: JetBrains AI Assistant
+    url: https://www.jetbrains.com/ai/
+    category: coding-agents
+    licence: commercial service
+    status: active
+  junie:
+    name: Junie
+    url: https://www.jetbrains.com/junie/
+    category: coding-agents
+    licence: commercial service
+    status: active
+  kiro:
+    name: Kiro
+    url: https://kiro.dev/
+    category: coding-agents
+    licence: proprietary
+    status: active
+    aliases:
+    - Kiro CLI
+  langchain:
+    name: LangChain
+    url: https://github.com/langchain-ai/langchain
+    category: llm-app-framework
+    licence: MIT
+    status: active
+  langchain4j:
+    name: LangChain4j
+    url: https://github.com/langchain4j/langchain4j
+    category: llm-app-framework
+    licence: Apache-2.0
+    status: active
+  llamaindex:
+    name: LlamaIndex
+    url: https://github.com/run-llama/llama_index
+    category: llm-app-framework
+    licence: MIT
+    status: active
+  macos:
+    name: macOS
+    url: https://www.apple.com/macos/
+    category: desktop-operating-systems
+    licence: proprietary
+    status: active
+  mastra:
+    name: Mastra Factory
+    url: https://github.com/mastra-ai/mastra
+    category: software-factory
+    licence: Apache-2.0 core; ee/ directories under an enterprise licence
+    status: active
+    aliases:
+    - Mastra
+  mermaid:
+    name: Mermaid
+    url: https://github.com/mermaid-js/mermaid
+    category: diagrams-as-code
+    licence: MIT
+    status: active
+  mintlify:
+    name: Mintlify
+    url: https://www.mintlify.com/
+    category: documentation-platforms
+    licence: commercial service
+    status: active
+  omarchy:
+    name: Omarchy
+    url: https://github.com/basecamp/omarchy
+    category: desktop-operating-systems
+    licence: MIT
+    status: active
+  openai-evals:
+    name: OpenAI Evals
+    url: https://github.com/openai/evals
+    category: evaluation
+    licence: MIT
+    status: active
+  opencode:
+    name: OpenCode
+    url: https://github.com/sst/opencode
+    category: coding-agents
+    licence: MIT
+    status: active
+  openhands:
+    name: OpenHands
+    url: https://github.com/All-Hands-AI/OpenHands
+    category: coding-agents
+    licence: MIT
+    status: active
+  openspec:
+    name: OpenSpec
+    url: https://github.com/Fission-AI/OpenSpec
+    category: spec-driven-tools
+    licence: MIT
+    status: active
+  orca-stably:
+    name: Orca
+    url: https://github.com/stablyai/orca
+    category: agent-desktop-apps
+    licence: MIT
+    status: active
+  paradev:
+    name: Paradev
+    url: https://github.com/ParadevAI/Paradev
+    category: agent-desktop-apps
+    licence: MIT
+    status: active
+    aliases:
+    - Superset
+  podman:
+    name: Podman
+    url: https://github.com/containers/podman
+    category: container-runtime
+    licence: Apache-2.0
+    status: active
+  pydantic-ai:
+    name: Pydantic AI
+    url: https://github.com/pydantic/pydantic-ai
+    category: llm-app-framework
+    licence: MIT
+    status: active
+  readme-com:
+    name: ReadMe
+    url: https://readme.com/
+    category: documentation-platforms
+    licence: commercial service
+    status: active
+  repomix:
+    name: Repomix
+    url: https://github.com/yamadashy/repomix
+    category: repository-context
+    licence: MIT
+    status: active
+  roo-code:
+    name: Roo Code
+    url: https://github.com/RooCodeInc/Roo-Code
+    category: coding-agents
+    licence: Apache-2.0
+    status: active
+  ruler:
+    name: Ruler
+    url: https://github.com/intellectronica/ruler
+    category: agent-configuration
+    licence: MIT
+    status: active
+  rulesync:
+    name: Rulesync
+    url: https://github.com/dyoshikawa/rulesync
+    category: agent-configuration
+    licence: MIT
+    status: active
+  smolagents:
+    name: smolagents
+    url: https://github.com/huggingface/smolagents
+    category: llm-app-framework
+    licence: Apache-2.0
+    status: active
+  spec-kit:
+    name: Spec Kit
+    url: https://github.com/github/spec-kit
+    category: spec-driven-tools
+    licence: MIT
+    status: active
+  spring-ai:
+    name: Spring AI
+    url: https://github.com/spring-projects/spring-ai
+    category: llm-app-framework
+    licence: Apache-2.0
+    status: active
+  superclaude:
+    name: SuperClaude
+    url: https://github.com/SuperClaude-Org/SuperClaude_Framework
+    category: coding-agent-layers
+    licence: MIT
+    status: active
+    aliases:
+    - SuperClaude Framework
+  superpowers:
+    name: Superpowers
+    url: https://github.com/obra/superpowers
+    category: coding-agent-layers
+    licence: MIT
+    status: active
+  tessl:
+    name: Tessl
+    url: https://tessl.io/
+    category: spec-driven-tools
+    licence: commercial service
+    status: active
+  tmux:
+    name: tmux
+    url: https://github.com/tmux/tmux
+    category: terminals-for-agents
+    licence: ISC
+    status: active
+  vercel-ai-sdk:
+    name: Vercel AI SDK
+    url: https://github.com/vercel/ai
+    category: llm-app-framework
+    licence: Apache-2.0
+    status: active
+    aliases:
+    - AI SDK
+  vercel-skills:
+    name: skills (Vercel Labs)
+    url: https://github.com/vercel-labs/skills
+    category: agent-configuration
+    licence: MIT
+    status: active
+  warp:
+    name: Warp
+    url: https://github.com/warpdotdev/Warp
+    category: terminals-for-agents
+    licence: AGPL-3.0 client; MIT UI framework
+    status: active
+    aliases:
+    - Warp Factories
+  windows-11:
+    name: Windows 11
+    url: https://www.microsoft.com/windows/
+    category: desktop-operating-systems
+    licence: proprietary
+    status: active
+  windsurf:
+    name: Windsurf
+    url: https://windsurf.com/
+    category: coding-agents
+    licence: proprietary
+    status: active
+  zed:
+    name: Zed
+    url: https://github.com/zed-industries/zed
+    category: coding-agents
+    licence: GPL-3.0, AGPL-3.0 and Apache-2.0 by component
+    status: active
+  zellij:
+    name: Zellij
+    url: https://github.com/zellij-org/zellij
+    category: terminals-for-agents
+    licence: MIT
     status: active
