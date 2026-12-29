@@ -1474,6 +1474,7 @@ products:
     status: active
     aliases:
     - Google Cloud Backup and DR Service
+    - Google Cloud Backup and DR
   velero:
     name: 'Velero'
     url: https://velero.io/
@@ -1630,6 +1631,7 @@ products:
     status: active
     aliases:
     - Google Cloud Key Management Service
+    - Google Cloud Key Management
   aws-secrets-manager:
     name: 'AWS Secrets Manager'
     url: https://aws.amazon.com/secrets-manager/
@@ -2513,6 +2515,7 @@ products:
     aliases:
     - Vector Search
     - Vector Search in Google Cloud
+    - Vector Search in Gemini Enterprise Agent Platform
   azure-ai-search:
     name: Azure AI Search
     url: https://learn.microsoft.com/azure/search/
@@ -5990,6 +5993,8 @@ products:
     category: data-integration
     licence: connectors MIT and platform ELv2
     status: active
+    aliases:
+    - Airbyte Cloud
   algolia:
     name: Algolia
     url: https://www.algolia.com/
@@ -6234,6 +6239,8 @@ products:
     category: llm-observability
     licence: proprietary service
     status: active
+    aliases:
+    - Arize
   astronomer:
     name: Astronomer
     url: https://www.astronomer.io/
@@ -6452,6 +6459,8 @@ products:
     category: workflow-engines
     licence: Apache-2.0
     status: active
+    aliases:
+    - Dagster+
   data-contract-cli:
     name: Data Contract CLI
     url: https://cli.datacontract.com/
@@ -6676,6 +6685,8 @@ products:
     category: data-transformation
     licence: proprietary cloud service
     status: active
+    aliases:
+    - Dataform
   google-cloud-datastream:
     name: Google Cloud Datastream
     url: https://cloud.google.com/datastream
@@ -7206,6 +7217,8 @@ products:
     category: workflow-engines
     licence: Apache-2.0 open source and commercial cloud
     status: active
+    aliases:
+    - Prefect Cloud
   presto:
     name: Presto
     url: https://prestodb.io/
@@ -7589,4 +7602,280 @@ products:
     url: https://zodb.org/
     category: databases
     licence: ZPL-2.1
+    status: active
+  adobe-real-time-cdp:
+    name: Adobe Real-Time CDP
+    url: https://business.adobe.com/products/real-time-customer-data-platform/rtcdp.html
+    category: customer-data-platforms
+    licence: proprietary service
+    status: active
+  alembic:
+    name: Alembic
+    url: https://alembic.sqlalchemy.org/
+    category: schema-migration
+    licence: MIT
+    status: active
+  amazon-s3-tables:
+    name: Amazon S3 Tables
+    url: https://aws.amazon.com/s3/features/tables/
+    category: table-catalogs
+    licence: proprietary cloud service
+    status: active
+  apache-atlas:
+    name: Apache Atlas
+    url: https://atlas.apache.org/
+    category: data-catalogs
+    licence: Apache-2.0
+    status: active
+  apache-pinot:
+    name: Apache Pinot
+    url: https://pinot.apache.org/
+    category: databases
+    licence: Apache-2.0
+    status: active
+  apache-tika:
+    name: Apache Tika
+    url: https://tika.apache.org/
+    category: document-extraction
+    licence: Apache-2.0
+    status: active
+  argo-workflows:
+    name: Argo Workflows
+    url: https://argoproj.github.io/workflows/
+    category: workflow-engines
+    licence: Apache-2.0
+    status: active
+  atlas-schema:
+    name: Atlas
+    url: https://atlasgo.io/
+    category: schema-migration
+    licence: Apache-2.0 open source and commercial cloud
+    status: active
+    aliases:
+    - Ariga Atlas
+  automatedv:
+    name: AutomateDV
+    url: https://automate-dv.readthedocs.io/
+    category: data-transformation
+    licence: Apache-2.0
+    status: active
+  aws-encryption-sdk:
+    name: AWS Encryption SDK
+    url: https://docs.aws.amazon.com/encryption-sdk/latest/developer-guide/introduction.html
+    category: encryption-libraries
+    licence: Apache-2.0
+    status: active
+  azure-machine-learning:
+    name: Azure Machine Learning
+    url: https://azure.microsoft.com/products/machine-learning/
+    category: ml-platforms
+    licence: proprietary cloud service
+    status: active
+  bge-reranker:
+    name: BGE reranker
+    url: https://github.com/FlagOpen/FlagEmbedding
+    category: rerankers
+    licence: MIT
+    status: active
+  census:
+    name: Census
+    url: https://www.getcensus.com/
+    category: reverse-etl
+    licence: proprietary service
+    status: active
+  chroma:
+    name: Chroma
+    url: https://www.trychroma.com/
+    category: vector-search
+    licence: Apache-2.0 open source and commercial cloud
+    status: active
+  coalesce:
+    name: Coalesce
+    url: https://coalesce.io/
+    category: data-transformation
+    licence: proprietary service
+    status: active
+  cohere-rerank:
+    name: Cohere Rerank
+    url: https://cohere.com/rerank
+    category: rerankers
+    licence: proprietary service
+    status: active
+  confluent-schema-registry:
+    name: Confluent Schema Registry
+    url: https://docs.confluent.io/platform/current/schema-registry/index.html
+    category: schema-registries
+    licence: Confluent Community License and commercial
+    status: active
+  datavault4dbt:
+    name: datavault4dbt
+    url: https://github.com/ScalefreeCOM/datavault4dbt
+    category: data-transformation
+    licence: Apache-2.0
+    status: active
+  deequ:
+    name: Deequ
+    url: https://github.com/awslabs/deequ
+    category: data-quality
+    licence: Apache-2.0
+    status: active
+  django-migrations:
+    name: Django migrations
+    url: https://docs.djangoproject.com/en/stable/topics/migrations/
+    category: schema-migration
+    licence: BSD-3-Clause
+    status: active
+  entity-framework-core:
+    name: Entity Framework Core
+    url: https://learn.microsoft.com/ef/core/
+    category: schema-migration
+    licence: MIT
+    status: active
+  evidently:
+    name: Evidently
+    url: https://www.evidentlyai.com/
+    category: model-monitoring
+    licence: Apache-2.0 open source and commercial cloud
+    status: active
+  fiddler:
+    name: Fiddler
+    url: https://www.fiddler.ai/
+    category: model-monitoring
+    licence: proprietary service
+    status: active
+  google-cloud-data-fusion:
+    name: Google Cloud Data Fusion
+    url: https://cloud.google.com/data-fusion
+    category: data-integration
+    licence: proprietary cloud service
+    status: active
+  google-tink:
+    name: Google Tink
+    url: https://developers.google.com/tink
+    category: encryption-libraries
+    licence: Apache-2.0
+    status: active
+    aliases:
+    - Tink
+  hightouch:
+    name: Hightouch
+    url: https://hightouch.com/
+    category: reverse-etl
+    licence: proprietary service
+    status: active
+  kafka-connect:
+    name: Kafka Connect
+    url: https://kafka.apache.org/documentation/#connect
+    category: data-integration
+    licence: Apache-2.0
+    status: active
+  lakeflow-spark-declarative-pipelines:
+    name: Lakeflow Spark Declarative Pipelines
+    url: https://docs.databricks.com/aws/en/ldp/
+    category: data-transformation
+    licence: proprietary cloud service
+    status: active
+  libsodium:
+    name: libsodium
+    url: https://libsodium.org/
+    category: encryption-libraries
+    licence: ISC
+    status: active
+  nannyml:
+    name: NannyML
+    url: https://www.nannyml.com/
+    category: model-monitoring
+    licence: Apache-2.0
+    status: active
+  pandera:
+    name: Pandera
+    url: https://pandera.readthedocs.io/
+    category: data-quality
+    licence: MIT
+    status: active
+  percona-xtrabackup:
+    name: Percona XtraBackup
+    url: https://www.percona.com/mysql/software/percona-xtrabackup
+    category: backup-and-recovery
+    licence: GPL-2.0
+    status: active
+  pgpool-ii:
+    name: Pgpool-II
+    url: https://www.pgpool.net/
+    category: connection-poolers
+    licence: PostgreSQL licence
+    status: active
+  planetscale:
+    name: PlanetScale
+    url: https://planetscale.com/
+    category: databases
+    licence: proprietary service
+    status: active
+  oracle-rman:
+    name: Oracle Recovery Manager
+    url: https://docs.oracle.com/en/database/oracle/oracle-database/23/bradv/
+    category: backup-and-recovery
+    licence: proprietary
+    status: active
+    aliases:
+    - RMAN
+  rudderstack:
+    name: RudderStack
+    url: https://www.rudderstack.com/
+    category: customer-data-platforms
+    licence: Elastic License 2.0 core and commercial cloud
+    status: active
+  salesforce-data-360:
+    name: Salesforce Data 360
+    url: https://www.salesforce.com/data/
+    category: customer-data-platforms
+    licence: proprietary service
+    status: active
+  spacy:
+    name: spaCy
+    url: https://spacy.io/
+    category: nlp-libraries
+    licence: MIT
+    status: active
+  splunk-observability:
+    name: Splunk Observability
+    url: https://www.splunk.com/en_us/products/observability.html
+    category: observability
+    licence: proprietary service
+    status: active
+  superannotate:
+    name: SuperAnnotate
+    url: https://www.superannotate.com/
+    category: data-labelling
+    licence: proprietary service
+    status: active
+  synthpop:
+    name: Synthpop
+    url: https://www.synthpop.org.uk/
+    category: synthetic-data
+    licence: GPL-2.0
+    status: active
+  twilio-segment:
+    name: Twilio Segment
+    url: https://segment.com/
+    category: customer-data-platforms
+    licence: proprietary service
+    status: active
+  vaultspeed:
+    name: VaultSpeed
+    url: https://vaultspeed.com/
+    category: data-transformation
+    licence: proprietary service
+    status: active
+  wherescape:
+    name: WhereScape
+    url: https://www.wherescape.com/
+    category: data-transformation
+    licence: proprietary
+    status: active
+  xata:
+    name: Xata
+    url: https://xata.io/
+    category: databases
+    licence: proprietary service
     status: active

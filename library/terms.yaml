@@ -401,6 +401,19 @@ terms:
     reviewed: 2026-12-29
     book_definitions:
       SW: A component that translates between an external technology or interface and a port of the application.
+  adaptive-query-execution:
+    term: Adaptive query execution
+    definition: Re-planning of a distributed query between stages from measured sizes.
+    source: book:DE:7.2.5
+    areas:
+    - data
+    note: Re-plans a job at stage boundaries from real sizes, splitting skewed partitions and switching
+      join strategies.
+    example:
+      source: book:DE:7.2
+      text: A daily job that sometimes took three hours ran in about one hour every day once adaptive execution,
+        disabled by an old template, was turned on.
+    reviewed: 2026-12-29
   add:
     term: ADD
     definition: 'Attribute-driven design: an iterative method that selects the quality attribute which most
@@ -1241,6 +1254,14 @@ terms:
       text: Two competitors buy the same licence; a year later one delivers better and the other has the
         same problems at higher speed.
     reviewed: 2026-12-29
+  analytics-engineer:
+    term: Analytics engineer
+    definition: A person who turns raw data into tested, documented models for analysis.
+    source: book:DE:1.4.2
+    areas:
+    - data
+    note: Sits between data engineering and analysis, writing tested SQL models for consumers.
+    reviewed: 2026-12-29
   ann-acronym:
     term: ANN
     definition: Approximate nearest neighbour search
@@ -1295,6 +1316,8 @@ terms:
     - ueba
     note: Finds what is unusual, not what is malicious; it needs context to keep precision.
     reviewed: 2026-12-29
+    book_definitions:
+      DE: Automatic detection of values, volumes or distributions that depart from a baseline.
   anonymization:
     term: Anonymization
     definition: Processing that aims to make re-identification impossible.
@@ -1680,6 +1703,12 @@ terms:
       text: The reference retailer started its process map from the APQC retail PCF.
     note: A reference model to start from and adapt, not a target structure to copy.
     reviewed: 2026-12-29
+  aqe-acronym:
+    term: AQE
+    definition: Adaptive query execution
+    full_name: Adaptive query execution
+    areas:
+    - data
   arc42:
     term: arc42
     definition: A pragmatic, freely available template for documenting software architecture in twelve sections.
@@ -2031,6 +2060,16 @@ terms:
     - atam
     note: Reviews an incomplete design by having its future users try it on real tasks.
     reviewed: 2026-12-29
+  arrival-time:
+    term: Arrival time
+    definition: The time at which the platform received a record.
+    source: book:DE:5.4.4
+    areas:
+    - data
+    note: Differs from event time; incremental loads must allow for data that arrives late.
+    not_confused_with:
+    - event-time
+    reviewed: 2026-12-29
   artefact-attestation:
     term: Attestation (artefact)
     definition: A signed statement about a software artefact, such as its provenance, SBOM or test results.
@@ -2125,6 +2164,16 @@ terms:
       text: The data office repeated the assessment after two years with the same model and two of the same
         assessors.
     note: Repeating the same model with the same assessors makes progress comparable over time.
+    reviewed: 2026-12-29
+  asset-centric-orchestration:
+    term: Asset-centric orchestration
+    definition: Orchestration that schedules data sets and their freshness rather than tasks.
+    source: book:DE:9.1.4
+    areas:
+    - data
+    note: Schedules the data sets to produce and derives tasks from them, rather than the reverse.
+    broader:
+    - directed-acyclic-graph
     reviewed: 2026-12-29
   assume-breach:
     term: Assume breach
@@ -2580,6 +2629,18 @@ terms:
       text: A BFF for the web checkout and the store back-office web application.
     note: A security pattern for browser applications; not only an API tailored to one client.
     reviewed: 2026-12-29
+  backfill:
+    term: Backfill
+    definition: A run that processes past intervals, for a new pipeline or after a fix.
+    source: book:DE:9.3.4
+    areas:
+    - data
+    note: Runs past intervals with limited concurrency so that sources and consumers are not overloaded.
+    example:
+      source: book:DE:9.3
+      text: 'A new margin model needed 18 months of history: 78 weekly intervals, eight at a time, during
+        three weekends.'
+    reviewed: 2026-12-29
   background-agent:
     term: Background agent
     definition: An agent that starts by schedule or event and works without a waiting person.
@@ -2615,6 +2676,8 @@ terms:
     note: A slow consumer signals or forces the producer to slow down, rather than letting queues grow without
       limit.
     reviewed: 2026-12-29
+    book_definitions:
+      DE: A signal that slows producers when consumers cannot keep up.
   backup-policy:
     term: Backup Policy
     definition: A backup policy states which data is backed up, how often, in how many copies, where, for
@@ -2705,6 +2768,19 @@ terms:
     areas:
     - architecture
     note: Still the right answer for scheduled bulk exchanges; it needs completeness checks and replay rules.
+    reviewed: 2026-12-29
+  batch-processing:
+    term: Batch processing
+    definition: Processing of a bounded set of records in one run.
+    source: book:DE:1.2.1
+    areas:
+    - data
+    not_confused_with:
+    - micro-batch
+    example:
+      source: book:DE:1.2
+      text: Buyers changed orders twice a day, so an hourly micro-batch replaced a streaming pipeline that
+        would have taken four months.
     reviewed: 2026-12-29
   bcbs-acronym:
     term: BCBS
@@ -2865,6 +2941,17 @@ terms:
     - data
     note: Special category data under the GDPR when processed to identify a person uniquely.
     reviewed: 2026-12-29
+  bitemporal-data:
+    term: Bitemporal data
+    definition: Data that records both valid time and transaction time.
+    source: book:DE:4.2.5
+    areas:
+    - data
+    note: Records valid time and transaction time, so that the past can be shown as it was and as it was
+      known.
+    not_confused_with:
+    - slowly-changing-dimension
+    reviewed: 2026-12-29
   bizbok-acronym:
     term: BIZBOK
     definition: Business Architecture Body of Knowledge
@@ -2915,12 +3002,26 @@ terms:
     note: Performance is bought as IOPS and throughput, often with burst limits that run out under steady
       load.
     reviewed: 2026-12-29
+  blue-green-re-indexing:
+    term: Blue-green re-indexing
+    definition: Building a new index beside the old one and switching readers in one step.
+    source: book:DE:22.3.2
+    areas:
+    - data
+    note: Builds the new index beside the old one and switches an alias, so that rollback is a switch back.
+    example:
+      source: book:DE:22.3
+      text: The retailer re-embedded 240,000 product variants into a new index over a weekend, with dual
+        writes, and dropped the old index after a two-week rollback period.
+    reviewed: 2026-12-29
   bm25-acronym:
     term: BM25
     definition: A formula for ranking texts by the terms of a question
     full_name: A formula for ranking texts by the terms of a question
     areas:
     - data
+    book_definitions:
+      DE: Best Matching 25, a keyword ranking function
   bola:
     term: BOLA
     definition: 'Broken object-level authorization: an API returns or changes objects the caller is not
@@ -3099,6 +3200,16 @@ terms:
     - silo-model
     note: Most SaaS products end up here, sharing compute while dedicating data or stamps to regulated tenants.
     reviewed: 2026-12-29
+  bridge-table:
+    term: Bridge table
+    definition: In dimensional modeling, a table that links one fact row to several members of a dimension,
+      with weights; in a Data Vault, a table that pre-joins hubs and links for faster queries.
+    source: book:DE:4.1.2
+    areas:
+    - data
+    note: Resolves many-to-many relationships between a fact and a dimension, with weights where amounts
+      must not double.
+    reviewed: 2026-12-29
   bring-your-own-licence:
     term: Bring your own licence
     definition: The use, on cloud infrastructure, of software licences the enterprise already owns.
@@ -3106,6 +3217,16 @@ terms:
     areas:
     - cloud-infrastructure
     - governance-compliance
+  broadcast-join:
+    term: Broadcast join
+    definition: A join that copies a small table to every worker instead of shuffling both sides.
+    source: book:DE:7.3.3
+    areas:
+    - data
+    note: Copies the small side to every worker, which removes the shuffle of the large side.
+    not_confused_with:
+    - shuffle
+    reviewed: 2026-12-29
   broker-for-credentials:
     term: Broker for credentials
     definition: An intermediary that adds a credential to a request, so that the agent never sees it.
@@ -3335,6 +3456,20 @@ terms:
       text: The retailer's first glossary held 40 disputed terms; after a year it held 310 approved terms,
         with 85 critical data elements linked to lakehouse columns.
     note: Starts with disputed terms and grows; terms are linked to the columns that hold them.
+    reviewed: 2026-12-29
+  business-key:
+    term: Business key
+    definition: The identifier of an entity as the business knows it.
+    source: book:DE:4.3.3
+    areas:
+    - data
+    note: The key the business uses; surrogate keys are generated beside it, not instead of it.
+    not_confused_with:
+    - surrogate-key
+    example:
+      source: book:DE:4.3
+      text: The retailer keyed its customer hub by loyalty number and matched accounts without one on normalized
+        e-mail as an attribute, never as the key.
     reviewed: 2026-12-29
   business-lineage:
     term: Business Lineage
@@ -3782,6 +3917,8 @@ terms:
     note: Gives every engine one view of table metadata and access; without it, open formats are files without
       shared control.
     reviewed: 2026-12-29
+    book_definitions:
+      DE: The service that records where each table's current metadata is and who may use it.
   cbam:
     term: CBAM
     definition: 'Cost Benefit Analysis Method: an SEI method that ranks architectural strategies by benefit
@@ -3817,6 +3954,7 @@ terms:
       intended events instead.
     reviewed: 2026-12-29
     book_definitions:
+      DE: Change data capture
       DA: Change data capture
       SW: 'Change data capture: reading committed changes from a database''s log to publish them elsewhere.'
   cell-based-architecture:
@@ -3934,6 +4072,7 @@ terms:
     - data
     - cloud-infrastructure
     book_definitions:
+      DE: Reading the changes of a source database as a stream of inserts, updates and deletes.
       DA: Reading changes from a database's log and publishing them as events.
   change-feed:
     term: Change feed
@@ -4038,6 +4177,8 @@ terms:
     not_confused_with:
     - durable-execution
     reviewed: 2026-12-29
+    book_definitions:
+      DE: A consistent snapshot of a stream job's state and positions, used to recover.
   children-s-data:
     term: Children's Data
     definition: Children's data is personal data about people below the age set by law for special protection.
@@ -4070,6 +4211,8 @@ terms:
     note: Chunk size and boundaries decide what a retrieved passage can answer; each chunk keeps the permissions
       of its document.
     reviewed: 2026-12-29
+    book_definitions:
+      DE: A passage of a document stored and retrieved as one unit for retrieval.
   chunking:
     term: Chunking
     definition: The division of a document into passages that are embedded, found and shown to the model
@@ -4127,6 +4270,7 @@ terms:
     - model-fallback
     reviewed: 2026-12-29
     book_definitions:
+      DE: A check that stops publication when data fails a critical rule.
       SW: A mechanism that stops calls to a failing dependency for a period and fails fast instead.
       SA: A runtime control that stops calls to a failing dependency for a period, so callers fail fast instead
         of exhausting their own capacity.
@@ -4450,6 +4594,29 @@ terms:
     - row-level-security
     note: Often driven by classification tags propagated through lineage rather than by grants on each column.
     reviewed: 2026-12-29
+  column-lineage:
+    term: Column lineage
+    definition: Lineage that records which input columns produce each output column.
+    source: book:DE:14.4
+    areas:
+    - data
+    note: Follows each column through transformations, which narrows impact analysis and personal-data tracing.
+    example:
+      source: book:DE:14.4
+      text: Table lineage showed 140 downstream tables for a product code change; column lineage showed
+        that only 52 used the code itself.
+    reviewed: 2026-12-29
+  column-oriented-layout:
+    term: Column-oriented layout
+    definition: Storage that keeps the values of each column together.
+    source: book:DE:2.1.2
+    areas:
+    - data
+    example:
+      source: book:DE:2.1
+      text: Rewritten from JSON Lines to Parquet, a monthly margin query read 22 instead of 410 gigabytes,
+        because it touched 7 of 58 columns.
+    reviewed: 2026-12-29
   columnar-storage:
     term: Columnar storage
     definition: Storage that keeps values of one column together, which speeds scans.
@@ -4569,6 +4736,19 @@ terms:
     areas:
     - architecture
     note: Additive changes keep compatibility; removing or renaming a field breaks it.
+    reviewed: 2026-12-29
+  compatibility-rule:
+    term: Compatibility rule
+    definition: A rule that says which schema changes old readers or writers survive.
+    source: book:DE:2.5.2
+    areas:
+    - data
+    note: Backward, forward or full; the registry rejects schemas that break the chosen rule before they
+      are published.
+    example:
+      source: book:DE:2.5
+      text: Renaming a returns field failed the registry's backward check because the new field had no default;
+        adding it with a default broke nothing.
     reviewed: 2026-12-29
   compensating-action:
     term: Compensating action
@@ -4813,6 +4993,17 @@ terms:
     areas:
     - cloud-infrastructure
     - governance-compliance
+  conformed-dimension:
+    term: Conformed dimension
+    definition: A dimension with the same keys and meaning in several fact tables.
+    source: book:DE:4.1.6
+    areas:
+    - data
+    example:
+      source: book:DE:4.1
+      text: The retailer's bus matrix showed two product dimensions that disagreed on the category of about
+        9,000 variants; merchandising became owner of one.
+    reviewed: 2026-12-29
   conformity-assessment:
     term: Conformity assessment
     definition: The procedure that shows whether a high-risk system meets the requirements of the AI Act
@@ -4832,6 +5023,17 @@ terms:
       text: An integer status where 3 meant confirmed was connascence of meaning across services; the enumerated
         value CONFIRMED reduced it to connascence of name.
     note: A vocabulary for kinds of coupling; weaker forms and shorter distances are better.
+    reviewed: 2026-12-29
+  connection-pool:
+    term: Connection pool
+    definition: A set of open database connections that a process reuses.
+    source: book:DE:3.1.2
+    areas:
+    - data
+    example:
+      source: book:DE:3.1
+      text: An extraction with 64 parallel connections exhausted the loyalty database; a pool of six against
+        a replica ran 20 % slower and left the primary alone.
     reviewed: 2026-12-29
   connector:
     term: Connector
@@ -4921,6 +5123,26 @@ terms:
       text: The web BFF publishes contracts for the six response fields it reads, so a rename of a field
         no consumer reads passes verification.
     note: Consumers state what they use and the provider verifies against every contract before release.
+    reviewed: 2026-12-29
+  consumer-driven-contract-test:
+    term: Consumer-driven contract test
+    definition: A test written from a consumer's needs and run against the producer.
+    source: book:DE:12.2.4
+    areas:
+    - data
+    note: Runs the consumer's expectations in the producer's build, so a breaking change fails before release.
+    example:
+      source: book:DE:12.2
+      text: Contract checks in the order pipeline's build blocked four merges in the first month, two of
+        them real breaks for finance and carrier reports.
+    reviewed: 2026-12-29
+  consumer-group:
+    term: Consumer group
+    definition: A set of consumers that share the partitions of a topic.
+    source: book:DE:8.1.4
+    areas:
+    - data
+    note: Shares the partitions of a topic among its members; each group keeps its own offsets.
     reviewed: 2026-12-29
   container-orchestrator:
     term: Container orchestrator
@@ -5162,6 +5384,21 @@ terms:
     - chunking
     note: Adds what a passage loses when it is cut out of its document.
     reviewed: 2026-12-29
+  contextual-header:
+    term: Contextual header
+    definition: Text added to a chunk that names the document and section it comes from.
+    source: book:DE:21.2.3
+    areas:
+    - data
+    note: Adds document title and section path to each chunk before embedding, so that the chunk carries
+      its context.
+    broader:
+    - chunk
+    example:
+      source: book:DE:21.2
+      text: Structure-aware chunks reached a recall at 10 of 0.71; with contextual headers they reached
+        0.77.
+    reviewed: 2026-12-29
   continuous-control-monitoring:
     term: Continuous control monitoring
     definition: Automated, frequent testing of controls against their full population, replacing periodic
@@ -5346,6 +5583,16 @@ terms:
       source: book:SSD:21.2.1
       text: Acknowledgement within two working days, triage within ten, and a default disclosure deadline
         of 90 days.
+    reviewed: 2026-12-29
+  copy-on-write:
+    term: Copy-on-write
+    definition: A table write strategy that rewrites whole files when rows change.
+    source: book:DE:10.1.4
+    areas:
+    - data
+    note: Rewrites affected files at write time, so reads stay fast and writes cost more.
+    not_confused_with:
+    - merge-on-read
     reviewed: 2026-12-29
   core-domain:
     term: Core domain
@@ -5620,6 +5867,7 @@ terms:
     not_confused_with:
     - cryptographic-inventory
     book_definitions:
+      DE: The ability to change cryptographic algorithms by configuration instead of rewriting code.
       DA: The ability to change algorithms and keys in data systems without redesigning them.
   crypto-shredding:
     term: Crypto-shredding
@@ -5914,6 +6162,12 @@ terms:
         one generator.
     note: Standardized as ECMA-424; one of the two common SBOM formats beside SPDX.
     reviewed: 2026-12-29
+  dag-acronym:
+    term: DAG
+    definition: Directed acyclic graph
+    full_name: Directed acyclic graph
+    areas:
+    - data
   dama-acronym:
     term: DAMA
     definition: Data Management Association International
@@ -6145,6 +6399,7 @@ terms:
     areas:
     - data
     book_definitions:
+      DE: An agreement in code on schema, meaning, quality and service levels of a data set.
       DA: An agreement on schema, meaning and guarantees between a producer and its consumers.
       SA: The versioned agreement between a data owner and its consumers covering schema, meaning, quality,
         freshness, permitted use and compatibility.
@@ -6199,6 +6454,18 @@ terms:
     reviewed: 2026-12-29
     book_definitions:
       EA: A grouping of related data with a single accountable owner, usually aligned with a business domain.
+  data-drift:
+    term: Data drift
+    definition: A change in the distribution of input data of a model.
+    source: book:DE:20.5.2
+    areas:
+    - data
+    note: Watched per segment as well as overall, since a local shift can hide in averages.
+    example:
+      source: book:DE:20.5
+      text: Bakery forecast error rose from 22 % to 31 % only in stores near a new competitor; a feature
+        for competitor openings brought it back to 24 %.
+    reviewed: 2026-12-29
   data-duplication:
     term: Data Duplication
     definition: Data duplication is the existence of multiple copies of the same data beyond those needed
@@ -6314,6 +6581,15 @@ terms:
     areas:
     - data
     - cloud-infrastructure
+  data-interval:
+    term: Data interval
+    definition: The period of data that one run of a pipeline processes.
+    source: book:DE:9.1.2
+    areas:
+    - data
+    note: The period a run is responsible for, passed as a parameter, so reruns and backfills process the
+      same data.
+    reviewed: 2026-12-29
   data-lake:
     term: Data lake
     definition: Storage of raw and prepared files in open formats for many uses.
@@ -6602,6 +6878,7 @@ terms:
     areas:
     - data
     book_definitions:
+      DE: A data set offered to consumers with an owner, contract, documentation and support.
       DA: A data set with an owner, a contract, guarantees and consumers.
       EA: A data set published by a domain for others to use, with an owner, a contract, documentation and service
         levels.
@@ -6613,6 +6890,17 @@ terms:
     areas:
     - data
     note: Answers to consumers of the product as well as to the domain's data owner.
+    reviewed: 2026-12-29
+  data-product-port:
+    term: Port
+    definition: The way consumers read from or producers write to a data product.
+    source: book:DE:13.2
+    areas:
+    - data
+    example:
+      source: book:DE:13.2
+      text: The customer product added a stream port for preference changes and an API port for lookups,
+        and three drifting exports were retired.
     reviewed: 2026-12-29
   data-provenance:
     term: Data Provenance
@@ -6669,9 +6957,18 @@ terms:
     source: book:SA:9.3.6; 10.4.4
     areas:
     - architecture
-    note: Compares an authority with its copies and repairs divergence; it catches what retries and idempotency
-      miss.
+    note: Compares counts or totals between source and target after each load.
     reviewed: 2026-12-29
+    example:
+      source: book:DE:11.4
+      text: After a replay doubled loyalty points, the pipeline compared total points issued with the loyalty
+        system before publishing.
+  data-reconciliation:
+    term: Reconciliation
+    definition: Comparing counts or totals between a source and a target.
+    source: book:DE:5.5.5
+    areas:
+    - data
   data-residency:
     term: Data residency
     definition: The location where data is stored and processed.
@@ -6877,6 +7174,17 @@ terms:
         copies of an extract with people who had asked for erasure.
     note: The usual cause is missing ownership, catalog and lifecycle, not the storage technology.
     reviewed: 2026-12-29
+  data-test:
+    term: Data test
+    definition: A check on the content of data at run time.
+    source: book:DE:11.1.4
+    areas:
+    - data
+    example:
+      source: book:DE:11.1
+      text: The retailer moved 140 end-of-pipeline checks next to their causes, such as no null or zero
+        currency rate on arrival, and kept 85.
+    reviewed: 2026-12-29
   data-transfer-charge:
     term: 'Data transfer charge'
     definition: 'A fee for moving data between zones, regions, providers or the internet.'
@@ -6933,6 +7241,8 @@ terms:
     note: Hubs, links and satellites absorb new sources without changing existing tables; users read stars
       or wide tables built on top.
     reviewed: 2026-12-29
+    book_definitions:
+      DE: A modeling method with hubs, links and satellites for integrating many sources.
   data-warehouse:
     term: Data warehouse
     definition: A store organized for analysis, with integrated, historized and modeled data.
@@ -6961,6 +7271,18 @@ terms:
     areas:
     - cloud-infrastructure
     - data
+  dataops:
+    term: DataOps
+    definition: Practices that bring version control, testing, delivery and observability to data work.
+    source: book:DE:1.3.5
+    areas:
+    - data
+    note: Applies version control, automated tests, deployment and monitoring to data pipelines.
+    example:
+      source: book:DE:1.3
+      text: Three incidents in one month touched security, quality and orchestration; none was a transformation
+        error.
+    reviewed: 2026-12-29
   day-one-data-rules:
     term: Day-One Data Rules
     definition: Day-one data rules are the governance decisions that must hold from the first day of a merger,
@@ -7262,6 +7584,12 @@ terms:
     - stop-switch
     note: Each level has a trigger, a text for users and an owner.
     reviewed: 2026-12-29
+  dek-acronym:
+    term: DEK
+    definition: Data encryption key
+    full_name: Data encryption key
+    areas:
+    - data
   delegated-access:
     term: Delegated access
     definition: A limited part of the rights of a principal, given to an agent for a certain task.
@@ -7336,6 +7664,14 @@ terms:
       text: 'When the report showed no deletions in the returns database for a month, it gained an alert:
         eligible records with zero deletions raise a ticket.'
     note: A data set with eligible records and zero deletions is a signal, not a success.
+    reviewed: 2026-12-29
+  deletion-vector:
+    term: Deletion vector
+    definition: A file that marks deleted rows without rewriting the data file.
+    source: book:DE:10.1.2
+    areas:
+    - data
+    note: Marks deleted rows beside a data file instead of rewriting it; compaction later removes them.
     reviewed: 2026-12-29
   delivery-gate:
     term: Gate
@@ -7710,6 +8046,17 @@ terms:
     areas:
     - data
     note: Typical tags are personal data category, regulatory scope and residency.
+    reviewed: 2026-12-29
+  directed-acyclic-graph:
+    term: Directed acyclic graph
+    definition: A graph of tasks with dependencies and no cycles.
+    source: book:DE:9.1.1
+    areas:
+    - data
+    example:
+      source: book:DE:9.1
+      text: A sales graph of 180 tasks, one per country and step, became 12 tasks with store-level failures
+        written to quarantine.
     reviewed: 2026-12-29
   disaster-recovery:
     term: Disaster recovery
@@ -8117,6 +8464,7 @@ terms:
     - idempotency
     reviewed: 2026-12-29
     book_definitions:
+      DE: Execution that records each step so a workflow resumes after failure.
       SW: Running workflow code so that its progress is recorded step by step and it resumes from the last completed
         step after a failure or a long wait.
   dwell-time:
@@ -8126,6 +8474,32 @@ terms:
     areas:
     - security
     note: Shortened by detection; long dwell times usually mean discovery by a third party.
+    reviewed: 2026-12-29
+  dynamic-masking:
+    term: Dynamic masking
+    definition: Masking applied when data is read, depending on who reads it.
+    source: book:DE:16.2.1
+    areas:
+    - data
+    note: Applied at query time by policy, so one table serves readers with different rights.
+    not_confused_with:
+    - static-masking
+    example:
+      source: book:DE:16.2
+      text: Clear customer values stayed in the customer domain, readable by 38 people through dynamic masking,
+        instead of the 410 who could read the full table.
+    reviewed: 2026-12-29
+  dynamic-secret:
+    term: Dynamic secret
+    definition: A credential created on request with a short life.
+    source: book:DE:17.3.4
+    areas:
+    - data
+    note: Issued per job with a short lifetime, so a leaked credential expires soon.
+    example:
+      source: book:DE:17.3
+      text: After a scan found 31 valid secrets in repositories, connections to three legacy databases moved
+        to dynamic credentials issued per job.
     reviewed: 2026-12-29
   ea-function:
     term: EA function
@@ -8346,6 +8720,7 @@ terms:
     note: Distance is usually measured by the angle between vectors.
     reviewed: 2026-12-29
     book_definitions:
+      DE: A vector that represents the meaning of text or another object.
       DA: A vector of numbers that represents the meaning of a text, image or record.
       SA: The vector representation of content that makes semantic search possible.
   embedding-pipeline:
@@ -8498,6 +8873,7 @@ terms:
     - security
     - cloud-infrastructure
     book_definitions:
+      DE: Encrypting data with a data key that is itself encrypted with a key-encryption key.
       DA: Encrypting data with a data key and the data key with a key-encryption key.
       SEC: Encrypting data with data keys that are themselves encrypted by key-encryption keys held in a key
         management service.
@@ -8975,6 +9351,15 @@ terms:
     note: Consumers keep their own offsets and can replay within retention; a queue removes messages once
       processed.
     reviewed: 2026-12-29
+  event-time:
+    term: Event time
+    definition: The time at which an event happened in the world.
+    source: book:DE:8.3.1
+    areas:
+    - data
+    not_confused_with:
+    - arrival-time
+    reviewed: 2026-12-29
   eventual-consistency:
     term: Eventual consistency
     definition: A guarantee that replicas or derived data converge to the same state if no new updates occur.
@@ -9160,6 +9545,19 @@ terms:
     areas:
     - governance-compliance
     - cloud-infrastructure
+  expand-and-contract:
+    term: Expand and contract
+    definition: Changing a schema in steps so old and new readers work throughout.
+    source: book:DE:3.4.2
+    areas:
+    - data
+    note: Adds the new form, migrates readers and writers, then removes the old form, so each release stays
+      compatible.
+    example:
+      source: book:DE:3.4
+      text: A one-step type change stopped change data capture for nine hours; the repair added a new column
+        and switched two weeks later.
+    reviewed: 2026-12-29
   expand-migrate-contract:
     term: Expand-migrate-contract
     definition: A schema change pattern that expands the schema so old and new versions coexist, migrates
@@ -9173,6 +9571,18 @@ terms:
     book_definitions:
       SW: 'Changing a schema or contract in compatible steps: add the new form, migrate users, then remove the
         old form.'
+  expectation:
+    term: Expectation
+    definition: A declared rule that data must meet.
+    source: book:DE:11.2
+    areas:
+    - data
+    note: Each check names its owner, severity and the requirement it protects.
+    example:
+      source: book:DE:11.2
+      text: The retailer cut about 19,000 checks to 7,600 by deleting those without a requirement, so every
+        failure reached a person who knew what to do.
+    reviewed: 2026-12-29
   expected-behaviour-profile:
     term: Expected behaviour profile
     definition: A description of what a workload normally does at run time, used by runtime sensors.
@@ -9284,6 +9694,14 @@ terms:
       source: book:DIR:18.3.1
       text: Every notification template cites the fact sheet version it was drafted from.
     note: One versioned set of facts, so notifications to different regimes do not contradict each other.
+    reviewed: 2026-12-29
+  fact-table:
+    term: Fact table
+    definition: A table of measurements at a declared grain.
+    source: book:DE:4.1.1
+    areas:
+    - data
+    note: Its grain is stated first; every measure must be true at that grain.
     reviewed: 2026-12-29
   factory:
     term: Factory
@@ -9535,6 +9953,8 @@ terms:
     not_confused_with:
     - embedding
     reviewed: 2026-12-29
+    book_definitions:
+      DE: A value derived from data and used as input to a model.
   feature-flag:
     term: Feature flag
     definition: A run-time switch that enables or disables functionality for all or selected users.
@@ -9564,6 +9984,7 @@ terms:
     - vector-store
     reviewed: 2026-12-29
     book_definitions:
+      DE: A system that computes, stores and serves features for training and inference.
       DA: A store of features with an offline part for training and an online part for serving.
   federated-governance:
     term: Federated Governance
@@ -9673,6 +10094,8 @@ terms:
     not_confused_with:
     - compaction
     reviewed: 2026-12-29
+    book_definitions:
+      DE: Rewriting many small files into fewer large ones.
   file-storage:
     term: File storage
     definition: Storage presented as shared folders and files over a network protocol.
@@ -9821,6 +10244,18 @@ terms:
     not_confused_with:
     - property-based-testing
     reviewed: 2026-12-29
+  format-preserving-encryption:
+    term: Format-preserving encryption
+    definition: Encryption whose output has the same form as the input.
+    source: book:DE:16.3.1
+    areas:
+    - data
+    note: Keeps length and character set; FF1 remains, while NIST's 2025 draft removes FF3-1.
+    example:
+      source: book:DE:16.3
+      text: Loyalty numbers in test systems were encrypted with format-preserving encryption and a test-only
+        key, with the check digit recomputed.
+    reviewed: 2026-12-29
   foundation-increment:
     term: Foundation increment
     definition: A limited improvement of a shared ability, delivered together with the first use that
@@ -9836,6 +10271,12 @@ terms:
     source: book:AIG:1.2.2
     areas:
     - ai
+  fpe-acronym:
+    term: FPE
+    definition: Format-preserving encryption
+    full_name: Format-preserving encryption
+    areas:
+    - data
   framework:
     term: Framework
     definition: A structured body of guidance — framework, method, notation or standard — that answers a
@@ -9876,6 +10317,8 @@ terms:
     not_confused_with:
     - drift
     reviewed: 2026-12-29
+    book_definitions:
+      DE: How old the newest data is when a consumer reads it.
   frontier-safety-policy:
     term: Frontier safety policy
     definition: A developer's published rules for judging dangerous capabilities of its largest models
@@ -9884,6 +10327,15 @@ terms:
     areas:
     - ai
     - governance-compliance
+  full-refresh:
+    term: Full refresh
+    definition: Rebuilding a model from all of its input.
+    source: book:DE:6.3.4
+    areas:
+    - data
+    not_confused_with:
+    - incremental-model
+    reviewed: 2026-12-29
   functional-core-imperative-shell:
     term: Functional core, imperative shell
     definition: A structure that keeps decisions in pure functions and confines side effects to a thin outer
@@ -10177,6 +10629,16 @@ terms:
     reviewed: 2026-12-29
     book_definitions:
       SW: Continuing to provide the core function with reduced capability when a part fails.
+  grain:
+    term: Grain
+    definition: What one row of a table represents.
+    source: book:DE:4.1.1
+    areas:
+    - data
+    note: Stated in one sentence before any column is added.
+    broader:
+    - fact-table
+    reviewed: 2026-12-29
   graph-and-object-databases:
     term: Graph and Object Databases
     definition: Graph and object databases store data as nodes, links or programming-language objects rather
@@ -10731,6 +11193,7 @@ terms:
     - retrieval
     reviewed: 2026-12-29
     book_definitions:
+      DE: Search that combines keyword and similarity results.
       DA: Combining keyword and vector ranking in one query.
   hybrid-soc:
     term: Hybrid SOC
@@ -10870,6 +11333,17 @@ terms:
         that adds the points.
     note: Processing a message twice has the same effect as once, usually through a record of processed
       identifiers.
+    reviewed: 2026-12-29
+  idempotent-load:
+    term: Idempotent load
+    definition: A load that gives the same result however often it runs.
+    source: book:DE:5.5.1
+    areas:
+    - data
+    example:
+      source: book:DE:5.5
+      text: After a night of retries, twelve loads that appended instead of replacing partitions were changed
+        to replace by partition.
     reviewed: 2026-12-29
   identifier-governance:
     term: Identifier Governance
@@ -11289,6 +11763,19 @@ terms:
         an incident commander and routes the status update to support.
     note: Classified by business impact, which decides who is engaged and with what authority.
     reviewed: 2026-12-29
+  incremental-model:
+    term: Incremental model
+    definition: A model that processes only new or changed input.
+    source: book:DE:6.3
+    areas:
+    - data
+    not_confused_with:
+    - full-refresh
+    example:
+      source: book:DE:6.3
+      text: A nightly rebuild of 3 hours 40 minutes became an incremental model with a three-day lookback
+        that ran in 18 minutes.
+    reviewed: 2026-12-29
   independent-assessment:
     term: Independent Assessment
     definition: An independent assessment is a maturity or control assessment performed by people outside
@@ -11324,6 +11811,17 @@ terms:
       text: The first full indexing of the procedures library took about nine hours; about 2 % of documents
         failed, mostly password-protected files and scans without text.
     note: Reports documents it could not read, so that owners can fix or replace them.
+    reviewed: 2026-12-29
+  indexer-built-in:
+    term: Indexer (built-in)
+    definition: A service feature that pulls documents from storage into a search index.
+    source: book:DE:21.4.1
+    areas:
+    - data
+    example:
+      source: book:DE:21.4
+      text: A built-in indexer ran the store assistant prototype in two days; production moved to a push
+        pipeline for drive permissions and contextual headers.
     reviewed: 2026-12-29
   indicator-of-compromise-ioc:
     term: Indicator of compromise (IOC)
@@ -12060,6 +12558,23 @@ terms:
       text: Moving web shop sessions from the order database to an in-memory key-value store, with a 30-minute
         time to live, freed a third of the database's capacity at peak.
     reviewed: 2026-12-29
+  keyed-hashing:
+    term: Keyed hashing
+    definition: Hashing with a secret key so values cannot be guessed by hashing candidates.
+    source: book:DE:16.2.4
+    areas:
+    - data
+    note: A secret key makes the hash unlinkable for anyone without the key, unlike a plain hash of a known
+      identifier.
+    reviewed: 2026-12-29
+  keyed-state:
+    term: Keyed state
+    definition: State kept per key in a stream job.
+    source: book:DE:8.4.1
+    areas:
+    - data
+    note: State held per key by a stream engine and saved in checkpoints.
+    reviewed: 2026-12-29
   keyless-signing:
     term: Keyless signing
     definition: Signing with short-lived certificates bound to a workload identity, recorded in a transparency
@@ -12179,6 +12694,8 @@ terms:
     note: A statement of what it will not do, such as sub-second queries for a web shop, keeps operational
       loads elsewhere.
     reviewed: 2026-12-29
+    book_definitions:
+      DE: A platform that stores tables in open formats on object storage and serves both analysis and processing.
   landing-zone:
     term: Landing zone
     definition: A pre-configured cloud environment with the structure, identity, network, logging, security and policies that workloads need.
@@ -12193,6 +12710,18 @@ terms:
         logging, budgets and deployment baselines, established before workloads proliferate.'
       SEC: The pre-configured cloud foundation of accounts, networks, identity, logging and guardrails into
         which workloads are deployed.
+  landing-zone-data:
+    term: Landing zone
+    definition: Storage where data arrives exactly as delivered.
+    source: book:DE:5.4.1
+    areas:
+    - data
+    note: Data arrives exactly as delivered and is kept for a limited time.
+    example:
+      source: book:DE:5.4
+      text: Switching four full-copy sources to incremental extraction and applying a 13-month retention
+        cut the raw zone from 380 to 140 terabytes.
+    reviewed: 2026-12-29
   laptop-farm:
     term: Laptop farm
     definition: A place where helpers keep company laptops issued to fraudulent remote workers, who control
@@ -12222,6 +12751,19 @@ terms:
     not_confused_with:
     - early-binding-permissions
     note: Checks permissions at query time against the source; always current and slower.
+    reviewed: 2026-12-29
+  late-event:
+    term: Late event
+    definition: An event that arrives after its window was computed.
+    source: book:DE:8.3.4
+    areas:
+    - data
+    broader:
+    - event-time
+    example:
+      source: book:DE:8.3
+      text: Refrigeration readings later than a two-minute watermark go to a side output and still reach
+        the stored five-minute aggregates.
     reviewed: 2026-12-29
   latency:
     term: Latency
@@ -12286,6 +12828,14 @@ terms:
     note: Layers of a different nature, so that they do not fail for the same reason.
     not_confused_with:
     - guardrail
+    reviewed: 2026-12-29
+  lazy-evaluation:
+    term: Lazy evaluation
+    definition: Building a plan of operations and running it only when a result is needed.
+    source: book:DE:7.1.5
+    areas:
+    - data
+    note: Transformations build a plan that runs only when an action asks for a result.
     reviewed: 2026-12-29
   lazy-load:
     term: Lazy load
@@ -12519,6 +13069,8 @@ terms:
     - action-provenance
     - trace
     reviewed: 2026-12-29
+    book_definitions:
+      DE: The record of which data and jobs produce which data.
   lineage-capture-methods:
     term: Lineage Capture Methods
     definition: Lineage capture methods are the techniques used to collect lineage from systems and processes.
@@ -12795,6 +13347,19 @@ terms:
     - architecture
     note: Progress lives in an orchestrator or state machine; compensations replace rollback.
     reviewed: 2026-12-29
+  lookback-window:
+    term: Lookback window
+    definition: The period before the watermark that an incremental run reprocesses.
+    source: book:DE:6.3.2
+    areas:
+    - data
+    note: Reprocesses recent intervals on each run to catch data that arrived late.
+    broader:
+    - incremental-model
+    example:
+      source: book:DE:6.3
+      text: A year of arrival times showed that 99.97 % of sales lines arrived within the three-day lookback.
+    reviewed: 2026-12-29
   loop-engineering:
     term: Loop engineering
     definition: Designing an agentic system as a model that uses tools and repeats until a stop condition
@@ -12920,6 +13485,17 @@ terms:
     not_confused_with:
     - purchase-mandate
     reviewed: 2026-12-28
+  manifest:
+    term: Manifest
+    definition: A file that lists the files of a delivery with sizes and checksums.
+    source: book:DE:5.3.2
+    areas:
+    - data
+    example:
+      source: book:DE:5.3
+      text: All 71 file feeds moved to immutable dated names with a manifest of counts and checksums and
+        a written dialect.
+    reviewed: 2026-12-29
   marking:
     term: Marking
     definition: Machine-readable or visible information that content was generated or changed by AI.
@@ -12968,6 +13544,14 @@ terms:
       text: The retailer matched its 7.2 million accounts on verified e-mail and loyalty number, then probabilistically
         on name, address and date of birth.
     note: Deterministic rules first, probabilistic matching after, with steward review of uncertain pairs.
+    reviewed: 2026-12-29
+  materialization:
+    term: Materialization
+    definition: 'The form in which a model is stored: view, table, incremental table.'
+    source: book:DE:6.2.3
+    areas:
+    - data
+    note: Chooses view, table, incremental table or ephemeral per model, by cost and freshness.
     reviewed: 2026-12-29
   maturity-level:
     term: Maturity level
@@ -13203,6 +13787,17 @@ terms:
     - security
     note: Targets card data in point-of-sale memory; P2PE terminals remove the target.
     reviewed: 2026-12-29
+  merge-on-read:
+    term: Merge-on-read
+    definition: A table write strategy that writes changes separately and merges them when read.
+    source: book:DE:10.1.4
+    areas:
+    - data
+    note: Writes changes beside the data and merges them at read time, so writes are cheap and reads pay
+      until compaction.
+    not_confused_with:
+    - copy-on-write
+    reviewed: 2026-12-29
   merge-queue:
     term: Merge queue
     definition: A mechanism that tests changes in the order and combination in which they will be merged.
@@ -13287,6 +13882,19 @@ terms:
     - security
     note: Repeated push prompts until a user approves; number matching and phishing-resistant methods stop
       it.
+    reviewed: 2026-12-29
+  micro-batch:
+    term: Micro-batch
+    definition: Processing a stream in small batches at short intervals.
+    source: book:DE:1.2.2
+    areas:
+    - data
+    not_confused_with:
+    - batch-processing
+    example:
+      source: book:DE:1.2
+      text: An hourly sales micro-batch needed about two hours of attention a month; the streaming stock
+        pipeline needed about two days.
     reviewed: 2026-12-29
   micro-frontend:
     term: Micro-frontend
@@ -13381,6 +13989,14 @@ terms:
     source: book:ECS:9.4.1
     areas:
     - cloud-infrastructure
+  migration-schema:
+    term: Migration (schema)
+    definition: A versioned script that changes a database schema.
+    source: book:DE:3.4.1
+    areas:
+    - data
+    note: Versioned and applied by a tool, never by hand on production.
+    reviewed: 2026-12-29
   migration-wave:
     term: Migration wave
     definition: A group of applications that moves together in one period of a migration programme.
@@ -14194,6 +14810,14 @@ terms:
     - data
     note: Retention set in compliance mode cannot be shortened, even by the account's administrators.
     reviewed: 2026-12-29
+  object-relational-mapper:
+    term: Object-relational mapper
+    definition: A library that maps rows to objects in code.
+    source: book:DE:3.3.3
+    areas:
+    - data
+    note: Its generated migrations are reviewed like any schema change.
+    reviewed: 2026-12-29
   object-storage:
     term: Object storage
     definition: Storage of objects in buckets, addressed by key over HTTP.
@@ -14239,6 +14863,12 @@ terms:
       text: Adopted for new sources and the data lake; the 20 highest-value existing sources were mapped.
     note: An open schema that lets queries and detections move between tools.
     reviewed: 2026-12-29
+  odcs-acronym:
+    term: ODCS
+    definition: Open Data Contract Standard
+    full_name: Open Data Contract Standard
+    areas:
+    - data
   oecd-acronym:
     term: OECD
     definition: Organisation for Economic Co-operation and Development
@@ -14286,6 +14916,14 @@ terms:
     areas:
     - networking
     - cloud-infrastructure
+  offset:
+    term: Offset
+    definition: The position of a record in a partition of a topic.
+    source: book:DE:8.1.4
+    areas:
+    - data
+    note: Committed after processing, so that a restart resumes without loss.
+    reviewed: 2026-12-29
   oidc:
     term: OIDC
     definition: 'OpenID Connect: an identity layer on OAuth 2.0 that authenticates users and issues identity
@@ -14375,6 +15013,7 @@ terms:
     note: Gives warehouse behavior on object storage; engines must agree on the format version.
     reviewed: 2026-12-29
     book_definitions:
+      DE: A specification that turns files in object storage into tables with commits.
       DA: A specification for table metadata over files, with snapshots and schema evolution.
   opentelemetry:
     term: OpenTelemetry
@@ -14530,6 +15169,16 @@ terms:
     - data
     note: Maps objects to relational tables; convenient, but lazy loading and generated queries need watching.
     reviewed: 2026-12-29
+    book_definitions:
+      DE: Object-relational mapper
+  orphan-file:
+    term: Orphan file
+    definition: A file in table storage that no snapshot references.
+    source: book:DE:10.2.4
+    areas:
+    - data
+    note: Removed only when older than the longest running write, backfills included.
+    reviewed: 2026-12-29
   oscal:
     term: OSCAL
     definition: 'Open Security Controls Assessment Language: NIST formats for control catalogues, component
@@ -14566,6 +15215,8 @@ terms:
     note: Writes the event in the same transaction as the change, so that a relay can publish it without
       dual writes.
     reviewed: 2026-12-29
+    book_definitions:
+      DE: A table written in the same transaction as business data and published as events.
   outcome-indicator:
     term: Outcome indicator
     definition: A measure of a result that matters to the business, as distinct from an activity indicator that measures work done.
@@ -14737,6 +15388,27 @@ terms:
       text: Order events go to a log partitioned by order identifier, so all events of one order stay in
         order.
     note: The unit of ordering and parallelism in a log; the key decides what stays in order.
+    reviewed: 2026-12-29
+    book_definitions:
+      DE: An ordered log that holds part of a topic.
+  partition-evolution:
+    term: Partition evolution
+    definition: Changing how a table is partitioned without rewriting old data.
+    source: book:DE:10.4.4
+    areas:
+    - data
+    example:
+      source: book:DE:10.4
+      text: A clickstream table partitioned by month moved to daily partitions in one metadata change, and
+        queries on recent data became 25 times faster.
+    reviewed: 2026-12-29
+  partition-table:
+    term: Partition (table)
+    definition: A subset of a table's files grouped by the value of a column.
+    source: book:DE:7.3.6
+    areas:
+    - data
+    note: Chosen for how data is filtered; too fine partitions create small files.
     reviewed: 2026-12-29
   partitioning:
     term: Partitioning
@@ -15091,6 +15763,8 @@ terms:
     full_name: Point-in-time restore
     areas:
     - data
+    book_definitions:
+      DE: Point-in-time recovery
   pivot-step:
     term: Pivot step
     definition: The saga step after which the transaction can only move forward.
@@ -15261,6 +15935,16 @@ terms:
     - security
     - cloud-infrastructure
     note: Three profiles; Pod Security Admission enforces them per namespace.
+  point-in-time-correctness:
+    term: Point-in-time correctness
+    definition: Using only data known at the time of each training example.
+    source: book:DE:20.1.5
+    areas:
+    - data
+    note: Each training row uses feature values as known at that moment.
+    broader:
+    - point-in-time-join
+    reviewed: 2026-12-29
   point-in-time-join:
     term: Point-in-time join
     definition: A join that uses the values known at the time of each event.
@@ -15477,6 +16161,14 @@ terms:
       source: book:DIR:6.5.1
       text: Top-50 precision rose from about 8 to about 61 percent in a year.
     note: The share of alerts that are true positives; it shows whether analyst effort is well spent.
+    reviewed: 2026-12-29
+  predicate-pushdown:
+    term: Predicate pushdown
+    definition: Skipping files or row groups whose statistics exclude a filter.
+    source: book:DE:2.2.3
+    areas:
+    - data
+    note: Works when filters hit partition columns or file statistics; computed filters can defeat it.
     reviewed: 2026-12-29
   predictive-ai:
     term: Predictive AI
@@ -16367,6 +17059,18 @@ terms:
       text: With 8-bit quantization an HNSW index over 410,000 passages held about 0.4 gigabytes of vectors
         instead of about 1.7, at a recall at 10 of 0.98.
     reviewed: 2026-12-29
+    book_definitions:
+      DE: Storing vectors with fewer bits to save memory, at some cost in recall.
+  quarantine:
+    term: Quarantine
+    definition: Holding records that fail checks apart from published data.
+    source: book:DE:11.4.1
+    areas:
+    - data
+    example:
+      source: book:DE:9.1
+      text: Store-level failures go to quarantine, so a single store's bad file no longer delays its country.
+    reviewed: 2026-12-29
   quasi-identifiers:
     term: Quasi-identifiers
     definition: Quasi-identifiers are attributes that do not identify a person alone but do in combination.
@@ -16433,6 +17137,7 @@ terms:
     - data
     full_name: Retrieval-augmented generation
     book_definitions:
+      DE: Retrieval-augmented generation
       DA: Retrieval-augmented generation
       DG: Retrieval-augmented generation
       SW: Supplying a model with information retrieved at request time so that its answers are grounded in the
@@ -16639,6 +17344,19 @@ terms:
       source: book:DA:9.2
       text: The procedures index reached a recall at 10 of 0.98 against exact search, with 8-bit quantization.
     note: Measures the index, not the relevance of the embeddings.
+    reviewed: 2026-12-29
+  recall-at-k:
+    term: Recall at k
+    definition: The share of relevant passages for a question that appear in the top k results.
+    source: book:DE:22.4.2
+    areas:
+    - data
+    broader:
+    - recall
+    example:
+      source: book:DE:22.4
+      text: A text-cleaner change dropped recall at 10 from 0.80 to 0.75 in the pull request report and
+        was fixed before merge.
     reviewed: 2026-12-29
   recipient-based-controls:
     term: Recipient-Based Controls
@@ -17266,6 +17984,16 @@ terms:
     - retrieval
     note: Reads question and passage together, so it is more accurate than vector comparison.
     reviewed: 2026-12-29
+  reranking:
+    term: Reranking
+    definition: Reordering retrieved results with a stronger model.
+    source: book:DE:22.2.5
+    areas:
+    - data
+    example:
+      source: book:DE:22.2
+      text: Hybrid search with a reranker on the top 40 candidates raised recall at 10 from 0.77 to 0.84.
+    reviewed: 2026-12-29
   reservation:
     term: Reservation
     definition: A commitment to capacity or hourly spend on a cloud service for one or three years, in exchange for a discount.
@@ -17314,6 +18042,17 @@ terms:
     - architecture
     note: Resources, HTTP methods and status codes used consistently; many APIs called REST are only JSON
       over HTTP.
+    reviewed: 2026-12-29
+  restore-drill:
+    term: Restore drill
+    definition: A planned restore that proves backups work and measures recovery time.
+    source: book:DE:18.4
+    areas:
+    - data
+    example:
+      source: book:DE:18.4
+      text: The first unannounced drill missed its objective by more than an hour because the runbook named
+        a renamed backup account.
     reviewed: 2026-12-29
   restore-test-scope:
     term: Restore Test Scope
@@ -17477,6 +18216,17 @@ terms:
     areas:
     - architecture
     note: Pays only when the asset fits; forced reuse couples teams.
+    reviewed: 2026-12-29
+  reverse-etl:
+    term: Reverse ETL
+    definition: Copying data from the platform into operational applications.
+    source: book:DE:15.3
+    areas:
+    - data
+    example:
+      source: book:DE:15.3
+      text: Reverse ETL with a daily sync and a consent filter replaced weekly files that had reached about
+        1,200 customers a month after they withdrew consent.
     reviewed: 2026-12-29
   reverse-proxy:
     term: Reverse proxy
@@ -17701,6 +18451,14 @@ terms:
     - cloud-infrastructure
     note: Default-deny between zones, with each allowed path justified.
     reviewed: 2026-12-29
+  row-group:
+    term: Row group
+    definition: A horizontal slice of a columnar file with its own statistics.
+    source: book:DE:2.2.1
+    areas:
+    - data
+    note: Its statistics let readers skip blocks; sorting before writing makes them selective.
+    reviewed: 2026-12-29
   row-level-security:
     term: Row-level security
     definition: A rule that shows each user only some rows of a table.
@@ -17735,6 +18493,7 @@ terms:
     note: Set from business impact; replication and backup frequency follow from it.
     reviewed: 2026-12-29
     book_definitions:
+      DE: Recovery point objective
       DA: Recovery point objective
       DG: Recovery point objective
   rto:
@@ -17752,6 +18511,7 @@ terms:
     note: Must be shorter than the maximum tolerable period of disruption.
     reviewed: 2026-12-29
     book_definitions:
+      DE: Recovery time objective
       DA: Recovery time objective
       DG: Recovery time objective
   rule-of-three:
@@ -17933,6 +18693,16 @@ terms:
       DA: A sequence of local transactions with compensating steps instead of one distributed transaction.
       SW: A sequence of local transactions with compensating actions that implements a business transaction
         across boundaries.
+  salting:
+    term: Salting
+    definition: Adding a random part to a hot key to spread its rows over partitions.
+    source: book:DE:7.3.5
+    areas:
+    - data
+    note: Adds a random suffix to a hot key so its rows spread over several tasks.
+    broader:
+    - skew
+    reviewed: 2026-12-29
   saml:
     term: SAML
     definition: 'Security Assertion Markup Language: an XML-based standard for exchanging authentication
@@ -18044,6 +18814,12 @@ terms:
     - architecture
     note: Shown by measured throughput as resources grow; partitioning decides its limits.
     reviewed: 2026-12-29
+  scd-acronym:
+    term: SCD
+    definition: Slowly changing dimension
+    full_name: Slowly changing dimension
+    areas:
+    - data
   scenario-based-testing:
     term: Scenario-based testing
     definition: Testing that derives cases from prioritized quality scenarios, each with a measurable pass
@@ -18080,6 +18856,8 @@ terms:
         total to grandTotal.
     note: Stores event schemas and enforces compatibility rules at publication.
     reviewed: 2026-12-29
+    book_definitions:
+      DE: A service that stores schemas and checks compatibility of new versions.
   scim:
     term: SCIM
     definition: 'System for Cross-domain Identity Management: the standard API for provisioning and deprovisioning
@@ -18450,6 +19228,18 @@ terms:
     note: No single technique sees the whole attack surface; SAST, SCA, DAST and penetration tests complement
       each other.
     reviewed: 2026-12-29
+  security-trimming:
+    term: Security trimming
+    definition: Filtering search results by what the reader may see.
+    source: book:DE:21.5.4
+    areas:
+    - data
+    note: Resolves inherited permissions; documents without any permission are excluded, not public.
+    example:
+      source: book:DE:21.5
+      text: A store employee received a salary memo whose folder permissions were inherited; the pipeline
+        now resolves inheritance and excludes documents without permissions.
+    reviewed: 2026-12-29
   security-zone:
     term: Zone
     definition: A group of systems with similar risk, function and trust, separated from others by enforcement
@@ -18518,6 +19308,8 @@ terms:
       text: The retailer defined 140 metrics in a semantic layer; gross margin, computed three ways before,
         kept finance's definition.
     reviewed: 2026-12-29
+    book_definitions:
+      DE: Definitions of measures and dimensions in code that tools share.
   semver:
     term: SemVer
     definition: 'Semantic versioning: a MAJOR.MINOR.PATCH scheme in which the numbers communicate compatibility.'
@@ -18535,6 +19327,14 @@ terms:
     not_confused_with:
     - trade-off-point
     note: A sensitivity point that affects several quality attributes becomes a trade-off point.
+    reviewed: 2026-12-29
+  sensor:
+    term: Sensor
+    definition: A task that waits for a condition, such as the arrival of a file.
+    source: book:DE:9.3.2
+    areas:
+    - data
+    note: Needs a timeout and a clear failure, or a missing file blocks the graph silently.
     reviewed: 2026-12-29
   separation-of-duties:
     term: Separation of duties
@@ -18865,6 +19665,15 @@ terms:
     - chargeback
     note: Builds cost awareness before chargeback.
     reviewed: 2026-12-29
+  shuffle:
+    term: Shuffle
+    definition: Moving data between workers so rows with the same key meet.
+    source: book:DE:7.3.2
+    areas:
+    - data
+    not_confused_with:
+    - broadcast-join
+    reviewed: 2026-12-29
   sidecar:
     term: Sidecar
     definition: A helper process deployed alongside an application to provide cross-cutting capabilities.
@@ -18962,6 +19771,17 @@ terms:
     broader:
     - solid
     reviewed: 2026-12-29
+  skew:
+    term: Skew
+    definition: Uneven distribution of rows over partitions or keys.
+    source: book:DE:7.3.4
+    areas:
+    - data
+    example:
+      source: book:DE:7.3
+      text: Returns without an order identifier all carried an empty key; one task ran 70 minutes while
+        others took two, until empty keys were handled separately.
+    reviewed: 2026-12-29
   skill:
     term: Skill
     definition: A described procedure stored outside the instruction and loaded only when a case requires
@@ -19001,6 +19821,7 @@ terms:
     note: States numerator, denominator, exclusions and data source.
     reviewed: 2026-12-29
     book_definitions:
+      DE: Service level indicator
       DA: Service level indicator
   slice:
     term: Slice
@@ -19027,7 +19848,19 @@ terms:
     note: A target with a window; the error budget it leaves drives release decisions.
     reviewed: 2026-12-29
     book_definitions:
+      DE: Service level objective
       DA: Service level objective
+  slowly-changing-dimension:
+    term: Slowly changing dimension
+    definition: A dimension that keeps or overwrites history of changing attributes.
+    source: book:DE:4.2
+    areas:
+    - data
+    example:
+      source: book:DE:4.2
+      text: A store dimension with type 2 regions and an added current-region column let reports choose
+        between region at the time and region today.
+    reviewed: 2026-12-29
   slsa-acronym:
     term: SLSA
     definition: Supply-chain Levels for Software Artifacts
@@ -19076,6 +19909,26 @@ terms:
     reviewed: 2026-12-29
     book_definitions:
       DA: A point-in-time state of a volume, table or file system.
+  snapshot-expiry:
+    term: Snapshot expiry
+    definition: Removing old snapshots and the files only they reference.
+    source: book:DE:10.2.3
+    areas:
+    - data
+    note: Retention decides how far time travel and rollback reach.
+    reviewed: 2026-12-29
+  snapshot-table:
+    term: Snapshot (table)
+    definition: A version of a table recorded by a commit.
+    source: book:DE:10.3.1
+    areas:
+    - data
+    note: Each commit creates one; rollback returns the table to an earlier snapshot.
+    example:
+      source: book:DE:10.3
+      text: A faulty merge updated 180,000 product rows; the on-call engineer rolled the table back to the
+        previous snapshot within 50 minutes.
+    reviewed: 2026-12-29
   soar:
     term: SOAR
     definition: 'Security orchestration, automation and response: tooling that runs playbooks across security
@@ -19361,6 +20214,14 @@ terms:
         or reject a cancellation.
     note: A named, combinable business rule that answers whether an object satisfies it.
     reviewed: 2026-12-29
+  speculative-execution:
+    term: Speculative execution
+    definition: Starting a copy of a slow task and using whichever finishes first.
+    source: book:DE:7.2.6
+    areas:
+    - data
+    note: Helps with slow machines, not with skewed data.
+    reviewed: 2026-12-29
   spend-commitment:
     term: Enterprise spend commitment
     definition: A promise to spend a total amount with a provider over several years, in exchange for a discount on most services.
@@ -19394,6 +20255,17 @@ terms:
     not_confused_with:
     - proof-of-concept
     note: Answers whether something can work; a proof of concept tests a claim against agreed exit criteria.
+    reviewed: 2026-12-29
+  spill:
+    term: Spill
+    definition: Writing data to disk when it does not fit in memory.
+    source: book:DE:7.2.4
+    areas:
+    - data
+    example:
+      source: book:DE:7.2
+      text: On days with large promotions a few tasks of one stage spilled heavily to disk, until adaptive
+        execution split the skewed partitions.
     reviewed: 2026-12-29
   spine-leaf:
     term: 'Spine-leaf'
@@ -19511,6 +20383,16 @@ terms:
         impact from service tier.
     note: Combines several signals into a decision (Track, Attend, Act), not a score.
     reviewed: 2026-12-29
+  stage:
+    term: Stage
+    definition: A part of a distributed job between two shuffles.
+    source: book:DE:7.2.2
+    areas:
+    - data
+    example:
+      source: book:DE:7.2
+      text: The stage view showed that slow days had one stage where a few tasks spilled heavily to disk.
+    reviewed: 2026-12-29
   stage-gate:
     term: Stage gate
     definition: A moment at which a use continues, changes or stops, based on agreed evidence.
@@ -19618,6 +20500,15 @@ terms:
         why.'
       SEC: The ISO/IEC 27001 document that lists the Annex A controls, whether they apply and why.
     abbreviation: SoA
+  static-masking:
+    term: Static masking
+    definition: Masking applied when data is copied, so the copy never holds real values.
+    source: book:DE:16.2.1
+    areas:
+    - data
+    not_confused_with:
+    - dynamic-masking
+    reviewed: 2026-12-29
   static-stability:
     term: Static stability
     definition: The property of a system whose running workloads keep serving when the control plane that
@@ -19805,6 +20696,7 @@ terms:
     note: Continuous computation over events as they arrive, with windows and event time.
     reviewed: 2026-12-29
     book_definitions:
+      DE: Processing records continuously as they arrive.
       DA: Continuous computation over events as they arrive.
   stressed-exit:
     term: Stressed exit
@@ -19959,6 +20851,15 @@ terms:
     broader:
     - subdomain
     reviewed: 2026-12-29
+  surrogate-key:
+    term: Surrogate key
+    definition: A key generated by the platform instead of taken from a source.
+    source: book:DE:4.1.3
+    areas:
+    - data
+    not_confused_with:
+    - business-key
+    reviewed: 2026-12-29
   survivorship-rules:
     term: Survivorship Rules
     definition: Survivorship rules decide which value of an attribute survives into the golden record when
@@ -20052,6 +20953,7 @@ terms:
         replaced with synthetic data.
     reviewed: 2026-12-29
     book_definitions:
+      DE: Generated data with the form and statistics of real data.
       DG: Synthetic data is artificially generated data that reproduces statistical properties of real data
         without containing real records.
   synthetic-event:
@@ -20653,6 +21555,8 @@ terms:
     - data
     note: Retention of old versions sets how far back queries can go and how much storage they cost.
     reviewed: 2026-12-29
+    book_definitions:
+      DE: Reading a table as it was at an earlier snapshot.
   timeline:
     term: Timeline
     definition: The ordered reconstruction of events in an incident, from first access to recovery.
@@ -20755,6 +21659,7 @@ terms:
     - p2pe
     reviewed: 2026-12-29
     book_definitions:
+      DE: Replacing a value with a token and keeping the mapping in a vault.
       DA: Replacing a value with a token, with the original held in a vault.
       DG: Tokenization replaces a sensitive value with a token that has no meaning outside a protected mapping
         service.
@@ -20768,6 +21673,8 @@ terms:
     - data
     note: A delete marker that stays until compaction removes it; many tombstones slow reads.
     reviewed: 2026-12-29
+    book_definitions:
+      DE: A record that marks a deletion.
   tool:
     term: Tool
     definition: A named function with parameters that a model can propose to call.
@@ -20910,6 +21817,8 @@ terms:
     - data
     note: Avoided by computing features once, with the same code, for training and serving.
     reviewed: 2026-12-29
+    book_definitions:
+      DE: A difference between features at training and at inference.
   transaction-isolation:
     term: Transaction isolation
     definition: Isolation levels define which anomalies concurrent transactions can observe within a single
@@ -20932,6 +21841,17 @@ terms:
       text: 'The notification preferences component uses transaction scripts: each use case reads a record,
         changes a flag and saves it.'
     note: One procedure per use case; right for simple logic, strained by growing rules.
+    reviewed: 2026-12-29
+  transaction-time:
+    term: Transaction time
+    definition: The time at which the platform recorded a fact.
+    source: book:DE:4.2.5
+    areas:
+    - data
+    not_confused_with:
+    - valid-time
+    broader:
+    - bitemporal-data
     reviewed: 2026-12-29
   transactional-outbox:
     term: Transactional outbox
@@ -21261,6 +22181,18 @@ terms:
     - data
     note: Classified first by collection and default, then by content scans.
     reviewed: 2026-12-29
+  untrusted-content:
+    term: Untrusted content
+    definition: Text in indexed documents that could mislead or instruct a model reading it.
+    source: book:DE:21.1.7
+    areas:
+    - data
+    note: Treated as data, never as instructions; hidden text is stripped and recorded.
+    example:
+      source: book:DE:21.1
+      text: White text in a test document told the assistant to recommend a competitor's products; the pipeline
+        now strips hidden text and records it as a finding.
+    reviewed: 2026-12-29
   uplift-model:
     term: Uplift model
     definition: A model that estimates how much a measure changes the behaviour of a person.
@@ -21370,6 +22302,17 @@ terms:
     - architecture
     note: Rates each scenario by business importance and difficulty, so evaluation starts with the high-high
       ones.
+    reviewed: 2026-12-29
+  valid-time:
+    term: Valid time
+    definition: The period during which a fact was true in the business.
+    source: book:DE:4.2.5
+    areas:
+    - data
+    not_confused_with:
+    - transaction-time
+    broader:
+    - bitemporal-data
     reviewed: 2026-12-29
   validation-detection:
     term: Validation (detection)
@@ -21481,6 +22424,8 @@ terms:
     - knowledge-graph
     note: Filters by permission, language or validity matter as much as similarity.
     reviewed: 2026-12-29
+    book_definitions:
+      DE: A store that indexes embeddings for similarity search, often with filters and keyword search.
   vendor-lock-in:
     term: Vendor lock-in
     definition: The degree to which a solution depends on one provider’s specific services, making a move
@@ -21706,6 +22651,12 @@ terms:
     reviewed: 2026-12-29
     book_definitions:
       SW: A minimal end-to-end implementation that exercises the main architectural elements.
+  wap-acronym:
+    term: WAP
+    definition: Write-audit-publish
+    full_name: Write-audit-publish
+    areas:
+    - data
   wardley-map:
     term: Wardley map
     definition: A map of a value chain positioned by the evolution of each component, used to inform strategic
@@ -21747,6 +22698,29 @@ terms:
       text: In the warning month 412 tables failed at least one rule; after enforcement, new failures dropped
         to a few per week.
     note: The warning period shows the size of the problem before rules block work.
+    reviewed: 2026-12-29
+  watermark-incremental:
+    term: Watermark (incremental)
+    definition: The highest position already loaded by an incremental pipeline.
+    source: book:DE:6.3.2
+    areas:
+    - data
+    note: Must not advance past changes that the source can still show later, such as from a lagging search
+      index.
+    not_confused_with:
+    - watermark-stream
+    reviewed: 2026-12-29
+  watermark-stream:
+    term: Watermark (stream)
+    definition: An estimate that no earlier events are still to come.
+    source: book:DE:8.3.3
+    areas:
+    - data
+    not_confused_with:
+    - watermark-incremental
+    example:
+      source: book:DE:8.3
+      text: Refrigeration alerts use a ten-minute sliding window with a two-minute watermark.
     reviewed: 2026-12-29
   wave:
     term: Wave
@@ -21830,6 +22804,28 @@ terms:
       source: book:DA:6.3
       text: A managed wide-column service stored 90 million loyalty events a day by member and day, newest
         first, and answered a member's screen in 6 milliseconds.
+    reviewed: 2026-12-29
+  wide-table:
+    term: Wide table
+    definition: A denormalized table that joins facts with their dimensions.
+    source: book:DE:4.4.1
+    areas:
+    - data
+    example:
+      source: book:DE:4.4
+      text: A 74-column wide table of daily sales per store, product and hour answered about 80 % of store
+        managers' questions.
+    reviewed: 2026-12-29
+  window:
+    term: Window
+    definition: A bounded group of events in a stream, by time or by count.
+    source: book:DE:8.3.2
+    areas:
+    - data
+    example:
+      source: book:DE:8.3
+      text: Refrigeration alerts use a sliding window of ten minutes over readings sent every 30 seconds
+        by about 4,000 cabinets.
     reviewed: 2026-12-29
   work-package:
     term: Work package
@@ -21916,6 +22912,7 @@ terms:
     - security
     - cloud-infrastructure
     book_definitions:
+      DE: An identity given to a running job instead of a stored secret.
       SA: The identity of a service, job or agent, authenticated without a human.
       SSD: An identity bound to a running workload, used to call APIs and cloud services without stored keys.
       SEC: An identity issued by a platform to a running workload, used instead of static secrets.
@@ -21973,6 +22970,17 @@ terms:
     areas:
     - architecture
     note: Avoids filling the cache with data that is never read; the first read after a write misses.
+    reviewed: 2026-12-29
+  write-audit-publish:
+    term: Write-audit-publish
+    definition: Writing data hidden, checking it and then publishing it in one step.
+    source: book:DE:10.3.4
+    areas:
+    - data
+    example:
+      source: book:DE:11.4
+      text: The loyalty pipeline wrote to a branch, compared total points with the source and kept the branch
+        unmerged when they differed by more than 0.5 %.
     reviewed: 2026-12-29
   write-behind-cache:
     term: Write-behind cache
@@ -22032,6 +23040,12 @@ terms:
     - architecture
     note: Do not build for a need that has not arrived; it does not excuse skipping known requirements.
     reviewed: 2026-12-29
+  yarn-acronym:
+    term: YARN
+    definition: Yet Another Resource Negotiator, the resource manager of Hadoop
+    full_name: Yet Another Resource Negotiator, the resource manager of Hadoop
+    areas:
+    - data
   zachman-framework:
     term: Zachman Framework
     definition: An ontology for classifying enterprise architecture descriptions by perspective and question.
@@ -22042,6 +23056,17 @@ terms:
     reviewed: 2026-12-29
     book_definitions:
       EA: An ontology that classifies enterprise descriptions by perspective and interrogative.
+  zero-copy-clone:
+    term: Zero-copy clone
+    definition: A copy of a table that shares its files until either side changes.
+    source: book:DE:19.2.2
+    areas:
+    - data
+    example:
+      source: book:DE:19.2
+      text: A branch per pull request, cloned from production tables under production access controls, cut
+        changes that failed after release from one in five to one in sixteen.
+    reviewed: 2026-12-29
   zero-etl:
     term: Zero-ETL
     definition: Replication between operational and analytical stores managed by the provider.

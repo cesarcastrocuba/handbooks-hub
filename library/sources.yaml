@@ -28,12 +28,21 @@ sources:
       2026.'
     year: 2026
     title: 'Agentic Commerce: A Map of Protocols, 2024-2026'
+  adamson-2010-star-schema-complete:
+    kind: book
+    citation: 'Adamson, C. *Star Schema: The Complete Reference*. McGraw-Hill, 2010.'
+    year: 2010
+    title: 'Star Schema: The Complete Reference'
   adkins-2020-building-secure-reliable:
     kind: book
     citation: Adkins, H., Beyer, B., Blankinship, P., Lewandowski, P., Oprea, A. and Stubblefield, A.
       *Building Secure and Reliable Systems*. O'Reilly, 2020. Recommended acquisition.
     year: 2020
     title: Building Secure and Reliable Systems
+  adobe-real-time-customer:
+    kind: web
+    citation: Adobe. *Real-Time Customer Data Platform*. experienceleague.adobe.com.
+    title: Real-Time Customer Data Platform
   adzic-2011-specification-example:
     kind: book
     citation: Adzic, G. *Specification by Example*. Manning, 2011.
@@ -145,6 +154,14 @@ sources:
     citation: Aim Security. "EchoLeak" (CVE-2025-32711). June 2025.
     year: 2025
     title: EchoLeak
+  airbyte-airbyte-documentation:
+    kind: documentation
+    citation: Airbyte. *Airbyte Documentation*. docs.airbyte.com.
+    title: Airbyte Documentation
+  aiven-karapace:
+    kind: web
+    citation: Aiven. *Karapace*. github.com/Aiven-Open/karapace.
+    title: Karapace
   akidau-2015-dataflow-model-practical:
     kind: article
     citation: 'Akidau, T. et al. "The Dataflow Model: A Practical Approach to Balancing Correctness, Latency,
@@ -164,6 +181,10 @@ sources:
       and Generation*. O''Reilly Media, 2024.'
     year: 2024
     title: 'Hands-On Large Language Models: Language Understanding and Generation'
+  alation-documentation:
+    kind: documentation
+    citation: Alation. *Documentation*. docs.alation.com.
+    title: Documentation
   albada-2025-building-applications-ai:
     kind: book
     citation: Albada, M. *Building Applications with AI Agents*. O'Reilly Media, 2025.
@@ -224,10 +245,103 @@ sources:
     year: 2026
     title: 'Well-Architected Framework: Agentic AI Lens'
     label: AWS Well-Architected Agentic AI Lens
+  amazon-web-services-amazon-bedrock-evaluations:
+    kind: documentation
+    citation: Amazon Web Services. *Amazon Bedrock Evaluations*. docs.aws.amazon.com.
+    title: Amazon Bedrock Evaluations
+  amazon-web-services-amazon-bedrock-knowledge:
+    kind: documentation
+    citation: Amazon Web Services. "Amazon Bedrock Knowledge Bases". docs.aws.amazon.com.
+    title: Amazon Bedrock Knowledge Bases
+  amazon-web-services-amazon-dynamodb-developer:
+    kind: documentation
+    citation: 'Amazon Web Services. *Amazon DynamoDB Developer Guide: Best Practices for Designing and
+      Architecting*. docs.aws.amazon.com.'
+    title: 'Amazon DynamoDB Developer Guide: Best Practices for Designing and Architecting'
+  amazon-web-services-amazon-emr-management:
+    kind: documentation
+    citation: Amazon Web Services. *Amazon EMR Management Guide*. docs.aws.amazon.com.
+    title: Amazon EMR Management Guide
+  amazon-web-services-amazon-kinesis-data:
+    kind: documentation
+    citation: Amazon Web Services. *Amazon Kinesis Data Streams*. docs.aws.amazon.com.
+    title: Amazon Kinesis Data Streams
   amazon-web-services-amazon-macie-user:
     kind: documentation
     citation: Amazon Web Services. *Amazon Macie User Guide*.
     title: Amazon Macie User Guide
+  amazon-web-services-amazon-managed-service:
+    kind: documentation
+    citation: Amazon Web Services. *Amazon Managed Service for Apache Flink*. docs.aws.amazon.com.
+    title: Amazon Managed Service for Apache Flink
+  amazon-web-services-amazon-managed-streaming:
+    kind: documentation
+    citation: Amazon Web Services. *Amazon Managed Streaming for Apache Kafka (MSK)*. docs.aws.amazon.com.
+    title: Amazon Managed Streaming for Apache Kafka (MSK)
+  amazon-web-services-amazon-managed-workflows:
+    kind: documentation
+    citation: Amazon Web Services. *Amazon Managed Workflows for Apache Airflow*. docs.aws.amazon.com.
+    title: Amazon Managed Workflows for Apache Airflow
+  amazon-web-services-amazon-rds-proxy:
+    kind: documentation
+    citation: Amazon Web Services. *Amazon RDS Proxy*. docs.aws.amazon.com.
+    title: Amazon RDS Proxy
+  amazon-web-services-amazon-redshift:
+    kind: documentation
+    citation: Amazon Web Services. *Amazon Redshift*. docs.aws.amazon.com.
+    title: Amazon Redshift
+  amazon-web-services-amazon-s3-tables:
+    kind: documentation
+    citation: Amazon Web Services. *Amazon S3 Tables*. docs.aws.amazon.com.
+    title: Amazon S3 Tables
+  amazon-web-services-amazon-s3-vectors:
+    kind: documentation
+    citation: Amazon Web Services. *Amazon S3 Vectors*. docs.aws.amazon.com.
+    title: Amazon S3 Vectors
+  amazon-web-services-amazon-sagemaker-feature:
+    kind: documentation
+    citation: Amazon Web Services. *Amazon SageMaker Feature Store*. docs.aws.amazon.com.
+    title: Amazon SageMaker Feature Store
+  amazon-web-services-amazon-sagemaker-ground:
+    kind: documentation
+    citation: Amazon Web Services. *Amazon SageMaker Ground Truth*. docs.aws.amazon.com.
+    title: Amazon SageMaker Ground Truth
+  amazon-web-services-amazon-sagemaker-model:
+    kind: documentation
+    citation: Amazon Web Services. *Amazon SageMaker Model Monitor*. docs.aws.amazon.com.
+    title: Amazon SageMaker Model Monitor
+  amazon-web-services-amazon-textract-developer:
+    kind: documentation
+    citation: Amazon Web Services. *Amazon Textract Developer Guide*. docs.aws.amazon.com.
+    title: Amazon Textract Developer Guide
+  amazon-web-services-aws-backup-developer:
+    kind: documentation
+    citation: Amazon Web Services. *AWS Backup Developer Guide*. docs.aws.amazon.com.
+    title: AWS Backup Developer Guide
+  amazon-web-services-aws-database-migration:
+    kind: documentation
+    citation: Amazon Web Services. *AWS Database Migration Service User Guide*. docs.aws.amazon.com.
+    title: AWS Database Migration Service User Guide
+  amazon-web-services-aws-encryption-sdk:
+    kind: documentation
+    citation: Amazon Web Services. *AWS Encryption SDK Developer Guide*. docs.aws.amazon.com.
+    title: AWS Encryption SDK Developer Guide
+  amazon-web-services-aws-glue-data:
+    kind: documentation
+    citation: Amazon Web Services. *AWS Glue Data Catalog*. docs.aws.amazon.com.
+    title: AWS Glue Data Catalog
+  amazon-web-services-aws-glue-developer:
+    kind: documentation
+    citation: Amazon Web Services. *AWS Glue Developer Guide*. docs.aws.amazon.com.
+    title: AWS Glue Developer Guide
+  amazon-web-services-aws-glue-schema:
+    kind: documentation
+    citation: Amazon Web Services. *AWS Glue Schema Registry*. docs.aws.amazon.com.
+    title: AWS Glue Schema Registry
+  amazon-web-services-aws-key-management:
+    kind: documentation
+    citation: Amazon Web Services. *AWS Key Management Service Developer Guide*. docs.aws.amazon.com.
+    title: AWS Key Management Service Developer Guide
   amazon-web-services-aws-prescriptive-guidance:
     kind: web
     citation: 'Amazon Web Services. “About the migration strategies.” *AWS Prescriptive Guidance: Guide
@@ -238,6 +352,10 @@ sources:
     citation: Amazon Web Services. *AWS Security Reference Architecture*; *AWS Foundational Security Best
       Practices*; documentation of AWS WAF and AWS Network Firewall.
     title: AWS Security Reference Architecture
+  amazon-web-services-aws-step-functions:
+    kind: documentation
+    citation: Amazon Web Services. *AWS Step Functions Developer Guide*. docs.aws.amazon.com.
+    title: AWS Step Functions Developer Guide
   amazon-web-services-aws-well-architected:
     kind: framework
     citation: 'Amazon Web Services. *AWS Well-Architected Framework: Machine Learning Lens*.'
@@ -278,12 +396,22 @@ sources:
       Blue Hole Press, 2010.'
     year: 2010
     title: 'Kanban: Successful Evolutionary Change for Your Technology Business'
+  andreakis-2020-dblog-watermark-based:
+    kind: article
+    citation: 'Andreakis, A. and Papapanagiotou, I. "DBLog: A Watermark Based Change-Data-Capture Framework".
+      arXiv 2010.12597, 2020.'
+    year: 2020
+    title: 'DBLog: A Watermark Based Change-Data-Capture Framework'
   angles-2017-foundations-modern-query:
     kind: article
     citation: Angles, R. et al. "Foundations of Modern Query Languages for Graph Databases". *ACM Computing
       Surveys*, 2017.
     year: 2017
     title: Foundations of Modern Query Languages for Graph Databases
+  anomalo-product-documentation:
+    kind: documentation
+    citation: Anomalo. *Product Documentation*. anomalo.com.
+    title: Product Documentation
   ansari-2024-chronos-learning-language:
     kind: article
     citation: 'Ansari, A. F. et al. "Chronos: Learning the Language of Time Series". *Transactions on
@@ -383,6 +511,102 @@ sources:
     citation: Anthropic. "Programmatic tool calling". Claude Platform documentation, 2026.
     year: 2026
     title: Programmatic tool calling
+  anthropic-claude-code-documentation:
+    kind: documentation
+    citation: Anthropic. *Claude Code Documentation*. code.claude.com/docs.
+    title: Claude Code Documentation
+  anysphere-cursor-documentation:
+    kind: documentation
+    citation: Anysphere. *Cursor Documentation*. cursor.com/docs.
+    title: Cursor Documentation
+  apache-iceberg-documentation-maintenance-expire-snapshots:
+    kind: article
+    citation: 'Apache Iceberg documentation. "Maintenance: Expire Snapshots". iceberg.apache.org.'
+    title: 'Maintenance: Expire Snapshots'
+  apache-parquet-parquet-modular-encryption:
+    kind: article
+    citation: Apache Parquet. "Parquet Modular Encryption". parquet.apache.org.
+    title: Parquet Modular Encryption
+  apache-software-foundation-apache-airflow-documentation:
+    kind: documentation
+    citation: Apache Software Foundation. *Apache Airflow Documentation*. airflow.apache.org.
+    title: Apache Airflow Documentation
+  apache-software-foundation-apache-atlas:
+    kind: web
+    citation: Apache Software Foundation. *Apache Atlas*. atlas.apache.org.
+    title: Apache Atlas
+  apache-software-foundation-apache-beam-documentation:
+    kind: documentation
+    citation: Apache Software Foundation. *Apache Beam Documentation*. beam.apache.org.
+    title: Apache Beam Documentation
+  apache-software-foundation-apache-druid:
+    kind: web
+    citation: Apache Software Foundation. *Apache Druid*. druid.apache.org.
+    title: Apache Druid
+  apache-software-foundation-apache-flink-documentation:
+    kind: documentation
+    citation: Apache Software Foundation. *Apache Flink Documentation*. flink.apache.org.
+    title: Apache Flink Documentation
+  apache-software-foundation-apache-hadoop-documentation:
+    kind: documentation
+    citation: Apache Software Foundation. *Apache Hadoop Documentation*. hadoop.apache.org.
+    title: Apache Hadoop Documentation
+  apache-software-foundation-apache-hudi-documentation:
+    kind: documentation
+    citation: Apache Software Foundation. *Apache Hudi Documentation*. hudi.apache.org.
+    title: Apache Hudi Documentation
+  apache-software-foundation-apache-kafka-documentation:
+    kind: documentation
+    citation: Apache Software Foundation. *Apache Kafka Documentation*. kafka.apache.org.
+    title: Apache Kafka Documentation
+  apache-software-foundation-apache-paimon-documentation:
+    kind: documentation
+    citation: Apache Software Foundation. *Apache Paimon Documentation*. paimon.apache.org.
+    title: Apache Paimon Documentation
+  apache-software-foundation-apache-pinot:
+    kind: web
+    citation: Apache Software Foundation. *Apache Pinot*. pinot.apache.org.
+    title: Apache Pinot
+  apache-software-foundation-apache-polaris-documentation:
+    kind: documentation
+    citation: Apache Software Foundation. *Apache Polaris Documentation*. polaris.apache.org.
+    title: Apache Polaris Documentation
+  apache-software-foundation-apache-pulsar-documentation:
+    kind: documentation
+    citation: Apache Software Foundation. *Apache Pulsar Documentation*. pulsar.apache.org.
+    title: Apache Pulsar Documentation
+  apache-software-foundation-apache-spark-documentation:
+    kind: documentation
+    citation: 'Apache Software Foundation. *Apache Spark Documentation: Performance Tuning and Adaptive
+      Query Execution*. spark.apache.org.'
+    title: 'Apache Spark Documentation: Performance Tuning and Adaptive Query Execution'
+  apache-software-foundation-arrow-database-connectivity:
+    kind: web
+    citation: Apache Software Foundation. *Arrow Database Connectivity (ADBC)*. arrow.apache.org.
+    title: Arrow Database Connectivity (ADBC)
+  apache-software-foundation-iceberg-branching-tagging:
+    kind: web
+    citation: Apache Software Foundation. *Iceberg Branching and Tagging*. iceberg.apache.org.
+    title: Iceberg Branching and Tagging
+  apache-software-foundation-kafka-connect:
+    kind: web
+    citation: Apache Software Foundation. *Kafka Connect*. kafka.apache.org.
+    title: Kafka Connect
+  apache-software-foundation-kafka-streams:
+    kind: web
+    citation: Apache Software Foundation. *Kafka Streams*. kafka.apache.org.
+    title: Kafka Streams
+  apache-software-foundation-structured-streaming-programming:
+    kind: documentation
+    citation: Apache Software Foundation. *Structured Streaming Programming Guide*. spark.apache.org.
+    title: Structured Streaming Programming Guide
+  apache-tika-documentation:
+    kind: documentation
+    citation: Apache Tika documentation. tika.apache.org.
+  apicurio-apicurio-registry-documentation:
+    kind: documentation
+    citation: Apicurio. *Apicurio Registry Documentation*. apicur.io.
+    title: Apicurio Registry Documentation
   apqc-process-classification-framework:
     kind: framework
     citation: APQC. *Process Classification Framework*, cross-industry and retail versions.
@@ -415,6 +639,22 @@ sources:
     label: ArchiMate 4
     aliases:
     - ArchiMate 4 Specification
+  argo-project-argo-workflows-documentation:
+    kind: documentation
+    citation: Argo Project. *Argo Workflows Documentation*. argoproj.github.io.
+    title: Argo Workflows Documentation
+  ariga-atlas-documentation:
+    kind: documentation
+    citation: Ariga. *Atlas Documentation*. atlasgo.io.
+    title: Atlas Documentation
+  arize-ai-documentation:
+    kind: documentation
+    citation: Arize AI. *Documentation*. arize.com/docs.
+    title: Documentation
+  arize-ai-phoenix-documentation:
+    kind: documentation
+    citation: Arize AI. *Phoenix Documentation*. arize.com/docs/phoenix.
+    title: Phoenix Documentation
   arma-recordkeeping-principles:
     kind: framework
     citation: ARMA International. *Generally Accepted Recordkeeping Principles*. ARMA.
@@ -422,6 +662,12 @@ sources:
     label: Generally Accepted Recordkeeping Principles
     aliases:
     - GARP
+  armbrust-2015-spark-sql-relational:
+    kind: article
+    citation: 'Armbrust, M. et al. "Spark SQL: Relational Data Processing in Spark". *Proceedings of ACM
+      SIGMOD*, 2015.'
+    year: 2015
+    title: 'Spark SQL: Relational Data Processing in Spark'
   armbrust-2020-delta-lake-high:
     kind: article
     citation: 'Armbrust, M. et al. "Delta Lake: High-Performance ACID Table Storage over Cloud Object
@@ -434,6 +680,11 @@ sources:
       Platforms that Unify Data Warehousing and Advanced Analytics". *CIDR*, 2021.'
     year: 2021
     title: 'Lakehouse: A New Generation of Open Platforms that Unify Data Warehousing and Advanced Analytics'
+  arrow-columnar-format:
+    kind: standard
+    citation: Apache Software Foundation. *Apache Arrow Columnar Format*. arrow.apache.org.
+    title: Apache Arrow Columnar Format
+    label: Apache Arrow columnar format
   asd-2024-best-practices-event:
     kind: web
     citation: Australian Signals Directorate and partners, including CISA. *Best Practices for Event Logging
@@ -456,6 +707,10 @@ sources:
     kind: documentation
     citation: 'Assistants over documents, from their documentation: AnythingLLM, Glean, Khoj, NotebookLM
       Enterprise, Open WebUI, RAGFlow; LanceDB for vector search.'
+  astronomer-astro-documentation:
+    kind: documentation
+    citation: Astronomer. *Astro Documentation*. astronomer.io/docs.
+    title: Astro Documentation
   asyncapi-spec:
     kind: standard
     citation: AsyncAPI Initiative. *AsyncAPI Specification*. asyncapi.com.
@@ -486,6 +741,10 @@ sources:
     citation: Atkinson, M. et al. "The Object-Oriented Database System Manifesto". *DOOD*, 1989.
     year: 1989
     title: The Object-Oriented Database System Manifesto
+  atlan-documentation:
+    kind: documentation
+    citation: Atlan. *Documentation*. docs.atlan.com.
+    title: Documentation
   atlow-2026-automated-diagnosis-repair:
     kind: article
     citation: 'Atlow, M. et al. "Automated Diagnosis and Repair of Failing Tests in Continuous Integration:
@@ -496,6 +755,10 @@ sources:
     kind: web
     citation: Red Canary. *Atomic Red Team*. Open-source project, current version.
     title: Atomic Red Team
+  atscale-documentation:
+    kind: documentation
+    citation: AtScale. *Documentation*. documentation.atscale.com.
+    title: Documentation
   aumuller-2020-ann-benchmarks-benchmarking:
     kind: article
     citation: 'Aumüller, M., Bernhardsson, E. and Faithfull, A. "ANN-Benchmarks: A Benchmarking Tool for
@@ -515,6 +778,15 @@ sources:
       December 2026.
     year: 2026
     title: Careful Adoption of Agentic AI Services
+  automatedv-automatedv-documentation:
+    kind: documentation
+    citation: AutomateDV. *AutomateDV Documentation*. automate-dv.readthedocs.io.
+    title: AutomateDV Documentation
+  avro-spec:
+    kind: standard
+    citation: Apache Software Foundation. *Apache Avro Specification*. avro.apache.org.
+    title: Apache Avro Specification
+    label: Apache Avro specification
   aws-cloud-adoption-framework:
     kind: framework
     citation: 'Amazon Web Services. *AWS Cloud Adoption Framework (AWS CAF)*. Consulted December 2026.'
@@ -538,6 +810,10 @@ sources:
     year: 2026
     title: 'AWS Well-Architected Framework'
     url: https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html
+  awsl-deequ:
+    kind: web
+    citation: Amazon Web Services Labs. *Deequ*. github.com/awslabs/deequ.
+    title: Deequ
   axelos-2020-msp-5:
     kind: book
     citation: AXELOS. *Managing Successful Programmes*, 5th ed. TSO, 2020.
@@ -560,6 +836,10 @@ sources:
     year: 2026
     title: 'Azure Well-Architected Framework'
     url: https://learn.microsoft.com/azure/well-architected/
+  baai-bge-reranker-models:
+    kind: web
+    citation: BAAI. *BGE Reranker Models*. huggingface.co/BAAI.
+    title: BGE Reranker Models
   bacchelli-2013-expectations-outcomes-challenges:
     kind: article
     citation: Bacchelli, A. and Bird, C. "Expectations, Outcomes, and Challenges of Modern Code Review".
@@ -600,6 +880,10 @@ sources:
       with Code-Generating Models". *Proceedings of the ACM on Programming Languages (OOPSLA)*, 2023.'
     year: 2023
     title: 'Grounded Copilot: How Programmers Interact with Code-Generating Models'
+  barman-barman-documentation:
+    kind: documentation
+    citation: Barman. *Barman Documentation*. pgbarman.org.
+    title: Barman Documentation
   barocas-2023-fairness-machine-learning:
     kind: book
     citation: 'Barocas, S., Hardt, M. and Narayanan, A. *Fairness and Machine Learning: Limitations and
@@ -642,6 +926,12 @@ sources:
     year: 2013
     title: Principles for Effective Risk Data Aggregation and Risk Reporting
     label: BCBS 239
+  beauchemin-2018-functional-data-engineering:
+    kind: article
+    citation: 'Beauchemin, M. "Functional Data Engineering: A Modern Paradigm for Batch Data Processing".
+      Medium, 2018.'
+    year: 2018
+    title: 'Functional Data Engineering: A Modern Paradigm for Batch Data Processing'
   beck-2002-test-driven-development:
     kind: book
     citation: 'Beck, K. *Test-Driven Development: By Example*. Addison-Wesley, 2002.'
@@ -718,6 +1008,11 @@ sources:
     citation: Berenson, H. et al. “A Critique of ANSI SQL Isolation Levels.” Proceedings of ACM SIGMOD,
       1995.
     year: 1995
+  bergh-2019-dataops-cookbook:
+    kind: book
+    citation: Bergh, C., Benghiat, G. and Strod, E. *The DataOps Cookbook*, 2nd ed. DataKitchen, 2019.
+    year: 2019
+    title: The DataOps Cookbook
   bernhardt-2012-boundaries:
     kind: web
     citation: Bernhardt, G. “Boundaries.” Conference talk, RubyConf, 2012.
@@ -761,6 +1056,14 @@ sources:
     citation: Bianco, D. J. "The Pyramid of Pain". Blog post, 2013.
     year: 2013
     title: The Pyramid of Pain
+  bigeye-documentation:
+    kind: documentation
+    citation: Bigeye. *Documentation*. docs.bigeye.com.
+    title: Documentation
+  bigid-documentation:
+    kind: documentation
+    citation: BigID. *Documentation*. bigid.com.
+    title: Documentation
   birsan-2021-dependency-confusion-how:
     kind: article
     citation: 'Birsan, A. "Dependency Confusion: How I Hacked Into Apple, Microsoft and Dozens of Other
@@ -849,6 +1152,11 @@ sources:
       Debt Reduction". *IEEE International Conference on Big Data*, 2017.'
     year: 2017
     title: 'The ML Test Score: A Rubric for ML Production Readiness and Technical Debt Reduction'
+  breck-2019-data-validation-machine:
+    kind: article
+    citation: Breck, E. et al. "Data Validation for Machine Learning". *Proceedings of SysML*, 2019.
+    year: 2019
+    title: Data Validation for Machine Learning
   breshears-2009-art-concurrency:
     kind: book
     citation: Breshears, C. *The Art of Concurrency*. O’Reilly, 2009.
@@ -1015,6 +1323,11 @@ sources:
     citation: Caelen, O. and Blete, M.-A. *Developing Apps with GPT-4 and ChatGPT*. O'Reilly Media, 2023.
     year: 2023
     title: Developing Apps with GPT-4 and ChatGPT
+  cagan-2017-inspired-how-create:
+    kind: book
+    citation: 'Cagan, M. *Inspired: How to Create Tech Products Customers Love*, 2nd ed. Wiley, 2017.'
+    year: 2017
+    title: 'Inspired: How to Create Tech Products Customers Love'
   caltagirone-2013-diamond-model-intrusion:
     kind: framework
     citation: Caltagirone, S., Pendergast, A. and Betz, C. *The Diamond Model of Intrusion Analysis*.
@@ -1040,6 +1353,12 @@ sources:
       of the IEEE Computer Society Technical Committee on Data Engineering* 38(4), 2015.'
     year: 2015
     title: 'Apache Flink: Stream and Batch Processing in a Single Engine'
+  carbone-2015-lightweight-asynchronous-snapshots:
+    kind: article
+    citation: Carbone, P. et al. "Lightweight Asynchronous Snapshots for Distributed Dataflows". arXiv
+      1506.08603, 2015.
+    year: 2015
+    title: Lightweight Asynchronous Snapshots for Distributed Dataflows
   carvey-2018-investigating-windows-systems:
     kind: book
     citation: Carvey, H. *Investigating Windows Systems*. Academic Press, 2018. Recommended acquisition.
@@ -1116,12 +1435,23 @@ sources:
     label: FADP
     aliases:
     - Federal Act on Data Protection
+  chambers-2018-spark-definitive:
+    kind: book
+    citation: 'Chambers, B. and Zaharia, M. *Spark: The Definitive Guide*. O''Reilly Media, 2018.'
+    year: 2018
+    title: 'Spark: The Definitive Guide'
   chandramouli-2024-strategies-integration-software:
     kind: report
     citation: Chandramouli, R. and others. *Strategies for the Integration of Software Supply Chain Security
       in DevSecOps CI/CD Pipelines*. NIST SP 800-204D, 2024.
     year: 2024
     title: Strategies for the Integration of Software Supply Chain Security in DevSecOps CI/CD Pipelines
+  chandy-1985-distributed-snapshots-determining:
+    kind: article
+    citation: 'Chandy, K. M. and Lamport, L. "Distributed Snapshots: Determining Global States of Distributed
+      Systems". *ACM Transactions on Computer Systems* 3(1), 1985.'
+    year: 1985
+    title: 'Distributed Snapshots: Determining Global States of Distributed Systems'
   chang-2006-bigtable-distributed-storage:
     kind: article
     citation: 'Chang, F. et al. "Bigtable: A Distributed Storage System for Structured Data". *OSDI*,
@@ -1185,6 +1515,10 @@ sources:
       Transactions on Software Engineering* 20(6), 1994, pp. 476–493.
     year: 1994
     title: IEEE Transactions on Software Engineering
+  chroma-chroma-documentation:
+    kind: documentation
+    citation: Chroma. *Chroma Documentation*. docs.trychroma.com.
+    title: Chroma Documentation
   churilov-2026-range-shrinks-threat:
     kind: article
     citation: 'Churilov, A. "The Range Shrinks, the Threat Remains: Re-evaluating LLM Package Hallucinations
@@ -1410,6 +1744,10 @@ sources:
       2010.'
     year: 2010
     title: 'Documenting Software Architectures: Views and Beyond'
+  clickhouse-clickhouse-documentation:
+    kind: documentation
+    citation: ClickHouse. *ClickHouse Documentation*. clickhouse.com.
+    title: ClickHouse Documentation
   cline-2026-post-mortem-unauthorized:
     kind: article
     citation: 'Cline. "Post-Mortem: Unauthorized Cline CLI npm Publish". February 2026.'
@@ -1437,6 +1775,10 @@ sources:
     aliases:
     - 'Cloud Controls Matrix'
     - 'CCM'
+  cloudera-cloudera-data-platform:
+    kind: documentation
+    citation: Cloudera. *Cloudera Data Platform Documentation*. docs.cloudera.com.
+    title: Cloudera Data Platform Documentation
   cloudevents-cloudevents-specification:
     kind: specification
     citation: CloudEvents. *CloudEvents Specification*, version 1.0. Cloud Native Computing Foundation.
@@ -1449,6 +1791,10 @@ sources:
     year: 2026
     title: 'Container Network Interface (CNI) Specification'
     url: https://www.cni.dev/docs/spec/
+  coalesce-coalesce-documentation:
+    kind: documentation
+    citation: Coalesce. *Coalesce Documentation*. docs.coalesce.io.
+    title: Coalesce Documentation
   cockburn-2005-hexagonal-architecture:
     kind: article
     citation: Cockburn, A. "Hexagonal Architecture". 2005.
@@ -1466,6 +1812,14 @@ sources:
       the ACM*, 1970.
     year: 1970
     title: A Relational Model of Data for Large Shared Data Banks
+  cohere-rerank:
+    kind: documentation
+    citation: Cohere. *Rerank*. docs.cohere.com.
+    title: Rerank
+  cohesity-documentation:
+    kind: documentation
+    citation: Cohesity. *Documentation*. docs.cohesity.com.
+    title: Documentation
   cohn-2009-succeeding-agile:
     kind: book
     citation: Cohn, M. *Succeeding with Agile*. Addison-Wesley, 2009.
@@ -1477,21 +1831,45 @@ sources:
     year: 2025
     title: x402
     label: x402
+  collibra-collibra-platform-documentation:
+    kind: documentation
+    citation: Collibra. *Collibra Platform Documentation*. productresources.collibra.com.
+    title: Collibra Platform Documentation
+  collibra-data-classification:
+    kind: web
+    citation: Collibra. *Data Classification*. productresources.collibra.com.
+    title: Data Classification
   collins-2017-network-security-through:
     kind: web
     citation: Collins, M. *Network Security Through Data Analysis*. 2nd edition, O'Reilly, 2017. Recommended
       acquisition.
     year: 2017
     title: Network Security Through Data Analysis
+  commvault-documentation:
+    kind: documentation
+    citation: Commvault. *Documentation*. documentation.commvault.com.
+    title: Documentation
   composio-2026-best-ai-software:
     kind: article
     citation: Composio. "Best AI Software Factories in 2026". 20 November 2026.
     year: 2026
     title: Best AI Software Factories in 2026
+  confident-ai-deepeval-documentation:
+    kind: documentation
+    citation: Confident AI. *DeepEval Documentation*. deepeval.com/docs.
+    title: DeepEval Documentation
   configuration-synchronizers:
     kind: documentation
     citation: 'Configuration synchronizers, from their documentation: Ruler, Rulesync, skills (Vercel
       Labs).'
+  confluent-confluent-cloud-documentation:
+    kind: documentation
+    citation: Confluent. *Confluent Cloud Documentation*. docs.confluent.io.
+    title: Confluent Cloud Documentation
+  confluent-schema-registry-documentation:
+    kind: documentation
+    citation: Confluent. *Schema Registry Documentation*. docs.confluent.io.
+    title: Schema Registry Documentation
   conventional-commits-conventional-commits-specification:
     kind: specification
     citation: Conventional Commits. *Conventional Commits Specification*, version 1.0.0.
@@ -1564,6 +1942,11 @@ sources:
     citation: Crispin, L. and Gregory, J. *Agile Testing*. Addison-Wesley, 2008.
     year: 2008
     title: Agile Testing
+  cronk-2022-strategic-privacy-design:
+    kind: book
+    citation: Cronk, R. J. *Strategic Privacy by Design*, 2nd ed. IAPP, 2022.
+    year: 2022
+    title: Strategic Privacy by Design
   crossley-2024-software-supply-chain:
     kind: book
     citation: Crossley, C. *Software Supply Chain Security*. O'Reilly, 2024.
@@ -1611,6 +1994,10 @@ sources:
     citation: Center for Threat-Informed Defense. *Adversary Emulation Library*. MITRE Engenuity, current
       version.
     title: Adversary Emulation Library
+  cube-cube-documentation:
+    kind: documentation
+    citation: Cube. *Cube Documentation*. cube.dev/docs.
+    title: Cube Documentation
   cui-2025-effects-generative-ai:
     kind: article
     citation: 'Cui, Z. K. et al. "The Effects of Generative AI on High-Skilled Work: Evidence from Three
@@ -1629,6 +2016,10 @@ sources:
     citation: Currie, A., Hsu, S. and Bergman, S. *Building Green Software*. O’Reilly, 2024.
     year: 2024
     title: Building Green Software
+  cvat-ai-cvat-documentation:
+    kind: documentation
+    citation: CVAT.ai. *CVAT Documentation*. docs.cvat.ai.
+    title: CVAT Documentation
   cve-cna-rules:
     kind: guideline
     citation: CVE Program. *CVE Numbering Authority (CNA) Operational Rules*. Current version.
@@ -1660,6 +2051,10 @@ sources:
     citation: Dageville, B. et al. "The Snowflake Elastic Data Warehouse". *SIGMOD*, 2016.
     year: 2016
     title: The Snowflake Elastic Data Warehouse
+  dagster-labs-dagster-documentation:
+    kind: documentation
+    citation: Dagster Labs. *Dagster Documentation*. docs.dagster.io.
+    title: Dagster Documentation
   dahlquist-2022-principles-finance:
     kind: web
     citation: Dahlquist, J. and Knight, R. *Principles of Finance*. OpenStax, 2022.
@@ -1684,12 +2079,71 @@ sources:
       2nd edition, 2017.'
     year: 2017
     title: 'DAMA-DMBOK: Data Management Body of Knowledge'
+  damji-2020-learning-spark:
+    kind: book
+    citation: Damji, J. S. et al. *Learning Spark*, 2nd ed. O'Reilly Media, 2020.
+    year: 2020
+    title: Learning Spark
   daneshyan-2025-smartnote-llm-powered:
     kind: article
     citation: 'Daneshyan, F. et al. "SmartNote: An LLM-Powered, Personalised Release Note Generator That
       Just Works". *FSE*, 2025.'
     year: 2025
     title: 'SmartNote: An LLM-Powered, Personalised Release Note Generator That Just Works'
+  das-2012-all-aboard-databus:
+    kind: article
+    citation: Das, S. et al. "All Aboard the Databus! LinkedIn's Scalable Consistent Change Data Capture
+      Platform". *Proceedings of ACM SoCC*, 2012.
+    year: 2012
+    title: All Aboard the Databus! LinkedIn's Scalable Consistent Change Data Capture Platform
+  data-contract-cli-documentation:
+    kind: documentation
+    citation: Data Contract CLI. *Documentation*. cli.datacontract.com.
+    title: Documentation
+  databricks-clone-table:
+    kind: documentation
+    citation: Databricks. *Clone a Table*. docs.databricks.com.
+    title: Clone a Table
+  databricks-databricks-documentation:
+    kind: documentation
+    citation: Databricks. *Databricks Documentation*. docs.databricks.com.
+    title: Databricks Documentation
+  databricks-databricks-sql:
+    kind: documentation
+    citation: Databricks. *Databricks SQL*. docs.databricks.com.
+    title: Databricks SQL
+  databricks-feature-engineering-serving:
+    kind: documentation
+    citation: Databricks. *Feature Engineering and Serving*. docs.databricks.com.
+    title: Feature Engineering and Serving
+  databricks-lakeflow-spark-declarative:
+    kind: documentation
+    citation: Databricks. *Lakeflow Spark Declarative Pipelines*. docs.databricks.com.
+    title: Lakeflow Spark Declarative Pipelines
+  databricks-unity-catalog:
+    kind: documentation
+    citation: Databricks. *Unity Catalog*. docs.databricks.com.
+    title: Unity Catalog
+  databricks-unity-catalog-metric:
+    kind: documentation
+    citation: Databricks. *Unity Catalog Metric Views*. docs.databricks.com.
+    title: Unity Catalog Metric Views
+  databricks-what-is-delta:
+    kind: documentation
+    citation: Databricks. *What is Delta Sharing?*. docs.databricks.com.
+    title: What is Delta Sharing?
+  databricks-what-is-genie:
+    kind: documentation
+    citation: Databricks. *What is a Genie Space?*. docs.databricks.com.
+    title: What is a Genie Space?
+  datacebo-synthetic-data-vault:
+    kind: documentation
+    citation: DataCebo. *Synthetic Data Vault Documentation*. docs.sdv.dev.
+    title: Synthetic Data Vault Documentation
+  datadog-documentation:
+    kind: documentation
+    citation: Datadog. *Documentation*. docs.datadoghq.com.
+    title: Documentation
   datahub-project-datahub-documentation:
     kind: documentation
     citation: DataHub Project. *DataHub Documentation*. LF AI & Data Foundation.
@@ -1722,6 +2176,22 @@ sources:
     citation: Davis, C. *Cloud Native Patterns*. Manning, 2019.
     year: 2019
     title: Cloud Native Patterns
+  dbt-labs-about-metricflow:
+    kind: documentation
+    citation: dbt Labs. "About MetricFlow". docs.getdbt.com.
+    title: About MetricFlow
+  dbt-labs-data-tests:
+    kind: documentation
+    citation: dbt Labs. *Data Tests*. docs.getdbt.com.
+    title: Data Tests
+  dbt-labs-dbt-documentation:
+    kind: documentation
+    citation: dbt Labs. *dbt Documentation*. docs.getdbt.com.
+    title: dbt Documentation
+  dbt-labs-model-contracts:
+    kind: documentation
+    citation: dbt Labs. *Model Contracts*. docs.getdbt.com.
+    title: Model Contracts
   dcam-3:
     kind: framework
     citation: EDM Council. *Data Management Capability Assessment Model (DCAM)*, version 3. EDM Council.
@@ -1733,6 +2203,11 @@ sources:
       arXiv 2610.27381, 2026.
     year: 2026
     title: Documentation Drift in AI-Generated Pull Requests
+  de-ruiter-2025-data-pipelines-apache:
+    kind: book
+    citation: de Ruiter, J. et al. *Data Pipelines with Apache Airflow*, 2nd ed. Manning, 2025.
+    year: 2025
+    title: Data Pipelines with Apache Airflow
   dean-2004-mapreduce-simplified-data:
     kind: article
     citation: 'Dean, J. and Ghemawat, S. "MapReduce: Simplified Data Processing on Large Clusters". *OSDI*,
@@ -1759,6 +2234,10 @@ sources:
     citation: 'DeCandia, G. et al. "Dynamo: Amazon''s Highly Available Key-value Store". *SOSP*, 2007.'
     year: 2007
     title: 'Dynamo: Amazon''s Highly Available Key-value Store'
+  deepset-haystack-documentation:
+    kind: documentation
+    citation: deepset. *Haystack Documentation*. docs.haystack.deepset.ai.
+    title: Haystack Documentation
   dehghani-2019-how-move-beyond:
     kind: article
     citation: Dehghani, Z. "How to Move Beyond a Monolithic Data Lake to a Distributed Data Mesh". martinfowler.com,
@@ -1789,6 +2268,20 @@ sources:
     kind: documentation
     citation: Delta Lake project. *Delta Lake documentation*.
     title: Delta Lake documentation
+  delta-sharing-protocol:
+    kind: standard
+    citation: Delta Sharing protocol specification. delta.io.
+    label: Delta Sharing protocol
+  delta-transaction-log-protocol:
+    kind: standard
+    citation: Delta Lake Project. *Delta Transaction Log Protocol*. github.com/delta-io/delta.
+    title: Delta Transaction Log Protocol
+    label: Delta transaction log protocol
+  densmore-2021-data-pipelines-pocket:
+    kind: book
+    citation: Densmore, J. *Data Pipelines Pocket Reference*. O'Reilly Media, 2021.
+    year: 2021
+    title: Data Pipelines Pocket Reference
   department-for-science-2024-frontier-ai-safety:
     kind: web
     citation: Department for Science, Innovation and Technology. *Frontier AI Safety Commitments, AI Seoul
@@ -1806,6 +2299,10 @@ sources:
       Information Processing Systems 36*, 2023.'
     year: 2023
     title: 'QLoRA: Efficient Finetuning of Quantized LLMs'
+  df-debezium-documentation:
+    kind: documentation
+    citation: Debezium project (Commonhaus Foundation). *Debezium Documentation*. debezium.io.
+    title: Debezium Documentation
   dhar-2024-can-llms-generate:
     kind: article
     citation: Dhar, R., Vaidhyanathan, K. and Varma, V. "Can LLMs Generate Architectural Design Decisions?
@@ -1822,6 +2319,17 @@ sources:
       arXiv 2610.27801, 2026.'
     year: 2026
     title: 'Looks Fine to Me: Understanding Oversight in Agentic Interactions'
+  django-software-foundation-django-documentation-migrations:
+    kind: documentation
+    citation: 'Django Software Foundation. *Django Documentation: Migrations*. docs.djangoproject.com.'
+    title: 'Django Documentation: Migrations'
+  dlthub-dlt-documentation:
+    kind: documentation
+    citation: dltHub. *dlt Documentation*. dlthub.com/docs.
+    title: dlt Documentation
+  docling-project-documentation:
+    kind: documentation
+    citation: Docling project documentation. docling-project.github.io.
   documentation-aws-ai-services:
     kind: documentation
     citation: Amazon Web Services. Documentation of Amazon Bedrock, Amazon Bedrock AgentCore, Amazon Bedrock
@@ -1900,6 +2408,10 @@ sources:
       and Trends in Theoretical Computer Science, 2014.
     year: 2014
     title: The Algorithmic Foundations of Differential Privacy
+  dynatrace-documentation:
+    kind: documentation
+    citation: Dynatrace. *Documentation*. docs.dynatrace.com.
+    title: Documentation
   ebpf-io:
     kind: web
     citation: 'eBPF Foundation. *What is eBPF?* Consulted December 2026.'
@@ -2011,6 +2523,14 @@ sources:
       Risks of AI and Unlock Its True Potential*. Bloomsbury, 2025.'
     year: 2025
     title: 'Governing the Machine: How to Navigate the Risks of AI and Unlock Its True Potential'
+  elastic-ingest-pipelines-connectors:
+    kind: documentation
+    citation: Elastic. *Ingest Pipelines and Connectors*. elastic.co/docs.
+    title: Ingest Pipelines and Connectors
+  elastic-vector-search:
+    kind: documentation
+    citation: Elastic. *Vector Search*. elastic.co/docs.
+    title: Vector Search
   elish-2019-moral-crumple-zones:
     kind: article
     citation: 'Elish, M. C. "Moral Crumple Zones: Cautionary Tales in Human-Robot Interaction". *Engaging
@@ -2493,6 +3013,14 @@ sources:
       2003.'
     year: 2003
     title: 'Domain-Driven Design: Tackling Complexity in the Heart of Software'
+  evidently-ai-evidently-documentation:
+    kind: documentation
+    citation: Evidently AI. *Evidently Documentation*. docs.evidentlyai.com.
+    title: Evidently Documentation
+  explosion-spacy-documentation:
+    kind: documentation
+    citation: Explosion. *spaCy Documentation*. spacy.io.
+    title: spaCy Documentation
   extraction-of-documents:
     kind: documentation
     citation: 'Extraction of documents, from their documentation: Amazon Textract, Azure Document Intelligence,
@@ -2527,6 +3055,9 @@ sources:
     citation: Federal Bureau of Investigation. *Internet Crime Report*. Internet Crime Complaint Center,
       annual report.
     title: Internet Crime Report
+  feast-documentation:
+    kind: documentation
+    citation: Feast documentation. docs.feast.dev.
   feathers-2004-working-effectively-legacy:
     kind: book
     citation: Feathers, M. *Working Effectively with Legacy Code*. Prentice Hall, 2004.
@@ -2544,6 +3075,11 @@ sources:
       Statistical Association*, 64(328), 1969.
     year: 1969
     title: A Theory for Record Linkage
+  ferguson-2010-cryptography-engineering:
+    kind: book
+    citation: Ferguson, N., Schneier, B. and Kohno, T. *Cryptography Engineering*. Wiley, 2010.
+    year: 2010
+    title: Cryptography Engineering
   fernandez-2013-security-patterns-practice:
     kind: book
     citation: 'Fernandez, E. B. *Security Patterns in Practice: Designing Secure Architectures Using Software
@@ -2568,6 +3104,10 @@ sources:
     year: 2015
     title: 'Filesystem Hierarchy Standard'
     url: https://refspecs.linuxfoundation.org/FHS_3.0/fhs/index.html
+  fiddler-ai-documentation:
+    kind: documentation
+    citation: Fiddler AI. *Documentation*. docs.fiddler.ai.
+    title: Documentation
   fido-alliance-2026-fido-alliance-develop:
     kind: article
     citation: FIDO Alliance. "FIDO Alliance to Develop Standards for Trusted AI Agent Interactions". 28
@@ -2616,6 +3156,15 @@ sources:
     year: 2019
     title: Security Requirements for Cryptographic Modules
     label: FIPS 140-3
+  fips-197:
+    kind: standard
+    citation: National Institute of Standards and Technology. *Advanced Encryption Standard (AES)*, FIPS
+      197. 2001, updated 2023.
+    year: 2023
+    title: Advanced Encryption Standard (AES)
+    label: FIPS 197
+    aliases:
+    - AES
   fips-203:
     kind: standard
     citation: National Institute of Standards and Technology. *Module-Lattice-Based Key-Encapsulation
@@ -2663,6 +3212,14 @@ sources:
     year: 2020
     title: PSIRT Services Framework
     label: PSIRT Services Framework
+  fivetran-census-documentation:
+    kind: documentation
+    citation: Fivetran. *Census Documentation*. docs.getcensus.com.
+    title: Census Documentation
+  fivetran-fivetran-documentation:
+    kind: documentation
+    citation: Fivetran. *Fivetran Documentation*. fivetran.com/docs.
+    title: Fivetran Documentation
   flanders-2025-mastering-opentelemetry-observability:
     kind: book
     citation: Flanders, S. *Mastering OpenTelemetry and Observability*. Wiley, 2025.
@@ -2816,6 +3373,12 @@ sources:
     citation: Gandhi, R., Richards, M. and Ford, N. *Head First Software Architecture*. O’Reilly, 2023.
     year: 2023
     title: Head First Software Architecture
+  gao-2023-retrieval-augmented-generation:
+    kind: article
+    citation: 'Gao, Y. et al. "Retrieval-Augmented Generation for Large Language Models: A Survey". arXiv:2312.10997,
+      2023.'
+    year: 2023
+    title: 'Retrieval-Augmented Generation for Large Language Models: A Survey'
   garcia-molina-1987-sagas:
     kind: article
     citation: Garcia-Molina, H. and Salem, K. "Sagas". *ACM SIGMOD*, 1987.
@@ -2905,6 +3468,10 @@ sources:
     citation: GitHub. "About third-party coding agents". GitHub Docs, consulted December 2026.
     year: 2026
     title: About third-party coding agents
+  github-github-copilot-documentation:
+    kind: documentation
+    citation: GitHub. *GitHub Copilot Documentation*. docs.github.com.
+    title: GitHub Copilot Documentation
   gloaguen-2026-evaluating-agents-md:
     kind: article
     citation: 'Gloaguen, T. et al. "Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for
@@ -2920,6 +3487,10 @@ sources:
     citation: Google Cloud. *The Unit Economics of Agentic AI*. 2026.
     year: 2026
     title: The Unit Economics of Agentic AI
+  google-cloud-about-feature-store:
+    kind: documentation
+    citation: Google Cloud. *About Feature Store on Gemini Enterprise Agent Platform*. docs.cloud.google.com.
+    title: About Feature Store on Gemini Enterprise Agent Platform
   google-cloud-adoption-framework:
     kind: framework
     citation: 'Google Cloud. *Google Cloud Adoption Framework*. Consulted December 2026.'
@@ -2928,15 +3499,107 @@ sources:
     url: https://cloud.google.com/adoption-framework
     aliases:
     - 'Google Cloud Adoption Framework'
+  google-cloud-agent-search-gemini:
+    kind: documentation
+    citation: Google Cloud. "Agent Search on Gemini Enterprise Agent Platform". cloud.google.com.
+    title: Agent Search on Gemini Enterprise Agent Platform
+  google-cloud-backup-dr-service:
+    kind: documentation
+    citation: Google Cloud. *Backup and DR Service*. docs.cloud.google.com.
+    title: Backup and DR Service
+  google-cloud-biglake-metastore:
+    kind: documentation
+    citation: Google Cloud. *BigLake Metastore*. cloud.google.com.
+    title: BigLake Metastore
+  google-cloud-bigquery-documentation:
+    kind: documentation
+    citation: Google Cloud. *BigQuery Documentation*. docs.cloud.google.com.
+    title: BigQuery Documentation
+  google-cloud-cloud-composer-documentation:
+    kind: documentation
+    citation: Google Cloud. *Cloud Composer Documentation*. cloud.google.com.
+    title: Cloud Composer Documentation
+  google-cloud-cloud-data-fusion:
+    kind: documentation
+    citation: Google Cloud. *Cloud Data Fusion Documentation*. cloud.google.com.
+    title: Cloud Data Fusion Documentation
+  google-cloud-cloud-key-management:
+    kind: documentation
+    citation: Google Cloud. *Cloud Key Management Service*. docs.cloud.google.com.
+    title: Cloud Key Management Service
+  google-cloud-conversational-analytics-bigquery:
+    kind: documentation
+    citation: Google Cloud. *Conversational Analytics in BigQuery*. docs.cloud.google.com.
+    title: Conversational Analytics in BigQuery
+  google-cloud-dataflow-documentation:
+    kind: documentation
+    citation: Google Cloud. *Dataflow Documentation*. cloud.google.com.
+    title: Dataflow Documentation
+  google-cloud-dataform-documentation:
+    kind: documentation
+    citation: Google Cloud. *Dataform Documentation*. cloud.google.com.
+    title: Dataform Documentation
+  google-cloud-dataproc-documentation:
+    kind: documentation
+    citation: Google Cloud. *Dataproc Documentation*. cloud.google.com.
+    title: Dataproc Documentation
+  google-cloud-datastream-documentation:
+    kind: documentation
+    citation: Google Cloud. *Datastream Documentation*. cloud.google.com.
+    title: Datastream Documentation
+  google-cloud-document-ai:
+    kind: documentation
+    citation: Google Cloud. *Document AI*. docs.cloud.google.com.
+    title: Document AI
   google-cloud-enterprise-foundations-blueprint:
     kind: documentation
     citation: Google Cloud. *Enterprise foundations blueprint*; documentation of Google Cloud Armor, Cloud
       Next Generation Firewall and Security Command Center.
     title: Enterprise foundations blueprint
+  google-cloud-gen-ai-evaluation:
+    kind: documentation
+    citation: Google Cloud. *Gen AI Evaluation Service Overview*. docs.cloud.google.com.
+    title: Gen AI Evaluation Service Overview
+  google-cloud-introduction-bigquery-sharing:
+    kind: documentation
+    citation: Google Cloud. *Introduction to BigQuery Sharing*. docs.cloud.google.com.
+    title: Introduction to BigQuery Sharing
+  google-cloud-introduction-table-clones:
+    kind: documentation
+    citation: Google Cloud. *Introduction to Table Clones*. docs.cloud.google.com.
+    title: Introduction to Table Clones
   google-cloud-knowledge-catalog-documentation:
     kind: documentation
     citation: Google Cloud. *Knowledge Catalog Documentation* (formerly Dataplex Universal Catalog).
     title: Knowledge Catalog Documentation
+  google-cloud-knowledge-catalog-overview:
+    kind: documentation
+    citation: Google Cloud. *Knowledge Catalog Overview*. docs.cloud.google.com.
+    title: Knowledge Catalog Overview
+  google-cloud-looker-documentation-lookml:
+    kind: documentation
+    citation: 'Google Cloud. *Looker Documentation: LookML*. cloud.google.com.'
+    title: 'Looker Documentation: LookML'
+  google-cloud-lookml:
+    kind: documentation
+    citation: Google Cloud. *LookML*. docs.cloud.google.com.
+    title: LookML
+  google-cloud-model-monitoring-overview:
+    kind: documentation
+    citation: Google Cloud. *Model Monitoring Overview*. docs.cloud.google.com.
+    title: Model Monitoring Overview
+  google-cloud-pub-sub-documentation:
+    kind: documentation
+    citation: Google Cloud. *Pub/Sub Documentation*. cloud.google.com.
+    title: Pub/Sub Documentation
+  google-cloud-sensitive-data-protection:
+    kind: documentation
+    citation: Google Cloud. *Sensitive Data Protection*. docs.cloud.google.com.
+    title: Sensitive Data Protection
+  google-cloud-vector-search-overview:
+    kind: documentation
+    citation: Google Cloud. *Vector Search Overview*. docs.cloud.google.com.
+    title: Vector Search Overview
   google-cloud-well-architected:
     kind: framework
     citation: 'Google Cloud. *Google Cloud Well-Architected Framework*. Consulted December 2026.'
@@ -2948,6 +3611,10 @@ sources:
     kind: framework
     citation: 'Google Cloud. *Well-Architected Framework: AI and ML Perspective*. Google Cloud documentation.'
     title: 'Well-Architected Framework: AI and ML Perspective'
+  google-cloud-workflows-documentation:
+    kind: documentation
+    citation: Google Cloud. *Workflows Documentation*. cloud.google.com.
+    title: Workflows Documentation
   google-oss-fuzz-documentation:
     kind: documentation
     citation: Google. *OSS-Fuzz documentation*. Current version.
@@ -2957,20 +3624,41 @@ sources:
     citation: Google PAIR. *People + AI Guidebook*.
     title: People + AI Guidebook
     label: People + AI Guidebook
+  google-protocol-buffers-documentation:
+    kind: documentation
+    citation: 'Google. *Protocol Buffers Documentation: Language Guide (editions)*. protobuf.dev.'
+    title: 'Protocol Buffers Documentation: Language Guide (editions)'
   google-sovereign-cloud-documentation:
     kind: documentation
     citation: Google Cloud. Documentation of sovereign cloud offerings.
+  google-tink-cryptographic-library:
+    kind: web
+    citation: Google. *Tink Cryptographic Library*. developers.google.com/tink.
+    title: Tink Cryptographic Library
   gorelik-2019-enterprise-big-data:
     kind: book
     citation: Gorelik, A. *The Enterprise Big Data Lake*. O'Reilly, 2019.
     year: 2019
     title: The Enterprise Big Data Lake
+  grafana-labs-grafana-documentation:
+    kind: documentation
+    citation: Grafana Labs. *Grafana Documentation*. grafana.com/docs.
+    title: Grafana Documentation
+  graphql-spec:
+    kind: standard
+    citation: GraphQL Foundation. *GraphQL Specification*. spec.graphql.org.
+    title: GraphQL Specification
+    label: GraphQL specification
   gray-1992-transaction-processing-concepts:
     kind: book
     citation: 'Gray, J. and Reuter, A. *Transaction Processing: Concepts and Techniques*. Morgan Kaufmann,
       1992.'
     year: 1992
     title: 'Transaction Processing: Concepts and Techniques'
+  great-expectations-gx-core-documentation:
+    kind: documentation
+    citation: Great Expectations. *GX Core Documentation*. docs.greatexpectations.io.
+    title: GX Core Documentation
   green-2022-flaws-policies-requiring:
     kind: article
     citation: Green, B. "The Flaws of Policies Requiring Human Oversight of Government Algorithms". *Computer
@@ -3054,6 +3742,11 @@ sources:
       Cyber Security Centre UK, 1 December 2026.
     year: 2026
     title: A Major Step Change in AI's Offensive Cyber Capability Demands a Response
+  halevy-2016-goods-organizing-google:
+    kind: article
+    citation: 'Halevy, A. et al. "Goods: Organizing Google''s Datasets". *Proceedings of SIGMOD*, 2016.'
+    year: 2016
+    title: 'Goods: Organizing Google''s Datasets'
   hammant-trunk-based-development:
     kind: web
     citation: Hammant, P. *Trunk Based Development*. trunkbaseddevelopment.com.
@@ -3064,11 +3757,20 @@ sources:
       July–August 1990.'
     year: 1990
     title: 'Reengineering Work: Don''t Automate, Obliterate'
+  handy-2017-what-exactly-is:
+    kind: article
+    citation: Handy, T. "What, Exactly, Is dbt?". dbt Labs blog, 2017.
+    year: 2017
+    title: What, Exactly, Is dbt?
   harmel-law-2024-facilitating-software-architecture:
     kind: web
     citation: Harmel-Law, A. *Facilitating Software Architecture*. O’Reilly, 2024.
     year: 2024
     title: Facilitating Software Architecture
+  hashicorp-vault-documentation:
+    kind: documentation
+    citation: HashiCorp. *Vault Documentation*. developer.hashicorp.com.
+    title: Vault Documentation
   hashimoto-2026-my-ai-adoption:
     kind: article
     citation: Hashimoto, M. "My AI Adoption Journey". mitchellh.com, 5 February 2026.
@@ -3121,6 +3823,10 @@ sources:
     citation: Hidalgo, A. *Implementing Service Level Objectives*. O’Reilly, 2020. Recommended reading.
     year: 2020
     title: Implementing Service Level Objectives
+  hightouch-documentation:
+    kind: documentation
+    citation: Hightouch. *Documentation*. hightouch.com/docs.
+    title: Documentation
   hinton-2015-distilling-knowledge-neural:
     kind: article
     citation: Hinton, G., Vinyals, O. and Dean, J. "Distilling the Knowledge in a Neural Network". arXiv
@@ -3187,6 +3893,10 @@ sources:
       LLM Performance". Chroma Technical Report, 2025.'
     year: 2025
     title: 'Context Rot: How Increasing Input Tokens Impacts LLM Performance'
+  hopsworks-hopsworks-documentation:
+    kind: documentation
+    citation: Hopsworks. *Hopsworks Documentation*. docs.hopsworks.ai.
+    title: Hopsworks Documentation
   hou-2024-large-language-models:
     kind: article
     citation: 'Hou, X. et al. "Large Language Models for Software Engineering: A Systematic Literature
@@ -3227,6 +3937,11 @@ sources:
       Wiley, 2023.
     year: 2023
     title: How to Measure Anything in Cybersecurity Risk
+  hueske-2019-stream-processing-apache:
+    kind: book
+    citation: Hueske, F. and Kalavri, V. *Stream Processing with Apache Flink*. O'Reilly Media, 2019.
+    year: 2019
+    title: Stream Processing with Apache Flink
   hughes-2023-software-transparency-supply:
     kind: book
     citation: 'Hughes, C. and Turner, T. *Software Transparency: Supply Chain Security in an Era of a
@@ -3245,6 +3960,10 @@ sources:
       2018.'
     year: 2018
     title: 'Building Intelligent Systems: A Guide to Machine Learning Engineering'
+  humansignal-label-studio-documentation:
+    kind: documentation
+    citation: HumanSignal. *Label Studio Documentation*. labelstud.io.
+    title: Label Studio Documentation
   humble-2010-continuous-delivery:
     kind: book
     citation: Humble, J. and Farley, D. *Continuous Delivery*. Addison-Wesley, 2010.
@@ -3308,6 +4027,11 @@ sources:
     citation: Ibryam, B. and Huß, R. *Kubernetes Patterns*. O’Reilly, 2019.
     year: 2019
     title: Kubernetes Patterns
+  iceberg-rest-catalog-spec:
+    kind: standard
+    citation: Apache Software Foundation. *Apache Iceberg REST Catalog API Specification*. iceberg.apache.org.
+    title: Apache Iceberg REST Catalog API Specification
+    label: Apache Iceberg REST catalog specification
   iceberg-table-spec:
     kind: standard
     citation: Apache Iceberg. Table Spec and REST Catalog Specification. iceberg.apache.org.
@@ -3412,6 +4136,11 @@ sources:
       Knowledge (BABOK Guide)*, version 3. 2015.
     year: 2015
     title: A Guide to the Business Analysis Body of Knowledge (BABOK Guide)
+  ikeda-2009-data-lineage-survey:
+    kind: article
+    citation: 'Ikeda, R. and Widom, J. "Data Lineage: A Survey". Stanford InfoLab Technical Report, 2009.'
+    year: 2009
+    title: 'Data Lineage: A Survey'
   imda-2026-model-ai-governance:
     kind: framework
     citation: Infocomm Media Development Authority, Singapore. *Model AI Governance Framework for Agentic
@@ -3434,6 +4163,10 @@ sources:
       September 2026.
     year: 2026
     title: Overlapping AI Outages Expose an Enterprise Resilience Gap
+  informatica-cloud-data-governance:
+    kind: documentation
+    citation: Informatica. *Cloud Data Governance and Catalog*. docs.informatica.com.
+    title: Cloud Data Governance and Catalog
   inmon-2005-building-data-warehouse:
     kind: book
     citation: Inmon, W. H. *Building the Data Warehouse*, 4th ed. Wiley, 2005.
@@ -3555,6 +4288,11 @@ sources:
     citation: ISO. ISO 4217, *Codes for the representation of currencies*.
     title: Codes for the representation of currencies
     label: ISO 4217
+  iso-8000:
+    kind: standard
+    citation: ISO 8000. *Data quality*, several parts.
+    label: ISO 8000
+    title: Data quality
   iso-8000-8:
     kind: standard
     citation: 'ISO 8000-8:2015. *Data quality — Part 8: Information and data quality: Concepts and measuring*.
@@ -3563,6 +4301,13 @@ sources:
     edition: '2015'
     year: 2015
     title: 'Data quality — Part 8: Information and data quality: Concepts and measuring'
+  iso-8601-1:
+    kind: standard
+    citation: 'ISO 8601-1:2019 and Amd 1:2022. *Date and time — Representations for information interchange
+      — Part 1: Basic rules*.'
+    year: 2022
+    title: 'Date and time — Representations for information interchange — Part 1: Basic rules'
+    label: ISO 8601-1
   iso-9241-210:
     kind: standard
     citation: ISO 9241-210:2019. *Ergonomics of human-system interaction — Part 210 — Human-centred design
@@ -4026,7 +4771,7 @@ sources:
     kind: standard
     citation: ISO/IEC/IEEE 42010:2022. *Software, Systems and Enterprise — Architecture Description*.
     label: ISO/IEC/IEEE 42010
-    year: 2010
+    year: 2022
     title: Software, Systems and Enterprise — Architecture Description
     url: https://www.iso.org/standard/74393.html
     aliases:
@@ -4133,6 +4878,12 @@ sources:
     citation: Janca, T. *Alice and Bob Learn Secure Coding*. Wiley, 2025. Recommended acquisition.
     year: 2025
     title: Alice and Bob Learn Secure Coding
+  jarvelin-2002-cumulated-gain-based:
+    kind: article
+    citation: Järvelin, K. and Kekäläinen, J. "Cumulated Gain-Based Evaluation of IR Techniques". *ACM
+      Transactions on Information Systems* 20(4), 2002.
+    year: 2002
+    title: Cumulated Gain-Based Evaluation of IR Techniques
   jegou-2011-product-quantization-nearest:
     kind: article
     citation: Jégou, H., Douze, M. and Schmid, C. "Product Quantization for Nearest Neighbor Search".
@@ -4168,12 +4919,22 @@ sources:
     citation: Johnsson, D. B., Deogun, D. and Sawano, D. *Secure by Design*. Manning, 2019.
     year: 2019
     title: Secure by Design
+  johnston-2014-bitemporal-data-theory:
+    kind: book
+    citation: 'Johnston, T. *Bitemporal Data: Theory and Practice*. Morgan Kaufmann, 2014.'
+    year: 2014
+    title: 'Bitemporal Data: Theory and Practice'
   jones-2020-oauth-2-0:
     kind: web
     citation: Jones, M., Nadalin, A., Campbell, B., Bradley, J. and Mortimore, C. *OAuth 2.0 Token Exchange*.
       IETF RFC 8693, 2020.
     year: 2020
     title: OAuth 2.0 Token Exchange
+  jones-2023-driving-data-quality:
+    kind: web
+    citation: Jones, A. *Driving Data Quality with Data Contracts*. Packt, 2023.
+    year: 2023
+    title: Driving Data Quality with Data Contracts
   jones-2025-code-execution-mcp:
     kind: article
     citation: 'Jones, A. and Kelly, C. "Code Execution with MCP: Building More Efficient Agents". Anthropic
@@ -4201,6 +4962,10 @@ sources:
     year: 2020
     title: JSON Schema Specification
     label: JSON Schema
+  k2view-test-data-management:
+    kind: documentation
+    citation: K2view. *Test Data Management*. support.k2view.com.
+    title: Test Data Management
   kaiser-2025-architecture-flow-adaptive:
     kind: book
     citation: 'Kaiser, S. *Architecture for Flow: Adaptive Systems with Domain-Driven Design, Wardley
@@ -4225,6 +4990,11 @@ sources:
       Evaluation". *ICLR*, 2026.'
     year: 2026
     title: 'Holistic Agent Leaderboard: The Missing Infrastructure for AI Agent Evaluation'
+  karau-2017-high-performance-spark:
+    kind: book
+    citation: Karau, H. and Warren, R. *High Performance Spark*. O'Reilly Media, 2017.
+    year: 2017
+    title: High Performance Spark
   karger-1997-consistent-hashing-random:
     kind: article
     citation: Karger, D. et al. "Consistent Hashing and Random Trees". *STOC*, 1997.
@@ -4241,6 +5011,11 @@ sources:
       on Empirical Methods in Natural Language Processing*, 2020.
     year: 2020
     title: Dense Passage Retrieval for Open-Domain Question Answering
+  karwin-2022-sql-antipatterns-volume:
+    kind: book
+    citation: Karwin, B. *SQL Antipatterns, Volume 1*. Pragmatic Bookshelf, 2022.
+    year: 2022
+    title: SQL Antipatterns, Volume 1
   kastner-2025-machine-learning-production:
     kind: book
     citation: 'Kästner, C. *Machine Learning in Production: From Models to Products*. MIT Press, 2025.'
@@ -4329,6 +5104,11 @@ sources:
       Applications". arXiv 2609.31288, 2026.'
     year: 2026
     title: 'When the Model Retires: An Empirical Study of LLM Migration in Open-Source Applications'
+  kimball-2004-data-warehouse-etl:
+    kind: book
+    citation: Kimball, R. and Caserta, J. *The Data Warehouse ETL Toolkit*. Wiley, 2004.
+    year: 2004
+    title: The Data Warehouse ETL Toolkit
   kimball-2013-data-warehouse-toolkit:
     kind: book
     citation: Kimball, R. and Ross, M. *The Data Warehouse Toolkit*, 3rd ed. Wiley, 2013.
@@ -4410,12 +5190,23 @@ sources:
       Shops*. Study for the European Parliament, PE 772.655, July 2026.
     year: 2026
     title: Online Fraud and Fake Web Shops
+  kreps-2011-kafka-distributed-messaging:
+    kind: article
+    citation: 'Kreps, J., Narkhede, N. and Rao, J. "Kafka: A Distributed Messaging System for Log Processing".
+      *Proceedings of NetDB*, 2011.'
+    year: 2011
+    title: 'Kafka: A Distributed Messaging System for Log Processing'
   kreps-2013-log-what-every:
     kind: article
     citation: 'Kreps, J. "The Log: What every software engineer should know about real-time data''s unifying
       abstraction". LinkedIn Engineering, 2013.'
     year: 2013
     title: 'The Log: What every software engineer should know about real-time data''s unifying abstraction'
+  kreps-2014-questioning-lambda-architecture:
+    kind: article
+    citation: Kreps, J. "Questioning the Lambda Architecture". O'Reilly Radar, 2014.
+    year: 2014
+    title: Questioning the Lambda Architecture
   kreps-2015-i-heart-logs:
     kind: book
     citation: 'Kreps, J. *I Heart Logs: Event Data, Stream Processing, and Data Integration*. O’Reilly,
@@ -4486,6 +5277,10 @@ sources:
       *SOSP*, 2023.
     year: 2023
     title: Efficient Memory Management for Large Language Model Serving with PagedAttention
+  labelbox-documentation:
+    kind: documentation
+    citation: Labelbox. *Documentation*. docs.labelbox.com.
+    title: Documentation
   ladisa-2023-sok-taxonomy-attacks:
     kind: article
     citation: 'Ladisa, P. et al. "SoK: Taxonomy of Attacks on Open-Source Software Supply Chains". *IEEE
@@ -4498,6 +5293,10 @@ sources:
       Program*, 2nd ed. Academic Press, 2019.'
     year: 2019
     title: 'Data Governance: How to Design, Deploy, and Sustain an Effective Data Governance Program'
+  lakefs-lakefs-documentation:
+    kind: documentation
+    citation: lakeFS. *lakeFS Documentation*. docs.lakefs.io.
+    title: lakeFS Documentation
   lakshman-2010-cassandra-decentralized-structured:
     kind: article
     citation: 'Lakshman, A. and Malik, P. "Cassandra: A Decentralized Structured Storage System". *ACM
@@ -4526,12 +5325,28 @@ sources:
     citation: Lamport, L. "Paxos Made Simple". *ACM SIGACT News*, 2001.
     year: 2001
     title: Paxos Made Simple
+  lancedb-lancedb-documentation:
+    kind: documentation
+    citation: LanceDB. *LanceDB Documentation*. lancedb.com/docs.
+    title: LanceDB Documentation
   laney-2018-infonomics-how-monetize:
     kind: book
     citation: 'Laney, D. B. *Infonomics: How to Monetize, Manage, and Measure Information as an Asset
       for Competitive Advantage*. Routledge, 2018.'
     year: 2018
     title: 'Infonomics: How to Monetize, Manage, and Measure Information as an Asset for Competitive Advantage'
+  langchain-document-loaders:
+    kind: documentation
+    citation: LangChain. *Document Loaders*. docs.langchain.com.
+    title: Document Loaders
+  langchain-langsmith-documentation:
+    kind: documentation
+    citation: LangChain. *LangSmith Documentation*. docs.langchain.com.
+    title: LangSmith Documentation
+  langfuse-langfuse-documentation:
+    kind: documentation
+    citation: Langfuse. *Langfuse Documentation*. langfuse.com/docs.
+    title: Langfuse Documentation
   lankhorst-2017-enterprise-architecture-work:
     kind: book
     citation: 'Lankhorst, M. et al. *Enterprise Architecture at Work: Modelling, Communication and Analysis*.
@@ -4628,6 +5443,10 @@ sources:
       Assistants: Successes and Challenges". *ICSE*, 2024.'
     year: 2024
     title: 'A Large-Scale Survey on the Usability of AI Programming Assistants: Successes and Challenges'
+  libsodium-libsodium-documentation:
+    kind: documentation
+    citation: libsodium. *libsodium Documentation*. doc.libsodium.org.
+    title: libsodium Documentation
   ligh-2014-art-memory-forensics:
     kind: book
     citation: Ligh, M. H., Case, A., Levy, J. and Walters, A. *The Art of Memory Forensics*. Wiley, 2014.
@@ -4659,6 +5478,10 @@ sources:
     year: 2026
     title: 'Kernel Virtual Machine'
     url: https://linux-kvm.org/
+  liquibase-liquibase-documentation:
+    kind: documentation
+    citation: Liquibase. *Liquibase Documentation*. docs.liquibase.com.
+    title: Liquibase Documentation
   liu-2023-is-your-code:
     kind: article
     citation: Liu, J. et al. "Is Your Code Generated by ChatGPT Really Correct? Rigorous Evaluation of
@@ -4684,6 +5507,14 @@ sources:
       at Scale". arXiv 2601.10338, 2026.'
     year: 2026
     title: 'Agent Skills in the Wild: An Empirical Study of Security Vulnerabilities at Scale'
+  llamaindex-llamaindex-documentation:
+    kind: documentation
+    citation: LlamaIndex. *LlamaIndex Documentation*. developers.llamaindex.ai.
+    title: LlamaIndex Documentation
+  llamaindex-llamaparse-documentation:
+    kind: documentation
+    citation: LlamaIndex. *LlamaParse Documentation*. docs.cloud.llamaindex.ai.
+    title: LlamaParse Documentation
   longpre-2024-consent-crisis-rapid:
     kind: article
     citation: 'Longpre, S. et al. "Consent in Crisis: The Rapid Decline of the AI Data Commons". *NeurIPS
@@ -4763,6 +5594,12 @@ sources:
       arXiv 2509.23735, 2026.
     year: 2026
     title: Demystifying the Lifecycle of Failures in Platform-Orchestrated Agentic Workflows
+  machado-2022-data-mesh-concepts:
+    kind: article
+    citation: 'Machado, I. A., Costa, C. and Santos, M. Y. "Data Mesh: Concepts and Principles of a Paradigm
+      Shift in Data Architectures". *Procedia Computer Science* 196, 2022.'
+    year: 2022
+    title: 'Data Mesh: Concepts and Principles of a Paradigm Shift in Data Architectures'
   maciver-2019-hypothesis-new-approach:
     kind: article
     citation: 'MacIver, D. R. et al. "Hypothesis: A New Approach to Property-Based Testing". *Journal
@@ -4974,6 +5811,10 @@ sources:
     kind: documentation
     citation: 'Workflow engines: AWS Step Functions, Azure Durable Functions and the Durable Task framework,
       Cadence, Camunda, DBOS, Flowable, Google Cloud Workflows, Inngest, Restate, Temporal.'
+  marquez-project-marquez:
+    kind: web
+    citation: Marquez Project. *Marquez*. marquezproject.ai.
+    title: Marquez
   marr-2021-data-strategy-how:
     kind: book
     citation: 'Marr, B. *Data Strategy: How to Profit from a World of Big Data, Analytics and Artificial
@@ -5018,17 +5859,31 @@ sources:
     citation: Martraire, C. *Living Documentation*. Addison-Wesley, 2019.
     year: 2019
     title: Living Documentation
+  marz-2015-big-data-principles:
+    kind: book
+    citation: 'Marz, N. and Warren, J. *Big Data: Principles and Best Practices of Scalable Realtime Data
+      Systems*. Manning, 2015.'
+    year: 2015
+    title: 'Big Data: Principles and Best Practices of Scalable Realtime Data Systems'
   mastercard-2025-agent-pay:
     kind: documentation
     citation: Mastercard. *Agent Pay*. 2025.
     year: 2025
     title: Agent Pay
+  materialize-materialize-documentation:
+    kind: documentation
+    citation: Materialize. *Materialize Documentation*. materialize.com/docs.
+    title: Materialize Documentation
   mathews-2024-test-driven-development:
     kind: article
     citation: Mathews, N. S. and Nagappan, M. "Test-Driven Development for Code Generation". arXiv 2402.13521,
       2024.
     year: 2024
     title: Test-Driven Development for Code Generation
+  matillion-matillion-documentation:
+    kind: documentation
+    citation: Matillion. *Matillion Documentation*. docs.matillion.com.
+    title: Matillion Documentation
   mavin-2009-easy-approach-requirements:
     kind: article
     citation: Mavin, A. et al. "Easy Approach to Requirements Syntax (EARS)". *IEEE International Requirements
@@ -5068,6 +5923,10 @@ sources:
     citation: 'Melnik, S. et al. "Dremel: Interactive Analysis of Web-Scale Datasets". *PVLDB*, 2010.'
     year: 2010
     title: 'Dremel: Interactive Analysis of Web-Scale Datasets'
+  meltano-meltano-documentation-singer:
+    kind: documentation
+    citation: Meltano. *Meltano Documentation and the Singer Specification*. docs.meltano.com.
+    title: Meltano Documentation and the Singer Specification
   memory-for-agents:
     kind: documentation
     citation: 'Memory for agents, from their documentation: Cognee, Graphiti and Zep, Letta, Mem0.'
@@ -5165,10 +6024,54 @@ sources:
     citation: Microsoft. *Active Directory Forest Recovery Guide*. Online documentation (labelled example
       of vendor directory recovery guidance).
     title: Active Directory Forest Recovery Guide
+  microsoft-apache-spark-microsoft:
+    kind: documentation
+    citation: Microsoft. *Apache Spark in Microsoft Fabric*. learn.microsoft.com.
+    title: Apache Spark in Microsoft Fabric
   microsoft-architect-multitenant-solutions:
     kind: web
     citation: Microsoft. *Architect multitenant solutions on Azure*. learn.microsoft.com/azure/architecture/guide/multitenant/overview.
     title: Architect multitenant solutions on Azure
+  microsoft-azure-backup-documentation:
+    kind: documentation
+    citation: Microsoft. *Azure Backup Documentation*. learn.microsoft.com.
+    title: Azure Backup Documentation
+  microsoft-azure-cosmos-db:
+    kind: documentation
+    citation: Microsoft. *Azure Cosmos DB Documentation*. learn.microsoft.com.
+    title: Azure Cosmos DB Documentation
+  microsoft-azure-data-factory:
+    kind: documentation
+    citation: Microsoft. *Azure Data Factory Documentation*. learn.microsoft.com.
+    title: Azure Data Factory Documentation
+  microsoft-azure-document-intelligence:
+    kind: documentation
+    citation: Microsoft. *Azure Document Intelligence Documentation*. learn.microsoft.com.
+    title: Azure Document Intelligence Documentation
+  microsoft-azure-event-hubs:
+    kind: documentation
+    citation: Microsoft. *Azure Event Hubs Documentation*. learn.microsoft.com.
+    title: Azure Event Hubs Documentation
+  microsoft-azure-hdinsight-documentation:
+    kind: documentation
+    citation: Microsoft. *Azure HDInsight Documentation*. learn.microsoft.com.
+    title: Azure HDInsight Documentation
+  microsoft-azure-key-vault:
+    kind: documentation
+    citation: Microsoft. *Azure Key Vault Documentation*. learn.microsoft.com.
+    title: Azure Key Vault Documentation
+  microsoft-azure-machine-learning:
+    kind: documentation
+    citation: Microsoft. *Azure Machine Learning Model Monitoring*. learn.microsoft.com.
+    title: Azure Machine Learning Model Monitoring
+  microsoft-azure-schema-registry:
+    kind: documentation
+    citation: Microsoft. *Azure Schema Registry in Azure Event Hubs*. learn.microsoft.com.
+    title: Azure Schema Registry in Azure Event Hubs
+  microsoft-azure-stream-analytics:
+    kind: documentation
+    citation: Microsoft. *Azure Stream Analytics Documentation*. learn.microsoft.com.
+    title: Azure Stream Analytics Documentation
   microsoft-azure-well-architected:
     kind: framework
     citation: 'Microsoft. *Azure Well-Architected Framework: AI Workloads on Azure*. Microsoft Learn.'
@@ -5185,20 +6088,52 @@ sources:
     kind: web
     citation: Microsoft. *Durable Functions Overview*. Microsoft Learn.
     title: Durable Functions Overview
+  microsoft-entity-framework-core:
+    kind: documentation
+    citation: 'Microsoft. *Entity Framework Core: Migrations Overview*. learn.microsoft.com.'
+    title: 'Entity Framework Core: Migrations Overview'
+  microsoft-evaluate-generative-ai:
+    kind: documentation
+    citation: Microsoft. *Evaluate Generative AI Apps in Microsoft Foundry*. learn.microsoft.com.
+    title: Evaluate Generative AI Apps in Microsoft Foundry
+  microsoft-external-data-sharing:
+    kind: documentation
+    citation: Microsoft. *External Data Sharing in Microsoft Fabric*. learn.microsoft.com.
+    title: External Data Sharing in Microsoft Fabric
+  microsoft-fabric-data-agent:
+    kind: documentation
+    citation: Microsoft. *Fabric Data Agent Concepts*. learn.microsoft.com.
+    title: Fabric Data Agent Concepts
+  microsoft-indexers-azure-ai:
+    kind: documentation
+    citation: Microsoft. "Indexers in Azure AI Search". learn.microsoft.com.
+    title: Indexers in Azure AI Search
   microsoft-microsoft-cybersecurity-reference:
     kind: documentation
     citation: Microsoft. *Microsoft Cybersecurity Reference Architectures*; *Microsoft cloud security
       benchmark*; documentation of Azure Web Application Firewall, Azure Firewall, Microsoft Entra ID
       and Microsoft Entra External ID.
     title: Microsoft Cybersecurity Reference Architectures
+  microsoft-microsoft-fabric-documentation:
+    kind: documentation
+    citation: Microsoft. *Microsoft Fabric Documentation*. learn.microsoft.com.
+    title: Microsoft Fabric Documentation
   microsoft-microsoft-purview-data:
     kind: documentation
     citation: Microsoft. *Microsoft Purview Data Map Documentation*. Microsoft Learn.
     title: Microsoft Purview Data Map Documentation
+  microsoft-microsoft-purview-data-2:
+    kind: documentation
+    citation: Microsoft. *Microsoft Purview Data Classification*. learn.microsoft.com.
+    title: Microsoft Purview Data Classification
   microsoft-microsoft-purview-documentation:
     kind: documentation
     citation: Microsoft. *Microsoft Purview Documentation*. Microsoft Learn.
     title: Microsoft Purview Documentation
+  microsoft-microsoft-purview-unified:
+    kind: documentation
+    citation: Microsoft. *Microsoft Purview Unified Catalog*. learn.microsoft.com.
+    title: Microsoft Purview Unified Catalog
   microsoft-microsoft-rest-api:
     kind: guideline
     citation: Microsoft. *Microsoft REST API Guidelines*. github.com/microsoft/api-guidelines.
@@ -5207,6 +6142,21 @@ sources:
     kind: web
     citation: Microsoft. *Noisy Neighbor antipattern*. learn.microsoft.com/azure/architecture/antipatterns/noisy-neighbor/noisy-neighbor.
     title: Noisy Neighbor antipattern
+  microsoft-pgbouncer-azure-database:
+    kind: documentation
+    citation: Microsoft. *PgBouncer in Azure Database for PostgreSQL Flexible Server*. learn.microsoft.com.
+    title: PgBouncer in Azure Database for PostgreSQL Flexible Server
+  microsoft-presidio-documentation:
+    kind: documentation
+    citation: Microsoft Presidio documentation. microsoft.github.io/presidio.
+  microsoft-semantic-models-power:
+    kind: documentation
+    citation: Microsoft. *Semantic Models in Power BI*. learn.microsoft.com.
+    title: Semantic Models in Power BI
+  microsoft-set-up-data:
+    kind: documentation
+    citation: Microsoft. *Set Up a Data Labeling Project in Azure Machine Learning*. learn.microsoft.com.
+    title: Set Up a Data Labeling Project in Azure Machine Learning
   microsoft-sovereign-cloud:
     kind: documentation
     citation: Microsoft. Documentation of Microsoft Sovereign Cloud.
@@ -5234,6 +6184,10 @@ sources:
       Agentic Offensive Frameworks". 21 December 2026.'
     year: 2026
     title: 'Beyond ARTEX: What CyberStrikeAI Teaches Defenders About Agentic Offensive Frameworks'
+  microsoft-vector-search-azure:
+    kind: documentation
+    citation: Microsoft. *Vector Search in Azure AI Search*. learn.microsoft.com.
+    title: Vector Search in Azure AI Search
   miller-2024-adding-error-bars:
     kind: article
     citation: 'Miller, E. "Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations".
@@ -5246,6 +6200,10 @@ sources:
       Wiley, 2015.
     year: 2015
     title: Patterns, Principles, and Practices of Domain-Driven Design
+  milvus-milvus-documentation:
+    kind: documentation
+    citation: Milvus. *Milvus Documentation*. milvus.io/docs.
+    title: Milvus Documentation
   mitchell-2019-model-cards-model:
     kind: article
     citation: Mitchell, M. et al. "Model Cards for Model Reporting". *Proceedings of the Conference on
@@ -5289,6 +6247,12 @@ sources:
     year: 2024
     title: Croissant Format Specification
     label: Croissant
+  mlcommons-2026-croissant-1-1:
+    kind: standard
+    citation: MLCommons. *Croissant Format Specification*, version 1.1. mlcommons.org.
+    title: Croissant Format Specification
+    label: Croissant 1.1
+    year: 2026
   model-context-protocol-2026-mcp-apps:
     kind: specification
     citation: Model Context Protocol. "MCP Apps". Extension documentation, 2026.
@@ -5319,6 +6283,22 @@ sources:
     citation: Molyneaux, I. *The Art of Application Performance Testing*. O’Reilly, 2009.
     year: 2009
     title: The Art of Application Performance Testing
+  mongodb-atlas-vector-search:
+    kind: documentation
+    citation: MongoDB. *Atlas Vector Search*. mongodb.com/docs.
+    title: Atlas Vector Search
+  mongodb-data-modeling:
+    kind: documentation
+    citation: MongoDB. *Data Modeling*. mongodb.com/docs.
+    title: Data Modeling
+  mongodb-mongodb-manual:
+    kind: documentation
+    citation: MongoDB. *MongoDB Manual*. mongodb.com/docs.
+    title: MongoDB Manual
+  monte-carlo-documentation:
+    kind: documentation
+    citation: Monte Carlo. *Documentation*. docs.getmontecarlo.com.
+    title: Documentation
   moreq2010:
     kind: standard
     citation: 'DLM Forum. *MoReq2010: Modular Requirements for Records Systems*. DLM Forum Foundation,
@@ -5331,6 +6311,11 @@ sources:
     citation: Morris, J. X. et al. "Text Embeddings Reveal (Almost) As Much As Text". *EMNLP*, 2023.
     year: 2023
     title: Text Embeddings Reveal (Almost) As Much As Text
+  morris-2025-infrastructure-as-code:
+    kind: book
+    citation: Morris, K. *Infrastructure as Code*, 3rd ed. O'Reilly Media, 2025.
+    year: 2025
+    title: Infrastructure as Code
   morris-infrastructure-as-code:
     kind: book
     citation: 'Kief Morris. *Infrastructure as Code: Designing and Delivering Dynamic Systems for the Cloud Age*, 3rd edition. O''Reilly Media, 2025.'
@@ -5349,6 +6334,10 @@ sources:
     citation: Moses, B., Gavish, L. and Vorwerck, M. *Data Quality Fundamentals*. O'Reilly Media, 2022.
     year: 2022
     title: Data Quality Fundamentals
+  mostly-ai-documentation:
+    kind: documentation
+    citation: MOSTLY AI. *Documentation*. mostly.ai/docs.
+    title: Documentation
   mqtt-5-0:
     kind: standard
     citation: OASIS. *MQTT Version 5.0*. OASIS Standard, 2019.
@@ -5388,6 +6377,10 @@ sources:
     year: 2022
     title: 'Collaboration Challenges in Building ML-Enabled Systems: Communication, Documentation, Engineering,
       and Process'
+  nannyml-nannyml-documentation:
+    kind: documentation
+    citation: NannyML. *NannyML Documentation*. nannyml.readthedocs.io.
+    title: NannyML Documentation
   narayanan-2008-robust-de-anonymization:
     kind: article
     citation: Narayanan, A. and Shmatikov, V. "Robust De-anonymization of Large Sparse Datasets". *IEEE
@@ -5429,6 +6422,20 @@ sources:
     citation: Naur, P. "Programming as Theory Building". *Microprocessing and Microprogramming*, 1985.
     year: 1985
     title: Programming as Theory Building
+  ncsc-2023-principles-ransomware-resistant:
+    kind: article
+    citation: National Cyber Security Centre (UK). "Principles for Ransomware-Resistant Cloud Backups".
+      ncsc.gov.uk, 2023.
+    year: 2023
+    title: Principles for Ransomware-Resistant Cloud Backups
+  neon-branching:
+    kind: documentation
+    citation: Neon. *Branching*. neon.com/docs.
+    title: Branching
+  new-relic-documentation:
+    kind: documentation
+    citation: New Relic. *Documentation*. docs.newrelic.com.
+    title: Documentation
   newman-2015-backends-for-frontends:
     kind: web
     citation: 'Newman, S. “Pattern: Backends For Frontends.” samnewman.io, 2015.'
@@ -5817,6 +6824,15 @@ sources:
     year: 2010
     title: 'NIST SP 800-34 Rev. 1: Contingency Planning Guide for Federal Information Systems'
     url: https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final
+  nist-sp-800-38d:
+    kind: standard
+    citation: 'Dworkin, M. *Recommendation for Block Cipher Modes of Operation: Galois/Counter Mode (GCM)
+      and GMAC*. NIST Special Publication 800-38D, 2007.'
+    year: 2007
+    title: 'Recommendation for Block Cipher Modes of Operation: Galois/Counter Mode (GCM) and GMAC'
+    label: NIST SP 800-38D
+    aliases:
+    - GCM
   nist-sp-800-38g:
     kind: guideline
     citation: 'Dworkin, M. *Recommendation for Block Cipher Modes of Operation: Methods for Format-Preserving
@@ -5973,6 +6989,12 @@ sources:
     year: 2003
     title: Integrating the Architecture Tradeoff Analysis Method (ATAM) with the Cost Benefit Analysis
       Method (CBAM)
+  nowok-2016-synthpop-bespoke-creation:
+    kind: article
+    citation: 'Nowok, B., Raab, G. M. and Dibben, C. "synthpop: Bespoke Creation of Synthetic Data in
+      R". *Journal of Statistical Software* 74(11), 2016.'
+    year: 2016
+    title: 'synthpop: Bespoke Creation of Synthetic Data in R'
   nsa-cisa-2023-defending-ci-cd:
     kind: guideline
     citation: NSA and CISA. *Defending Continuous Integration/Continuous Delivery (CI/CD) Environments*.
@@ -5998,6 +7020,11 @@ sources:
     citation: Nygard, M. "Documenting Architecture Decisions". Cognitect blog, 2011.
     year: 2011
     title: Documenting Architecture Decisions
+  nygard-2018-release-it:
+    kind: book
+    citation: Nygard, M. T. *Release It!*, 2nd ed. Pragmatic Bookshelf, 2018.
+    year: 2018
+    title: Release It!
   nygard-2018-release-it-design:
     kind: book
     citation: Nygard, M. T. *Release It! Design and Deploy Production-Ready Software*. Pragmatic Bookshelf,
@@ -6187,6 +7214,10 @@ sources:
     kind: documentation
     citation: OpenAI. *Agents SDK* documentation.
     title: Agents SDK
+  openai-codex-documentation:
+    kind: documentation
+    citation: OpenAI. *Codex Documentation*. developers.openai.com.
+    title: Codex Documentation
   openapi-3-2:
     kind: standard
     citation: OpenAPI Initiative. *OpenAPI Specification 3.2.0*. September 2025.
@@ -6202,6 +7233,10 @@ sources:
     label: OpenAPI Specification
     aliases:
     - OpenAPI
+  openbao-openbao-documentation:
+    kind: documentation
+    citation: OpenBao. *OpenBao Documentation*. openbao.org.
+    title: OpenBao Documentation
   openconfig:
     kind: web
     citation: 'OpenConfig working group. *OpenConfig* (data models and gNMI specification). Consulted December 2026.'
@@ -6234,6 +7269,18 @@ sources:
     citation: OpenLineage. *OpenLineage Specification*. LF AI and Data Foundation.
     title: OpenLineage Specification
     label: OpenLineage
+  openmetadata-openmetadata-documentation:
+    kind: documentation
+    citation: OpenMetadata. *OpenMetadata Documentation*. docs.open-metadata.org.
+    title: OpenMetadata Documentation
+  opensearch-project-ingest-pipelines:
+    kind: documentation
+    citation: OpenSearch Project. *Ingest Pipelines*. docs.opensearch.org.
+    title: Ingest Pipelines
+  opensearch-project-vector-search:
+    kind: documentation
+    citation: OpenSearch Project. *Vector Search*. docs.opensearch.org.
+    title: Vector Search
   openssf-2023-concise-guide-developing:
     kind: guideline
     citation: Open Source Security Foundation. *Concise Guide for Developing More Secure Software*. OpenSSF,
@@ -6295,10 +7342,27 @@ sources:
     url: https://opentelemetry.io/docs/specs/otel/
     aliases:
     - 'OpenTelemetry'
+  oracle-ai-vector-search:
+    kind: documentation
+    citation: Oracle. *AI Vector Search User's Guide*. docs.oracle.com.
+    title: AI Vector Search User's Guide
+  oracle-database-backup-recovery:
+    kind: documentation
+    citation: Oracle. *Database Backup and Recovery User's Guide (RMAN)*. docs.oracle.com.
+    title: Database Backup and Recovery User's Guide (RMAN)
+  oracle-oracle-goldengate-documentation:
+    kind: documentation
+    citation: Oracle. *Oracle GoldenGate Documentation*. docs.oracle.com.
+    title: Oracle GoldenGate Documentation
   oracle-well-architected-framework:
     kind: framework
     citation: Oracle. *Well-Architected Framework for Oracle Cloud Infrastructure*. docs.oracle.com/en/solutions/oci-best-practices.
     title: Well-Architected Framework for Oracle Cloud Infrastructure
+  orc-spec:
+    kind: standard
+    citation: Apache Software Foundation. *Apache ORC Specification*. orc.apache.org.
+    title: Apache ORC Specification
+    label: Apache ORC specification
   orosz-2024-software-engineer-s:
     kind: book
     citation: Orosz, G. *The Software Engineer’s Guidebook*. Pragmatic Engineer, 2024.
@@ -6422,6 +7486,10 @@ sources:
     year: 2020
     title: Software Component Verification Standard (SCVS)
     label: SCVS
+  owasp-secrets-management-cheat:
+    kind: web
+    citation: OWASP. *Secrets Management Cheat Sheet*. cheatsheetseries.owasp.org.
+    title: Secrets Management Cheat Sheet
   owasp-source-code-analysis-tools:
     kind: web
     citation: OWASP Foundation. *Source Code Analysis Tools*. OWASP, current edition.
@@ -6652,6 +7720,14 @@ sources:
     kind: web
     citation: PeopleCert. *ITIL 4* and *ITIL (Version 5)*. peoplecert.org.
     title: ITIL 4
+  percona-percona-xtrabackup-documentation:
+    kind: documentation
+    citation: Percona. *Percona XtraBackup Documentation*. docs.percona.com.
+    title: Percona XtraBackup Documentation
+  perforce-delphix-documentation:
+    kind: documentation
+    citation: Perforce. *Delphix Documentation*. help.delphix.com.
+    title: Delphix Documentation
   perry-1992-foundations-study-software:
     kind: article
     citation: Perry, D. E. and Wolf, A. L. "Foundations for the Study of Software Architecture". *ACM
@@ -6679,6 +7755,27 @@ sources:
     citation: Petrović, G. and Ivanković, M. "State of Mutation Testing at Google". *ICSE-SEIP*, 2018.
     year: 2018
     title: State of Mutation Testing at Google
+  pgbackrest-user:
+    kind: documentation
+    citation: pgBackRest. *User Guide*. pgbackrest.org.
+    title: User Guide
+  pgbouncer-pgbouncer-documentation:
+    kind: documentation
+    citation: PgBouncer. *PgBouncer Documentation*. pgbouncer.org.
+    title: PgBouncer Documentation
+  pgdg-pgpool-ii-documentation:
+    kind: documentation
+    citation: Pgpool Global Development Group. *Pgpool-II Documentation*. pgpool.net.
+    title: Pgpool-II Documentation
+  pgdg-postgresql-documentation-copy:
+    kind: documentation
+    citation: 'PostgreSQL Global Development Group. *PostgreSQL Documentation: COPY, Explicit Locking,
+      Routine Vacuuming*. postgresql.org.'
+    title: 'PostgreSQL Documentation: COPY, Explicit Locking, Routine Vacuuming'
+  pgvector-pgvector-open-source:
+    kind: web
+    citation: 'pgvector. *pgvector: Open-Source Vector Similarity Search for Postgres*. github.com/pgvector/pgvector.'
+    title: 'pgvector: Open-Source Vector Similarity Search for Postgres'
   php-foundation-2026-today-s-php:
     kind: article
     citation: PHP Foundation. "Today's PHP Security Release and How We're Strengthening PHP Security".
@@ -6691,12 +7788,20 @@ sources:
       php.net, 21 October 2026.'
     year: 2026
     title: 'Security Advisory: Critical Remote Code Execution Vulnerabilities, Update Now'
+  pinecone-documentation:
+    kind: documentation
+    citation: Pinecone. *Documentation*. docs.pinecone.io.
+    title: Documentation
   piskala-2026-spec-driven-development:
     kind: article
     citation: 'Piskala, D. B. "Spec-Driven Development: From Code to Contract in the Age of AI Coding
       Assistants". arXiv 2602.00180, 2026.'
     year: 2026
     title: 'Spec-Driven Development: From Code to Contract in the Age of AI Coding Assistants'
+  planetscale-branching:
+    kind: documentation
+    citation: PlanetScale. *Branching*. planetscale.com/docs.
+    title: Branching
   plotkin-2020-data-stewardship-actionable:
     kind: book
     citation: 'Plotkin, D. *Data Stewardship: An Actionable Guide to Effective Data Management and Data
@@ -6746,17 +7851,42 @@ sources:
       Spanish Phone Negotiation". arXiv 2611.19118, 2026.
     year: 2026
     title: Latency, Speech Recognition and Turn-Taking in Voice Agents for Spanish Phone Negotiation
+  postgresql-documentation-continuous-archiving-point:
+    kind: article
+    citation: PostgreSQL documentation. "Continuous Archiving and Point-in-Time Recovery". postgresql.org.
+    title: Continuous Archiving and Point-in-Time Recovery
   prather-2024-widening-gap-benefits:
     kind: article
     citation: 'Prather, J. et al. "The Widening Gap: The Benefits and Harms of Generative AI for Novice
       Programmers". *ICER*, ACM, 2024.'
     year: 2024
     title: 'The Widening Gap: The Benefits and Harms of Generative AI for Novice Programmers'
+  prefect-prefect-documentation:
+    kind: documentation
+    citation: Prefect. *Prefect Documentation*. docs.prefect.io.
+    title: Prefect Documentation
+  preston-2021-modern-data-protection:
+    kind: book
+    citation: Preston, W. C. *Modern Data Protection*. O'Reilly Media, 2021.
+    year: 2021
+    title: Modern Data Protection
   preston-werner-semantic-versioning:
     kind: specification
     citation: Preston-Werner, T. *Semantic Versioning*, version 2.0.0.
     title: Semantic Versioning
     label: Semantic Versioning
+  project-nessie-nessie-documentation:
+    kind: documentation
+    citation: Project Nessie. *Nessie Documentation*. projectnessie.org.
+    title: Nessie Documentation
+  prometheus-documentation:
+    kind: documentation
+    citation: Prometheus. *Documentation*. prometheus.io/docs.
+    title: Documentation
+  proxysql-proxysql-documentation:
+    kind: documentation
+    citation: ProxySQL. *ProxySQL Documentation*. proxysql.com.
+    title: ProxySQL Documentation
   ptes:
     kind: framework
     citation: PTES Technical Guidelines working group. *Penetration Testing Execution Standard*. Current
@@ -6775,11 +7905,19 @@ sources:
       Dataset Documentation for Responsible AI". *ACM FAccT*, 2022.'
     year: 2022
     title: 'Data Cards: Purposeful and Transparent Dataset Documentation for Responsible AI'
+  qdrant-documentation:
+    kind: documentation
+    citation: Qdrant. *Documentation*. qdrant.tech/documentation.
+    title: Documentation
   qian-2024-chatdev-communicative-agents:
     kind: article
     citation: 'Qian, C. et al. "ChatDev: Communicative Agents for Software Development". *ACL*, 2024.'
     year: 2024
     title: 'ChatDev: Communicative Agents for Software Development'
+  qlik-qlik-replicate-documentation:
+    kind: documentation
+    citation: Qlik. *Qlik Replicate Documentation*. help.qlik.com.
+    title: Qlik Replicate Documentation
   raasveldt-2019-duckdb-embeddable-analytical:
     kind: article
     citation: 'Raasveldt, M. and Mühleisen, H. "DuckDB: an Embeddable Analytical Database". *SIGMOD*,
@@ -6792,6 +7930,10 @@ sources:
       Tech Tips, Tricks & Trivia, 15 April 2026.'
     year: 2026
     title: 'Uncle Bob vs. Grady Booch: Rethinking Code Reviews in the Age of AI'
+  ragas-ragas-documentation:
+    kind: documentation
+    citation: Ragas. *Ragas Documentation*. docs.ragas.io.
+    title: Ragas Documentation
   rais-2024-zero-trust-networks:
     kind: book
     citation: 'Rais, R., Morillo, C., Gilman, E. and Barth, D. *Zero Trust Networks: Building Secure Systems
@@ -6850,11 +7992,29 @@ sources:
       Exploit in a Production LLM System". arXiv 2509.10540, 2025.'
     year: 2025
     title: 'EchoLeak: The First Real-World Zero-Click Prompt Injection Exploit in a Production LLM System'
+  redgate-flyway-documentation:
+    kind: documentation
+    citation: Redgate. *Flyway Documentation*. documentation.red-gate.com.
+    title: Flyway Documentation
+  redis-redis-documentation:
+    kind: documentation
+    citation: Redis. *Redis Documentation*. redis.io/docs.
+    title: Redis Documentation
+  redman-2008-data-driven-profiting:
+    kind: book
+    citation: 'Redman, T. C. *Data Driven: Profiting from Your Most Important Business Asset*. Harvard
+      Business Press, 2008.'
+    year: 2008
+    title: 'Data Driven: Profiting from Your Most Important Business Asset'
   redman-2016-getting-front-data:
     kind: book
     citation: 'Redman, T. C. *Getting in Front on Data: Who Does What*. Technics Publications, 2016.'
     year: 2016
     title: 'Getting in Front on Data: Who Does What'
+  redpanda-data-redpanda-documentation:
+    kind: documentation
+    citation: Redpanda Data. *Redpanda Documentation*. docs.redpanda.com.
+    title: Redpanda Documentation
   reed-1960-polynomial-codes-over:
     kind: article
     citation: Reed, I. S. and Solomon, G. "Polynomial Codes over Certain Finite Fields". *Journal of SIAM*,
@@ -6913,6 +8073,13 @@ sources:
     year: 1918
     title: Address Allocation for Private Internets
     url: https://www.rfc-editor.org/rfc/rfc1918
+  rfc-2104:
+    kind: standard
+    citation: 'Krawczyk, H., Bellare, M. and Canetti, R. *HMAC: Keyed-Hashing for Message Authentication*.
+      RFC 2104, 1997.'
+    year: 1997
+    title: 'HMAC: Keyed-Hashing for Message Authentication'
+    label: RFC 2104
   rfc-3227:
     kind: standard
     citation: Brezinski, D. and Killalea, T. *Guidelines for Evidence Collection and Archiving*. RFC 3227,
@@ -6937,6 +8104,13 @@ sources:
     label: RFC 4130
     aliases:
     - AS2
+  rfc-4180:
+    kind: standard
+    citation: Shafranovich, Y. *Common Format and MIME Type for Comma-Separated Values (CSV) Files*. RFC
+      4180, IETF, 2005.
+    year: 2005
+    title: Common Format and MIME Type for Comma-Separated Values (CSV) Files
+    label: RFC 4180
   rfc-4271:
     kind: standard
     citation: 'Rekhter, Y. (ed.), Li, T. (ed.) and Hares, S. (ed.). *A Border Gateway Protocol 4 (BGP-4)*. RFC 4271. IETF, 2006.'
@@ -6965,6 +8139,13 @@ sources:
     year: 2007
     title: 'Packetization Layer Path MTU Discovery'
     url: https://www.rfc-editor.org/rfc/rfc4821
+  rfc-5297:
+    kind: standard
+    citation: Harkins, D. *Synthetic Initialization Vector (SIV) Authenticated Encryption Using AES*.
+      RFC 5297, 2008.
+    year: 2008
+    title: Synthetic Initialization Vector (SIV) Authenticated Encryption Using AES
+    label: RFC 5297
   rfc-5646:
     kind: standard
     citation: IETF. RFC 5646 (BCP 47), *Tags for Identifying Languages*, 2009.
@@ -7094,6 +8275,13 @@ sources:
     year: 2017
     title: OAuth 2.0 for Native Apps
     label: RFC 8252
+  rfc-8259:
+    kind: standard
+    citation: Bray, T., ed. *The JavaScript Object Notation (JSON) Data Interchange Format*. RFC 8259,
+      IETF, 2017.
+    year: 2017
+    title: The JavaScript Object Notation (JSON) Data Interchange Format
+    label: RFC 8259
   rfc-8365:
     kind: standard
     citation: 'Sajassi, A. et al. *A Network Virtualization Overlay Solution Using Ethernet VPN (EVPN)*. RFC 8365, IETF, March 2018.'
@@ -7150,6 +8338,13 @@ sources:
     year: 2020
     title: JSON Web Token Best Current Practices
     label: RFC 8725
+  rfc-8878:
+    kind: standard
+    citation: Collet, Y. and Kucherawy, M. *Zstandard Compression and the 'application/zstd' Media Type*.
+      RFC 8878, IETF, 2021.
+    year: 2021
+    title: Zstandard Compression and the 'application/zstd' Media Type
+    label: RFC 8878
   rfc-9000:
     kind: standard
     citation: 'Iyengar, J. and Thomson, M. (eds.). *QUIC: A UDP-Based Multiplexed and Secure Transport*. RFC 9000. IETF, 2021.'
@@ -7278,6 +8473,10 @@ sources:
     citation: Riedesel, J. *Software Telemetry*. Manning, 2021.
     year: 2021
     title: Software Telemetry
+  risingwave-labs-risingwave-documentation:
+    kind: documentation
+    citation: RisingWave Labs. *RisingWave Documentation*. docs.risingwave.com.
+    title: RisingWave Documentation
   roberts-2023-intelligence-driven-incident:
     kind: web
     citation: 'Roberts, S. J. and Brown, R. *Intelligence-Driven Incident Response: Outwitting the Adversary*.
@@ -7290,6 +8489,12 @@ sources:
       *Foundations and Trends in Information Retrieval*, 2009.'
     year: 2009
     title: 'The Probabilistic Relevance Framework: BM25 and Beyond'
+  robinson-2006-consumer-driven-contracts:
+    kind: article
+    citation: 'Robinson, I. "Consumer-Driven Contracts: A Service Evolution Pattern". martinfowler.com,
+      2006.'
+    year: 2006
+    title: 'Consumer-Driven Contracts: A Service Evolution Pattern'
   robinson-2015-graph-databases:
     kind: book
     citation: Robinson, I., Webber, J. and Eifrem, E. *Graph Databases*, 2nd ed. O'Reilly, 2015.
@@ -7335,6 +8540,14 @@ sources:
     citation: Rozanski, N. and Woods, E. *Software Systems Architecture*, 2nd ed. Addison-Wesley, 2011.
     year: 2011
     title: Software Systems Architecture
+  rubrik-documentation:
+    kind: documentation
+    citation: Rubrik. *Documentation*. docs.rubrik.com.
+    title: Documentation
+  rudderstack-reverse-etl:
+    kind: documentation
+    citation: RudderStack. *Reverse ETL*. rudderstack.com/docs.
+    title: Reverse ETL
   rumelt-2011-good-strategy-bad:
     kind: web
     citation: 'Rumelt, R. *Good Strategy/Bad Strategy: The Difference and Why It Matters*. Crown Business,
@@ -7378,6 +8591,10 @@ sources:
     citation: Salatino, M. *Platform Engineering on Kubernetes*. Manning, 2024.
     year: 2024
     title: Platform Engineering on Kubernetes
+  salesforce-data-360:
+    kind: documentation
+    citation: Salesforce. *Data 360*. help.salesforce.com.
+    title: Data 360
   saltzer-1975-protection-information-computer:
     kind: article
     citation: Saltzer, J. H. and Schroeder, M. D. "The Protection of Information in Computer Systems".
@@ -7405,15 +8622,34 @@ sources:
     year: 2020
     title: Static Analysis Results Interchange Format (SARIF) Version 2.1.0
     label: SARIF
+  sato-2014-parallel-change:
+    kind: article
+    citation: Sato, D. "Parallel Change". martinfowler.com, 2014.
+    year: 2014
+    title: Parallel Change
   savoia-2007-crap-metric-crap4j:
     kind: web
     citation: Savoia, A. and Evans, B. *CRAP metric and Crap4j*. 2007.
     year: 2007
     title: CRAP metric and Crap4j
+  scale-ai-documentation:
+    kind: documentation
+    citation: Scale AI. *Documentation*. scale.com/docs.
+    title: Documentation
   scaled-agile-safe-scaled-agile:
     kind: framework
     citation: Scaled Agile, Inc. *SAFe — Scaled Agile Framework*. scaledagileframework.com.
     title: SAFe — Scaled Agile Framework
+  scalefree-datavault4dbt:
+    kind: web
+    citation: Scalefree. *datavault4dbt*. github.com/ScalefreeCOM/datavault4dbt.
+    title: datavault4dbt
+  schelter-2018-automating-large-scale:
+    kind: article
+    citation: Schelter, S. et al. "Automating Large-Scale Data Quality Verification". *Proceedings of
+      the VLDB Endowment* 11(12), 2018.
+    year: 2018
+    title: Automating Large-Scale Data Quality Verification
   schick-2023-toolformer-language-models:
     kind: article
     citation: 'Schick, T. et al. "Toolformer: Language Models Can Teach Themselves to Use Tools". *Advances
@@ -7517,6 +8753,16 @@ sources:
       *SIGMOD*, 1979.
     year: 1979
     title: Access Path Selection in a Relational Database Management System
+  serra-2024-deciphering-data-architectures:
+    kind: book
+    citation: Serra, J. *Deciphering Data Architectures*. O'Reilly Media, 2024.
+    year: 2024
+    title: Deciphering Data Architectures
+  settles-2012-active-learning:
+    kind: web
+    citation: Settles, B. *Active Learning*. Morgan & Claypool, 2012.
+    year: 2012
+    title: Active Learning
   shankar-2022-operationalizing-machine-learning:
     kind: article
     citation: 'Shankar, S. et al. "Operationalizing Machine Learning: An Interview Study". 2022.'
@@ -7528,6 +8774,11 @@ sources:
       Outputs with Human Preferences". *UIST*, 2024.
     year: 2024
     title: Who Validates the Validators? Aligning LLM-Assisted Evaluation of LLM Outputs with Human Preferences
+  shapira-2021-kafka-definitive:
+    kind: book
+    citation: 'Shapira, G. et al. *Kafka: The Definitive Guide*, 2nd ed. O''Reilly Media, 2021.'
+    year: 2021
+    title: 'Kafka: The Definitive Guide'
   shapiro-2011-conflict-free-replicated:
     kind: article
     citation: Shapiro, M. et al. "Conflict-Free Replicated Data Types". *SSS*, 2011.
@@ -7572,6 +8823,10 @@ sources:
       format specification. Also standardized as eCH-0165.'
     title: 'SIARD: Software Independent Archiving of Relational Databases'
     label: SIARD
+  sifflet-documentation:
+    kind: documentation
+    citation: Sifflet. *Documentation*. docs.siffletdata.com.
+    title: Documentation
   sigma-specification-2:
     kind: standard
     citation: SigmaHQ. *Sigma Specification*. Version 2.0, 2024.
@@ -7662,11 +8917,47 @@ sources:
       1999.
     year: 1999
     title: Developing Time-Oriented Database Applications in SQL
+  snowflake-about-secure-data:
+    kind: documentation
+    citation: Snowflake. *About Secure Data Sharing*. docs.snowflake.com.
+    title: About Secure Data Sharing
+  snowflake-cloning-considerations:
+    kind: documentation
+    citation: Snowflake. *Cloning Considerations*. docs.snowflake.com.
+    title: Cloning Considerations
+  snowflake-dynamic-tables:
+    kind: documentation
+    citation: Snowflake. *Dynamic Tables*. docs.snowflake.com.
+    title: Dynamic Tables
+  snowflake-semantic-views:
+    kind: documentation
+    citation: Snowflake. *Semantic Views*. docs.snowflake.com.
+    title: Semantic Views
+  snowflake-snowflake-documentation:
+    kind: documentation
+    citation: Snowflake. *Snowflake Documentation*. docs.snowflake.com.
+    title: Snowflake Documentation
+  snowflake-snowflake-horizon-catalog:
+    kind: documentation
+    citation: Snowflake. *Snowflake Horizon Catalog*. docs.snowflake.com.
+    title: Snowflake Horizon Catalog
+  snowflake-snowflake-intelligence:
+    kind: documentation
+    citation: Snowflake. *Snowflake Intelligence*. docs.snowflake.com.
+    title: Snowflake Intelligence
+  snowflake-snowflake-open-catalog:
+    kind: documentation
+    citation: Snowflake. *Snowflake Open Catalog*. docs.snowflake.com.
+    title: Snowflake Open Catalog
   soc-cmm:
     kind: framework
     citation: 'van Os, R. *SOC-CMM: Security Operations Center Capability Maturity Model*. Current version.'
     title: 'SOC-CMM: Security Operations Center Capability Maturity Model'
     label: SOC-CMM
+  soda-soda-core-soda:
+    kind: documentation
+    citation: Soda. *Soda Core and Soda Cloud Documentation*. docs.soda.io.
+    title: Soda Core and Soda Cloud Documentation
   solovyeva-2025-leveraging-llms-automated:
     kind: article
     citation: 'Solovyeva, L. et al. "Leveraging LLMs for Automated Translation of Legacy Code: A Case
@@ -7704,6 +8995,10 @@ sources:
     citation: SPIFFE Project. *SPIFFE Specification*. Cloud Native Computing Foundation, current version.
     title: SPIFFE Specification
     label: SPIFFE
+  splunk-splunk-observability-cloud:
+    kind: documentation
+    citation: Splunk. *Splunk Observability Cloud*. help.splunk.com.
+    title: Splunk Observability Cloud
   spracklen-2025-we-have-package:
     kind: article
     citation: Spracklen, J. et al. "We Have a Package for You! A Comprehensive Analysis of Package Hallucinations
@@ -7711,6 +9006,14 @@ sources:
     year: 2025
     title: We Have a Package for You! A Comprehensive Analysis of Package Hallucinations by Code Generating
       LLMs
+  sqlalchemy-alembic-documentation:
+    kind: documentation
+    citation: SQLAlchemy. *Alembic Documentation*. alembic.sqlalchemy.org.
+    title: Alembic Documentation
+  sqlmesh-project-sqlmesh:
+    kind: web
+    citation: SQLMesh project. *SQLMesh*. Linux Foundation. github.com/SQLMesh/sqlmesh.
+    title: SQLMesh
   stack-overflow-2026-developer-survey:
     kind: report
     citation: Stack Overflow. *Developer Survey*, 2025 and 2026.
@@ -7732,6 +9035,10 @@ sources:
     kind: web
     citation: Starke, G. and Hruschka, P. *arc42 Architecture Documentation Template*. arc42.org.
     title: arc42 Architecture Documentation Template
+  starrocks-starrocks-documentation:
+    kind: documentation
+    citation: StarRocks. *StarRocks Documentation*. docs.starrocks.io.
+    title: StarRocks Documentation
   state-of-california-2026-transparency-frontier-artificial:
     kind: law
     citation: State of California. *Transparency in Frontier Artificial Intelligence Act* (SB 53). Signed
@@ -7826,6 +9133,10 @@ sources:
     year: 2023
     title: Summiting the Pyramid
     label: Summiting the Pyramid
+  superannotate-documentation:
+    kind: documentation
+    citation: SuperAnnotate. *Documentation*. doc.superannotate.com.
+    title: Documentation
   sutton-2007-fuzzing-brute-force:
     kind: book
     citation: 'Sutton, M., Greene, A. and Amini, P. *Fuzzing: Brute Force Vulnerability Discovery*. Addison-Wesley,
@@ -7845,6 +9156,10 @@ sources:
     year: 2026
     title: 'systemd System and Service Manager'
     url: https://systemd.io/
+  tableau-tableau-semantics:
+    kind: documentation
+    citation: Tableau. *Tableau Semantics*. help.tableau.com.
+    title: Tableau Semantics
   tafreshipour-2025-prompting-wild-empirical:
     kind: article
     citation: 'Tafreshipour, M. et al. "Prompting in the Wild: An Empirical Study of Prompt Evolution
@@ -7895,12 +9210,20 @@ sources:
     citation: Team Cymru. "Tracking CyberStrikeAI Usage". 2 March 2026.
     year: 2026
     title: Tracking CyberStrikeAI Usage
+  tecton-documentation:
+    kind: documentation
+    citation: Tecton. *Documentation*. docs.tecton.ai.
+    title: Documentation
   tempo-2026-machine-payments-protocol:
     kind: specification
     citation: Tempo and Stripe. *Machine Payments Protocol*. 2026.
     year: 2026
     title: Machine Payments Protocol
     label: Machine Payments Protocol
+  temporal-technologies-temporal-documentation:
+    kind: documentation
+    citation: Temporal Technologies. *Temporal Documentation*. docs.temporal.io.
+    title: Temporal Documentation
   temporal-technologies-temporal-documentation-workflows:
     kind: web
     citation: 'Temporal Technologies. *Temporal Documentation: Workflows and Activities*. docs.temporal.io.'
@@ -8036,6 +9359,10 @@ sources:
       Architecture*.'
     title: 'TOGAF Series Guide: Integrating Risk and Security within a TOGAF Enterprise Architecture'
     label: 'TOGAF Series Guide: Integrating Risk and Security'
+  tonic-ai-documentation:
+    kind: documentation
+    citation: Tonic.ai. *Documentation*. docs.tonic.ai.
+    title: Documentation
   tornhill-2024-your-code-as:
     kind: book
     citation: Tornhill, A. *Your Code as a Crime Scene*, 2nd ed. Pragmatic Bookshelf, 2024.
@@ -8062,6 +9389,10 @@ sources:
       Platforms*. O'Reilly Media, 2023.
     year: 2023
     title: Architecting Data and Machine Learning Platforms
+  trino-software-foundation-trino-documentation:
+    kind: documentation
+    citation: Trino Software Foundation. *Trino Documentation*. trino.io.
+    title: Trino Documentation
   tune-2024-architecture-modernization-socio:
     kind: book
     citation: 'Tune, N. and Perrin, J.-G. *Architecture Modernization: Socio-Technical Alignment of Software,
@@ -8073,6 +9404,10 @@ sources:
     citation: Turnbull, D. and Berryman, J. *Relevant Search*. Manning, 2016.
     year: 2016
     title: Relevant Search
+  twilio-segment-documentation:
+    kind: documentation
+    citation: Twilio. *Segment Documentation*. segment.com/docs.
+    title: Segment Documentation
   tyree-2005-architecture-decisions-demystifying:
     kind: article
     citation: 'Tyree, J. and Akerman, A. "Architecture Decisions: Demystifying Architecture". *IEEE Software*,
@@ -8100,6 +9435,10 @@ sources:
     kind: web
     citation: Unicode Consortium. *Unicode Common Locale Data Repository (CLDR)*. cldr.unicode.org.
     title: Unicode Common Locale Data Repository (CLDR)
+  union-ai-pandera-documentation:
+    kind: documentation
+    citation: Union.ai. *Pandera Documentation*. pandera.readthedocs.io.
+    title: Pandera Documentation
   unit-42-2026-openclaw-s-skill:
     kind: article
     citation: Unit 42, Palo Alto Networks. "OpenClaw's Skill Marketplace and the Emerging AI Supply Chain
@@ -8115,6 +9454,10 @@ sources:
     citation: Universal Commerce Protocol. Specification, Google and partners. 2026.
     year: 2026
     label: Universal Commerce Protocol
+  unstructured-unstructured-documentation:
+    kind: documentation
+    citation: Unstructured. *Unstructured Documentation*. docs.unstructured.io.
+    title: Unstructured Documentation
   usdj-2025-justice-department-announces:
     kind: article
     citation: United States Department of Justice. "Justice Department Announces Coordinated, Nationwide
@@ -8167,12 +9510,20 @@ sources:
       Systems 30*, 2017.
     year: 2017
     title: Attention Is All You Need
+  vaultspeed-vaultspeed-documentation:
+    kind: documentation
+    citation: VaultSpeed. *VaultSpeed Documentation*. vaultspeed.com.
+    title: VaultSpeed Documentation
   vavilapalli-2013-apache-hadoop-yarn:
     kind: article
     citation: 'Vavilapalli, V. K. et al. "Apache Hadoop YARN: Yet Another Resource Negotiator". *SoCC*,
       2013.'
     year: 2013
     title: 'Apache Hadoop YARN: Yet Another Resource Negotiator'
+  veeam-help-center:
+    kind: web
+    citation: Veeam. *Help Center*. helpcenter.veeam.com.
+    title: Help Center
   vendors-of-services:
     kind: documentation
     citation: 'Vendors of services, from their documentation: Datadog LLM Observability, LangSmith, MongoDB
@@ -8198,6 +9549,10 @@ sources:
     citation: Vernon, V. *Domain-Driven Design Distilled*. Addison-Wesley, 2016.
     year: 2016
     title: Domain-Driven Design Distilled
+  vespa-vespa-documentation:
+    kind: documentation
+    citation: Vespa. *Vespa Documentation*. docs.vespa.ai.
+    title: Vespa Documentation
   vijayan-2026-ai-led-remediation:
     kind: article
     citation: Vijayan, J. "AI-Led Remediation Crisis Prompts HackerOne to Pause Bug Bounties". *Dark Reading*,
@@ -8220,6 +9575,10 @@ sources:
       2025.
     year: 2025
     title: Recent Frontier Models Are Reward Hacking
+  voyage-ai-rerankers:
+    kind: documentation
+    citation: Voyage AI. *Rerankers*. docs.voyageai.com.
+    title: Rerankers
   w3c-2021-trace-context:
     kind: standard
     citation: W3C. *Trace Context*. W3C Recommendation, 2021.
@@ -8254,6 +9613,12 @@ sources:
     label: PROV-DM
     aliases:
     - W3C PROV
+  w3c-prov-o:
+    kind: standard
+    citation: 'W3C. *PROV-O: The PROV Ontology*. Recommendation, 2013.'
+    year: 2013
+    title: 'PROV-O: The PROV Ontology'
+    label: PROV-O
   w3c-rdf-sparql-shacl:
     kind: standard
     citation: W3C. *RDF 1.1 Concepts and Abstract Syntax*, *SPARQL 1.1 Query Language* and *Shapes Constraint
@@ -8279,6 +9644,12 @@ sources:
       *Journal of Management Information Systems*, 12(4), 1996.'
     year: 1996
     title: 'Beyond Accuracy: What Data Quality Means to Data Consumers'
+  wang-2021-consistency-completeness-rethinking:
+    kind: article
+    citation: 'Wang, G. et al. "Consistency and Completeness: Rethinking Distributed Stream Processing
+      in Apache Kafka". *Proceedings of ACM SIGMOD*, 2021.'
+    year: 2021
+    title: 'Consistency and Completeness: Rethinking Distributed Stream Processing in Apache Kafka'
   wang-2026-who-pays-price:
     kind: article
     citation: Wang, Z., Li, Y. et al. "Who Pays the Price? Stakeholder-Centric Prompt Injection Benchmarking
@@ -8305,6 +9676,10 @@ sources:
     citation: 'watchTowr. "PHP2Shell: PHP Remote Code Execution (CVE-2026-109618)". 2026.'
     year: 2026
     title: 'PHP2Shell: PHP Remote Code Execution (CVE-2026-109618)'
+  weaviate-documentation:
+    kind: documentation
+    citation: Weaviate. *Documentation*. docs.weaviate.io.
+    title: Documentation
   webassembly-community-group-2025-wasm-3-0:
     kind: article
     citation: WebAssembly Community Group. "Wasm 3.0 Completed". webassembly.org, 17 September 2025.
@@ -8349,6 +9724,14 @@ sources:
     kind: framework
     citation: WHATWG. *HTML Living Standard*, “Server-sent events.” html.spec.whatwg.org.
     title: HTML Living Standard
+  wheeler-sqitch:
+    kind: web
+    citation: Wheeler, D. E. *Sqitch*. sqitch.org.
+    title: Sqitch
+  wherescape-wherescape-data-vault:
+    kind: web
+    citation: WhereScape. *WhereScape Data Vault Express*. wherescape.com.
+    title: WhereScape Data Vault Express
   white-2015-hadoop-definitive:
     kind: book
     citation: 'White, T. *Hadoop: The Definitive Guide*, 4th ed. O''Reilly, 2015.'
@@ -8461,6 +9844,10 @@ sources:
       Violations". arXiv 2611.29162, 2026.
     year: 2026
     title: Fixed or Deleted? External Feedback Lets Cheaper AI Coding Agents Repair Rule Violations
+  xata-documentation:
+    kind: documentation
+    citation: Xata. *Documentation*. xata.io/docs.
+    title: Documentation
   xia-2026-passes-alone-fails:
     kind: article
     citation: 'Xia, H., Wu, E. and Park, Y. "Passes Alone, Fails Together: Benchmarking Semantic Coordination
