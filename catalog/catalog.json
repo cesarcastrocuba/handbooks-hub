@@ -193,19 +193,19 @@
       ],
       "status": "published",
       "latest_release": {
-        "version": "1.1.3",
-        "tag": "v1.1.3",
-        "url": "https://github.com/cesarcastrocuba/handbook-data-governance/releases/tag/v1.1.3",
-        "published_at": "2026-12-29",
-        "manifest_url": "https://github.com/cesarcastrocuba/handbook-data-governance/releases/download/v1.1.3/publication-manifest.json",
-        "checksums_url": "https://github.com/cesarcastrocuba/handbook-data-governance/releases/download/v1.1.3/SHA256SUMS.txt",
+        "version": "1.1.4",
+        "tag": "v1.1.4",
+        "url": "https://github.com/cesarcastrocuba/handbook-data-governance/releases/tag/v1.1.4",
+        "published_at": "2026-12-30",
+        "manifest_url": "https://github.com/cesarcastrocuba/handbook-data-governance/releases/download/v1.1.4/publication-manifest.json",
+        "checksums_url": "https://github.com/cesarcastrocuba/handbook-data-governance/releases/download/v1.1.4/SHA256SUMS.txt",
         "assets": {
-          "pdf": "https://github.com/cesarcastrocuba/handbook-data-governance/releases/download/v1.1.3/book.pdf",
-          "html": "https://github.com/cesarcastrocuba/handbook-data-governance/releases/download/v1.1.3/book-html.zip",
-          "docx": "https://github.com/cesarcastrocuba/handbook-data-governance/releases/download/v1.1.3/book.docx",
-          "epub": "https://github.com/cesarcastrocuba/handbook-data-governance/releases/download/v1.1.3/book.epub",
-          "markdown": "https://github.com/cesarcastrocuba/handbook-data-governance/releases/download/v1.1.3/book.md",
-          "source": "https://github.com/cesarcastrocuba/handbook-data-governance/releases/download/v1.1.3/book-source.zip"
+          "pdf": "https://github.com/cesarcastrocuba/handbook-data-governance/releases/download/v1.1.4/book.pdf",
+          "html": "https://github.com/cesarcastrocuba/handbook-data-governance/releases/download/v1.1.4/book-html.zip",
+          "docx": "https://github.com/cesarcastrocuba/handbook-data-governance/releases/download/v1.1.4/book.docx",
+          "epub": "https://github.com/cesarcastrocuba/handbook-data-governance/releases/download/v1.1.4/book.epub",
+          "markdown": "https://github.com/cesarcastrocuba/handbook-data-governance/releases/download/v1.1.4/book.md",
+          "source": "https://github.com/cesarcastrocuba/handbook-data-governance/releases/download/v1.1.4/book-source.zip"
         }
       },
       "authors": [
@@ -337,19 +337,19 @@
       ],
       "status": "published",
       "latest_release": {
-        "version": "1.0.3",
-        "tag": "v1.0.3",
-        "url": "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/releases/tag/v1.0.3",
-        "published_at": "2026-12-29",
-        "manifest_url": "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/releases/download/v1.0.3/publication-manifest.json",
-        "checksums_url": "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/releases/download/v1.0.3/SHA256SUMS.txt",
+        "version": "1.0.4",
+        "tag": "v1.0.4",
+        "url": "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/releases/tag/v1.0.4",
+        "published_at": "2026-12-30",
+        "manifest_url": "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/releases/download/v1.0.4/publication-manifest.json",
+        "checksums_url": "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/releases/download/v1.0.4/SHA256SUMS.txt",
         "assets": {
-          "pdf": "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/releases/download/v1.0.3/book.pdf",
-          "html": "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/releases/download/v1.0.3/book-html.zip",
-          "docx": "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/releases/download/v1.0.3/book.docx",
-          "epub": "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/releases/download/v1.0.3/book.epub",
-          "markdown": "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/releases/download/v1.0.3/book.md",
-          "source": "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/releases/download/v1.0.3/book-source.zip"
+          "pdf": "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/releases/download/v1.0.4/book.pdf",
+          "html": "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/releases/download/v1.0.4/book-html.zip",
+          "docx": "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/releases/download/v1.0.4/book.docx",
+          "epub": "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/releases/download/v1.0.4/book.epub",
+          "markdown": "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/releases/download/v1.0.4/book.md",
+          "source": "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/releases/download/v1.0.4/book-source.zip"
         }
       },
       "authors": [
@@ -597,10 +597,10 @@
       "repository": "https://github.com/cesarcastrocuba/docforge-data-architecture",
       "status": "published",
       "latest_release": {
-        "version": "1.0.6",
-        "tag": "v1.0.6",
-        "url": "https://github.com/cesarcastrocuba/docforge-data-architecture/releases/tag/v1.0.6",
-        "published_at": "2026-12-29"
+        "version": "1.0.7",
+        "tag": "v1.0.7",
+        "url": "https://github.com/cesarcastrocuba/docforge-data-architecture/releases/tag/v1.0.7",
+        "published_at": "2026-12-30"
       }
     },
     {
@@ -681,10 +681,10 @@
       "repository": "https://github.com/cesarcastrocuba/docforge-enterprise-cloud-strategy",
       "status": "published",
       "latest_release": {
-        "version": "1.0.5",
-        "tag": "v1.0.5",
-        "url": "https://github.com/cesarcastrocuba/docforge-enterprise-cloud-strategy/releases/tag/v1.0.5",
-        "published_at": "2026-12-29"
+        "version": "1.0.6",
+        "tag": "v1.0.6",
+        "url": "https://github.com/cesarcastrocuba/docforge-enterprise-cloud-strategy/releases/tag/v1.0.6",
+        "published_at": "2026-12-30"
       }
     },
     {
@@ -723,10 +723,10 @@
       "repository": "https://github.com/cesarcastrocuba/docforge-security-architecture",
       "status": "published",
       "latest_release": {
-        "version": "1.4.10",
-        "tag": "v1.4.10",
-        "url": "https://github.com/cesarcastrocuba/docforge-security-architecture/releases/tag/v1.4.10",
-        "published_at": "2026-12-29"
+        "version": "1.4.11",
+        "tag": "v1.4.11",
+        "url": "https://github.com/cesarcastrocuba/docforge-security-architecture/releases/tag/v1.4.11",
+        "published_at": "2026-12-30"
       }
     },
     {
@@ -751,10 +751,10 @@
       "repository": "https://github.com/cesarcastrocuba/docforge-solutions-architecture",
       "status": "published",
       "latest_release": {
-        "version": "1.6.3",
-        "tag": "v1.6.3",
-        "url": "https://github.com/cesarcastrocuba/docforge-solutions-architecture/releases/tag/v1.6.3",
-        "published_at": "2026-12-29"
+        "version": "1.6.4",
+        "tag": "v1.6.4",
+        "url": "https://github.com/cesarcastrocuba/docforge-solutions-architecture/releases/tag/v1.6.4",
+        "published_at": "2026-12-30"
       }
     }
   ]
