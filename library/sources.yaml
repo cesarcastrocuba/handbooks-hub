@@ -7573,6 +7573,7 @@ sources:
       (omarchy.org); Shadowfetch Linux (shadowfetch.com).'
     year: 2026
     title: Get started with the next generation of Apple Intelligence
+    reviewed: 2027-01-01
   o-neil-1996-log-structured-merge:
     kind: article
     citation: O'Neil, P. et al. "The Log-Structured Merge-Tree (LSM-Tree)". *Acta Informatica*, 1996.
@@ -8531,6 +8532,7 @@ sources:
       Tech Tips, Tricks & Trivia, 15 April 2026.'
     year: 2026
     title: 'Uncle Bob vs. Grady Booch: Rethinking Code Reviews in the Age of AI'
+    reviewed: 2027-01-01
   ragas-ragas-documentation:
     kind: documentation
     citation: Ragas. *Ragas Documentation*. docs.ragas.io.
