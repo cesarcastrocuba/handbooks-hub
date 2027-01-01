@@ -208,6 +208,8 @@ sources:
     citation: Allspaw, J., Evans, M. and Schauenberg, D. *Debriefing Facilitation Guide*. Etsy, 2016.
     year: 2016
     title: Debriefing Facilitation Guide
+    reviewed: 2027-01-01
+    url: https://extfiles.etsy.com/DebriefingFacilitationGuide.pdf
   amazon-web-services-2023-reducing-scope-impact:
     kind: web
     citation: Amazon Web Services. *Reducing the Scope of Impact with Cell-Based Architecture*. AWS Well-Architected
@@ -694,12 +696,16 @@ sources:
       and Threat Detection*. 2024.
     year: 2024
     title: Best Practices for Event Logging and Threat Detection
+    reviewed: 2027-01-01
+    url: https://www.cyber.gov.au/publication/best-practices-for-event-logging-and-threat-detection
   asdacsc-2025-implementing-siem-soar:
     kind: web
     citation: 'Australian Signals Directorate''s Australian Cyber Security Centre, CISA and partner agencies.
       *Implementing SIEM and SOAR Platforms: Executive Guidance* and *Practitioner Guidance*. 2025.'
     year: 2025
     title: 'Implementing SIEM and SOAR Platforms: Executive Guidance'
+    reviewed: 2027-01-01
+    url: https://www.cyber.gov.au/business-government/detecting-responding-to-threats/event-logging/implementing-siem-soar-platforms
   asig-2026-mini-shai-hulud:
     kind: article
     citation: 'Akamai Security Intelligence Group. "Mini Shai-Hulud: The Worm Returns and Goes Public".
@@ -1441,6 +1447,8 @@ sources:
       to Mitigating Insider Threats*, Seventh Edition. Carnegie Mellon University, 2022.
     year: 2022
     title: Common Sense Guide to Mitigating Insider Threats
+    reviewed: 2027-01-01
+    url: https://www.sei.cmu.edu/library/common-sense-guide-to-mitigating-insider-threats-seventh-edition/
   cervantes-2016-designing-software-architectures:
     kind: book
     citation: 'Cervantes, H. and Kazman, R. *Designing Software Architectures: A Practical Approach*.
@@ -1465,6 +1473,8 @@ sources:
       in DevSecOps CI/CD Pipelines*. NIST SP 800-204D, 2024.
     year: 2024
     title: Strategies for the Integration of Software Supply Chain Security in DevSecOps CI/CD Pipelines
+    reviewed: 2027-01-01
+    url: https://csrc.nist.gov/pubs/sp/800/204/d/final
   chandy-1985-distributed-snapshots-determining:
     kind: article
     citation: 'Chandy, K. M. and Lamport, L. "Distributed Snapshots: Determining Global States of Distributed
@@ -1590,6 +1600,8 @@ sources:
       and Vulnerability Response Playbooks*. CISA, 2021.
     year: 2021
     title: Federal Government Cybersecurity Incident and Vulnerability Response Playbooks
+    reviewed: 2027-01-01
+    url: https://www.cisa.gov/news-events/news/incident-and-vulnerability-response-playbooks
   cisa-2023-case-memory-safe:
     kind: guideline
     citation: CISA, NSA and international partners. *The Case for Memory Safe Roadmaps*. 2023.
@@ -1615,6 +1627,8 @@ sources:
       Analysis Center. *#StopRansomware Guide*. 2023.
     year: 2023
     title: '#StopRansomware Guide'
+    reviewed: 2027-01-01
+    url: https://www.cisa.gov/stopransomware/ransomware-guide
   cisa-2023-vex-minimum-requirements:
     kind: guideline
     citation: CISA. *Minimum Requirements for Vulnerability Exploitability eXchange (VEX)*. 2023.
@@ -1711,6 +1725,8 @@ sources:
       and Access Management Recommended Best Practices for Administrators*. 2023.
     year: 2023
     title: Identity and Access Management Recommended Best Practices for Administrators
+    reviewed: 2027-01-01
+    url: https://www.cisa.gov/news-events/alerts/2023/03/21/cisa-and-nsa-release-enduring-security-framework-guidance-identity-and-access-management
   cjeu-2022-case-c-184:
     kind: law
     citation: Court of Justice of the European Union. Judgment of 1 August 2022, *OT v Vyriausioji tarnybinės
@@ -1878,6 +1894,7 @@ sources:
     citation: Collins, M. *Network Security Through Data Analysis*. 2nd edition, O'Reilly, 2017.
     year: 2017
     title: Network Security Through Data Analysis
+    reviewed: 2027-01-01
   commvault-documentation:
     kind: documentation
     citation: Commvault. *Documentation*. documentation.commvault.com.
@@ -2631,6 +2648,8 @@ sources:
       ENISA, 2010.
     year: 2010
     title: Good Practice Guide for Incident Management
+    reviewed: 2027-01-01
+    url: https://www.enisa.europa.eu/publications/good-practice-guide-for-incident-management
   enisa-2019-pseudonymisation-techniques:
     kind: guideline
     citation: European Union Agency for Cybersecurity. *Pseudonymisation Techniques and Best Practices*.
@@ -2643,11 +2662,15 @@ sources:
     citation: European Union Agency for Cybersecurity (ENISA). *How to Set Up CSIRT and SOC*. ENISA, 2020.
     year: 2020
     title: How to Set Up CSIRT and SOC
+    reviewed: 2027-01-01
+    url: https://www.enisa.europa.eu/node/10720
   enisa-2021-supply-chain-threat-landscape:
     kind: report
     citation: ENISA. *Threat Landscape for Supply Chain Attacks*. ENISA, 2021.
     year: 2021
     title: Threat Landscape for Supply Chain Attacks
+    reviewed: 2027-01-01
+    url: https://www.enisa.europa.eu/publications/threat-landscape-for-supply-chain-attacks
   enisa-2023-supply-chain-good-practices:
     kind: guideline
     citation: ENISA. *Good Practices for Supply Chain Cybersecurity*. ENISA, 2023.
@@ -2661,12 +2684,16 @@ sources:
       ENISA, 2025.
     year: 2025
     title: NIS2 Technical Implementation Guidance
+    reviewed: 2027-01-01
+    url: https://www.enisa.europa.eu/publications/nis2-technical-implementation-guidance
   enisa-2026-frontier-ai-view:
     kind: report
     citation: European Union Agency for Cybersecurity (ENISA). *ENISA View on Cybersecurity in the Frontier
       AI Era*. July 2026.
     year: 2026
     title: ENISA View on Cybersecurity in the Frontier AI Era
+    reviewed: 2027-01-01
+    url: https://www.enisa.europa.eu/publications/enisas-view-on-cybersecurity-in-the-frontier-ai-era
   enisa-ecsf:
     kind: framework
     citation: European Union Agency for Cybersecurity. *European Cybersecurity Skills Framework (ECSF)*.
@@ -2741,6 +2768,8 @@ sources:
       management*. Official Journal of the European Union, C/2025/3445, 2025.
     year: 2025
     title: Council Recommendation on an EU Blueprint for cyber crisis management
+    reviewed: 2027-01-01
+    url: https://eur-lex.europa.eu/eli/C/2025/3445/oj
   eu-com-2025-837-digital-omnibus:
     kind: guideline
     citation: 'European Commission. *Digital Omnibus: proposal for a regulation amending the GDPR, the
@@ -3925,6 +3954,8 @@ sources:
       Central Intelligence Agency, 1999.
     year: 1999
     title: Psychology of Intelligence Analysis
+    reviewed: 2027-01-01
+    url: https://www.cia.gov/resources/csi/books-monographs/psychology-of-intelligence-analysis-2
   hiatt-2006-adkar-model-change:
     kind: framework
     citation: 'Hiatt, J. *ADKAR: A Model for Change in Business, Government and Our Community*. Prosci,
@@ -3990,6 +4021,7 @@ sources:
       2014.'
     year: 2014
     title: 'Safety-I and Safety-II: The Past and Future of Safety Management'
+    reviewed: 2027-01-01
   hombergs-2023-get-your-hands:
     kind: book
     citation: Hombergs, T. *Get Your Hands Dirty on Clean Architecture*, 2nd ed. Packt, 2023.
@@ -5311,6 +5343,8 @@ sources:
       Operations Center*. MITRE, 2022.
     year: 2022
     title: 11 Strategies of a World-Class Cybersecurity Operations Center
+    reviewed: 2027-01-01
+    url: https://www.mitre.org/news-insights/publication/11-strategies-world-class-cybersecurity-operations-center
   knodel-2016-pragmatic-evaluation-software:
     kind: book
     citation: Knodel, J. and Naab, M. *Pragmatic Evaluation of Software Architectures*. Springer, 2016.
@@ -5753,6 +5787,7 @@ sources:
       ed. McGraw-Hill, 2014.
     year: 2014
     title: Incident Response and Computer Forensics
+    reviewed: 2027-01-01
   lyons-2026-arising-out-ai:
     kind: article
     citation: Lyons, A. "Arising Out of AI? New AI Exclusions and the Coming Coverage Fights". *Insurance
@@ -7364,6 +7399,8 @@ sources:
       Potential Sanctions Risks for Facilitating Ransomware Payments*. 2021.
     year: 2021
     title: Updated Advisory on Potential Sanctions Risks for Facilitating Ransomware Payments
+    reviewed: 2027-01-01
+    url: https://ofac.treasury.gov/media/912981/download
   ogc-simple-features:
     kind: standard
     citation: Open Geospatial Consortium. *OpenGIS Implementation Standard for Geographic Information
@@ -8854,6 +8891,7 @@ sources:
       2023.
     year: 2023
     title: Practical Threat Detection Engineering
+    reviewed: 2027-01-01
   rogers-2003-diffusion-innovations:
     kind: book
     citation: Rogers, E. M. *Diffusion of Innovations*, 5th ed. Free Press, 2003.
@@ -9016,6 +9054,7 @@ sources:
     citation: Schnepp, R., Vidal, R. and Hawley, C. *Incident Management for Operations*. O'Reilly, 2017.
     year: 2017
     title: Incident Management for Operations
+    reviewed: 2027-01-01
   schroeder-2025-vcache-verified-semantic:
     kind: article
     citation: 'Schroeder, L. G. et al. "vCache: Verified Semantic Prompt Caching". arXiv 2502.03771, 2025.'
@@ -9488,6 +9527,8 @@ sources:
       C. B. *MITRE ATT&CK: Design and Philosophy*. The MITRE Corporation, 2018.'
     year: 2018
     title: 'MITRE ATT&CK: Design and Philosophy'
+    reviewed: 2027-01-01
+    url: https://www.mitre.org/news-insights/publication/mitre-attck-design-and-philosophy
   subramanya-2019-diskann-fast-accurate:
     kind: article
     citation: 'Subramanya, S. J. et al. "DiskANN: Fast Accurate Billion-point Nearest Neighbor Search
@@ -10215,6 +10256,7 @@ sources:
       Second Edition. Ashgate, 2010.
     year: 2010
     title: Behind Human Error
+    reviewed: 2027-01-01
   wooldridge-2009-introduction-multiagent-systems:
     kind: book
     citation: Wooldridge, M. *An Introduction to MultiAgent Systems*, 2nd ed. Wiley, 2009.
@@ -10285,6 +10327,7 @@ sources:
     citation: Yahia, M. *Effective Threat Investigation for SOC Analysts*. Packt, 2023.
     year: 2023
     title: Effective Threat Investigation for SOC Analysts
+    reviewed: 2027-01-01
   yamasaki-2026-who-writes-docs:
     kind: article
     citation: Yamasaki, K. et al. "Who Writes the Docs in SE 3.0? Agent vs. Human Documentation Pull Requests".
