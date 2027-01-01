@@ -4454,6 +4454,7 @@ products:
     category: event-streaming
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   apache-kafka-streams:
     name: Apache Kafka Streams
     url: https://kafka.apache.org/documentation/streams/
@@ -4850,6 +4851,7 @@ products:
     category: message-queues
     licence: MPL-2.0
     status: active
+    reviewed: 2027-01-01
   red-hat-acm:
     name: Red Hat Advanced Cluster Management
     url: https://www.redhat.com/en/technologies/management/advanced-cluster-management
@@ -4927,13 +4929,15 @@ products:
     licence: proprietary service
     status: active
   activemq-artemis:
-    name: ActiveMQ Artemis
-    url: https://activemq.apache.org/components/artemis/
+    name: Apache Artemis
+    url: https://artemis.apache.org/components/artemis/
     category: message-queues
     licence: Apache-2.0
     status: active
     aliases:
     - Apache ActiveMQ Artemis
+    - ActiveMQ Artemis
+    reviewed: 2026-12-07
   amazon-sns:
     name: Amazon SNS
     url: https://aws.amazon.com/sns/
@@ -4948,6 +4952,7 @@ products:
     category: event-streaming
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   redpanda:
     name: Redpanda
     url: https://www.redpanda.com/
@@ -4970,6 +4975,7 @@ products:
     aliases:
     - NATS with JetStream
     - JetStream
+    reviewed: 2027-01-01
   cadence-workflow:
     name: Cadence
     url: https://cadenceworkflow.io/
@@ -5000,12 +5006,14 @@ products:
     category: workflow-engines
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   temporal-cloud:
     name: Temporal Cloud
     url: https://temporal.io/cloud
     category: workflow-engines
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   google-cloud-workflows:
     name: Google Cloud Workflows
     url: https://cloud.google.com/workflows
@@ -5049,18 +5057,21 @@ products:
     category: front-end-frameworks
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   react:
     name: React
     url: https://react.dev/
     category: front-end-frameworks
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   nextjs:
     name: Next.js
     url: https://nextjs.org/
     category: front-end-frameworks
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   react-router:
     name: React Router
     url: https://reactrouter.com/
@@ -5069,6 +5080,7 @@ products:
     status: active
     aliases:
     - Remix
+    reviewed: 2027-01-01
   solid:
     name: Solid
     url: https://www.solidjs.com/
@@ -5077,24 +5089,28 @@ products:
     status: active
     aliases:
     - SolidJS
+    reviewed: 2027-01-01
   solidstart:
     name: SolidStart
     url: https://start.solidjs.com/
     category: front-end-frameworks
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   svelte:
     name: Svelte
     url: https://svelte.dev/
     category: front-end-frameworks
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   sveltekit:
     name: SvelteKit
     url: https://svelte.dev/docs/kit
     category: front-end-frameworks
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   vue:
     name: Vue
     url: https://vuejs.org/
@@ -5103,42 +5119,49 @@ products:
     status: active
     aliases:
     - Vue.js
+    reviewed: 2027-01-01
   nuxt:
     name: Nuxt
     url: https://nuxt.com/
     category: front-end-frameworks
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   astro:
     name: Astro
     url: https://astro.build/
     category: front-end-frameworks
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   automerge:
     name: Automerge
     url: https://automerge.org/
     category: local-first
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   yjs:
     name: Yjs
     url: https://yjs.dev/
     category: local-first
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   electricsql:
     name: ElectricSQL
     url: https://electric-sql.com/
     category: local-first
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   powersync:
     name: PowerSync
     url: https://www.powersync.com/
     category: local-first
     licence: Apache-2.0 (service); hosted service commercial
     status: active
+    reviewed: 2027-01-01
   couchbase-lite:
     name: Couchbase Lite
     url: https://www.couchbase.com/products/lite/
