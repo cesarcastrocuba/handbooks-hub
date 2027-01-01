@@ -1133,18 +1133,21 @@ products:
     category: model-server
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-01
   sglang:
     name: 'SGLang'
     url: https://docs.sglang.ai/
     category: model-server
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-01
   vllm:
     name: 'vLLM'
     url: https://docs.vllm.ai/
     category: model-server
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-01
   amazon-bedrock-agentcore:
     name: Amazon Bedrock AgentCore Runtime
     url: https://aws.amazon.com/bedrock/agentcore/
@@ -1173,6 +1176,7 @@ products:
     category: agent-sandbox
     licence: 'AGPL-3.0; hosted service commercial'
     status: active
+    reviewed: 2027-01-01
   docker-sandboxes:
     name: 'Docker Sandboxes'
     url: https://docs.docker.com/ai/sandboxes/
@@ -1185,6 +1189,7 @@ products:
     category: agent-sandbox
     licence: 'Apache-2.0; hosted service commercial'
     status: active
+    reviewed: 2027-01-01
   modal-sandboxes:
     name: 'Modal Sandboxes'
     url: https://modal.com/docs/guide/sandbox
@@ -1711,12 +1716,14 @@ products:
     category: diagrams-as-code
     licence: 'MPL-2.0'
     status: active
+    reviewed: 2027-01-01
   plantuml:
     name: 'PlantUML'
     url: https://plantuml.com/
     category: diagrams-as-code
     licence: 'GPL-3.0 (other licences available)'
     status: active
+    reviewed: 2027-01-01
   structurizr:
     name: Structurizr
     url: https://structurizr.com/
@@ -1725,6 +1732,7 @@ products:
     status: active
     aliases:
     - Structurizr DSL
+    reviewed: 2027-01-01
   chef:
     name: 'Chef'
     url: https://www.chef.io/
@@ -2429,18 +2437,21 @@ products:
     status: active
     aliases:
     - ADK
+    reviewed: 2027-01-01
   langgraph:
     name: LangGraph
     url: https://www.langchain.com/langgraph
     category: agent-framework
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   microsoft-agent-framework:
     name: Microsoft Agent Framework
     url: https://learn.microsoft.com/agent-framework/
     category: agent-framework
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   amazon-bedrock-guardrails:
     name: Amazon Bedrock Guardrails
     url: https://aws.amazon.com/bedrock/guardrails/
@@ -2465,12 +2476,14 @@ products:
     category: guardrails
     licence: Llama community licence (model weights)
     status: active
+    reviewed: 2027-01-01
   nemo-guardrails:
     name: NeMo Guardrails
     url: https://github.com/NVIDIA/NeMo-Guardrails
     category: guardrails
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   amazon-bedrock-evaluations:
     name: Amazon Bedrock Evaluations
     url: https://aws.amazon.com/bedrock/evaluations/
@@ -2497,18 +2510,21 @@ products:
     category: evaluation
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   promptfoo:
     name: promptfoo
     url: https://www.promptfoo.dev/
     category: evaluation
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   ragas:
     name: Ragas
     url: https://github.com/explodinggradients/ragas
     category: evaluation
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   amazon-opensearch-service:
     name: Amazon OpenSearch Service
     url: https://aws.amazon.com/opensearch-service/
@@ -2543,18 +2559,19 @@ products:
     category: local-model-runtime
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   llama-cpp:
     name: llama.cpp
     url: https://github.com/ggml-org/llama.cpp
     category: local-model-runtime
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   lm-studio:
     name: LM Studio
     url: https://lmstudio.ai/
     category: local-model-runtime
-    licence: proprietary
-    free for use at work: null
+    licence: 'proprietary, free for use at work'
     status: active
   ollama:
     name: Ollama
@@ -2562,73 +2579,84 @@ products:
     category: local-model-runtime
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   ramalama:
     name: RamaLama
     url: https://github.com/containers/ramalama
     category: local-model-runtime
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   tensorrt-llm:
     name: TensorRT-LLM
     url: https://github.com/NVIDIA/TensorRT-LLM
     category: model-serving
-    licence: Apache-2.0
-    with NVIDIA components under their own terms: null
+    licence: 'Apache-2.0, with NVIDIA components under their own terms'
     status: active
+    reviewed: 2027-01-01
   crawlee:
     name: Crawlee
     url: https://crawlee.dev/
     category: web-crawling
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   scrapy:
     name: Scrapy
     url: https://scrapy.org/
     category: web-crawling
     licence: BSD-3-Clause
     status: active
+    reviewed: 2027-01-01
   crawl4ai:
     name: Crawl4AI
     url: https://github.com/unclecode/crawl4ai
     category: web-extraction
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   firecrawl:
     name: Firecrawl
     url: https://www.firecrawl.dev/
     category: web-extraction
     licence: AGPL-3.0 (server); hosted service is commercial
     status: active
+    reviewed: 2027-01-01
   trafilatura:
     name: Trafilatura
     url: https://trafilatura.readthedocs.io/
     category: web-extraction
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   docling:
     name: Docling
     url: https://github.com/docling-project/docling
     category: document-extraction
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   marker:
     name: Marker
     url: https://github.com/datalab-to/marker
     category: document-extraction
     licence: Apache-2.0 (code); model weights under separate terms
     status: active
+    reviewed: 2027-01-01
   mineru:
     name: MinerU
     url: https://github.com/opendatalab/MinerU
     category: document-extraction
     licence: MinerU Open Source License (Apache-2.0 with additional terms)
     status: active
+    reviewed: 2027-01-01
   unstructured:
     name: Unstructured
     url: https://github.com/Unstructured-IO/unstructured
     category: document-extraction
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   amazon-textract:
     name: Amazon Textract
     url: https://aws.amazon.com/textract/
@@ -2683,24 +2711,28 @@ products:
     category: embedding-models
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   multilingual-e5:
     name: Multilingual E5
     url: https://huggingface.co/intfloat/multilingual-e5-large
     category: embedding-models
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   nomic-embed:
     name: Nomic Embed
     url: https://huggingface.co/nomic-ai/nomic-embed-text-v1.5
     category: embedding-models
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   qwen3-embedding:
     name: Qwen3 Embedding
     url: https://huggingface.co/Qwen/Qwen3-Embedding-8B
     category: embedding-models
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   mongodb-atlas-vector-search:
     name: MongoDB Atlas Vector Search
     url: https://www.mongodb.com/products/platform/atlas-vector-search
@@ -2721,14 +2753,14 @@ products:
     status: active
     aliases:
     - pgvector for PostgreSQL
+    reviewed: 2027-01-01
   elasticsearch:
     name: Elasticsearch
     url: https://www.elastic.co/elasticsearch
     category: search-engine
-    licence: AGPL-3.0
-    SSPL or Elastic License 2.0: null
-    at the user's choice; service is commercial: null
+    licence: 'AGPL-3.0, SSPL 1.0 or Elastic License 2.0, at the user''s choice; service is commercial'
     status: active
+    reviewed: 2027-01-01
   opensearch:
     name: OpenSearch
     url: https://opensearch.org/
@@ -2741,18 +2773,21 @@ products:
     category: search-engine
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   lancedb:
     name: LanceDB
     url: https://lancedb.com/
     category: vector-search
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   milvus:
     name: Milvus
     url: https://milvus.io/
     category: vector-search
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   pinecone:
     name: Pinecone
     url: https://www.pinecone.io/
@@ -2765,36 +2800,42 @@ products:
     category: vector-search
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   weaviate:
     name: Weaviate
     url: https://weaviate.io/
     category: vector-search
     licence: BSD-3-Clause
     status: active
+    reviewed: 2027-01-01
   anythingllm:
     name: AnythingLLM
     url: https://anythingllm.com/
     category: document-assistants
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   khoj:
     name: Khoj
     url: https://khoj.dev/
     category: document-assistants
     licence: AGPL-3.0
     status: active
+    reviewed: 2027-01-01
   open-webui:
     name: Open WebUI
     url: https://openwebui.com/
     category: document-assistants
     licence: Open WebUI License (BSD-3-Clause with a branding clause)
     status: active
+    reviewed: 2027-01-01
   ragflow:
     name: RAGFlow
     url: https://ragflow.io/
     category: document-assistants
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   glean:
     name: Glean
     url: https://www.glean.com/
@@ -2819,6 +2860,7 @@ products:
     category: visual-flow-platforms
     licence: Sustainable Use License (source available) and n8n Enterprise License
     status: active
+    reviewed: 2027-01-01
   power-automate:
     name: Power Automate
     url: https://www.microsoft.com/power-platform/products/power-automate
@@ -2843,12 +2885,14 @@ products:
     category: visual-flow-platforms
     licence: Dify Open Source License (Apache-2.0 with additional conditions)
     status: active
+    reviewed: 2027-01-01
   langflow:
     name: Langflow
     url: https://www.langflow.org/
     category: visual-flow-platforms
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   boomi:
     name: Boomi
     url: https://boomi.com/
@@ -2873,18 +2917,21 @@ products:
     category: agent-framework
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   llamaindex-workflows:
     name: LlamaIndex Workflows
     url: https://docs.llamaindex.ai/en/stable/module_guides/workflow/
     category: agent-framework
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   openai-agents-sdk:
     name: OpenAI Agents SDK
     url: https://openai.github.io/openai-agents-python/
     category: agent-framework
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   strands-agents:
     name: Strands Agents
     url: https://strandsagents.com/
@@ -2897,18 +2944,21 @@ products:
     category: agent-coordination
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   cognee:
     name: Cognee
     url: https://www.cognee.ai/
     category: agent-memory
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   mem0:
     name: Mem0
     url: https://mem0.ai/
     category: agent-memory
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   zep:
     name: Zep
     url: https://www.getzep.com/
@@ -2927,6 +2977,7 @@ products:
     category: agent-memory
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   google-synthid:
     name: Google SynthID
     url: https://deepmind.google/models/synthid/
@@ -2939,43 +2990,49 @@ products:
     category: content-provenance
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   meta-video-seal:
     name: Meta Video Seal
     url: https://github.com/facebookresearch/videoseal
     category: content-provenance
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   trustmark:
     name: TrustMark
     url: https://github.com/adobe/trustmark
     category: content-provenance
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   arize-phoenix:
     name: Arize Phoenix
     url: https://phoenix.arize.com/
     category: llm-observability
     licence: Elastic License 2.0
     status: active
+    reviewed: 2027-01-01
   langfuse:
     name: Langfuse
     url: https://langfuse.com/
     category: llm-observability
-    licence: MIT
-    except the enterprise directories: null
+    licence: 'MIT, except the enterprise directories'
     status: active
+    reviewed: 2027-01-01
   mlflow:
     name: MLflow
     url: https://mlflow.org/
     category: llm-observability
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   openlit:
     name: OpenLIT
     url: https://openlit.io/
     category: llm-observability
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   datadog-llm-observability:
     name: Datadog LLM Observability
     url: https://www.datadoghq.com/product/llm-observability/
@@ -2996,18 +3053,21 @@ products:
     status: active
   # AI Software Engineering market examples (AIE 2, 8, 10-13, 16, 19, 20). Licences of open-source
   # projects read from each repository's LICENSE file on 2026-12-29; not yet reviewed by a person.
+    reviewed: 2027-01-01
   agent-os:
     name: Agent OS
     url: https://github.com/buildermethods/agent-os
     category: coding-agent-layers
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   aider:
     name: Aider
     url: https://github.com/Aider-AI/aider
     category: coding-agents
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   amp:
     name: Amp
     url: https://ampcode.com/
@@ -3020,18 +3080,21 @@ products:
     category: diagrams-as-code
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   bluefin:
     name: Bluefin
     url: https://github.com/ublue-os/bluefin
     category: desktop-operating-systems
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   bmad-method:
     name: BMad Method
     url: https://github.com/bmad-code-org/BMAD-METHOD
     category: spec-driven-tools
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   braintrust:
     name: Braintrust
     url: https://www.braintrust.dev/
@@ -3044,6 +3107,7 @@ products:
     category: coding-agents
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   conductor-build:
     name: Conductor
     url: https://conductor.build/
@@ -3056,6 +3120,7 @@ products:
     category: coding-agents
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   cursor:
     name: Cursor
     url: https://cursor.com/
@@ -3083,6 +3148,7 @@ products:
     category: repository-context
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   devin:
     name: Devin
     url: https://devin.ai/
@@ -3108,6 +3174,7 @@ products:
     category: agent-desktop-apps
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   everything-claude-code:
     name: ECC
     url: https://github.com/affaan-m/everything-claude-code
@@ -3116,6 +3183,7 @@ products:
     status: active
     aliases:
     - AgentShield
+    reviewed: 2027-01-01
   factory-ai:
     name: Factory
     url: https://factory.ai/
@@ -3134,6 +3202,7 @@ products:
     category: coding-agent-layers
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   gitbook:
     name: GitBook
     url: https://www.gitbook.com/
@@ -3155,6 +3224,7 @@ products:
     category: repository-context
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   google-antigravity:
     name: Google Antigravity
     url: https://antigravity.google/
@@ -3184,12 +3254,14 @@ products:
     category: coding-agents
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   gstack:
     name: gstack
     url: https://github.com/garrytan/gstack
     category: coding-agent-layers
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   harness-cosmos:
     name: Harness Cosmos
     url: https://www.harness.io/products/cosmos-software-factory-agent
@@ -3202,12 +3274,14 @@ products:
     category: llm-app-framework
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   herdr:
     name: Herdr
     url: https://github.com/ogulcancelik/herdr
     category: terminals-for-agents
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   inspect-ai:
     name: Inspect
     url: https://github.com/UKGovernmentBEIS/inspect_ai
@@ -3216,6 +3290,7 @@ products:
     status: active
     aliases:
     - Inspect AI
+    reviewed: 2027-01-01
   jetbrains-ai-assistant:
     name: JetBrains AI Assistant
     url: https://www.jetbrains.com/ai/
@@ -3242,18 +3317,21 @@ products:
     category: llm-app-framework
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   langchain4j:
     name: LangChain4j
     url: https://github.com/langchain4j/langchain4j
     category: llm-app-framework
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   llamaindex:
     name: LlamaIndex
     url: https://github.com/run-llama/llama_index
     category: llm-app-framework
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   macos:
     name: macOS
     url: https://www.apple.com/macos/
@@ -3268,12 +3346,14 @@ products:
     status: active
     aliases:
     - Mastra
+    reviewed: 2027-01-01
   mermaid:
     name: Mermaid
     url: https://github.com/mermaid-js/mermaid
     category: diagrams-as-code
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   mintlify:
     name: Mintlify
     url: https://www.mintlify.com/
@@ -3286,36 +3366,42 @@ products:
     category: desktop-operating-systems
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   openai-evals:
     name: OpenAI Evals
     url: https://github.com/openai/evals
     category: evaluation
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   opencode:
     name: OpenCode
     url: https://github.com/sst/opencode
     category: coding-agents
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   openhands:
     name: OpenHands
     url: https://github.com/All-Hands-AI/OpenHands
     category: coding-agents
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   openspec:
     name: OpenSpec
     url: https://github.com/Fission-AI/OpenSpec
     category: spec-driven-tools
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   orca-stably:
     name: Orca
     url: https://github.com/stablyai/orca
     category: agent-desktop-apps
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   paradev:
     name: Paradev
     url: https://github.com/ParadevAI/Paradev
@@ -3324,6 +3410,7 @@ products:
     status: active
     aliases:
     - Superset
+    reviewed: 2027-01-01
   podman:
     name: Podman
     url: https://github.com/containers/podman
@@ -3337,6 +3424,7 @@ products:
     category: llm-app-framework
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   readme-com:
     name: ReadMe
     url: https://readme.com/
@@ -3349,42 +3437,49 @@ products:
     category: repository-context
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   roo-code:
     name: Roo Code
     url: https://github.com/RooCodeInc/Roo-Code
     category: coding-agents
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   ruler:
     name: Ruler
     url: https://github.com/intellectronica/ruler
     category: agent-configuration
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   rulesync:
     name: Rulesync
     url: https://github.com/dyoshikawa/rulesync
     category: agent-configuration
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   smolagents:
     name: smolagents
     url: https://github.com/huggingface/smolagents
     category: llm-app-framework
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   spec-kit:
     name: Spec Kit
     url: https://github.com/github/spec-kit
     category: spec-driven-tools
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   spring-ai:
     name: Spring AI
     url: https://github.com/spring-projects/spring-ai
     category: llm-app-framework
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   superclaude:
     name: SuperClaude
     url: https://github.com/SuperClaude-Org/SuperClaude_Framework
@@ -3393,12 +3488,14 @@ products:
     status: active
     aliases:
     - SuperClaude Framework
+    reviewed: 2027-01-01
   superpowers:
     name: Superpowers
     url: https://github.com/obra/superpowers
     category: coding-agent-layers
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   tessl:
     name: Tessl
     url: https://tessl.io/
@@ -3411,6 +3508,7 @@ products:
     category: terminals-for-agents
     licence: ISC
     status: active
+    reviewed: 2027-01-01
   vercel-ai-sdk:
     name: Vercel AI SDK
     url: https://github.com/vercel/ai
@@ -3419,6 +3517,7 @@ products:
     status: active
     aliases:
     - AI SDK
+    reviewed: 2027-01-01
   vercel-skills:
     name: skills (Vercel Labs)
     url: https://github.com/vercel-labs/skills
@@ -3433,6 +3532,7 @@ products:
     status: active
     aliases:
     - Warp Factories
+    reviewed: 2027-01-01
   windows-11:
     name: Windows 11
     url: https://www.microsoft.com/windows/
@@ -3451,12 +3551,14 @@ products:
     category: coding-agents
     licence: GPL-3.0, AGPL-3.0 and Apache-2.0 by component
     status: active
+    reviewed: 2027-01-01
   zellij:
     name: Zellij
     url: https://github.com/zellij-org/zellij
     category: terminals-for-agents
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   google-cloud-identity:
     name: Google Cloud Identity
     url: https://cloud.google.com/identity
@@ -3800,8 +3902,7 @@ products:
     name: CodeQL
     url: https://codeql.github.com/
     category: application-security-testing
-    licence: MIT (queries and libraries); CodeQL CLI under GitHub terms
-    free for public code: null
+    licence: 'MIT (queries and libraries); CodeQL CLI under GitHub terms, free for public code'
     status: active
   coderabbit:
     name: CodeRabbit
@@ -5851,8 +5952,7 @@ products:
     name: Redis
     url: https://redis.io/
     category: databases
-    licence: AGPL-3.0
-    RSALv2 or SSPL for Redis Open Source; commercial: null
+    licence: 'AGPL-3.0, RSALv2 or SSPL for Redis Open Source; commercial'
     status: active
   relativity:
     name: Relativity

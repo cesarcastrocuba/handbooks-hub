@@ -108,6 +108,7 @@ sources:
     citation: Agentic AI Foundation. *AGENTS.md*, open format. agents.md.
     title: AGENTS.md
     label: AGENTS.md
+    reviewed: 2027-01-01
   agentic-commerce-protocol:
     kind: specification
     citation: Agentic Commerce Protocol. Specification, OpenAI and Stripe.
@@ -160,6 +161,7 @@ sources:
     year: 1999
     title: Software Engineering Code of Ethics and Professional Practice
     label: Software Engineering Code of Ethics and Professional Practice
+    reviewed: 2027-01-01
   aim-security-2025-echoleak:
     kind: article
     citation: Aim Security. "EchoLeak" (CVE-2025-32711). June 2025.
@@ -258,6 +260,7 @@ sources:
     year: 2026
     title: 'Well-Architected Framework: Agentic AI Lens'
     label: AWS Well-Architected Agentic AI Lens
+    reviewed: 2027-01-01
   amazon-web-services-amazon-bedrock-evaluations:
     kind: documentation
     citation: Amazon Web Services. *Amazon Bedrock Evaluations*. docs.aws.amazon.com.
@@ -2219,6 +2222,7 @@ sources:
       KI-Systeme mit RAG-Methode*. October 2025.
     year: 2025
     title: Orientierungshilfe zu datenschutzrechtlichen Besonderheiten generativer KI-Systeme mit RAG-Methode
+    reviewed: 2027-01-01
   datta-2026-waaa-web-adversaries:
     kind: article
     citation: Datta, S., Nahapetyan, A., Enck, W. and Kapravelos, A. "WAAA! Web Adversaries Against Agentic
@@ -2438,6 +2442,7 @@ sources:
     citation: DORA. *Accelerate State of DevOps Report*. Google Cloud, 2024.
     year: 2024
     title: Accelerate State of DevOps Report
+    reviewed: 2027-01-01
   dora-2025-dora-ai-capabilities:
     kind: report
     citation: DORA. *DORA AI Capabilities Model*. Google Cloud, 2025.
@@ -2946,6 +2951,7 @@ sources:
     year: 2023
     aliases:
     - Regulation (EU) 2023/988
+    reviewed: 2027-01-01
   eu-regulation-2024-1183:
     kind: law
     citation: European Union. *Regulation (EU) 2024/1183 amending Regulation (EU) No 910/2014 as regards
@@ -3361,6 +3367,7 @@ sources:
     year: 2026
     title: 'FinOps Open Cost and Usage Specification (FOCUS)'
     url: https://focus.finops.org/
+    reviewed: 2027-01-01
   ford-2021-software-architecture-hard:
     kind: book
     citation: 'Ford, N., Richards, M., Sadalage, P. and Dehghani, Z. *Software Architecture: The Hard
@@ -3599,6 +3606,7 @@ sources:
     citation: 'GitClear. *The Maintainability Gap: AI Code Quality in 2026*. 2026.'
     year: 2026
     title: 'The Maintainability Gap: AI Code Quality in 2026'
+    reviewed: 2027-01-01
   github-2025-spec-driven-development:
     kind: article
     citation: 'GitHub. "Spec-driven development with AI: Get started with a new open source toolkit".
@@ -3629,6 +3637,7 @@ sources:
     citation: Google Cloud. *The Unit Economics of Agentic AI*. 2026.
     year: 2026
     title: The Unit Economics of Agentic AI
+    reviewed: 2027-01-01
   google-cloud-about-feature-store:
     kind: documentation
     citation: Google Cloud. *About Feature Store on Gemini Enterprise Agent Platform*. docs.cloud.google.com.
@@ -3767,6 +3776,7 @@ sources:
     citation: Google PAIR. *People + AI Guidebook*.
     title: People + AI Guidebook
     label: People + AI Guidebook
+    reviewed: 2027-01-01
   google-protocol-buffers-documentation:
     kind: documentation
     citation: 'Google. *Protocol Buffers Documentation: Language Guide (editions)*. protobuf.dev.'
@@ -4979,6 +4989,7 @@ sources:
     label: ISO/IEC/IEEE 29119
     aliases:
     - ISO 29119
+    reviewed: 2027-01-01
   iso-iec-ieee-29148-2018-2018-systems-software-engineering:
     kind: standard
     citation: ISO/IEC/IEEE 29148:2018. *Systems and software engineering — Life cycle processes — Requirements
@@ -6825,6 +6836,7 @@ sources:
       2025.
     year: 2025
     title: National Vulnerability Database
+    reviewed: 2027-01-01
   nist-2026-accelerating-adoption-software:
     kind: web
     citation: National Institute of Standards and Technology, NCCoE. *Accelerating the Adoption of Software
@@ -7616,6 +7628,7 @@ sources:
     citation: OpenSSF. *Security-Focused Guide for AI Code Assistant Instructions*. 2025.
     year: 2025
     title: Security-Focused Guide for AI Code Assistant Instructions
+    reviewed: 2027-01-01
   openssf-ai-code-assistant-guide:
     kind: guideline
     citation: Open Source Security Foundation. Guidance on secure use of AI code assistants. OpenSSF,
@@ -7711,6 +7724,7 @@ sources:
     label: OWASP AI Testing Guide
     aliases:
     - AI Testing Guide
+    reviewed: 2027-01-01
   owasp-2025-application-security-verification:
     kind: standard
     citation: OWASP. *Application Security Verification Standard*, version 5.0. 2025.
@@ -7781,6 +7795,7 @@ sources:
     citation: OWASP Foundation. *CycloneDX Bill of Materials Specification*.
     title: CycloneDX Bill of Materials Specification
     label: CycloneDX
+    reviewed: 2027-01-01
   owasp-foundation-owasp-ai-exchange:
     kind: guideline
     citation: OWASP Foundation. *OWASP AI Exchange*. Current edition.
@@ -7956,6 +7971,7 @@ sources:
       Data & Society, 2026.'
     year: 2026
     title: 'The Oversight Fallacy: Why AI Agents Require More than Humans-in-the-Loop'
+    reviewed: 2027-01-01
   pathak-2026-using-goals-codex:
     kind: article
     citation: 'Pathak, R. and Fabbri, S. "Using Goals in Codex: Persistent Objectives for Long-Running
@@ -9400,6 +9416,7 @@ sources:
     citation: Stack Overflow. *Developer Survey*, 2025 and 2026.
     year: 2026
     title: Developer Survey
+    reviewed: 2027-01-01
   stallings-2023-cryptography-network-security:
     kind: book
     citation: 'Stallings, W. *Cryptography and Network Security: Principles and Practice*, 8th ed. Pearson,
