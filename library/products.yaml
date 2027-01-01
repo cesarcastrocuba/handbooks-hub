@@ -2546,7 +2546,7 @@ products:
     status: active
   google-vector-search:
     name: Vector Search (Google Cloud)
-    url: https://cloud.google.com/vertex-ai/docs/vector-search/overview
+    url: https://docs.cloud.google.com/vertex-ai/docs/vector-search-2/overview
     category: vector-search
     licence: commercial service
     status: active
@@ -2554,6 +2554,8 @@ products:
     - Vector Search
     - Vector Search in Google Cloud
     - Vector Search in Gemini Enterprise Agent Platform
+    notes: "Vector Search 2.0 is the current generation (docs.cloud.google.com, vector-search-2)."
+    reviewed: 2027-01-01
   azure-ai-search:
     name: Azure AI Search
     url: https://learn.microsoft.com/azure/search/
@@ -7115,10 +7117,12 @@ products:
     status: active
   ibm-datastax-enterprise:
     name: IBM DataStax Enterprise
-    url: https://www.datastax.com/products/datastax-enterprise
+    url: https://www.ibm.com/products/datastax-enterprise
     category: databases
     licence: proprietary
     status: active
+    notes: "DataStax is an IBM company (acquisition announced February 2025); Hyper-Converged Database (HCD) is its newer self-managed offering."
+    reviewed: 2027-01-01
   ibm-db2:
     name: IBM Db2
     url: https://www.ibm.com/products/db2
@@ -7325,6 +7329,8 @@ products:
     category: databases
     licence: Apache-2.0 open source and commercial cloud
     status: active
+    notes: "Acquired by Databricks (announced May 2025)."
+    reviewed: 2027-01-01
   netapp-ontap:
     name: NetApp ONTAP
     url: https://www.netapp.com/data-management/ontap-data-management-software/
@@ -7762,6 +7768,8 @@ products:
     category: feature-stores
     licence: proprietary service
     status: active
+    notes: "Databricks acquired Tecton's assets in 2025."
+    reviewed: 2027-01-01
   teradata-vantagecloud:
     name: Teradata VantageCloud
     url: https://www.teradata.com/platform/vantagecloud
@@ -7987,6 +7995,8 @@ products:
     category: reverse-etl
     licence: proprietary service
     status: active
+    notes: "Acquired by Fivetran (agreement announced May 2025)."
+    reviewed: 2027-01-01
   chroma:
     name: Chroma
     url: https://www.trychroma.com/
@@ -8084,6 +8094,7 @@ products:
     category: data-transformation
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-01
   libsodium:
     name: libsodium
     url: https://libsodium.org/
