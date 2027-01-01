@@ -2840,6 +2840,7 @@ sources:
       of Directive (EU) 2022/2555, 2024.
     year: 2024
     label: Implementing Regulation (EU) 2024/2690
+    reviewed: 2027-01-01
   eu-regulation-2016-679:
     kind: law
     citation: Regulation (EU) 2016/679 (General Data Protection Regulation). 2016.
@@ -3274,6 +3275,7 @@ sources:
     label: FIRST CSIRT Services Framework
     aliases:
     - CSIRT Services Framework
+    reviewed: 2027-01-01
   first-epss:
     kind: specification
     citation: FIRST. *Exploit Prediction Scoring System (EPSS)*. FIRST, current version.
@@ -8329,6 +8331,7 @@ sources:
     year: 2002
     title: Guidelines for Evidence Collection and Archiving
     label: RFC 3227
+    reviewed: 2027-01-01
   rfc-3411:
     kind: standard
     citation: 'Harrington, D., Presuhn, R. and Wijnen, B. *An Architecture for Describing Simple Network Management Protocol (SNMP) Management Frameworks*. RFC 3411. IETF, 2002.'
