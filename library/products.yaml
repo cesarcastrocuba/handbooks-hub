@@ -454,6 +454,7 @@ products:
     category: it-asset-and-discovery-suites
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   flux:
     name: Flux
     url: https://fluxcd.io/
@@ -1489,6 +1490,7 @@ products:
     aliases:
     - Google Cloud Backup and DR Service
     - Google Cloud Backup and DR
+    reviewed: 2027-01-01
   velero:
     name: 'Velero'
     url: https://velero.io/
@@ -1603,10 +1605,11 @@ products:
     status: active
   google-cloud-billing:
     name: 'Google Cloud Billing reports'
-    url: https://cloud.google.com/billing/docs/reports
+    url: https://docs.cloud.google.com/billing/docs/reports
     category: cost-management
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-01
   kubecost:
     name: 'Kubecost'
     url: https://www.ibm.com/products/kubecost
@@ -1644,13 +1647,14 @@ products:
     reviewed: 2027-01-01
   google-cloud-kms:
     name: Cloud KMS
-    url: https://cloud.google.com/kms/docs
+    url: https://docs.cloud.google.com/kms/docs
     category: key-management
     licence: proprietary service
     status: active
     aliases:
     - Google Cloud Key Management Service
     - Google Cloud Key Management
+    reviewed: 2027-01-01
   aws-secrets-manager:
     name: 'AWS Secrets Manager'
     url: https://aws.amazon.com/secrets-manager/
@@ -2820,6 +2824,7 @@ products:
     category: document-assistants
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   notebooklm-enterprise:
     name: NotebookLM Enterprise
     url: https://cloud.google.com/agentspace/notebooklm-enterprise/docs/overview
@@ -4680,11 +4685,15 @@ products:
     licence: proprietary service
     status: active
   google-cloud-dataproc:
-    name: Google Cloud Dataproc
+    name: Google Cloud Managed Service for Apache Spark
     url: https://cloud.google.com/dataproc
+    aliases:
+    - Google Cloud Dataproc
     category: data-processing
     licence: proprietary service
     status: active
+    notes: Dataproc and Serverless for Apache Spark were unified as Managed Service for Apache Spark (formerly Dataproc) by 2026.
+    reviewed: 2027-01-01
   google-cloud-run-functions:
     name: Google Cloud Run functions
     url: https://cloud.google.com/functions
@@ -4733,8 +4742,10 @@ products:
     category: integration-platforms
     licence: proprietary service
     status: active
+    notes: Informatica is part of Salesforce ("Informatica from Salesforce") since 2025.
     aliases:
     - Informatica
+    reviewed: 2027-01-01
   kvm:
     name: KVM
     url: https://linux-kvm.org/
@@ -5655,18 +5666,22 @@ products:
     category: data-loss-prevention
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   fortanix-dsm:
     name: Fortanix Data Security Manager
     url: https://www.fortanix.com/
     category: key-management
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   gimmal:
     name: Gimmal
-    url: https://www.gimmal.com/
+    url: https://www.morae.com/
     category: archiving-and-records
     licence: proprietary
     status: active
+    notes: Acquired by Morae in 2025; gimmal.com redirects to morae.com (Information Governance).
+    reviewed: 2027-01-01
   google-cloud-bigtable:
     name: Google Cloud Bigtable
     url: https://cloud.google.com/bigtable
@@ -5676,12 +5691,14 @@ products:
     aliases:
     - Bigtable
     - Google Bigtable
+    reviewed: 2027-01-01
   google-cloud-hsm:
     name: Google Cloud HSM
-    url: https://cloud.google.com/kms/docs/hsm
+    url: https://docs.cloud.google.com/kms/docs/hsm
     category: key-management
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-01
   google-cloud-knowledge-catalog:
     name: Google Cloud Knowledge Catalog
     url: https://cloud.google.com/dataplex
@@ -5690,6 +5707,7 @@ products:
     status: active
     aliases:
     - Dataplex Universal Catalog
+    reviewed: 2027-01-01
   google-cloud-spanner:
     name: Google Cloud Spanner
     url: https://cloud.google.com/spanner
@@ -5698,6 +5716,7 @@ products:
     status: active
     aliases:
     - Spanner
+    reviewed: 2027-01-01
   google-sensitive-data-protection:
     name: Google Sensitive Data Protection
     url: https://cloud.google.com/security/products/sensitive-data-protection
@@ -5706,12 +5725,14 @@ products:
     status: active
     aliases:
     - Sensitive Data Protection
+    reviewed: 2027-01-01
   google-vault:
     name: Google Vault
     url: https://workspace.google.com/products/vault/
     category: archiving-and-records
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-01
   great-expectations:
     name: Great Expectations
     url: https://greatexpectations.io/
@@ -5722,39 +5743,48 @@ products:
     - GX
     reviewed: 2027-01-01
   ibm-manta:
-    name: IBM Manta
+    name: IBM watsonx.data intelligence Data Lineage
     url: https://www.ibm.com/products/manta-data-lineage
     category: data-lineage
     licence: proprietary
     status: active
+    notes: IBM sells the former Manta lineage as the Data Lineage capability of watsonx.data intelligence.
     aliases:
     - IBM Manta Data Lineage
+    - IBM Manta
+    reviewed: 2027-01-01
   immuta:
     name: Immuta
     url: https://www.immuta.com/
     category: data-access-governance
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   informatica-cloud-data-quality:
     name: Informatica Cloud Data Quality
     url: https://www.informatica.com/
     category: data-quality
     licence: proprietary
     status: active
+    notes: Informatica is part of Salesforce ("Informatica from Salesforce") since 2025.
     aliases:
     - Cloud Data Quality
+    reviewed: 2027-01-01
   informatica-mdm:
     name: Informatica MDM
     url: https://www.informatica.com/
     category: master-data-management
     licence: proprietary
     status: active
+    notes: Informatica is part of Salesforce ("Informatica from Salesforce") since 2025.
+    reviewed: 2027-01-01
   intersystems-iris:
     name: InterSystems IRIS
     url: https://www.intersystems.com/
     category: databases
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   janusgraph:
     name: JanusGraph
     url: https://janusgraph.org/
