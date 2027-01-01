@@ -565,6 +565,7 @@ products:
     status: active
     aliases:
     - IONOS
+    reviewed: 2027-01-01
   iron-mountain-data-centers:
     name: Iron Mountain Data Centers
     url: https://www.ironmountain.com/data-centers
@@ -1603,6 +1604,7 @@ products:
     category: cost-management
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-01
   google-cloud-billing:
     name: 'Google Cloud Billing reports'
     url: https://docs.cloud.google.com/billing/docs/reports
@@ -4798,6 +4800,7 @@ products:
     category: data-processing
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   microsoft-power-automate:
     name: Microsoft Power Automate
     url: https://www.microsoft.com/en-us/power-platform/products/power-automate
@@ -5798,36 +5801,44 @@ products:
     category: consent-management
     licence: open source and commercial service
     status: active
+    notes: Latest open-source release 0.7.21 (npm, March 2024); the hosted service is still offered.
+    reviewed: 2027-01-01
   looker:
     name: Looker
     url: https://cloud.google.com/looker
     category: bi-analytics
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   marquez:
     name: Marquez
     url: https://marquezproject.ai/
     category: data-lineage
     licence: Apache-2.0
     status: active
+    notes: Latest release 0.51.1 (Docker Hub, March 2025); no release since, the site is still online.
+    reviewed: 2027-01-01
   metabase:
     name: Metabase
     url: https://www.metabase.com/
     category: bi-analytics
     licence: open source edition and commercial editions
     status: active
+    reviewed: 2027-01-01
   metricstream:
     name: MetricStream
     url: https://www.metricstream.com/
     category: grc-platforms
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   microsoft-365-copilot:
     name: Microsoft 365 Copilot
     url: https://www.microsoft.com/microsoft-365/copilot
     category: document-assistants
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-01
   microsoft-power-bi:
     name: Microsoft Power BI
     url: https://www.microsoft.com/power-platform/products/power-bi

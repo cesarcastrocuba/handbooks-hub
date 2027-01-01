@@ -5076,6 +5076,13 @@ sources:
     citation: 'Johnston, T. *Bitemporal Data: Theory and Practice*. Morgan Kaufmann, 2014.'
     year: 2014
     title: 'Bitemporal Data: Theory and Practice'
+  jones-2016-service-level-objectives:
+    kind: web
+    citation: Jones, C., Wilkes, J., Murphy, N. and Smith, C. “Service Level Objectives.” In Beyer, B., Jones, C., Petoff, J. and Murphy, N. R. (eds.), *Site Reliability Engineering*. O’Reilly, 2016, Chapter 4. sre.google.
+    year: 2016
+    title: Service Level Objectives
+    url: https://sre.google/sre-book/service-level-objectives/
+    reviewed: 2027-01-01
   jones-2020-oauth-2-0:
     kind: web
     citation: Jones, M., Nadalin, A., Campbell, B., Bradley, J. and Mortimore, C. *OAuth 2.0 Token Exchange*.
