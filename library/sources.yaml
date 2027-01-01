@@ -117,12 +117,14 @@ sources:
     title: 'Prediction Machines: The Simple Economics of Artificial Intelligence'
     aliases:
     - Ajay Agrawal, Joshua Gans and Avi Goldfarb
+    reviewed: 2027-01-01
   agrawal-2018-simple-tool-start:
     kind: article
     citation: Agrawal, A., Gans, J. and Goldfarb, A. "A Simple Tool to Start Making Decisions with the
       Help of AI". *Harvard Business Review*, April 2018.
     year: 2018
     title: A Simple Tool to Start Making Decisions with the Help of AI
+    reviewed: 2027-01-01
   agrawal-2022-power-prediction-disruptive:
     kind: book
     citation: 'Agrawal, A., Gans, J. and Goldfarb, A. *Power and Prediction: The Disruptive Economics
@@ -131,6 +133,7 @@ sources:
     title: 'Power and Prediction: The Disruptive Economics of Artificial Intelligence'
     aliases:
     - '*Power and Prediction*'
+    reviewed: 2027-01-01
   ahlemann-2012-strategic-enterprise-architecture:
     kind: book
     citation: Ahlemann, F., Stettiner, E., Messerschmidt, M. and Legner, C. (eds.). *Strategic Enterprise
@@ -145,6 +148,7 @@ sources:
     year: 2022
     title: Trust Services Criteria for Security, Availability, Processing Integrity, Confidentiality,
       and Privacy
+    reviewed: 2027-01-01
   aics-1999-software-engineering-code:
     kind: guideline
     citation: ACM and IEEE Computer Society. *Software Engineering Code of Ethics and Professional Practice*.
@@ -864,6 +868,7 @@ sources:
     citation: Bainbridge, L. "Ironies of Automation". *Automatica*, 19(6), 1983.
     year: 1983
     title: Ironies of Automation
+    reviewed: 2027-01-01
   ball-2022-hacking-apis-breaking:
     kind: book
     citation: 'Ball, C. *Hacking APIs: Breaking Web Application Programming Interfaces*. No Starch Press,
@@ -899,6 +904,7 @@ sources:
       Opportunities*. MIT Press, 2023.'
     year: 2023
     title: 'Fairness and Machine Learning: Limitations and Opportunities'
+    reviewed: 2027-01-01
   barrett-2025-responsible-software-engineering:
     kind: book
     citation: Barrett, D. J. *Responsible Software Engineering*. O'Reilly Media, 2025.
@@ -1094,6 +1100,7 @@ sources:
     citation: Blackman, R. *Ethical Machines*. Harvard Business Review Press, 2022.
     year: 2022
     title: Ethical Machines
+    reviewed: 2027-01-01
   blank-edelman-2024-becoming-sre:
     kind: web
     citation: Blank-Edelman, D. N. *Becoming SRE*. O’Reilly, 2024.
@@ -1182,6 +1189,7 @@ sources:
     title: 'General purpose technologies: ''Engines of growth''?'
     aliases:
     - Timothy Bresnahan and Manuel Trajtenberg
+    reviewed: 2027-01-01
   brewer-2000-towards-robust-distributed:
     kind: article
     citation: Brewer, E. "Towards Robust Distributed Systems". Keynote, *PODC*, 2000.
@@ -1231,6 +1239,7 @@ sources:
     kind: framework
     citation: Brown, S. *The C4 Model for Visualising Software Architecture*. c4model.com.
     title: The C4 Model for Visualising Software Architecture
+    reviewed: 2027-01-01
   brynjolfsson-2021-productivity-j-curve:
     kind: article
     citation: 'Brynjolfsson, E., Rock, D. and Syverson, C. "The Productivity J-Curve: How Intangibles
@@ -1239,12 +1248,14 @@ sources:
     title: 'The Productivity J-Curve: How Intangibles Complement General Purpose Technologies'
     aliases:
     - Erik Brynjolfsson, Daniel Rock and Chad Syverson
+    reviewed: 2027-01-01
   brynjolfsson-2025-generative-ai-work:
     kind: article
     citation: Brynjolfsson, E., Li, D. and Raymond, L. R. "Generative AI at Work". *The Quarterly Journal
       of Economics*, 140(2), 2025.
     year: 2025
     title: Generative AI at Work
+    reviewed: 2027-01-01
   brynjolfsson-2026-canaries-coal-mine:
     kind: article
     citation: Brynjolfsson, E., Chandar, B. and Chen, R. "Canaries in the Coal Mine? Six Facts about the
@@ -1275,6 +1286,7 @@ sources:
     year: 2025
     title: 'Endoscopist Deskilling Risk after Exposure to Artificial Intelligence in Colonoscopy: A Multicentre,
       Observational Study'
+    reviewed: 2027-01-01
   burns-2018-designing-distributed-systems:
     kind: book
     citation: Burns, B. *Designing Distributed Systems*. O’Reilly, 2018.
@@ -1310,6 +1322,7 @@ sources:
     citation: Business Architecture Guild. *A Guide to the Business Architecture Body of Knowledge (BIZBOK
       Guide)*.
     title: A Guide to the Business Architecture Body of Knowledge (BIZBOK Guide)
+    reviewed: 2027-01-01
   ca-browser-forum-tls-baseline-requirements:
     kind: standard
     citation: CA/Browser Forum. *Baseline Requirements for the Issuance and Management of Publicly-Trusted
@@ -1908,6 +1921,7 @@ sources:
       5th edition, 2017.'
     year: 2017
     title: 'Winning at New Products: Creating Value Through Innovation'
+    reviewed: 2027-01-01
   corbett-2012-spanner-google-s:
     kind: article
     citation: 'Corbett, J. C. et al. "Spanner: Google''s Globally-Distributed Database". *OSDI*, 2012.'
@@ -2008,12 +2022,14 @@ sources:
       2023.
     year: 2023
     title: CNCF Platforms White Paper
+    reviewed: 2027-01-01
   ctad-2023-platform-engineering-maturity:
     kind: framework
     citation: CNCF TAG App Delivery. *Platform Engineering Maturity Model*. Cloud Native Computing Foundation,
       2023.
     year: 2023
     title: Platform Engineering Maturity Model
+    reviewed: 2027-01-01
   ctid-adversary-emulation-library:
     kind: web
     citation: Center for Threat-Informed Defense. *Adversary Emulation Library*. MITRE Engenuity, current
@@ -2036,6 +2052,7 @@ sources:
       1992.
     year: 1992
     title: The WyCash Portfolio Management System
+    reviewed: 2027-01-01
   currie-2024-building-green-software:
     kind: book
     citation: Currie, A., Hsu, S. and Bergman, S. *Building Green Software*. O’Reilly, 2024.
@@ -2086,6 +2103,15 @@ sources:
     citation: Dahlquist, J. and Knight, R. *Principles of Finance*. OpenStax, 2022.
     year: 2022
     title: Principles of Finance
+    status: superseded
+    superseded_by: dahlquist-2026-principles-finance-2e
+  dahlquist-2026-principles-finance-2e:
+    kind: book
+    citation: Dahlquist, J. and Knight, R. *Principles of Finance*, 2nd edition. OpenStax, 2026.
+    year: 2026
+    title: Principles of Finance
+    url: https://openstax.org/books/principles-finance-2e/pages/preface
+    reviewed: 2027-01-01
   dallemule-2017-what-s-your:
     kind: article
     citation: DalleMule, L. and Davenport, T. H. "What's Your Data Strategy?". *Harvard Business Review*,
@@ -2199,6 +2225,7 @@ sources:
       Intelligence*. Harvard Business Review Press, 2023.'
     year: 2023
     title: 'All-in on AI: How Smart Companies Win Big with Artificial Intelligence'
+    reviewed: 2027-01-01
   davis-2019-cloud-native-patterns:
     kind: book
     citation: Davis, C. *Cloud Native Patterns*. Manning, 2019.
@@ -2277,6 +2304,7 @@ sources:
     citation: 'Dehghani, Z. *Data Mesh: Delivering Data-Driven Value at Scale*. O''Reilly Media, 2022.'
     year: 2022
     title: 'Data Mesh: Delivering Data-Driven Value at Scale'
+    reviewed: 2027-01-01
   dell-acqua-2023-navigating-jagged-technological:
     kind: article
     citation: 'Dell''Acqua, F. et al. "Navigating the Jagged Technological Frontier: Field Experimental
@@ -2286,6 +2314,7 @@ sources:
     year: 2023
     title: 'Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of
       Artificial Intelligence on Knowledge Worker Productivity and Quality'
+    reviewed: 2027-01-01
   dell-acqua-2023-navigating-jagged-technological-2:
     kind: article
     citation: Dell'Acqua, F. et al. "Navigating the Jagged Technological Frontier". Harvard Business School
@@ -2580,6 +2609,7 @@ sources:
     title: 'GPTs are GPTs: An Early Look at the Labor Market Impact Potential of Large Language Models'
     aliases:
     - '"GPTs are GPTs"'
+    reviewed: 2027-01-01
   embedding-models:
     kind: documentation
     citation: 'Embedding models, from their documentation and model cards: BGE-M3 (BAAI), Cohere Embed,
@@ -3334,6 +3364,7 @@ sources:
       Media, 2nd edition, 2022.
     year: 2022
     title: Building Evolutionary Architectures
+    reviewed: 2027-01-01
   formal-2021-splade-sparse-lexical:
     kind: article
     citation: 'Formal, T., Piwowarski, B. and Clinchant, S. "SPLADE: Sparse Lexical and Expansion Model
@@ -3346,12 +3377,14 @@ sources:
       IT Revolution, 2018.'
     year: 2018
     title: 'Accelerate: The Science of Lean Software and DevOps'
+    reviewed: 2027-01-01
   forsgren-2021-space-developer-productivity:
     kind: article
     citation: Forsgren, N., Storey, M.-A., Maddila, C., Zimmermann, T., Houck, B. and Butler, J. "The
       SPACE of Developer Productivity". *ACM Queue*, 19(1), 2021.
     year: 2021
     title: The SPACE of Developer Productivity
+    reviewed: 2027-01-01
   forsgren-2025-frictionless-7-steps:
     kind: book
     citation: 'Forsgren, N. and Noda, A. *Frictionless: 7 Steps to Remove Barriers, Unlock Value, and
@@ -3493,6 +3526,7 @@ sources:
     citation: Gebru, T. et al. "Datasheets for Datasets". *Communications of the ACM*, 64(12), 2021.
     year: 2021
     title: Datasheets for Datasets
+    reviewed: 2027-01-01
   geewax-2021-api-design-patterns:
     kind: book
     citation: Geewax, J. J. *API Design Patterns*. Manning, 2021.
@@ -3765,6 +3799,7 @@ sources:
       Law & Security Review*, 2022.
     year: 2022
     title: The Flaws of Policies Requiring Human Oversight of Government Algorithms
+    reviewed: 2027-01-01
   green-software-foundation-2026-sci-ai-specification:
     kind: specification
     citation: Green Software Foundation. *SCI for AI Specification*. 2026.
@@ -3858,6 +3893,7 @@ sources:
       July–August 1990.'
     year: 1990
     title: 'Reengineering Work: Don''t Automate, Obliterate'
+    reviewed: 2027-01-01
   handy-2017-what-exactly-is:
     kind: article
     citation: Handy, T. "What, Exactly, Is dbt?". dbt Labs blog, 2017.
@@ -3919,6 +3955,7 @@ sources:
       2006.'
     year: 2006
     title: 'ADKAR: A Model for Change in Business, Government and Our Community'
+    reviewed: 2027-01-01
   hidalgo-2020-implementing-service-level:
     kind: book
     citation: Hidalgo, A. *Implementing Service Level Objectives*. O’Reilly, 2020.
@@ -3972,6 +4009,7 @@ sources:
     citation: 'Hohpe, G. *Platform Strategy: Innovation Through Harmonization*. Leanpub, 2024.'
     year: 2024
     title: 'Platform Strategy: Innovation Through Harmonization'
+    reviewed: 2027-01-01
   hollnagel-2014-safety-i-safety:
     kind: web
     citation: 'Hollnagel, E. *Safety-I and Safety-II: The Past and Future of Safety Management*. Ashgate,
@@ -4078,6 +4116,7 @@ sources:
       under Generative AI*. NBER Working Paper 33777, 2025.'
     year: 2025
     title: 'Still Waters, Rapid Currents: Early Labor Market Transformation under Generative AI'
+    reviewed: 2027-01-01
   husain-2026-loop-engineering-is:
     kind: article
     citation: Husain, H. "Loop Engineering Is Dead. Enter Graph Engineering". Article on X, September
@@ -4121,6 +4160,7 @@ sources:
     title: Competing in the Age of AI
     aliases:
     - '*Competing in the Age of AI*'
+    reviewed: 2027-01-01
   iavf-2024-model-ai-governance:
     kind: framework
     citation: IMDA and AI Verify Foundation. *Model AI Governance Framework for Generative AI*. 2024.
@@ -4251,6 +4291,7 @@ sources:
       Knowledge (BABOK Guide)*, version 3. 2015.
     year: 2015
     title: A Guide to the Business Analysis Body of Knowledge (BABOK Guide)
+    reviewed: 2027-01-01
   ikeda-2009-data-lineage-survey:
     kind: article
     citation: 'Ikeda, R. and Widom, J. "Data Lineage: A Survey". Stanford InfoLab Technical Report, 2009.'
@@ -5110,6 +5151,7 @@ sources:
     citation: Jones, A. "How Does Agentic Commerce Work?". Agentic AI Foundation, 2026.
     year: 2026
     title: How Does Agentic Commerce Work?
+    reviewed: 2027-01-01
   joshi-2023-patterns-distributed-systems:
     kind: book
     citation: Joshi, U. *Patterns of Distributed Systems*. Addison-Wesley, 2023.
@@ -5143,6 +5185,7 @@ sources:
       Harvard Business School Press, 1996.'
     year: 1996
     title: 'The Balanced Scorecard: Translating Strategy into Action'
+    reviewed: 2027-01-01
   kapoor-2024-ai-agents-that:
     kind: article
     citation: Kapoor, S. et al. "AI Agents That Matter". arXiv 2407.01502, 2024.
@@ -5219,6 +5262,7 @@ sources:
     citation: Kersten, M. *Project to Product*. IT Revolution, 2018.
     year: 2018
     title: Project to Product
+    reviewed: 2027-01-01
   khattab-2020-colbert-efficient-effective:
     kind: article
     citation: 'Khattab, O. and Zaharia, M. "ColBERT: Efficient and Effective Passage Search via Contextualized
@@ -5341,12 +5385,14 @@ sources:
     citation: Kotter, J. P. *Leading Change*. Harvard Business School Press, 1996.
     year: 1996
     title: Leading Change
+    reviewed: 2027-01-01
   kotusev-2021-practice-enterprise-architecture:
     kind: book
     citation: 'Kotusev, S. *The Practice of Enterprise Architecture: A Modern Approach to Business and
       IT Alignment*. SK Publishing, 2nd edition, 2021.'
     year: 2021
     title: 'The Practice of Enterprise Architecture: A Modern Approach to Business and IT Alignment'
+    reviewed: 2027-01-01
   kravchyk-2026-online-fraud-fake:
     kind: web
     citation: Kravchyk, V., Martinaitis, Ž., Bagdonas, J. and Namysłowska, M. *Online Fraud and Fake Web
@@ -5516,6 +5562,7 @@ sources:
       Springer, 4th edition, 2017.'
     year: 2017
     title: 'Enterprise Architecture at Work: Modelling, Communication and Analysis'
+    reviewed: 2027-01-01
   laouali-abdou-2026-guardrails-ai-agents:
     kind: article
     citation: 'Laouali Abdou, I., Biswas, O. and Surani, M. "Guardrails for AI Agents: AWS Managed Proactive
@@ -5589,6 +5636,7 @@ sources:
       in Neural Information Processing Systems 33*, 2020.
     year: 2020
     title: Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks
+    reviewed: 2027-01-01
   li-2026-decomposing-measuring-evaluation:
     kind: article
     citation: Li, C. et al. "Decomposing and Measuring Evaluation Awareness". arXiv 2605.23055, 2026.
@@ -5669,6 +5717,7 @@ sources:
       at Scale". arXiv 2601.10338, 2026.'
     year: 2026
     title: 'Agent Skills in the Wild: An Empirical Study of Security Vulnerabilities at Scale'
+    reviewed: 2027-01-01
   llamaindex-llamaindex-documentation:
     kind: documentation
     citation: LlamaIndex. *LlamaIndex Documentation*. developers.llamaindex.ai.
@@ -5711,6 +5760,7 @@ sources:
       AI Systems*. Addison-Wesley, 2023.'
     year: 2023
     title: 'Responsible AI: Best Practices for Creating Trustworthy AI Systems'
+    reviewed: 2027-01-01
   luk-a-2018-kubernetes-action:
     kind: book
     citation: Lukša, M. *Kubernetes in Action*. Manning, 2018.
@@ -5756,6 +5806,7 @@ sources:
       Journal*, 7 December 2026.
     year: 2026
     title: Arising Out of AI? New AI Exclusions and the Coming Coverage Fights
+    reviewed: 2027-01-01
   m:
     kind: documentation
     citation: 'Model services and platforms, from their documentation: Amazon Bedrock, Anthropic API,
@@ -6020,6 +6071,7 @@ sources:
     citation: Martin, K. and Osterling, M. *Value Stream Mapping*. McGraw-Hill, 2013.
     year: 2013
     title: Value Stream Mapping
+    reviewed: 2027-01-01
   martin-2017-clean-architecture:
     kind: book
     citation: Martin, R. C. *Clean Architecture*. Prentice Hall, 2017.
@@ -6394,6 +6446,7 @@ sources:
       Fairness, Accountability, and Transparency (FAT\*)*, 2019.
     year: 2019
     title: Model Cards for Model Reporting
+    reviewed: 2027-01-01
   mitre-atlas-adversarial-threat:
     kind: framework
     citation: 'MITRE. *ATLAS: Adversarial Threat Landscape for Artificial-Intelligence Systems*.'
@@ -6459,11 +6512,13 @@ sources:
       A Three-Layered Approach". *AI and Ethics*, 2023.'
     year: 2023
     title: 'Auditing Large Language Models: A Three-Layered Approach'
+    reviewed: 2027-01-01
   mollick-2024-co-intelligence-living:
     kind: book
     citation: 'Mollick, E. *Co-Intelligence: Living and Working with AI*. Portfolio, 2024.'
     year: 2024
     title: 'Co-Intelligence: Living and Working with AI'
+    reviewed: 2027-01-01
   molyneaux-2009-art-application-performance:
     kind: book
     citation: Molyneaux, I. *The Art of Application Performance Testing*. O’Reilly, 2009.
@@ -6557,6 +6612,7 @@ sources:
       May 2012.
     year: 2012
     title: Managing Your Innovation Portfolio
+    reviewed: 2027-01-01
   nahar-2022-collaboration-challenges-building:
     kind: article
     citation: 'Nahar, N. et al. "Collaboration Challenges in Building ML-Enabled Systems: Communication,
@@ -6580,6 +6636,7 @@ sources:
       Can''t, and How to Tell the Difference*. Princeton University Press, 2024.'
     year: 2024
     title: 'AI Snake Oil: What Artificial Intelligence Can Do, What It Can''t, and How to Tell the Difference'
+    reviewed: 2027-01-01
   nargesian-2019-data-lake-management:
     kind: article
     citation: 'Nargesian, F. et al. "Data Lake Management: Challenges and Opportunities". *PVLDB*, 2019.'
@@ -7242,6 +7299,7 @@ sources:
     citation: Nygard, M. "Documenting Architecture Decisions". Cognitect blog, 2011.
     year: 2011
     title: Documenting Architecture Decisions
+    reviewed: 2027-01-01
   nygard-2018-release-it:
     kind: book
     citation: Nygard, M. T. *Release It!*, 2nd ed. Pragmatic Bookshelf, 2018.
@@ -7253,6 +7311,7 @@ sources:
       2nd edition, 2018.
     year: 2018
     title: Release It! Design and Deploy Production-Ready Software
+    reviewed: 2027-01-01
   o-2026-get-started-next:
     kind: article
     citation: 'Operating systems prepared for agents, from their documentation: Apple, "Get started with
@@ -7276,6 +7335,7 @@ sources:
     citation: Object Management Group. *Business Process Model and Notation (BPMN)*.
     title: Business Process Model and Notation (BPMN)
     url: https://www.omg.org/spec/BPMN/
+    reviewed: 2027-01-01
   object-management-group-decision-model-notation:
     kind: framework
     citation: Object Management Group. *Decision Model and Notation (DMN)*.
@@ -7610,6 +7670,7 @@ sources:
     citation: Osterwalder, A. and Pigneur, Y. *Business Model Generation*. Wiley, 2010.
     year: 2010
     title: Business Model Generation
+    reviewed: 2027-01-01
   ousterhout-2021-philosophy-software-design:
     kind: book
     citation: Ousterhout, J. *A Philosophy of Software Design*, 2nd ed. Yaknyam Press, 2021.
@@ -7820,6 +7881,7 @@ sources:
       2000.
     year: 2000
     title: A Model for Types and Levels of Human Interaction with Automation
+    reviewed: 2027-01-01
   parasuraman-2010-complacency-bias-human:
     kind: article
     citation: 'Parasuraman, R. and Manzey, D. H. "Complacency and Bias in Human Use of Automation: An
@@ -8201,12 +8263,14 @@ sources:
     year: 2020
     title: 'Closing the AI Accountability Gap: Defining an End-to-End Framework for Internal Algorithmic
       Auditing'
+    reviewed: 2027-01-01
   raji-2022-fallacy-ai-functionality:
     kind: article
     citation: Raji, I. D., Kumar, I. E., Horowitz, A. and Selbst, A. D. "The Fallacy of AI Functionality".
       *ACM Conference on Fairness, Accountability, and Transparency (FAccT)*, 2022.
     year: 2022
     title: The Fallacy of AI Functionality
+    reviewed: 2027-01-01
   rajput-2018-hands-microservices-monitoring:
     kind: book
     citation: Rajput, D. *Hands-On Microservices — Monitoring and Testing*. Packt, 2018.
@@ -8282,11 +8346,13 @@ sources:
       Development*. Celeritas Publishing, 2009.'
     year: 2009
     title: 'The Principles of Product Development Flow: Second Generation Lean Product Development'
+    reviewed: 2027-01-01
   reis-2022-fundamentals-data-engineering:
     kind: book
     citation: Reis, J. and Housley, M. *Fundamentals of Data Engineering*. O'Reilly Media, 2022.
     year: 2022
     title: Fundamentals of Data Engineering
+    reviewed: 2027-01-01
   repository-context:
     kind: documentation
     citation: 'Repository context, diagrams and documentation, from their documentation: Aider (repository
@@ -8799,12 +8865,14 @@ sources:
       Media, 2020.'
     year: 2020
     title: 'Chaos Engineering: System Resiliency in Practice'
+    reviewed: 2027-01-01
   ross-2006-enterprise-architecture-as:
     kind: book
     citation: Ross, J. W., Weill, P. and Robertson, D. C. *Enterprise Architecture as Strategy*. Harvard
       Business School Press, 2006.
     year: 2006
     title: Enterprise Architecture as Strategy
+    reviewed: 2027-01-01
   rottger-2024-xstest-test-suite:
     kind: article
     citation: 'Röttger, P. et al. "XSTest: A Test Suite for Identifying Exaggerated Safety Behaviours
@@ -8832,6 +8900,7 @@ sources:
     title: 'Good Strategy/Bad Strategy: The Difference and Why It Matters'
     aliases:
     - Richard Rumelt's
+    reviewed: 2027-01-01
   sadalage-2012-nosql-distilled:
     kind: book
     citation: Sadalage, P. J. and Fowler, M. *NoSQL Distilled*. Addison-Wesley, 2012.
@@ -8971,6 +9040,7 @@ sources:
       Information Processing Systems* 28, 2015.
     year: 2015
     title: Hidden Technical Debt in Machine Learning Systems
+    reviewed: 2027-01-01
   sec-2023-cybersecurity-disclosure-rule:
     kind: law
     citation: U.S. Securities and Exchange Commission. *Cybersecurity Risk Management, Strategy, Governance,
@@ -9177,6 +9247,7 @@ sources:
     year: 2024
     title: 'The AI Risk Repository: A Comprehensive Meta-Review, Database, and Taxonomy of Risks from
       Artificial Intelligence'
+    reviewed: 2027-01-01
   slsa-spec:
     kind: framework
     citation: 'OpenSSF. *Supply-chain Levels for Software Artifacts (SLSA) Specification*, version 1.2. 2025.'
@@ -9342,6 +9413,7 @@ sources:
       of Action". *Organizational Behavior and Human Performance*, 16(1), 1976.'
     year: 1976
     title: 'Knee-Deep in the Big Muddy: A Study of Escalating Commitment to a Chosen Course of Action'
+    reviewed: 2027-01-01
   steinberger-2026-are-we-still:
     kind: article
     citation: Steinberger, P. "Are we still talking loops or did we shift to graphs yet?" Post on X, September
@@ -9386,6 +9458,7 @@ sources:
     title: Cloud FinOps
     aliases:
     - 'Cloud FinOps'
+    reviewed: 2027-01-01
   straiker-2025:
     kind: web
     citation: Straiker. Report on the Villager penetration testing framework. 11 September 2025.
@@ -9396,11 +9469,13 @@ sources:
       Review*, 5(3), 1997.'
     year: 1997
     title: '''Improving Ratings'': Audit in the British University System'
+    reviewed: 2027-01-01
   strengholt-2023-data-management-scale:
     kind: book
     citation: Strengholt, P. *Data Management at Scale*, 2nd ed. O'Reilly Media, 2023.
     year: 2023
     title: Data Management at Scale
+    reviewed: 2027-01-01
   strom-2018-mitre-att-ck:
     kind: web
     citation: 'Strom, B. E., Applebaum, A., Miller, D. P., Nickels, K. C., Pennington, A. G. and Thomas,
@@ -9546,15 +9621,18 @@ sources:
     kind: web
     citation: 'The Open Group. *TOGAF Series Guide: Business Capabilities*. The TOGAF Standard, 10th Edition.'
     title: 'TOGAF Series Guide: Business Capabilities'
+    reviewed: 2027-01-01
   the-open-group-togaf-business-capability:
     kind: web
     citation: The Open Group. *TOGAF Series Guide to Business Capability Planning*. The TOGAF Standard,
       10th Edition.
     title: TOGAF Series Guide to Business Capability Planning
+    reviewed: 2027-01-01
   the-open-group-togaf-value-streams:
     kind: web
     citation: 'The Open Group. *TOGAF Series Guide: Value Streams*. The TOGAF Standard, 10th Edition.'
     title: 'TOGAF Series Guide: Value Streams'
+    reviewed: 2027-01-01
   the-record-2025-cisa-extends-cve:
     kind: article
     citation: The Record. "CISA extends CVE program contract with MITRE for 11 months amid alarm over
@@ -9740,6 +9818,7 @@ sources:
     citation: UNESCO. *Recommendation on the Ethics of Artificial Intelligence*. 2021.
     year: 2021
     title: Recommendation on the Ethics of Artificial Intelligence
+    reviewed: 2027-01-01
   unicode-consortium-unicode-common-locale:
     kind: web
     citation: Unicode Consortium. *Unicode Common Locale Data Repository (CLDR)*. cldr.unicode.org.
@@ -9987,6 +10066,7 @@ sources:
     kind: web
     citation: Wardley, S. *Wardley Maps*. Published online under a Creative Commons licence.
     title: Wardley Maps
+    reviewed: 2027-01-01
   warp-2026-warp-open-sources:
     kind: article
     citation: Warp. "Warp Open-Sources Its Agentic Development Environment". Press release, 28 April 2026.
@@ -10335,3 +10415,4 @@ sources:
     citation: 'Zinkevich, M. *Rules of Machine Learning: Best Practices for ML Engineering*. Google for
       Developers.'
     title: 'Rules of Machine Learning: Best Practices for ML Engineering'
+    reviewed: 2027-01-01
