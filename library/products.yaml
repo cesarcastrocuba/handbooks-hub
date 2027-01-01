@@ -458,6 +458,7 @@ products:
     category: fleet-gitops-and-configuration
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   fortinet-secure-sd-wan:
     name: Fortinet Secure SD-WAN
     url: https://www.fortinet.com/products/sd-wan
@@ -1227,6 +1228,7 @@ products:
     category: gitops
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-01
   kubeedge:
     name: 'KubeEdge'
     url: https://kubeedge.io/
@@ -1548,12 +1550,14 @@ products:
     category: telemetry
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-01
   prometheus:
     name: 'Prometheus'
     url: https://prometheus.io/
     category: telemetry
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-01
   amazon-cloudwatch:
     name: 'Amazon CloudWatch'
     url: https://aws.amazon.com/cloudwatch/
@@ -1681,42 +1685,49 @@ products:
     category: infrastructure-code
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-01
   opentofu:
     name: 'OpenTofu'
     url: https://opentofu.org/
     category: infrastructure-code
     licence: 'MPL-2.0'
     status: active
+    reviewed: 2027-01-01
   pulumi:
     name: 'Pulumi'
     url: https://www.pulumi.com/
     category: infrastructure-code
     licence: 'Apache-2.0; cloud service is commercial'
     status: active
+    reviewed: 2027-01-01
   terraform:
     name: 'Terraform'
     url: https://developer.hashicorp.com/terraform
     category: infrastructure-code
     licence: 'BUSL-1.1; cloud service is commercial'
     status: active
+    reviewed: 2027-01-01
   apache-iceberg:
     name: 'Apache Iceberg'
     url: https://iceberg.apache.org/
     category: table-format
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-01
   delta-lake:
     name: 'Delta Lake'
     url: https://delta.io/
     category: table-format
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-01
   d2-lang:
     name: 'D2'
     url: https://d2lang.com/
     category: diagrams-as-code
     licence: 'MPL-2.0'
     status: active
+    reviewed: 2027-01-01
   plantuml:
     name: 'PlantUML'
     url: https://plantuml.com/
@@ -1943,6 +1954,7 @@ products:
     category: infrastructure-code
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-01
   azure-bicep:
     name: 'Azure Bicep'
     url: https://learn.microsoft.com/azure/azure-resource-manager/bicep/
@@ -2096,6 +2108,7 @@ products:
     category: container-runtimes
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-01
   kubernetes-vertical-pod-autoscaler:
     name: 'Vertical Pod Autoscaler'
     url: https://github.com/kubernetes/autoscaler/tree/master/vertical-pod-autoscaler
@@ -2306,6 +2319,7 @@ products:
     category: log-stores
     licence: 'AGPL-3.0'
     status: active
+    reviewed: 2027-01-01
   jaeger:
     name: 'Jaeger'
     url: https://www.jaegertracing.io/
@@ -2362,6 +2376,7 @@ products:
     category: mcp-servers
     licence: 'MPL-2.0'
     status: active
+    reviewed: 2027-01-01
   aws-mcp-servers:
     name: 'AWS MCP Servers'
     url: https://github.com/awslabs/mcp
@@ -2742,6 +2757,7 @@ products:
     category: search-engine
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   vespa:
     name: Vespa
     url: https://vespa.ai/
@@ -2826,6 +2842,7 @@ products:
     category: visual-flow-platforms
     licence: Sustainable Use License (source available) and n8n Enterprise License
     status: active
+    reviewed: 2027-01-01
   power-automate:
     name: Power Automate
     url: https://www.microsoft.com/power-platform/products/power-automate
@@ -3281,6 +3298,7 @@ products:
     category: diagrams-as-code
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   mintlify:
     name: Mintlify
     url: https://www.mintlify.com/
@@ -4431,6 +4449,7 @@ products:
     category: documentation-platforms
     licence: MPL-2.0
     status: active
+    reviewed: 2027-01-01
   apache-beam:
     name: Apache Beam
     url: https://beam.apache.org/
@@ -4449,18 +4468,21 @@ products:
     category: data-processing
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   apache-hadoop:
     name: Apache Hadoop
     url: https://hadoop.apache.org/
     category: data-processing
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   apache-hudi:
     name: Apache Hudi
     url: https://hudi.apache.org/
     category: table-format
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   apache-kafka:
     name: Apache Kafka
     url: https://kafka.apache.org/
@@ -4476,6 +4498,7 @@ products:
     status: active
     aliases:
     - Kafka Streams
+    reviewed: 2027-01-01
   apache-spark:
     name: Apache Spark
     url: https://spark.apache.org/
@@ -4566,6 +4589,7 @@ products:
     category: developer-portals
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   bicep:
     name: Bicep
     url: https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/overview
@@ -4638,6 +4662,7 @@ products:
     category: documentation-platforms
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   elastic-observability:
     name: Elastic Observability
     url: https://www.elastic.co/observability
@@ -4662,6 +4687,7 @@ products:
     category: repository-hosting
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   google-cloud-application-integration:
     name: Google Cloud Application Integration
     url: https://cloud.google.com/application-integration
@@ -4698,6 +4724,7 @@ products:
     category: container-orchestration
     licence: BUSL-1.1
     status: active
+    reviewed: 2027-01-01
   heroku:
     name: Heroku
     url: https://www.heroku.com/
@@ -4742,12 +4769,14 @@ products:
     category: application-platforms
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   likec4:
     name: LikeC4
     url: https://likec4.dev/
     category: diagrams-as-code
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   lucid-cloud-accelerator:
     name: Lucid Cloud Accelerator
     url: https://lucid.co/
@@ -4801,10 +4830,11 @@ products:
     - Tempo
   minio:
     name: MinIO
-    url: https://min.io/
+    url: https://github.com/minio/minio
     category: object-storage
     licence: AGPL-3.0
-    status: active
+    status: archived
+    reviewed: 2026-11-05
   mkdocs:
     name: MkDocs
     url: https://www.mkdocs.org/
@@ -4893,6 +4923,7 @@ products:
     category: workload-identity
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   suse-rancher-prime:
     name: SUSE Rancher Prime
     url: https://www.suse.com/products/rancher/
@@ -4917,6 +4948,7 @@ products:
     category: integration-platforms
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   terravision:
     name: TerraVision
     url: https://github.com/patrickchugh/terravision
