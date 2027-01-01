@@ -49,6 +49,7 @@ sources:
     citation: Adzic, G. *Specification by Example*. Manning, 2011.
     year: 2011
     title: Specification by Example
+    reviewed: 2027-01-01
   agache-2020-firecracker:
     kind: article
     citation: 'Alexandru Agache, Marc Brooker, Andreea Florescu, Alexandra Iordache, Anthony Liguori, Rolf Neugebauer, Phil Piwonka and Diana-Maria Popa. "Firecracker: Lightweight Virtualization for Serverless Applications". *17th USENIX Symposium on Networked Systems Design and Implementation (NSDI 20)*, 2020.'
@@ -196,6 +197,7 @@ sources:
       and Generation*. O''Reilly Media, 2024.'
     year: 2024
     title: 'Hands-On Large Language Models: Language Understanding and Generation'
+    reviewed: 2027-01-01
   alation-documentation:
     kind: documentation
     citation: Alation. *Documentation*. docs.alation.com.
@@ -813,6 +815,7 @@ sources:
     citation: Austin, R. D. *Measuring and Managing Performance in Organizations*. Dorset House, 1996.
     year: 1996
     title: Measuring and Managing Performance in Organizations
+    reviewed: 2027-01-01
   australian-signals-directorate-2026-careful-adoption-agentic:
     kind: web
     citation: Australian Signals Directorate, Cybersecurity and Infrastructure Security Agency, National
@@ -957,6 +960,7 @@ sources:
       2021.
     year: 2021
     title: Software Architecture in Practice
+    reviewed: 2027-01-01
   bass-2025-engineering-ai-systems:
     kind: book
     citation: 'Bass, L., Lu, Q., Weber, I. and Zhu, L. *Engineering AI Systems: Architecture and DevOps
@@ -988,6 +992,7 @@ sources:
     citation: 'Beck, K. *Test-Driven Development: By Example*. Addison-Wesley, 2002.'
     year: 2002
     title: 'Test-Driven Development: By Example'
+    reviewed: 2027-01-01
   beck-2004-extreme-programming-explained:
     kind: book
     citation: 'Beck, K. and Andres, C. *Extreme Programming Explained: Embrace Change*, 2nd ed. Addison-Wesley,
@@ -1051,6 +1056,7 @@ sources:
     citation: 'Bellotti, M. *Kill It with Fire: Manage Aging Computer Systems*. No Starch Press, 2021.'
     year: 2021
     title: 'Kill It with Fire: Manage Aging Computer Systems'
+    reviewed: 2027-01-01
   bengio-2026-international-ai-safety:
     kind: web
     citation: Bengio, Y. et al. *International AI Safety Report 2026*. February 2026.
@@ -1098,6 +1104,7 @@ sources:
     citation: Beyer, B. et al. *The Site Reliability Workbook*. O'Reilly Media, 2018.
     year: 2018
     title: The Site Reliability Workbook
+    reviewed: 2027-01-01
   beyer-2026-site-reliability-engineering:
     kind: book
     citation: Beyer, B. et al. *Site Reliability Engineering*, 2nd ed. O'Reilly, 2026.
@@ -1262,12 +1269,14 @@ sources:
     citation: Brooks, F. P. *The Mythical Man-Month*, anniversary ed. Addison-Wesley, 1995.
     year: 1995
     title: The Mythical Man-Month
+    reviewed: 2027-01-01
   brooks-1995-no-silver-bullet:
     kind: article
     citation: 'Brooks, F. P. "No Silver Bullet: Essence and Accidents of Software Engineering". 1986.
       Reprinted in *The Mythical Man-Month*, anniversary ed. Addison-Wesley, 1995.'
     year: 1995
     title: 'No Silver Bullet: Essence and Accidents of Software Engineering'
+    reviewed: 2027-01-01
   brown-2019-software-architecture-developers:
     kind: book
     citation: 'Brown, S. *Software Architecture for Developers, Volume 2: Visualise, Document and Explore
@@ -1280,6 +1289,7 @@ sources:
     citation: Brown, T. B. et al. "Language Models Are Few-Shot Learners". *NeurIPS*, 2020.
     year: 2020
     title: Language Models Are Few-Shot Learners
+    reviewed: 2027-01-01
   brown-c4-model-visualising:
     kind: framework
     citation: Brown, S. *The C4 Model for Visualising Software Architecture*. c4model.com.
@@ -1398,6 +1408,7 @@ sources:
     citation: Caelen, O. and Blete, M.-A. *Developing Apps with GPT-4 and ChatGPT*. O'Reilly Media, 2023.
     year: 2023
     title: Developing Apps with GPT-4 and ChatGPT
+    reviewed: 2027-01-01
   cagan-2017-inspired-how-create:
     kind: book
     citation: 'Cagan, M. *Inspired: How to Create Tech Products Customers Love*, 2nd ed. Wiley, 2017.'
@@ -1922,6 +1933,7 @@ sources:
     citation: Cohn, M. *Succeeding with Agile*. Addison-Wesley, 2009.
     year: 2009
     title: Succeeding with Agile
+    reviewed: 2027-01-01
   coinbase-2025-x402:
     kind: specification
     citation: Coinbase. *x402* specification. 2025.
@@ -3200,6 +3212,7 @@ sources:
       2003.'
     year: 2003
     title: 'Domain-Driven Design: Tackling Complexity in the Heart of Software'
+    reviewed: 2027-01-01
   evidently-ai-evidently-documentation:
     kind: documentation
     citation: Evidently AI. *Evidently Documentation*. docs.evidentlyai.com.
@@ -3240,6 +3253,7 @@ sources:
     citation: Farley, D. *Modern Software Engineering*. Addison-Wesley, 2022.
     year: 2022
     title: Modern Software Engineering
+    reviewed: 2027-01-01
   fbi-2025-north-korean-it-workers:
     kind: web
     citation: Federal Bureau of Investigation and partners. Public service announcements on North Korean
@@ -3263,6 +3277,7 @@ sources:
     citation: Feathers, M. *Working Effectively with Legacy Code*. Prentice Hall, 2004.
     year: 2004
     title: Working Effectively with Legacy Code
+    reviewed: 2027-01-01
   federal-reserve-2026-revised-guidance-model:
     kind: framework
     citation: Federal Reserve, OCC and FDIC. *Revised Guidance on Model Risk Management* (SR 26-2). April
@@ -3457,6 +3472,7 @@ sources:
       Parts*. O''Reilly Media, 2021.'
     year: 2021
     title: 'Software Architecture: The Hard Parts'
+    reviewed: 2027-01-01
   ford-2022-building-evolutionary-architectures:
     kind: book
     citation: Ford, N., Parsons, R., Kua, P. and Sadalage, P. *Building Evolutionary Architectures*. O'Reilly
@@ -3496,6 +3512,7 @@ sources:
     citation: Fournier, C. and Nowland, I. *Platform Engineering*. O'Reilly Media, 2024.
     year: 2024
     title: Platform Engineering
+    reviewed: 2027-01-01
   fournier-2024-platform-engineering-technical:
     kind: book
     citation: 'Fournier, C. and Nowland, I. *Platform Engineering: A Guide for Technical, Product, and
@@ -3539,6 +3556,7 @@ sources:
     citation: Fowler, M. *Refactoring*, 2nd ed. Addison-Wesley, 2018.
     year: 2018
     title: Refactoring
+    reviewed: 2027-01-01
   fowler-2024-strangler-fig-application:
     kind: article
     citation: Fowler, M. "Strangler Fig Application". martinfowler.com, 2004, revised 2024.
@@ -3562,6 +3580,7 @@ sources:
       2009.
     year: 2009
     title: Growing Object-Oriented Software, Guided by Tests
+    reviewed: 2027-01-01
   freund-2014-measuring-managing-information:
     kind: web
     citation: 'Freund, J. and Jones, J. *Measuring and Managing Information Risk: A FAIR Approach*. Butterworth-Heinemann,
@@ -3634,11 +3653,13 @@ sources:
     citation: Geewax, J. J. *API Design Patterns*. Manning, 2021.
     year: 2021
     title: API Design Patterns
+    reviewed: 2027-01-01
   gentle-2017-docs-like-code:
     kind: book
     citation: Gentle, A. *Docs Like Code*. Just Write Click, 2017.
     year: 2017
     title: Docs Like Code
+    reviewed: 2027-01-01
   gentry-2009-fully-homomorphic-encryption:
     kind: article
     citation: Gentry, C. "Fully Homomorphic Encryption Using Ideal Lattices". *Proceedings of the ACM
@@ -4117,6 +4138,7 @@ sources:
     citation: Hohpe, G. and Woolf, B. *Enterprise Integration Patterns*. Addison-Wesley, 2003.
     year: 2003
     title: Enterprise Integration Patterns
+    reviewed: 2027-01-01
   hohpe-2020-software-architect-elevator:
     kind: book
     citation: Hohpe, G. *The Software Architect Elevator*. O'Reilly Media, 2020.
@@ -4226,6 +4248,7 @@ sources:
       2018.'
     year: 2018
     title: 'Building Intelligent Systems: A Guide to Machine Learning Engineering'
+    reviewed: 2027-01-01
   humansignal-label-studio-documentation:
     kind: documentation
     citation: HumanSignal. *Label Studio Documentation*. labelstud.io.
@@ -4235,6 +4258,7 @@ sources:
     citation: Humble, J. and Farley, D. *Continuous Delivery*. Addison-Wesley, 2010.
     year: 2010
     title: Continuous Delivery
+    reviewed: 2027-01-01
   humlum-2025-still-waters-rapid:
     kind: report
     citation: 'Humlum, A. and Vestergaard, E. *Still Waters, Rapid Currents: Early Labor Market Transformation
@@ -4260,6 +4284,7 @@ sources:
     citation: Huyen, C. *Designing Machine Learning Systems*. O'Reilly Media, 2022.
     year: 2022
     title: Designing Machine Learning Systems
+    reviewed: 2027-01-01
   huyen-2025-ai-engineering-building:
     kind: book
     citation: 'Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O''Reilly Media,
@@ -4273,6 +4298,7 @@ sources:
       2021.'
     year: 2021
     title: 'Forecasting: Principles and Practice'
+    reviewed: 2027-01-01
   iana-time-zone-database:
     kind: web
     citation: IANA. *Time Zone Database*. iana.org/time-zones.
@@ -5308,6 +5334,7 @@ sources:
     citation: 'JSON Schema. *JSON Schema: A Media Type for Describing JSON Documents*, Draft 2020-12.'
     year: 2020
     title: 'JSON Schema: A Media Type for Describing JSON Documents'
+    reviewed: 2027-01-01
   json-schema-2020-json-schema-specification:
     kind: specification
     citation: JSON Schema. *JSON Schema Specification*, Draft 2020-12.
@@ -5408,6 +5435,7 @@ sources:
     citation: Keeling, M. *Design It! From Programmer to Software Architect*. Pragmatic Bookshelf, 2017.
     year: 2017
     title: Design It! From Programmer to Software Architect
+    reviewed: 2027-01-01
   kersten-2018-project-product:
     kind: book
     citation: Kersten, M. *Project to Product*. IT Revolution, 2018.
@@ -5442,6 +5470,7 @@ sources:
     citation: Khorikov, V. *Unit Testing Principles, Practices, and Patterns*. Manning, 2020.
     year: 2020
     title: Unit Testing Principles, Practices, and Patterns
+    reviewed: 2027-01-01
   kim-2021-devops-handbook:
     kind: book
     citation: Kim, G., Humble, J., Debois, P., Willis, J. and Forsgren, N. *The DevOps Handbook*. 2nd
@@ -5526,6 +5555,7 @@ sources:
       Press, 2020.
     year: 2020
     title: Trustworthy Online Controlled Experiments
+    reviewed: 2027-01-01
   kohnfelder-2021-designing-secure-software:
     kind: book
     citation: 'Kohnfelder, L. *Designing Secure Software: A Guide for Developers*. No Starch Press, 2021.'
@@ -5679,6 +5709,7 @@ sources:
       2020.
     year: 2020
     title: Machine Learning Design Patterns
+    reviewed: 2027-01-01
   lakshmanan-2025-generative-ai-design:
     kind: book
     citation: Lakshmanan, V. and Hapke, H. *Generative AI Design Patterns*. O'Reilly Media, 2025.
@@ -5780,6 +5811,7 @@ sources:
       2011.'
     year: 2011
     title: 'Engineering a Safer World: Systems Thinking Applied to Safety'
+    reviewed: 2027-01-01
   leveson-2019-cast-handbook-how:
     kind: web
     citation: 'Leveson, N. *CAST Handbook: How to Learn More from Incidents and Accidents*. 2019.'
@@ -6264,6 +6296,7 @@ sources:
     citation: Martin, R. C. *Clean Architecture*. Prentice Hall, 2017.
     year: 2017
     title: Clean Architecture
+    reviewed: 2027-01-01
   martin-2026-crap-metric-coding-agents:
     kind: web
     citation: Martin, R. C. Short talk on the CRAP metric and coding agents. X, 24 April 2026. Transcript
@@ -6275,6 +6308,7 @@ sources:
     citation: Martraire, C. *Living Documentation*. Addison-Wesley, 2019.
     year: 2019
     title: Living Documentation
+    reviewed: 2027-01-01
   marz-2015-big-data-principles:
     kind: book
     citation: 'Marz, N. and Warren, J. *Big Data: Principles and Best Practices of Scalable Realtime Data
@@ -6363,6 +6397,7 @@ sources:
     citation: 'Meszaros, G. *xUnit Test Patterns: Refactoring Test Code*. Addison-Wesley, 2007.'
     year: 2007
     title: 'xUnit Test Patterns: Refactoring Test Code'
+    reviewed: 2027-01-01
   meta-2024-video-seal:
     kind: documentation
     citation: Meta. *Video Seal* (open source). 2024.
@@ -6900,11 +6935,13 @@ sources:
     citation: Newman, S. *Monolith to Microservices*. O'Reilly Media, 2019.
     year: 2019
     title: Monolith to Microservices
+    reviewed: 2027-01-01
   newman-2021-building-microservices:
     kind: book
     citation: Newman, S. *Building Microservices*, 2nd ed. O'Reilly Media, 2021.
     year: 2021
     title: Building Microservices
+    reviewed: 2027-01-01
   newman-2022-sigstore-software-signing:
     kind: article
     citation: 'Newman, Z., Meyers, J. S. and Torres-Arias, S. "Sigstore: Software Signing for Everybody".
@@ -6933,6 +6970,7 @@ sources:
     citation: Nielsen, J. *Usability Engineering*. Morgan Kaufmann, 1993.
     year: 1993
     title: Usability Engineering
+    reviewed: 2027-01-01
   nishtala-2013-scaling-memcache-facebook:
     kind: article
     citation: Nishtala, R. et al. "Scaling Memcache at Facebook". *NSDI*, 2013.
@@ -7901,6 +7939,7 @@ sources:
     citation: Ousterhout, J. *A Philosophy of Software Design*, 2nd ed. Yaknyam Press, 2021.
     year: 2021
     title: A Philosophy of Software Design
+    reviewed: 2027-01-01
   owasp-2025-ai-testing:
     kind: guideline
     citation: OWASP. *AI Testing Guide*, version 1. November 2025.
@@ -8596,6 +8635,7 @@ sources:
     citation: Reilly, T. *The Staff Engineer's Path*. O'Reilly Media, 2022.
     year: 2022
     title: The Staff Engineer's Path
+    reviewed: 2027-01-01
   reinertsen-2009-principles-product-development:
     kind: book
     citation: 'Reinertsen, D. G. *The Principles of Product Development Flow: Second Generation Lean Product
@@ -9062,6 +9102,7 @@ sources:
     citation: Richardson, C. *Microservices Patterns*. Manning, 2019.
     year: 2019
     title: Microservices Patterns
+    reviewed: 2027-01-01
   richer-2017-oauth-2-action:
     kind: book
     citation: Richer, J. and Sanso, A. *OAuth 2 in Action*. Manning, 2017.
@@ -9112,6 +9153,7 @@ sources:
     citation: Rogers, E. M. *Diffusion of Innovations*, 5th ed. Free Press, 2003.
     year: 2003
     title: Diffusion of Innovations
+    reviewed: 2027-01-01
   ronnback-2010-anchor-modeling-agile:
     kind: article
     citation: 'Rönnbäck, L. et al. "Anchor Modeling: Agile Information Modeling in Evolving Data Environments".
@@ -9178,6 +9220,7 @@ sources:
       Apress, 2019.
     year: 2019
     title: Rethinking Productivity in Software Engineering
+    reviewed: 2027-01-01
   safe-ai-native:
     kind: framework
     citation: Scaled Agile, Inc. *AI-Native SAFe*. Scaled Agile, 2026.
@@ -9929,6 +9972,7 @@ sources:
       2019.
     year: 2019
     title: The Pragmatic Programmer
+    reviewed: 2027-01-01
   thorgersen-2023-keycloak-identity-access:
     kind: book
     citation: Thorgersen, S. and Silva, P. I. *Keycloak — Identity and Access Management for Modern Applications*,
@@ -10038,6 +10082,7 @@ sources:
     citation: Tornhill, A. *Your Code as a Crime Scene*, 2nd ed. Pragmatic Bookshelf, 2024.
     year: 2024
     title: Your Code as a Crime Scene
+    reviewed: 2027-01-01
   torres-arias-2019-toto-providing-farm:
     kind: article
     citation: 'Torres-Arias, S. and others. "in-toto: Providing Farm-to-Table Guarantees for Bits and
@@ -10190,6 +10235,7 @@ sources:
       Systems 30*, 2017.
     year: 2017
     title: Attention Is All You Need
+    reviewed: 2027-01-01
   vaultspeed-vaultspeed-documentation:
     kind: documentation
     citation: VaultSpeed. *VaultSpeed Documentation*. vaultspeed.com.
@@ -10225,6 +10271,7 @@ sources:
     citation: Vernon, V. *Implementing Domain-Driven Design*. Addison-Wesley, 2013.
     year: 2013
     title: Implementing Domain-Driven Design
+    reviewed: 2027-01-01
   vernon-2016-domain-driven-design:
     kind: book
     citation: Vernon, V. *Domain-Driven Design Distilled*. Addison-Wesley, 2016.
@@ -10427,6 +10474,7 @@ sources:
       Business School Press, 2002.
     year: 2002
     title: Cultivating Communities of Practice
+    reviewed: 2027-01-01
   westrum-2004-typology-cultures:
     kind: article
     citation: Westrum, R. “A Typology of Organisational Cultures.” *Quality and Safety in Health Care*
@@ -10469,6 +10517,7 @@ sources:
     citation: Wiegers, K. and Beatty, J. *Software Requirements*, 3rd ed. Microsoft Press, 2013.
     year: 2013
     title: Software Requirements
+    reviewed: 2027-01-01
   willison-2025-lethal-trifecta-ai:
     kind: article
     citation: Willison, S. "The Lethal Trifecta for AI Agents". June 2025.
@@ -10486,6 +10535,7 @@ sources:
       2020.
     year: 2020
     title: Software Engineering at Google
+    reviewed: 2027-01-01
   wixom-2023-data-is-everybody:
     kind: book
     citation: 'Wixom, B. H., Beath, C. M. and Owens, L. *Data Is Everybody''s Business: The Fundamentals
@@ -10524,6 +10574,7 @@ sources:
     citation: Wooldridge, M. *An Introduction to MultiAgent Systems*, 2nd ed. Wiley, 2009.
     year: 2009
     title: An Introduction to MultiAgent Systems
+    reviewed: 2027-01-01
   wp29-wp216:
     kind: guideline
     citation: Article 29 Working Party. *Opinion 05/2014 on Anonymisation Techniques*. WP216, 2014.
