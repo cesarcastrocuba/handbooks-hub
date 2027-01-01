@@ -837,6 +837,7 @@ terms:
     note: An open format; the file is read by agents of several providers.
     not_confused_with:
     - skill
+    reviewed: 2027-01-01
   aggregate:
     term: Aggregate
     definition: A cluster of domain objects treated as one consistency boundary, changed only through its
@@ -2214,6 +2215,7 @@ terms:
       it.
     not_confused_with:
     - specification
+    reviewed: 2027-01-01
   assurance-case:
     term: Assurance case
     definition: A structured argument, supported by evidence, that a use is acceptable for a defined purpose
@@ -5364,6 +5366,7 @@ terms:
     broader:
     - context-engineering
     note: Covers instruction files, skills, hooks and what agents can find in the repository.
+    reviewed: 2027-01-01
   context-leakage:
     term: Context leakage
     definition: The transfer of information from one person, case or tenant into the context of another.
@@ -5703,6 +5706,7 @@ terms:
     not_confused_with:
     - cost-of-a-solved-case
     - unit-cost
+    reviewed: 2027-01-01
   cost-per-outcome:
     term: Cost per outcome
     definition: The total expense of producing a successful outcome, not the price of one model call.
@@ -7971,6 +7975,7 @@ terms:
     not_confused_with:
     - deterministic-part
     - harness
+    reviewed: 2027-01-01
   developer-experience:
     term: Developer experience
     definition: How engineers perceive and are affected by their tools and processes, including security
@@ -8600,6 +8605,7 @@ terms:
     full_name: Easy Approach to Requirements Syntax
     areas:
     - ai
+    reviewed: 2027-01-01
   east-west-traffic:
     term: 'East-west traffic'
     definition: 'The traffic between services, workloads and data stores inside an environment, as opposed to traffic entering or leaving it.'
@@ -9023,6 +9029,7 @@ terms:
     note: Each change is sensible on its own; fitness functions and metric gates make the loss visible.
     not_confused_with:
     - configuration-drift
+    reviewed: 2027-01-01
   erp-acronym:
     term: ERP
     definition: Enterprise resource planning
@@ -9158,6 +9165,7 @@ terms:
     areas:
     - security
     - governance-compliance
+    reviewed: 2027-01-01
   eu:
     term: EU
     definition: 'The European Union: the jurisdiction whose regulations, such as the GDPR and DORA, create
@@ -9799,6 +9807,7 @@ terms:
     - ai
     note: When a protection such as a scanner or broker is not available, the operation is refused, not
       let through.
+    reviewed: 2027-01-01
   failover-exercise:
     term: Failover exercise
     definition: The deliberate loss of a dependency in order to test the switch, the alternative and the
@@ -11037,6 +11046,7 @@ terms:
     note: The author, person or agent, cannot tune the result to cases it never sees.
     broader:
     - case
+    reviewed: 2027-01-01
   hidden-consumption:
     term: Hidden consumption
     definition: Calls that are not triggered directly by a user request, or that lead to no useful result.
@@ -13278,6 +13288,7 @@ terms:
     full_name: Large language model
     areas:
     - ai
+    reviewed: 2027-01-01
   llmops:
     term: LLMOps
     definition: The practices that automate evaluation, release, registry and monitoring for large language
@@ -13469,12 +13480,14 @@ terms:
     not_confused_with:
     - goal-for-an-agent
     - background-agent
+    reviewed: 2027-01-01
   lora-acronym:
     term: LoRA
     definition: Low-rank adaptation, a method of tuning with few additional parameters
     full_name: Low-rank adaptation, a method of tuning with few additional parameters
     areas:
     - ai
+    reviewed: 2027-01-01
   low-code-automation:
     term: Low-code automation
     definition: Integration or workflow capability exposed through visual tools to a wider group of authors.
@@ -13508,6 +13521,7 @@ terms:
     full_name: Markdown Architectural Decision Records
     areas:
     - ai
+    reviewed: 2027-01-01
   maintainability:
     term: Maintainability
     definition: The cost, risk and lead time of making a correct change.
@@ -13607,6 +13621,7 @@ terms:
     full_name: Multi-Agent System Failure Taxonomy
     areas:
     - ai
+    reviewed: 2027-01-01
   master-data:
     term: Master Data
     definition: Master data is data about the core entities of the enterprise that many processes share
@@ -13928,6 +13943,7 @@ terms:
     full_name: An independent organization that evaluates AI systems
     areas:
     - ai
+    reviewed: 2027-01-01
   metric:
     term: Metric
     definition: A numeric measurement recorded over time and identified by a name and a set of labels.
@@ -14189,6 +14205,7 @@ terms:
     areas:
     - ai
     note: Completion, conversation and delegation; the person chooses per task.
+    reviewed: 2027-01-01
   model:
     term: Model
     definition: The trained component that turns inputs into outputs; one part of an AI system.
@@ -16020,6 +16037,7 @@ terms:
     not_confused_with:
     - hook
     - skill
+    reviewed: 2027-01-01
   pod-security-admission:
     term: Pod Security Admission
     definition: The Kubernetes mechanism that enforces the Pod Security Standards per namespace.
@@ -18688,6 +18706,7 @@ terms:
     - agent-runtime
     broader:
     - harness
+    reviewed: 2027-01-01
   runtime-sensor:
     term: Runtime sensor
     definition: A component observing process, file and network behaviour of workloads to detect attacks.
@@ -19997,6 +20016,7 @@ terms:
     book_definitions:
       SSD: 'Supply-chain Levels for Software Artifacts: an OpenSSF framework of levels for build and source
         integrity.'
+    reviewed: 2027-01-01
   small-files-problem:
     term: Small files problem
     definition: Slow queries and high costs caused by too many small files.
@@ -20214,6 +20234,7 @@ terms:
     full_name: Satisfaction, performance, activity, communication and collaboration, efficiency
     areas:
     - ai
+    reviewed: 2027-01-01
   space-based-architecture:
     term: Space-based architecture
     definition: A style that removes the central database bottleneck with replicated in-memory data grids.
@@ -20243,6 +20264,7 @@ terms:
     - governance-compliance
     book_definitions:
       SSD: 'Software Package Data Exchange: an SBOM specification, standardized as ISO/IEC 5962.'
+    reviewed: 2027-01-01
   spec-anchored:
     term: Spec-anchored
     definition: A level at which the specification stays in the repository and is changed together with
@@ -20420,6 +20442,7 @@ terms:
     full_name: Structured Query Language
     areas:
     - ai
+    reviewed: 2027-01-01
   sql-pgq-acronym:
     term: SQL/PGQ
     definition: Property graph queries in SQL
@@ -20454,6 +20477,7 @@ terms:
     book_definitions:
       SSD: 'Secure Software Development Framework: NIST SP 800-218, a set of outcome-based secure development
         practices.'
+    reviewed: 2027-01-01
   sse-acronym:
     term: SSE
     definition: Security service edge
@@ -21397,6 +21421,7 @@ terms:
     areas:
     - ai
     note: Carries a date and a condition, so the instruction leaves the file when it no longer helps.
+    reviewed: 2027-01-01
   tenant-context:
     term: Tenant context
     definition: The verified identity of the tenant on whose behalf work runs, carried with that work and
@@ -22581,6 +22606,7 @@ terms:
     areas:
     - ai
     note: How a result will be proved is decided before an agent creates it.
+    reviewed: 2027-01-01
   versioning:
     term: Versioning
     definition: The policy for introducing breaking changes to a contract under a new identifier.

@@ -68,18 +68,21 @@ sources:
     year: 2026
     title: Introduction and Specification
     label: Agent Client Protocol
+    reviewed: 2027-01-01
   agent-payments-protocol-ap2:
     kind: specification
     citation: Agent Payments Protocol (AP2). Specification, FIDO Alliance (from Google).
     label: Agent Payments Protocol (AP2)
     aliases:
     - AP2
+    reviewed: 2027-01-01
   agent-skills-2026-specification:
     kind: specification
     citation: Agent Skills. *Specification*. agentskills.io, consulted December 2026.
     year: 2026
     title: Specification
     label: Agent Skills specification
+    reviewed: 2027-01-01
   agentic-ai-foundation-2026-agent2agent-a2a-protocol:
     kind: specification
     citation: Agentic AI Foundation. *Agent2Agent (A2A) Protocol*, version 1.0. 2026.
@@ -109,6 +112,7 @@ sources:
     kind: specification
     citation: Agentic Commerce Protocol. Specification, OpenAI and Stripe.
     label: Agentic Commerce Protocol
+    reviewed: 2027-01-01
   agrawal-2018-prediction-machines-simple:
     kind: book
     citation: 'Agrawal, A., Gans, J. and Goldfarb, A. *Prediction Machines: The Simple Economics of Artificial
@@ -1420,6 +1424,7 @@ sources:
     label: C2PA Technical Specification
     aliases:
     - C2PA
+    reviewed: 2027-01-01
   cddo-2020-data-ethics-framework:
     kind: framework
     citation: Central Digital and Data Office. *Data Ethics Framework*. UK Government, updated 2020.
@@ -1867,6 +1872,7 @@ sources:
     year: 2025
     title: x402
     label: x402
+    reviewed: 2027-01-01
   collibra-collibra-platform-documentation:
     kind: documentation
     citation: Collibra. *Collibra Platform Documentation*. productresources.collibra.com.
@@ -1910,6 +1916,7 @@ sources:
     citation: Conventional Commits. *Conventional Commits Specification*, version 1.0.0.
     title: Conventional Commits Specification
     label: Conventional Commits
+    reviewed: 2027-01-01
   conway-1968-how-do-committees:
     kind: article
     citation: Conway, M. "How Do Committees Invent?". *Datamation*, 14(4), 1968.
@@ -2722,6 +2729,7 @@ sources:
     label: EN 301 549
     aliases:
     - EN 301 549 V4.1.1
+    reviewed: 2027-01-01
   etsi-en-303-645:
     kind: standard
     citation: 'European Telecommunications Standards Institute. *ETSI EN 303 645: Cyber Security for Consumer
@@ -2912,6 +2920,7 @@ sources:
     year: 2023
     aliases:
     - Regulation (EU) 2023/1230
+    reviewed: 2027-01-01
   eu-regulation-2023-1542:
     kind: law
     citation: European Union. *Regulation (EU) 2023/1542 concerning batteries and waste batteries*. 2023.
@@ -3802,10 +3811,12 @@ sources:
     reviewed: 2027-01-01
   green-software-foundation-2026-sci-ai-specification:
     kind: specification
-    citation: Green Software Foundation. *SCI for AI Specification*. 2026.
-    year: 2026
-    title: SCI for AI Specification
+    citation: Green Software Foundation. *Software Carbon Intensity for Artificial Intelligence (SCI for AI)
+      Specification*. Ratified 17 December 2025.
+    year: 2025
+    title: Software Carbon Intensity for Artificial Intelligence (SCI for AI) Specification
     label: SCI for AI
+    reviewed: 2027-01-01
   green-software-foundation-guidance:
     kind: documentation
     citation: Green Software Foundation. Guidance and patterns on software carbon intensity.
@@ -4219,6 +4230,7 @@ sources:
     title: Functional safety of electrical/electronic/programmable electronic safety-related systems
     aliases:
     - IEC 61508
+    reviewed: 2027-01-01
   iec-62264:
     kind: standard
     citation: IEC 62264 (ISA-95). *Enterprise-control system integration*.
@@ -4254,6 +4266,7 @@ sources:
     label: RFC 8693
     aliases:
     - OAuth 2.0 Token Exchange
+    reviewed: 2027-01-01
   ii-2025-robotics-safety-requirements:
     kind: standard
     citation: ISO 10218-1:2025 and ISO 10218-2:2025. *Robotics — Safety requirements — Industrial robots*
@@ -4263,6 +4276,7 @@ sources:
     label: ISO 10218-1 and ISO 10218-2
     aliases:
     - ISO 10218
+    reviewed: 2027-01-01
   iia-2020-iia-s-three:
     kind: framework
     citation: 'Institute of Internal Auditors. *The IIA''s Three Lines Model: An Update of the Three Lines
@@ -4456,6 +4470,7 @@ sources:
       and their systems'
     aliases:
     - ISO 3691-4
+    reviewed: 2027-01-01
   iso-4217:
     kind: standard
     citation: ISO. ISO 4217, *Codes for the representation of currencies*.
@@ -4491,6 +4506,7 @@ sources:
     title: Ergonomics of human-system interaction — Part 210 — Human-centred design for interactive systems
     aliases:
     - ISO 9241-210
+    reviewed: 2027-01-01
   iso-iec-11179-1:
     kind: standard
     citation: 'ISO/IEC 11179-1:2023. *Information technology — Metadata registries (MDR) — Part 1: Framework*.
@@ -4575,6 +4591,7 @@ sources:
     title: Framework for Artificial Intelligence (AI) Systems Using Machine Learning (ML)
     aliases:
     - ISO/IEC 23053
+    reviewed: 2027-01-01
   iso-iec-23894:
     kind: standard
     citation: ISO/IEC 23894:2023. *Information Technology — Artificial Intelligence — Guidance on Risk
@@ -4594,6 +4611,7 @@ sources:
     year: 2026
     title: Artificial Intelligence — AI System Logging
     status: draft
+    reviewed: 2027-01-01
   iso-iec-25010:
     kind: standard
     citation: ISO/IEC 25010:2023. *Systems and Software Engineering — Systems and Software Quality Requirements
@@ -4625,6 +4643,7 @@ sources:
       model for AI systems
     aliases:
     - ISO/IEC 25059
+    reviewed: 2027-01-01
   iso-iec-27001:
     kind: standard
     citation: ISO/IEC 27001:2022. *Information Security, Cybersecurity and Privacy Protection — Information
@@ -4945,6 +4964,7 @@ sources:
     label: ISO/IEC/IEEE 12207:2026
     aliases:
     - ISO/IEC/IEEE 12207
+    reviewed: 2027-01-01
   iso-iec-ieee-29119-1:
     kind: standard
     citation: 'ISO/IEC/IEEE 29119-1:2022. *Software and systems engineering — Software testing — Part
@@ -4968,6 +4988,7 @@ sources:
     label: ISO/IEC/IEEE 29148:2018
     aliases:
     - ISO/IEC/IEEE 29148
+    reviewed: 2027-01-01
   iso-iec-ieee-42010:
     kind: standard
     citation: ISO/IEC/IEEE 42010:2022. *Software, Systems and Enterprise — Architecture Description*.
@@ -5004,6 +5025,7 @@ sources:
       systems
     aliases:
     - ISO/IEC TR 20226
+    reviewed: 2027-01-01
   iso-iec-tr-24028:
     kind: standard
     citation: ISO/IEC TR 24028:2020. *Information technology — Artificial intelligence — Overview of trustworthiness
@@ -5039,6 +5061,7 @@ sources:
     title: Artificial intelligence — Testing of AI — Part 2 — Overview of testing AI systems
     aliases:
     - ISO/IEC TS 42119-2
+    reviewed: 2027-01-01
   iso-iec-ts-4213:
     kind: standard
     citation: ISO/IEC TS 4213:2022. *Information technology — Artificial intelligence — Assessment of machine
@@ -5050,6 +5073,7 @@ sources:
       performance
     aliases:
     - ISO/IEC TS 4213
+    reviewed: 2027-01-01
   isolation:
     kind: documentation
     citation: 'Isolation and terminals, from their documentation: Daytona, Development Containers specification,
@@ -6497,6 +6521,7 @@ sources:
     year: 2026
     title: MCP Apps
     label: MCP Apps
+    reviewed: 2027-01-01
   model-gateways:
     kind: documentation
     citation: 'Model gateways, from their documentation: Cloudflare AI Gateway, Kong AI Gateway, LiteLLM,
@@ -7413,6 +7438,7 @@ sources:
     year: 2026
     title: Agent Control Standard
     label: Agent Control Standard
+    reviewed: 2027-01-01
   ogsp-2026-owasp-top-10:
     kind: guideline
     citation: OWASP GenAI Security Project. *OWASP Top 10 for LLM Applications 2026*. 2026.
@@ -7522,6 +7548,7 @@ sources:
     label: OpenAPI Specification
     aliases:
     - OpenAPI
+    reviewed: 2027-01-01
   openbao-openbao-documentation:
     kind: documentation
     citation: OpenBao. *OpenBao Documentation*. openbao.org.
@@ -9582,6 +9609,7 @@ sources:
     year: 2026
     title: Machine Payments Protocol
     label: Machine Payments Protocol
+    reviewed: 2027-01-01
   temporal-technologies-temporal-documentation:
     kind: documentation
     citation: Temporal Technologies. *Temporal Documentation*. docs.temporal.io.
@@ -9842,6 +9870,7 @@ sources:
     citation: Universal Commerce Protocol. Specification, Google and partners. 2026.
     year: 2026
     label: Universal Commerce Protocol
+    reviewed: 2027-01-01
   unstructured-unstructured-documentation:
     kind: documentation
     citation: Unstructured. *Unstructured Documentation*. docs.unstructured.io.
@@ -9957,6 +9986,7 @@ sources:
     year: 2025
     title: Trusted Agent Protocol
     label: Trusted Agent Protocol
+    reviewed: 2027-01-01
   vocke-2018-practical-test-pyramid:
     kind: web
     citation: Vocke, H. “The Practical Test Pyramid.” martinfowler.com, 2018.
@@ -9979,6 +10009,7 @@ sources:
     label: W3C Trace Context
     aliases:
     - Trace Context
+    reviewed: 2027-01-01
   w3c-2023-web-content-accessibility:
     kind: guideline
     citation: W3C. *Web Content Accessibility Guidelines (WCAG) 2.2*. 2023.
@@ -10207,6 +10238,7 @@ sources:
     year: 2026
     title: WebMCP
     label: WebMCP
+    reviewed: 2027-01-01
   woerner-2025-grow-enterprise-ai:
     kind: report
     citation: Woerner, S. L., Sebastian, I. M., Weill, P. and Káganer, E. "Grow Enterprise AI Maturity
