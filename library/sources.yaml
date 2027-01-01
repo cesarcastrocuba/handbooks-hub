@@ -977,6 +977,7 @@ sources:
     citation: Bejtlich, R. *The Practice of Network Security Monitoring*. No Starch Press, 2013.
     year: 2013
     title: The Practice of Network Security Monitoring
+    reviewed: 2027-01-01
   bell-2017-agile-application-security:
     kind: web
     citation: Bell, L., Brunton-Spall, M., Smith, R. and Bird, J. *Agile Application Security*. O'Reilly,
@@ -1973,6 +1974,7 @@ sources:
     citation: Crossley, C. *Software Supply Chain Security*. O'Reilly, 2024.
     year: 2024
     title: Software Supply Chain Security
+    reviewed: 2027-01-01
   crtbc-2024-moffatt-v-air:
     kind: web
     citation: Civil Resolution Tribunal of British Columbia. *Moffatt v. Air Canada*, 2024 BCCRT 149.
@@ -3351,6 +3353,7 @@ sources:
     year: 2025
     title: 'Frictionless: 7 Steps to Remove Barriers, Unlock Value, and Outpace Your Competition in the
       AI Era'
+    reviewed: 2027-01-01
   fournier-2024-platform-engineering:
     kind: book
     citation: Fournier, C. and Nowland, I. *Platform Engineering*. O'Reilly Media, 2024.
@@ -4047,6 +4050,7 @@ sources:
       Digital Ecosystem*. Wiley, 2024.'
     year: 2024
     title: 'Effective Vulnerability Management: Managing Risk in the Vulnerable Digital Ecosystem'
+    reviewed: 2027-01-01
   hulten-2018-building-intelligent-systems:
     kind: book
     citation: 'Hulten, G. *Building Intelligent Systems: A Guide to Machine Learning Engineering*. Apress,
@@ -5005,6 +5009,7 @@ sources:
     citation: Janca, T. *Alice and Bob Learn Secure Coding*. Wiley, 2025.
     year: 2025
     title: Alice and Bob Learn Secure Coding
+    reviewed: 2027-01-01
   jarvelin-2002-cumulated-gain-based:
     kind: article
     citation: Järvelin, K. and Kekäläinen, J. "Cumulated Gain-Based Evaluation of IR Techniques". *ACM
@@ -5296,6 +5301,7 @@ sources:
     citation: 'Kohnfelder, L. *Designing Secure Software: A Guide for Developers*. No Starch Press, 2021.'
     year: 2021
     title: 'Designing Secure Software: A Guide for Developers'
+    reviewed: 2027-01-01
   koi-security-2025:
     kind: web
     citation: Koi Security. Report on the postmark-mcp package, September 2025, as published by Palo Alto
@@ -5763,6 +5769,7 @@ sources:
       Risk*. No Starch Press, 2020.'
     year: 2020
     title: 'Practical Vulnerability Management: A Strategic Approach to Managing Cyber Risk'
+    reviewed: 2027-01-01
   majors-2022-observability-engineering:
     kind: web
     citation: Majors, C., Fong-Jones, L. and Miranda, G. *Observability Engineering*. O'Reilly, 2022.
@@ -6508,6 +6515,7 @@ sources:
       and Maintaining Your SOC*. Cisco Press, 2015.'
     year: 2015
     title: 'Security Operations Center: Building, Operating, and Maintaining Your SOC'
+    reviewed: 2027-01-01
   murphy-hill-2026-adoption-impact-command:
     kind: article
     citation: 'Murphy-Hill, E., Butler, J. and Savelieva, A. "Adoption and Impact of Command-Line AI Coding
@@ -8710,6 +8718,17 @@ sources:
       Applications*. O''Reilly, 2020.'
     year: 2020
     title: 'Container Security: Fundamental Technology Concepts that Protect Containerized Applications'
+    status: superseded
+    superseded_by: rice-2025-container-security-2nd
+    reviewed: 2027-01-01
+  rice-2025-container-security-2nd:
+    kind: book
+    citation: 'Rice, L. *Container Security: Fundamental Technology Concepts That Protect Cloud Native
+      Applications*. 2nd edition, O''Reilly, 2025.'
+    year: 2025
+    title: 'Container Security: Fundamental Technology Concepts That Protect Cloud Native Applications'
+    url: https://www.oreilly.com/library/view/container-security-2nd/9798341627697/
+    reviewed: 2027-01-01
   richards-2016-microservices-antipatterns-pitfalls:
     kind: book
     citation: Richards, M. *Microservices Antipatterns and Pitfalls*. O’Reilly, 2016.
@@ -9078,6 +9097,7 @@ sources:
       Software and Systems*. O''Reilly, 2023.'
     year: 2023
     title: 'Security Chaos Engineering: Sustaining Resilience in Software and Systems'
+    reviewed: 2027-01-01
   shostack-2014-threat-modeling-designing:
     kind: book
     citation: 'Shostack, A. *Threat Modeling: Designing for Security*. Wiley, 2014.'
@@ -10092,6 +10112,7 @@ sources:
       2020.
     year: 2020
     title: Software Engineering at Google
+    reviewed: 2027-01-01
   wixom-2023-data-is-everybody:
     kind: book
     citation: 'Wixom, B. H., Beath, C. M. and Owens, L. *Data Is Everybody''s Business: The Fundamentals
