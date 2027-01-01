@@ -2855,6 +2855,7 @@ products:
     category: visual-flow-platforms
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   copilot-studio:
     name: Copilot Studio
     url: https://www.microsoft.com/microsoft-copilot/microsoft-copilot-studio
@@ -2879,18 +2880,21 @@ products:
     category: integration-platforms
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   mulesoft-anypoint-platform:
     name: MuleSoft Anypoint Platform
     url: https://www.mulesoft.com/platform/enterprise-integration
     category: integration-platforms
     licence: commercial
     status: active
+    reviewed: 2027-01-01
   workato:
     name: Workato
     url: https://www.workato.com/
     category: integration-platforms
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   crewai:
     name: CrewAI
     url: https://www.crewai.com/
@@ -4648,6 +4652,7 @@ products:
     category: developer-portals
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   google-cloud-dataflow:
     name: Dataflow
     url: https://cloud.google.com/products/dataflow
@@ -4877,6 +4882,7 @@ products:
     category: developer-portals
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   postgresql:
     name: PostgreSQL
     url: https://www.postgresql.org/
@@ -4923,12 +4929,14 @@ products:
     category: developer-portals
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   sap-integration-suite:
     name: SAP Integration Suite
     url: https://www.sap.com/products/technology-platform/integration-suite.html
     category: integration-platforms
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   spire:
     name: SPIRE
     url: https://spiffe.io/docs/latest/spire-about/
