@@ -61,6 +61,7 @@ sources:
       of Coding Agents on Software Development". *MSR*, 2026.
     year: 2026
     title: AI IDEs or Autonomous Agents? Measuring the Impact of Coding Agents on Software Development
+    reviewed: 2027-01-01
   agent-client-protocol-2026-introduction-specification:
     kind: specification
     citation: Agent Client Protocol. *Introduction and Specification*. agentclientprotocol.com, consulted
@@ -493,16 +494,19 @@ sources:
     citation: Anthropic. "Claude Code Auto Mode". March 2026.
     year: 2026
     title: Claude Code Auto Mode
+    reviewed: 2027-01-01
   anthropic-2026-computer-use-tool:
     kind: article
     citation: Anthropic. "Computer use tool". Claude documentation, consulted December 2026.
     year: 2026
     title: Computer use tool
+    reviewed: 2027-01-01
   anthropic-2026-demystifying-evals-ai:
     kind: article
     citation: Anthropic. "Demystifying Evals for AI Agents". January 2026.
     year: 2026
     title: Demystifying Evals for AI Agents
+    reviewed: 2027-01-01
   anthropic-2026-detecting-preventing-distillation:
     kind: article
     citation: Anthropic. "Detecting and Preventing Distillation Attacks". 23 February 2026.
@@ -514,22 +518,26 @@ sources:
     citation: Anthropic. "Hooks reference". Claude Code documentation, consulted December 2026.
     year: 2026
     title: Hooks reference
+    reviewed: 2027-01-01
   anthropic-2026-keep-claude-working:
     kind: article
     citation: Anthropic. "Keep Claude working toward a goal". Claude Code documentation, consulted December
       2026.
     year: 2026
     title: Keep Claude working toward a goal
+    reviewed: 2027-01-01
   anthropic-2026-plugin-manifest-reference:
     kind: article
     citation: Anthropic. "Plugin manifest reference". Claude Code documentation, consulted December 2026.
     year: 2026
     title: Plugin manifest reference
+    reviewed: 2027-01-01
   anthropic-2026-programmatic-tool-calling:
     kind: article
     citation: Anthropic. "Programmatic tool calling". Claude Platform documentation, 2026.
     year: 2026
     title: Programmatic tool calling
+    reviewed: 2027-01-01
   anthropic-claude-code-documentation:
     kind: documentation
     citation: Anthropic. *Claude Code Documentation*. code.claude.com/docs.
@@ -994,6 +1002,7 @@ sources:
       Coding Agents". AWS Security Blog, 30 July 2026.'
     year: 2026
     title: 'Balancing Speed and Safety: A Control Framework for AI Coding Agents'
+    reviewed: 2027-01-01
   bejtlich-2013-practice-network-security:
     kind: book
     citation: Bejtlich, R. *The Practice of Network Security Monitoring*. No Starch Press, 2013.
@@ -1135,12 +1144,14 @@ sources:
     citation: Böckeler, B. "Harness Engineering for Coding Agent Users". martinfowler.com, April 2026.
     year: 2026
     title: Harness Engineering for Coding Agent Users
+    reviewed: 2027-01-01
   bockeler-2026-harness-engineering-first:
     kind: article
     citation: Böckeler, B. "Harness Engineering — First Thoughts". *Exploring Generative AI*, martinfowler.com,
       17 February 2026.
     year: 2026
     title: Harness Engineering — First Thoughts
+    reviewed: 2027-01-01
   bogard-vertical-slice-architecture:
     kind: article
     citation: Bogard, J. “Vertical Slice Architecture.” Blog article, jimmybogard.com.
@@ -1274,6 +1285,7 @@ sources:
       Recent Employment Effects of Artificial Intelligence". Stanford Digital Economy Lab, revised 2026.
     year: 2026
     title: Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence
+    reviewed: 2027-01-01
   bsimm16:
     kind: framework
     citation: Black Duck. *Building Security In Maturity Model (BSIMM16)*. 2025.
@@ -1908,6 +1920,7 @@ sources:
     citation: Composio. "Best AI Software Factories in 2026". 20 November 2026.
     year: 2026
     title: Best AI Software Factories in 2026
+    reviewed: 2027-01-01
   confident-ai-deepeval-documentation:
     kind: documentation
     citation: Confident AI. *DeepEval Documentation*. deepeval.com/docs.
@@ -1995,6 +2008,7 @@ sources:
       GitHub Blog, 9 March 2026.'
     year: 2026
     title: 'Under the hood: Security architecture of GitHub Agentic Workflows'
+    reviewed: 2027-01-01
   crispin-2008-agile-testing:
     kind: book
     citation: Crispin, L. and Gregory, J. *Agile Testing*. Addison-Wesley, 2008.
@@ -3590,6 +3604,7 @@ sources:
       2026.'
     year: 2026
     title: 'When AI Agents Touch CI/CD Configurations: Frequency and Success'
+    reviewed: 2027-01-01
   ghemawat-2003-google-file-system:
     kind: article
     citation: Ghemawat, S., Gobioff, H. and Leung, S.-T. "The Google File System". *SOSP*, 2003.
@@ -3644,6 +3659,7 @@ sources:
     citation: GitHub. "About third-party coding agents". GitHub Docs, consulted December 2026.
     year: 2026
     title: About third-party coding agents
+    reviewed: 2027-01-01
   github-github-copilot-documentation:
     kind: documentation
     citation: GitHub. *GitHub Copilot Documentation*. docs.github.com.
@@ -3651,9 +3667,10 @@ sources:
   gloaguen-2026-evaluating-agents-md:
     kind: article
     citation: 'Gloaguen, T. et al. "Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for
-      Coding Agents?" arXiv, 2026.'
+      Coding Agents?" arXiv 2602.11988, 2026.'
     year: 2026
     title: 'Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents?'
+    reviewed: 2027-01-01
   google-api-improvement-proposals:
     kind: web
     citation: Google. *API Improvement Proposals (AIP)*. aip.dev.
@@ -3961,6 +3978,7 @@ sources:
     citation: Hashimoto, M. "My AI Adoption Journey". mitchellh.com, 5 February 2026.
     year: 2026
     title: My AI Adoption Journey
+    reviewed: 2027-01-01
   hassan-2025-agentic-software-engineering:
     kind: article
     citation: 'Hassan, A. E. et al. "Agentic Software Engineering: Foundational Pillars and a Research
@@ -4035,6 +4053,7 @@ sources:
       Data Science*, 14 September 2026.'
     year: 2026
     title: 'Graph Engineering for AI Agents: From Prompts and Loops to Workflows'
+    reviewed: 2027-01-01
   hodgson-2017-feature-toggles:
     kind: web
     citation: Hodgson, P. “Feature Toggles (aka Feature Flags).” martinfowler.com, 2017.
@@ -4374,6 +4393,7 @@ sources:
       September 2026.
     year: 2026
     title: Overlapping AI Outages Expose an Enterprise Resilience Gap
+    reviewed: 2027-01-01
   informatica-cloud-data-governance:
     kind: documentation
     citation: Informatica. *Cloud Data Governance and Catalog*. docs.informatica.com.
@@ -5266,6 +5286,7 @@ sources:
       Evaluation". *ICLR*, 2026.'
     year: 2026
     title: 'Holistic Agent Leaderboard: The Missing Infrastructure for AI Agent Evaluation'
+    reviewed: 2027-01-01
   karau-2017-high-performance-spark:
     kind: book
     citation: Karau, H. and Warren, R. *High Performance Spark*. O'Reilly Media, 2017.
@@ -5641,6 +5662,7 @@ sources:
       Controls in CloudFormation and CDK". AWS DevOps Blog, 9 December 2026.'
     year: 2026
     title: 'Guardrails for AI Agents: AWS Managed Proactive Controls in CloudFormation and CDK'
+    reviewed: 2027-01-01
   lapalme-2012-three-schools:
     kind: article
     citation: Lapalme, J. “Three Schools of Thought on Enterprise Architecture.” *IT Professional* 14(6),
@@ -5812,6 +5834,7 @@ sources:
       February 2026.'
     year: 2026
     title: 'Harness Engineering: Leveraging Codex in an Agent-First World'
+    reviewed: 2027-01-01
   loshin-2009-master-data-management:
     kind: book
     citation: Loshin, D. *Master Data Management*. Morgan Kaufmann, 2009.
@@ -6213,6 +6236,7 @@ sources:
     citation: McCain, M. et al. "Measuring AI Agent Autonomy in Practice". Anthropic, 2026.
     year: 2026
     title: Measuring AI Agent Autonomy in Practice
+    reviewed: 2027-01-01
   mcgraw-2006-software-security-building:
     kind: book
     citation: 'McGraw, G. *Software Security: Building Security In*. Addison-Wesley, 2006.'
@@ -6278,11 +6302,13 @@ sources:
       Measure". 20 November 2026.
     year: 2026
     title: AI R&D-Relevant Model Capabilities Are Improving Rapidly and Are Getting Harder to Measure
+    reviewed: 2027-01-01
   metr-2026-we-are-changing:
     kind: article
     citation: METR. "We Are Changing Our Developer Productivity Experiment Design". February 2026.
     year: 2026
     title: We Are Changing Our Developer Productivity Experiment Design
+    reviewed: 2027-01-01
   meunier-2026-http-message-signatures:
     kind: web
     citation: Meunier, T. and Major, S. *HTTP Message Signatures for Automated Traffic*. IETF Internet-Draft
@@ -6312,6 +6338,7 @@ sources:
     citation: Microsoft. "Agentic retrieval in Azure AI Search". Microsoft Learn, 2026.
     year: 2026
     title: Agentic retrieval in Azure AI Search
+    reviewed: 2027-01-01
   microsoft-2026-cloud-adoption-framework:
     kind: documentation
     citation: 'Microsoft. *Cloud Adoption Framework*: AI strategy guidance. Microsoft Learn, consulted
@@ -6907,6 +6934,7 @@ sources:
       Systems". *Cybersecurity Insights*, October 2026.
     year: 2026
     title: Design Tenets for Agent Identity Management Systems
+    reviewed: 2027-01-01
   nist-2026-nist-privacy-framework:
     kind: framework
     citation: National Institute of Standards and Technology. *NIST Privacy Framework*, version 1.1. 2026.
@@ -7586,16 +7614,19 @@ sources:
     citation: OpenAI. "Separating Signal from Noise in Coding Evaluations". July 2026.
     year: 2026
     title: Separating Signal from Noise in Coding Evaluations
+    reviewed: 2027-01-01
   openai-2026-voice-agents:
     kind: article
     citation: OpenAI. "Voice agents". API documentation, consulted December 2026.
     year: 2026
     title: Voice agents
+    reviewed: 2027-01-01
   openai-2026-why-we-no:
     kind: article
     citation: OpenAI. "Why We No Longer Evaluate SWE-bench Verified". February 2026.
     year: 2026
     title: Why We No Longer Evaluate SWE-bench Verified
+    reviewed: 2027-01-01
   openai-agents-sdk:
     kind: documentation
     citation: OpenAI. *Agents SDK* documentation.
@@ -7716,6 +7747,7 @@ sources:
       2026.
     year: 2026
     title: Semantic Conventions for GenAI agent and framework spans
+    reviewed: 2027-01-01
   opentelemetry-project:
     kind: web
     citation: OpenTelemetry project. opentelemetry.io.
@@ -7967,6 +7999,7 @@ sources:
       Operations". Google SRE, accessed December 2026.'
     year: 2026
     title: 'AI in SRE: How Google is Engineering the Future of Reliable Operations'
+    reviewed: 2027-01-01
   paperclip-paperclip-readme:
     kind: web
     citation: Paperclip. *Paperclip README*. GitHub, paperclipai/paperclip.
@@ -8040,6 +8073,7 @@ sources:
       Work". OpenAI Cookbook, 2026.'
     year: 2026
     title: 'Using Goals in Codex: Persistent Objectives for Long-Running Work'
+    reviewed: 2027-01-01
   pci-dss-4-0-1:
     kind: standard
     citation: 'PCI Security Standards Council. *Payment Card Industry Data Security Standard: Requirements
@@ -8256,10 +8290,11 @@ sources:
   popescu-2026-investigating-autonomous-agent:
     kind: article
     citation: 'Popescu, R. M. et al. "Investigating Autonomous Agent Contributions in the Wild: Activity
-      Patterns and Code Change over Time". 2026.'
+      Patterns and Code Change over Time". *MSR*, 2026. arXiv 2604.00917.'
     year: 2026
     title: 'Investigating Autonomous Agent Contributions in the Wild: Activity Patterns and Code Change
       over Time'
+    reviewed: 2027-01-01
   popoca-moran-2026-latency-speech-recognition:
     kind: article
     citation: 'Popoca Moran, J. et al. "Latency, Speech Recognition and Turn-Taking in Voice Agents for
@@ -9207,6 +9242,7 @@ sources:
       blog, 16 April 2026.'
     year: 2026
     title: 'Why MicroVMs: The Architecture Behind Docker Sandboxes'
+    reviewed: 2027-01-01
   selinger-1979-access-path-selection:
     kind: article
     citation: Selinger, P. G. et al. "Access Path Selection in a Relational Database Management System".
@@ -9734,6 +9770,7 @@ sources:
       CLI, and SDK". 19 May 2026.
     year: 2026
     title: Antigravity Turns Into a Full Agentic Development Platform with Desktop App, CLI, and SDK
+    reviewed: 2027-01-01
   the-open-group-2022-togaf-standard-10th:
     kind: framework
     citation: The Open Group. *The TOGAF Standard, 10th Edition*. 2022.
@@ -10200,6 +10237,7 @@ sources:
     citation: Warp. "Warp Open-Sources Its Agentic Development Environment". Press release, 28 April 2026.
     year: 2026
     title: Warp Open-Sources Its Agentic Development Environment
+    reviewed: 2027-01-01
   washizaki-2022-software-engineering-design:
     kind: article
     citation: Washizaki, H. et al. "Software-Engineering Design Patterns for Machine Learning Applications".
@@ -10431,6 +10469,7 @@ sources:
       *MSR*, 2026.
     year: 2026
     title: Who Writes the Docs in SE 3.0? Agent vs. Human Documentation Pull Requests
+    reviewed: 2027-01-01
   yan-2024-what-we-learned:
     kind: article
     citation: Yan, E. et al. *What We Learned from a Year of Building with LLMs*. O'Reilly Radar, 2024.
