@@ -1587,17 +1587,20 @@ sources:
     citation: CISA, NSA and international partners. *The Case for Memory Safe Roadmaps*. 2023.
     year: 2023
     title: The Case for Memory Safe Roadmaps
+    reviewed: 2027-01-01
   cisa-2023-sbom-types:
     kind: guideline
     citation: CISA. *Types of Software Bill of Materials (SBOM) Documents*. 2023.
     year: 2023
     title: Types of Software Bill of Materials (SBOM) Documents
+    reviewed: 2027-01-01
   cisa-2023-secure-by-design:
     kind: guideline
     citation: 'Cybersecurity and Infrastructure Security Agency and partner agencies. *Secure by Design:
       Shifting the Balance of Cybersecurity Risk*. 2023.'
     year: 2023
     title: 'Secure by Design: Shifting the Balance of Cybersecurity Risk'
+    reviewed: 2027-01-01
   cisa-2023-stopransomware-guide:
     kind: web
     citation: Cybersecurity and Infrastructure Security Agency and Multi-State Information Sharing and
@@ -1616,12 +1619,14 @@ sources:
     year: 2024
     title: 'Framing Software Component Transparency: Establishing a Common Software Bill of Materials
       (SBOM)'
+    reviewed: 2027-01-01
   cisa-2025-memory-safe-languages:
     kind: guideline
     citation: 'CISA and NSA. *Memory Safe Languages: Reducing Vulnerabilities in Modern Software Development*.
       2025.'
     year: 2025
     title: 'Memory Safe Languages: Reducing Vulnerabilities in Modern Software Development'
+    reviewed: 2027-01-01
   cisa-2025-widespread-supply-chain:
     kind: article
     citation: Cybersecurity and Infrastructure Security Agency. "Widespread Supply Chain Compromise Impacting
@@ -1640,12 +1645,14 @@ sources:
       by Demand Guide: How Software Customers Can Drive a Secure Technology Ecosystem*. CISA, 2024.'
     year: 2024
     title: 'Secure by Demand Guide: How Software Customers Can Drive a Secure Technology Ecosystem'
+    reviewed: 2027-01-01
   cisa-fbi-2025-product-security-bad-practices:
     kind: guideline
     citation: Cybersecurity and Infrastructure Security Agency and Federal Bureau of Investigation. *Product
       Security Bad Practices*. Version 2, CISA, 2025.
     year: 2025
     title: Product Security Bad Practices
+    reviewed: 2027-01-01
   cisa-kev:
     kind: web
     citation: Cybersecurity and Infrastructure Security Agency. *Known Exploited Vulnerabilities Catalog*.
