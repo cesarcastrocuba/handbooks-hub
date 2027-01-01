@@ -933,6 +933,7 @@ sources:
     year: 2013
     title: Principles for Effective Risk Data Aggregation and Risk Reporting
     label: BCBS 239
+    reviewed: 2027-01-01
   beauchemin-2018-functional-data-engineering:
     kind: article
     citation: 'Beauchemin, M. "Functional Data Engineering: A Modern Paradigm for Batch Data Processing".
@@ -1920,6 +1921,7 @@ sources:
     label: COSO Internal Control — Integrated Framework
     aliases:
     - COSO
+    reviewed: 2027-01-01
   cottier-2025-llm-inference-prices:
     kind: article
     citation: Cottier, B. et al. "LLM Inference Prices Have Fallen Rapidly but Unequally Across Tasks".
@@ -2214,6 +2216,7 @@ sources:
     citation: EDM Council. *Data Management Capability Assessment Model (DCAM)*, version 3. EDM Council.
     title: Data Management Capability Assessment Model (DCAM)
     label: DCAM
+    reviewed: 2027-01-01
   de-michele-2026-documentation-drift-ai:
     kind: article
     citation: De Michele, W. and Tantithamthavorn, K. "Documentation Drift in AI-Generated Pull Requests".
@@ -2498,14 +2501,17 @@ sources:
   edpb-guidelines-01-2024:
     kind: guideline
     citation: European Data Protection Board. *Guidelines 1/2024 on processing of personal data based
-      on Article 6(1)(f) GDPR*. EDPB, 2024.
-    year: 2024
+      on Article 6(1)(f) GDPR*, version 2.0. EDPB, November 2026.
+    year: 2026
     title: Guidelines 1/2024 on processing of personal data based on Article 6(1)(f) GDPR
+    url: https://www.edpb.europa.eu/documents/guidelines/guidelines-12024-on-processing-of-personal-data-based-on-article-61f-gdpr_en
+    reviewed: 2027-01-01
   edpb-guidelines-01-2025:
     kind: guideline
     citation: European Data Protection Board. *Guidelines 01/2025 on Pseudonymisation*. EDPB, 2025.
     year: 2025
     title: Guidelines 01/2025 on Pseudonymisation
+    reviewed: 2027-01-01
   edpb-guidelines-03-2022:
     kind: guideline
     citation: European Data Protection Board. *Guidelines 03/2022 on deceptive design patterns in social
@@ -2533,11 +2539,14 @@ sources:
     title: Recommendations 01/2020 on measures that supplement transfer tools
   edrm:
     kind: framework
-    citation: EDRM. *Electronic Discovery Reference Model*. EDRM, Duke Law.
+    citation: EDRM. *Electronic Discovery Reference Model (EDRM 2.0)*. EDRM, September 2026.
+    year: 2026
     title: Electronic Discovery Reference Model
+    url: https://edrm.net/resources/frameworks-and-standards/edrm-model/
     label: EDRM
     aliases:
     - Electronic Discovery Reference Model
+    reviewed: 2027-01-01
   eitel-porter-2025-governing-machine-how:
     kind: web
     citation: 'Eitel-Porter, R., Dongha, P. and Vogel, M. *Governing the Machine: How to Navigate the
@@ -3395,6 +3404,7 @@ sources:
     year: 2015
     title: Federal Rules of Civil Procedure
     label: Federal Rules of Civil Procedure
+    reviewed: 2027-01-01
   freeman-2009-growing-object-oriented:
     kind: book
     citation: Freeman, S. and Pryce, N. *Growing Object-Oriented Software, Guided by Tests*. Addison-Wesley,
@@ -4106,6 +4116,7 @@ sources:
     citation: Apache Software Foundation. *Apache Iceberg REST Catalog API Specification*. iceberg.apache.org.
     title: Apache Iceberg REST Catalog API Specification
     label: Apache Iceberg REST catalog specification
+    reviewed: 2027-01-01
   iceberg-table-spec:
     kind: standard
     citation: Apache Iceberg. Table Spec and REST Catalog Specification. iceberg.apache.org.
@@ -4132,6 +4143,15 @@ sources:
     year: 2024
     title: 'Software Acquisition Guide for Government Enterprise Consumers: Software Assurance in the
       Cyber-Supply Chain Risk Management (C-SCRM) Lifecycle'
+  idsa-ram-2026-3:
+    kind: framework
+    citation: International Data Spaces Association. *IDS Reference Architecture Model (IDS-RAM)*, Release 2026-3.
+      IDSA, October 2026.
+    year: 2026
+    title: IDS Reference Architecture Model
+    label: IDS Reference Architecture Model
+    url: https://internationaldataspaces.org/offers/reference-architecture/
+    reviewed: 2027-01-01
   idsa-ram-4:
     kind: framework
     citation: International Data Spaces Association. *IDS Reference Architecture Model*, version 4. IDSA.
@@ -4139,6 +4159,9 @@ sources:
     label: IDS Reference Architecture Model
     aliases:
     - IDS-RAM
+    status: superseded
+    superseded_by: idsa-ram-2026-3
+    reviewed: 2027-01-01
   iec-61508:
     kind: standard
     citation: IEC 61508:2010. *Functional safety of electrical/electronic/programmable electronic safety-related
@@ -4168,6 +4191,7 @@ sources:
     year: 2022
     title: IEEE Standard for Sanitizing Storage
     label: IEEE 2883
+    reviewed: 2027-01-01
   ietf-2012-rfc-6749-oauth:
     kind: standard
     citation: 'IETF. *RFC 6749: The OAuth 2.0 Authorization Framework*. 2012.'
@@ -4205,6 +4229,7 @@ sources:
     year: 2024
     title: Global Internal Audit Standards
     label: Global Internal Audit Standards
+    reviewed: 2027-01-01
   iiba-2015-business-analysis-body:
     kind: web
     citation: International Institute of Business Analysis. *A Guide to the Business Analysis Body of
