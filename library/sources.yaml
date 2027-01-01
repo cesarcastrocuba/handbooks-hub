@@ -729,6 +729,7 @@ sources:
       in the Cloud*. 2nd edition. O''Reilly, 2020.'
     year: 2020
     title: 'Architecting for Scale: How to Maintain High Availability and Manage Risk in the Cloud'
+    reviewed: 2027-01-01
   athey-2024-machine-learning-who:
     kind: article
     citation: 'Athey, S., Keleher, N. and Spiess, J. "Machine Learning Who to Nudge: Causal vs Predictive
@@ -862,6 +863,7 @@ sources:
       2022.'
     year: 2022
     title: 'Hacking APIs: Breaking Web Application Programming Interfaces'
+    reviewed: 2027-01-01
   bar-2025-s1ngularity-supply-chain:
     kind: article
     citation: 'Bar, M. and McCarthy, R. "s1ngularity: Supply Chain Attack Leaks Secrets on GitHub". Wiz,
@@ -1273,6 +1275,7 @@ sources:
       World*. O''Reilly, 2018.'
     year: 2018
     title: 'Managing Kubernetes: Operating Kubernetes Clusters in the Real World'
+    reviewed: 2027-01-01
   bursuc-2025-benchmark-vericoding-formally:
     kind: article
     citation: 'Bursuc, S. et al. "A benchmark for vericoding: formally verified program synthesis". arXiv
@@ -1672,6 +1675,7 @@ sources:
     year: 2023
     title: Zero Trust Maturity Model
     label: Zero Trust Maturity Model
+    reviewed: 2027-01-01
   cisansa-2023-identity-access-management:
     kind: web
     citation: Cybersecurity and Infrastructure Security Agency and National Security Agency. *Identity
@@ -1970,6 +1974,7 @@ sources:
     year: 2024
     title: Security Guidance for Critical Areas of Focus in Cloud Computing, Version 5
     label: CSA Security Guidance
+    reviewed: 2026-12-31
   csaf-2-0:
     kind: standard
     citation: OASIS. *Common Security Advisory Framework (CSAF) Version 2.0*. OASIS Standard, 2022.
@@ -2659,6 +2664,7 @@ sources:
       Internet of Things — Baseline Requirements*. ETSI, current version.'
     title: 'ETSI EN 303 645: Cyber Security for Consumer Internet of Things — Baseline Requirements'
     label: ETSI EN 303 645
+    reviewed: 2027-01-01
   etsi-en-304-223:
     kind: standard
     citation: ETSI EN 304 223 V2.1.1. *Securing Artificial Intelligence (SAI); Baseline Cyber Security
@@ -3105,6 +3111,7 @@ sources:
       Patterns*. Wiley, 2013.'
     year: 2013
     title: 'Security Patterns in Practice: Designing Secure Architectures Using Software Patterns'
+    reviewed: 2027-01-01
   fernando-2023-solution-architecture-patterns:
     kind: book
     citation: Fernando, C. *Solution Architecture Patterns for Enterprise*. Apress, 2023.
@@ -3116,6 +3123,7 @@ sources:
       Artech House, 2007.
     year: 2007
     title: Role-Based Access Control
+    reviewed: 2027-01-01
   fhs-3-0:
     kind: standard
     citation: 'Linux Foundation. *Filesystem Hierarchy Standard*, version 3.0. 2015.'
@@ -3309,6 +3317,7 @@ sources:
       People Leaders*. O''Reilly Media, 2024.'
     year: 2024
     title: 'Platform Engineering: A Guide for Technical, Product, and People Leaders'
+    reviewed: 2027-01-01
   fowler-1999-refactoring-improving-design:
     kind: book
     citation: 'Fowler, M. *Refactoring: Improving the Design of Existing Code*. Addison-Wesley, 1999.'
@@ -3373,6 +3382,18 @@ sources:
       2014.'
     year: 2014
     title: 'Measuring and Managing Information Risk: A FAIR Approach'
+    status: superseded
+    superseded_by: freund-2025-measuring-managing-information
+    reviewed: 2026-12-17
+  freund-2025-measuring-managing-information:
+    kind: book
+    citation: 'Freund, J. and Jones, J. *Measuring and Managing Information Risk: A FAIR Approach*, 2nd edition.
+      Elsevier, 2025.'
+    year: 2025
+    title: 'Measuring and Managing Information Risk: A FAIR Approach'
+    edition: 2nd
+    url: https://shop.elsevier.com/books/measuring-and-managing-information-risk/freund/978-0-443-13484-5
+    reviewed: 2026-12-17
   frontier-safety-policies:
     kind: documentation
     citation: 'Frontier safety policies, from the developers'' websites: Amazon Frontier Model Safety
@@ -3888,6 +3909,7 @@ sources:
     citation: Hohpe, G. *The Software Architect Elevator*. O'Reilly Media, 2020.
     year: 2020
     title: The Software Architect Elevator
+    reviewed: 2027-01-01
   hohpe-2024-platform-strategy-innovation:
     kind: web
     citation: 'Hohpe, G. *Platform Strategy: Innovation Through Harmonization*. Leanpub, 2024.'
@@ -3960,6 +3982,7 @@ sources:
       Wiley, 2023.
     year: 2023
     title: How to Measure Anything in Cybersecurity Risk
+    reviewed: 2027-01-01
   hueske-2019-stream-processing-apache:
     kind: book
     citation: Hueske, F. and Kalavri, V. *Stream Processing with Apache Flink*. O'Reilly Media, 2019.
@@ -4573,6 +4596,7 @@ sources:
     title: Cybersecurity — Supplier Relationships
     aliases:
     - 'ISO/IEC 27036'
+    reviewed: 2026-12-31
   iso-iec-27037:
     kind: standard
     citation: ISO/IEC 27037:2012. *Information technology — Security techniques — Guidelines for identification,
@@ -4621,6 +4645,7 @@ sources:
     title: Privacy Information Management Systems — Requirements and Guidance
     aliases:
     - ISO/IEC 27701
+    reviewed: 2027-01-01
   iso-iec-29147:
     kind: standard
     citation: ISO/IEC 29147:2018. *Information technology — Security techniques — Vulnerability disclosure*.
@@ -4963,6 +4988,7 @@ sources:
     citation: Johnsson, D. B., Deogun, D. and Sawano, D. *Secure by Design*. Manning, 2019.
     year: 2019
     title: Secure by Design
+    reviewed: 2027-01-01
   johnston-2014-bitemporal-data-theory:
     kind: book
     citation: 'Johnston, T. *Bitemporal Data: Theory and Practice*. Morgan Kaufmann, 2014.'
@@ -5597,6 +5623,17 @@ sources:
     citation: Lukša, M. *Kubernetes in Action*. Manning, 2018.
     year: 2018
     title: Kubernetes in Action
+    status: superseded
+    superseded_by: luksa-2026-kubernetes-action-second
+    reviewed: 2027-01-01
+  luksa-2026-kubernetes-action-second:
+    kind: book
+    citation: Lukša, M. and Conner, K. *Kubernetes in Action*, 2nd edition. Manning, 2026.
+    year: 2026
+    title: Kubernetes in Action
+    edition: 2nd
+    url: https://www.manning.com/books/kubernetes-in-action-second-edition
+    reviewed: 2027-01-01
   lundberg-2017-unified-approach-interpreting:
     kind: article
     citation: Lundberg, S. and Lee, S.-I. "A Unified Approach to Interpreting Model Predictions". *Advances
@@ -5654,6 +5691,7 @@ sources:
     citation: Madden, N. *API Security in Action*. Manning, 2020.
     year: 2020
     title: API Security in Action
+    reviewed: 2027-01-01
   madr-contributors-markdown-architectural-decision:
     kind: web
     citation: MADR contributors. *Markdown Architectural Decision Records (MADR)*, version 4.0.0.
@@ -7327,12 +7365,14 @@ sources:
     url: https://opengitops.dev/
   openid-connect-core:
     kind: standard
-    citation: OpenID Foundation. *OpenID Connect Core 1.0*.
+    citation: Sakimura, N., Bradley, J., Jones, M., de Medeiros, B. and Mortimore, C. *OpenID Connect Core 1.0
+      incorporating errata set 2*. OpenID Foundation, Final, 15 December 2023.
     title: OpenID Connect Core 1.0
     label: OpenID Connect Core 1.0
     aliases:
     - OpenID Connect
     - OIDC
+    reviewed: 2027-01-01
   openid-shared-signals:
     kind: framework
     citation: OpenID Foundation. *Shared Signals Framework*, *Continuous Access Evaluation Profile* and
@@ -7473,6 +7513,7 @@ sources:
     label: Application Security Verification Standard
     aliases:
     - ASVS
+    reviewed: 2027-01-01
   owasp-agentic-skills-top-10:
     kind: guideline
     citation: OWASP Foundation. *OWASP Agentic Skills Top 10*, version 1.0 (draft under review). OWASP,
@@ -7544,6 +7585,7 @@ sources:
     label: MASVS
     aliases:
     - Mobile Application Security Verification Standard
+    reviewed: 2027-01-01
   owasp-samm-2:
     kind: framework
     citation: OWASP Foundation. *Software Assurance Maturity Model (SAMM) version 2*. OWASP, 2020 and
@@ -8017,6 +8059,7 @@ sources:
       in Untrusted Networks*, 2nd ed. O''Reilly, 2024.'
     year: 2024
     title: 'Zero Trust Networks: Building Secure Systems in Untrusted Networks'
+    reviewed: 2027-01-01
   raja-sp-2025-ai-driven-development:
     kind: article
     citation: 'Raja SP. "AI-Driven Development Life Cycle: Reimagining Software Engineering". AWS DevOps
@@ -8046,6 +8089,7 @@ sources:
     citation: 'Ray, J. *Policy as Code: Improving Cloud Native Security*. O''Reilly, 2024.'
     year: 2024
     title: 'Policy as Code: Improving Cloud Native Security'
+    reviewed: 2027-01-01
   react-team-2025-critical-security-vulnerability:
     kind: article
     citation: React Team. "Critical Security Vulnerability in React Server Components". React Blog, 3
@@ -8566,6 +8610,8 @@ sources:
     citation: Richer, J. and Sanso, A. *OAuth 2 in Action*. Manning, 2017.
     year: 2017
     title: OAuth 2 in Action
+    reviewed: 2027-01-01
+    review_every: 3
   riedesel-2021-software-telemetry:
     kind: book
     citation: Riedesel, J. *Software Telemetry*. Manning, 2021.
@@ -8892,6 +8938,7 @@ sources:
       Approach*. CRC Press, 2005.'
     year: 2005
     title: 'Enterprise Security Architecture: A Business-Driven Approach'
+    reviewed: 2027-01-01
   shiran-2024-apache-iceberg-definitive:
     kind: book
     citation: 'Shiran, T., Hughes, J. and Merced, A. *Apache Iceberg: The Definitive Guide*. O''Reilly,
@@ -8909,6 +8956,8 @@ sources:
     citation: 'Shostack, A. *Threat Modeling: Designing for Security*. Wiley, 2014.'
     year: 2014
     title: 'Threat Modeling: Designing for Security'
+    reviewed: 2027-01-01
+    review_every: 2
   shvachko-2010-hadoop-distributed-file:
     kind: article
     citation: Shvachko, K. et al. "The Hadoop Distributed File System". *IEEE MSST*, 2010.
@@ -8963,11 +9012,13 @@ sources:
     citation: Siriwardena, P. and Dias, N. *Microservices Security in Action*. Manning, 2020.
     year: 2020
     title: Microservices Security in Action
+    reviewed: 2027-01-01
   siriwardena-2023-openid-connect-action:
     kind: book
     citation: Siriwardena, P. *OpenID Connect in Action*. Manning, 2023.
     year: 2023
     title: OpenID Connect in Action
+    reviewed: 2027-01-01
   skelton-2019-team-topologies:
     kind: book
     citation: Skelton, M. and Pais, M. *Team Topologies*. IT Revolution, 2019.
@@ -9122,6 +9173,7 @@ sources:
       2023.'
     year: 2023
     title: 'Cryptography and Network Security: Principles and Practice'
+    reviewed: 2027-01-01
   starke-2023-arc42-by-example:
     kind: documentation
     citation: Starke, G., Lösch, H., Simons, M., Müller, R. D. and Zörner, S. *arc42 by Example*. Leanpub,
@@ -9294,6 +9346,7 @@ sources:
       O''Reilly, 2020.'
     year: 2020
     title: 'Threat Modeling: A Practical Guide for Development Teams'
+    reviewed: 2027-01-01
   taxii-2-1:
     kind: standard
     citation: OASIS. *TAXII Version 2.1*. OASIS Standard, 2021.
@@ -9381,6 +9434,7 @@ sources:
       2nd ed. Packt, 2023. (Labelled product example.)
     year: 2023
     title: Keycloak — Identity and Access Management for Modern Applications
+    reviewed: 2027-01-01
   thoughtworks-2026-technology-radar:
     kind: web
     citation: Thoughtworks. *Technology Radar*, Volume 34. April 2026.
@@ -10051,6 +10105,7 @@ sources:
       Press, 2011.'
     year: 2011
     title: 'The Tangled Web: A Guide to Securing Modern Web Applications'
+    reviewed: 2027-01-01
   zamfirescu-pereira-2023-why-johnny-can:
     kind: article
     citation: 'Zamfirescu-Pereira, J. D., Wong, R. Y., Hartmann, B. and Yang, Q. "Why Johnny Can''t Prompt:
