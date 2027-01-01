@@ -241,6 +241,7 @@ terms:
     book_definitions:
       SEC: 'Automatic Certificate Management Environment: the protocol for automated issuance and renewal of
         certificates.'
+    reviewed: 2027-01-01
   acmm:
     term: ACMM
     definition: 'Architecture Capability Maturity Model: a model that rates the maturity of an architecture
@@ -669,6 +670,7 @@ terms:
       the usual route.
     broader:
     - agent
+    reviewed: 2027-01-01
   agent-identity:
     term: Agent identity
     definition: A technical identity of an agent, separate from the person who commissioned the run.
@@ -735,6 +737,7 @@ terms:
     - security
     - ai
     note: Lets a merchant check what the customer actually authorized an agent to buy.
+    reviewed: 2027-01-01
   agent-registry:
     term: Agent registry
     definition: The list of all agents with their owner, identity, mandate, tools and effects, connected
@@ -777,6 +780,7 @@ terms:
     note: Bridges the separation between sites that browsers normally keep, with one memory across pages.
     broader:
     - agent
+    reviewed: 2027-01-01
   agentic-offensive-framework:
     term: Agentic offensive framework
     definition: Software that connects a language model to attack tools and lets agents plan, run and adjust
@@ -2378,6 +2382,7 @@ terms:
     book_definitions:
       DA: Evidence from hardware that a trusted execution environment runs the expected code, checked before
         keys are released.
+    reviewed: 2027-01-01
   audit-readiness:
     term: Audit readiness
     definition: The ability to evidence, on request, that controls were designed adequately and operated
@@ -2986,6 +2991,7 @@ terms:
     - architecture
     book_definitions:
       SEC: The set of systems, data and identities affected when one component or credential is compromised.
+    reviewed: 2027-01-01
   block-storage:
     term: Block storage
     definition: Storage presented to one host as a volume of fixed-size blocks.
@@ -3033,6 +3039,7 @@ terms:
       the gateway.
     book_definitions:
       SSD: 'Broken object-level authorization: an API returns or changes objects the caller does not own.'
+    reviewed: 2027-01-01
   bot-management:
     term: Bot management
     definition: Detection and mitigation of automated traffic, such as credential stuffing and scraping,
@@ -3189,6 +3196,7 @@ terms:
     note: Tested regularly; an emergency path that nobody has used fails when it is needed.
     broader:
     - pam
+    reviewed: 2027-01-01
   bridge-model:
     term: Bridge model
     definition: A tenancy model that dedicates some layers or tiers to tenants and shares others.
@@ -3851,6 +3859,7 @@ terms:
     note: Now usually delivered as part of a security service edge.
     broader:
     - sse-acronym
+    reviewed: 2027-01-01
   cascade:
     term: Cascade
     definition: An arrangement in which a small model answers first and a larger one only if the result
@@ -4354,6 +4363,7 @@ terms:
       too.
     book_definitions:
       DIR: An isolated environment in which systems are rebuilt and verified before they return to production.
+    reviewed: 2027-01-01
   clean-restore-environment:
     term: Clean restore environment
     definition: An isolated environment where restored data and systems are checked before reconnection.
@@ -4374,6 +4384,7 @@ terms:
     book_definitions:
       DIR: 'A paste-and-run lure: a web page that persuades the user to copy a command and run it in the Run
         dialog or a terminal.'
+    reviewed: 2027-01-01
   closing-question:
     term: Closing question
     definition: A yes-or-no question that can end the assessment of a proposal at once.
@@ -4772,6 +4783,7 @@ terms:
     note: Recorded with an exception and an expiry; it treats the risk, not the wording of the requirement.
     broader:
     - control
+    reviewed: 2027-01-01
   compensating-measures:
     term: Compensating Measures
     definition: Compensating measures are alternative controls that reduce the risk of an exception.
@@ -5081,6 +5093,7 @@ terms:
     - security
     note: The consent screen is genuine; the application behind it is not, so password and MFA controls
       do not help.
+    reviewed: 2027-01-01
   consistency:
     term: Consistency
     definition: The guarantee a consumer can rely on about how current and how ordered the data it reads
@@ -5869,6 +5882,7 @@ terms:
     book_definitions:
       DE: The ability to change cryptographic algorithms by configuration instead of rewriting code.
       DA: The ability to change algorithms and keys in data systems without redesigning them.
+    reviewed: 2027-01-01
   crypto-shredding:
     term: Crypto-shredding
     definition: Making data unreadable by destroying the keys that encrypt it, used for deletion in streams
@@ -5884,6 +5898,7 @@ terms:
         copy encrypted with them becomes unreadable.
       SA: Making data unreadable by destroying the encryption key used only for that data, so deletion reaches
         every copy.
+    reviewed: 2027-01-01
   cryptographic-agility:
     term: Cryptographic Agility
     definition: Cryptographic agility is the ability to replace algorithms, key lengths and protocols without
@@ -8350,6 +8365,7 @@ terms:
         data.'
       SEC: 'Data protection impact assessment: the GDPR assessment required before processing likely to result
         in high risk.'
+    reviewed: 2027-01-01
   dpo-acronym:
     term: DPO
     definition: Data protection officer
@@ -8774,6 +8790,7 @@ terms:
     - security
     - networking
     note: Keeps cached decisions, so a site can keep working when the central service is unreachable.
+    reviewed: 2027-01-01
   encryption-at-rest:
     term: Encryption at rest
     definition: Encryption of stored data on disks, files or objects.
@@ -8877,6 +8894,7 @@ terms:
       DA: Encrypting data with a data key and the data key with a key-encryption key.
       SEC: Encrypting data with data keys that are themselves encrypted by key-encryption keys held in a key
         management service.
+    reviewed: 2027-01-01
   environment-parity:
     term: Environment parity
     definition: Keeping development, test and production environments as similar as practical.
@@ -9886,6 +9904,7 @@ terms:
     areas:
     - security
     note: A profile of OAuth and OpenID Connect for high-value APIs, used beyond finance.
+    reviewed: 2027-01-01
   fast-path:
     term: Fast path
     definition: An automatic route to approval for minimal uses, with a declaration, checks and later
@@ -10039,6 +10058,7 @@ terms:
         with one trusted login.
       SEC: Trust between identity providers and applications so that users authenticate once and present assertions
         or tokens elsewhere.
+    reviewed: 2027-01-01
   feedback-loop:
     term: Feedback loop
     definition: A situation in which a system influences the data from which it later learns or by which
@@ -11168,6 +11188,7 @@ terms:
     note: Secure if either the classical or the post-quantum algorithm holds, which eases the transition.
     broader:
     - post-quantum-cryptography
+    reviewed: 2027-01-01
   hybrid-logical-clock:
     term: Hybrid logical clock
     definition: A clock that combines physical time with a logical counter to order events across nodes.
@@ -11388,6 +11409,7 @@ terms:
     note: Measures identity proofing at enrolment, not the strength of each later sign-in.
     not_confused_with:
     - authenticator-assurance-level
+    reviewed: 2027-01-01
   identity-map:
     term: Identity map
     definition: A pattern that ensures each object is loaded only once per transaction.
@@ -11592,6 +11614,7 @@ terms:
       EA: The maximum level of disruption to an important business service that an organization will accept,
         expressed as time or volume.
       SEC: The maximum tolerable disruption to an important business service, expressed as time or volume.
+    reviewed: 2027-01-01
   important-business-service:
     term: Important business service
     definition: A service whose disruption would cause intolerable harm to customers, the market or the
@@ -11604,6 +11627,7 @@ terms:
     book_definitions:
       EA: A service provided to external users whose disruption could cause intolerable harm to customers, the
         market or the firm.
+    reviewed: 2027-01-01
   impossible-travel:
     term: Impossible travel
     definition: Sign-ins from locations too far apart for the time between them, a signal of credential
@@ -12710,6 +12734,7 @@ terms:
         logging, budgets and deployment baselines, established before workloads proliferate.'
       SEC: The pre-configured cloud foundation of accounts, networks, identity, logging and guardrails into
         which workloads are deployed.
+    reviewed: 2027-01-01
   landing-zone-data:
     term: Landing zone
     definition: Storage where data arrives exactly as delivered.
@@ -12897,6 +12922,7 @@ terms:
     book_definitions:
       SSD: Granting an identity only the permissions its task requires.
       SEC: Granting each identity only the permissions needed for its task, for only as long as needed.
+    reviewed: 2027-01-01
   ledger-database:
     term: Ledger database
     definition: A store whose history is append-only and verifiable by cryptographic hashes.
@@ -14029,6 +14055,7 @@ terms:
       SEC: The smallest set of services, data and people the organization needs to keep operating after
         a severe attack.
     abbreviation: MVC
+    reviewed: 2027-01-01
   minimum-viable-governance:
     term: Minimum Viable Governance
     definition: Minimum viable governance is the smallest set of roles, rules and tools that lets an enterprise
@@ -14182,6 +14209,7 @@ terms:
     - security
     - ai
     note: Steals what a model can do through its answers, without access to the weights.
+    reviewed: 2027-01-01
   model-fallback:
     term: Model fallback
     definition: A different model that takes over the tasks of the first and has been tested for exactly
@@ -14532,6 +14560,7 @@ terms:
     - security
     - networking
     note: Admits devices to a segment by identity and posture, which matters where users share devices.
+    reviewed: 2027-01-01
   naf:
     term: NAF
     definition: NATO Architecture Framework.
@@ -15431,6 +15460,7 @@ terms:
     note: Bound to the site, so a fake site cannot relay it.
     broader:
     - phishing-resistant-authentication
+    reviewed: 2027-01-01
   patch-gap:
     term: Patch gap
     definition: The time between the publication of a fix and its installation, during which the fix shows
@@ -15459,6 +15489,7 @@ terms:
     areas:
     - security
     note: Planned for with pre-approved emergency changes, not with ordinary patch service levels.
+    reviewed: 2027-01-01
   path-diversity:
     term: Diversity
     definition: 'The property of a site''s links not sharing the same failure points, such as a cable route, exchange or provider.'
@@ -15989,6 +16020,7 @@ terms:
       SA: Organizational rules expressed as versioned, tested code that the platform evaluates automatically.
       SSD: Expressing rules as code that engines evaluate automatically, with tests and versioning.
       SEC: Policies expressed in a machine-readable language, versioned, tested and enforced automatically.
+    reviewed: 2027-01-01
   policy-engine:
     term: Policy engine
     definition: A component that evaluates policies against inputs and returns decisions.
@@ -16099,6 +16131,7 @@ terms:
     broader:
     - post-quantum-cryptography
     note: Standardized by NIST in 2024 as FIPS 203, 204 and 205.
+    reviewed: 2027-01-01
   post-quantum-cryptography:
     term: Post-quantum cryptography (PQC)
     definition: Public-key algorithms believed secure against quantum computers.
@@ -16110,6 +16143,7 @@ terms:
       DA: Algorithms designed to resist attacks by quantum computers, for key exchange and signatures.
       DG: Post-quantum cryptography uses algorithms designed to resist attacks by future quantum computers,
         replacing algorithms such as RSA and elliptic curves.
+    reviewed: 2027-01-01
   postmortem:
     term: Postmortem
     definition: A blameless written account of an incident that ends in owned, dated changes to the system.
@@ -16852,6 +16886,7 @@ terms:
       DG: Pseudonymization is the processing of personal data so that it can no longer be attributed to a person
         without additional information kept separately.
       SA: The replacement of identifiers with tokens so records can be linked without exposing identity.
+    reviewed: 2027-01-01
   psirt:
     term: PSIRT
     definition: 'Product security incident response team: the function that handles vulnerabilities in shipped
@@ -17144,6 +17179,7 @@ terms:
         system's own data.
       SEC: Supplying an AI model with documents retrieved at query time, which makes retrieval a security boundary.
       AIS: Retrieval-augmented generation
+    reviewed: 2027-01-01
   ransomware:
     term: Ransomware
     definition: Malware or an operation that encrypts or steals data to extort payment.
@@ -18015,6 +18051,7 @@ terms:
     - governance-compliance
     book_definitions:
       SEC: The risk that remains after treatment, compared with appetite and accepted by an authorized owner.
+    reviewed: 2027-01-01
   resilience:
     term: Resilience
     definition: The ability to absorb disruption — network failures, unavailable dependencies, timeouts,
@@ -18766,6 +18803,7 @@ terms:
     - security
     book_definitions:
       SEC: 'Secure access service edge: networking and security services delivered together from the cloud.'
+    reviewed: 2027-01-01
   sast:
     term: Static analysis (SAST)
     definition: Analysing source or compiled code without running it to find weaknesses.
@@ -18795,6 +18833,7 @@ terms:
       SA: 'Software bill of materials: the inventory of components and dependencies in a build.'
       DIR: A list of the components in a piece of software, used during incidents to find what is affected.
       SSD: 'Software bill of materials: a formal inventory of the components of a piece of software.'
+    reviewed: 2027-01-01
   sca:
     term: SCA
     definition: 'Software composition analysis: identifying known vulnerabilities and licence obligations
@@ -19343,6 +19382,7 @@ terms:
     areas:
     - security
     note: Checked when access is granted and in reviews, not only by role design.
+    reviewed: 2027-01-01
   sequence-diagram:
     term: Sequence diagram
     definition: A sequence diagram shows interactions between participants in time order.
@@ -19487,6 +19527,7 @@ terms:
       SA: An infrastructure layer of proxies and a control plane applying identity, encryption, traffic policy
         and telemetry between services.
       SEC: An infrastructure layer that handles service-to-service traffic, typically with mutual TLS and authorization.
+    reviewed: 2027-01-01
   service-quota:
     term: 'Service quota'
     definition: 'An adjustable limit that a cloud provider sets per account or region, such as compute cores or accelerators, raised on request.'
@@ -19607,6 +19648,7 @@ terms:
     book_definitions:
       SA: The per-service split of security and operational duties between the provider and the customer.
       SEC: The division of security responsibilities between a cloud or SaaS provider and its customer.
+    reviewed: 2027-01-01
   shared-signals-framework:
     term: Shared Signals Framework
     definition: OpenID specifications for exchanging security events, such as session revocation, between
@@ -20336,6 +20378,7 @@ terms:
     full_name: Security service edge
     book_definitions:
       SEC: 'Security service edge: cloud-delivered secure web gateway, CASB and zero trust network access.'
+    reviewed: 2027-01-01
   sso:
     term: SSO
     definition: 'Single sign-on: one authenticated session that grants access to several applications.'
@@ -20500,6 +20543,7 @@ terms:
         why.'
       SEC: The ISO/IEC 27001 document that lists the Annex A controls, whether they apply and why.
     abbreviation: SoA
+    reviewed: 2027-01-01
   static-masking:
     term: Static masking
     definition: Masking applied when data is copied, so the copy never holds real values.
@@ -20528,6 +20572,7 @@ terms:
     note: Asks for stronger or fresher proof only where the action is risky.
     not_confused_with:
     - step-up-confirmation
+    reviewed: 2027-01-01
   step-up-confirmation:
     term: Step-up confirmation
     definition: A renewed, independent proof from the person before a critical action.
@@ -22916,6 +22961,7 @@ terms:
       SA: The identity of a service, job or agent, authenticated without a human.
       SSD: An identity bound to a running workload, used to call APIs and cloud services without stored keys.
       SEC: An identity issued by a platform to a running workload, used instead of static secrets.
+    reviewed: 2027-01-01
   workload-identity-federation:
     term: Federation (workload identity)
     definition: Exchanging a short-lived token issued to a job or workload for cloud credentials, replacing
@@ -23133,3 +23179,4 @@ terms:
     book_definitions:
       SEC: 'Zero trust network access: access to individual applications based on identity and device, without
         network-level access.'
+    reviewed: 2027-01-01
