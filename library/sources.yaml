@@ -1556,6 +1556,7 @@ sources:
     label: CIS Critical Security Controls
     aliases:
     - CIS Controls
+    reviewed: 2027-01-01
   cis-kubernetes-benchmark:
     kind: guideline
     citation: Center for Internet Security. *CIS Kubernetes Benchmark* and provider-specific managed Kubernetes
@@ -2667,6 +2668,7 @@ sources:
     title: Securing Artificial Intelligence (SAI); Baseline Cyber Security Requirements for AI Models
       and Systems
     url: https://www.etsi.org/deliver/etsi_en/304200_304299/304223/02.01.01_60/en_304223v020101p.pdf
+    reviewed: 2027-01-01
   eu-2025-cyber-blueprint:
     kind: web
     citation: Council of the European Union. *Council Recommendation on an EU Blueprint for cyber crisis
@@ -3041,6 +3043,17 @@ sources:
       *ICSE, Future of Software Engineering*, 2023.'
     year: 2023
     title: 'Large Language Models for Software Engineering: Survey and Open Problems'
+  fapi-2-0-security-profile:
+    kind: specification
+    citation: Fett, D., Tonge, D. and Heenan, J. *FAPI 2.0 Security Profile*. OpenID Foundation, Final, 22 February
+      2025.
+    year: 2025
+    title: FAPI 2.0 Security Profile
+    label: FAPI 2.0
+    aliases:
+    - FAPI 2.0 Security Profile
+    url: https://openid.net/specs/fapi-security-profile-2_0-final.html
+    reviewed: 2026-12-31
   farley-2022-modern-software-engineering:
     kind: book
     citation: Farley, D. *Modern Software Engineering*. Addison-Wesley, 2022.
@@ -4250,7 +4263,8 @@ sources:
     - PDF/A-4
   iso-22301:
     kind: standard
-    citation: ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*.
+    citation: ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*,
+      with Amendment 1:2024 (climate action changes).
     label: ISO 22301:2019
     edition: '2019'
     year: 2019
@@ -4258,6 +4272,7 @@ sources:
     url: https://www.iso.org/standard/22301
     aliases:
     - 'ISO 22301'
+    reviewed: 2027-01-01
   iso-22361:
     kind: standard
     citation: ISO 22361:2022. *Security and Resilience — Crisis Management — Guidelines*.
@@ -4525,6 +4540,7 @@ sources:
     url: https://www.iso.org/standard/27018
     aliases:
     - ISO/IEC 27018
+    reviewed: 2027-01-01
   iso-iec-27031:
     kind: standard
     citation: ISO/IEC 27031:2025. *Cybersecurity — Information and communication technology readiness
@@ -4631,13 +4647,14 @@ sources:
     - 'ISO/IEC 30134-2'
   iso-iec-31700-1:
     kind: standard
-    citation: 'ISO/IEC 31700-1:2023, *Consumer protection — Privacy by design for consumer goods and services
-      — Part 1: High-level requirements*.'
-    label: ISO/IEC 31700-1
+    citation: 'ISO 31700-1:2023, *Consumer protection — Privacy by design for consumer goods and services —
+      Part 1: High-level requirements*.'
+    label: ISO 31700-1
     edition: '2023'
     year: 2023
     title: 'Consumer protection — Privacy by design for consumer goods and services — Part 1: High-level
       requirements'
+    reviewed: 2027-01-01
   iso-iec-38500:
     kind: standard
     citation: ISO/IEC 38500:2024. *Information Technology — Governance of IT for the Organization*.
@@ -4685,6 +4702,7 @@ sources:
     aliases:
     - ISO/IEC 42001
     url: https://www.iso.org/standard/42001
+    reviewed: 2026-12-31
   iso-iec-42005:
     kind: standard
     citation: ISO/IEC 42005:2025. *Information Technology — Artificial Intelligence — AI System Impact
@@ -6249,6 +6267,7 @@ sources:
     label: MITRE ATT&CK
     aliases:
     - ATT&CK
+    reviewed: 2027-01-01
   mitre-attack-evaluations:
     kind: web
     citation: MITRE. *ATT&CK Evaluations* methodology. Online.
@@ -7720,6 +7739,7 @@ sources:
     label: P2PE
     aliases:
     - PCI P2PE
+    reviewed: 2026-12-31
   pci-pfi-program-guide:
     kind: web
     citation: PCI Security Standards Council. *PCI Forensic Investigator (PFI) Program Guide*.
