@@ -3021,6 +3021,7 @@ products:
     category: agent-memory
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   letta:
     name: Letta
     url: https://www.letta.com/
@@ -3594,6 +3595,7 @@ products:
     category: agent-configuration
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   warp:
     name: Warp
     url: https://github.com/warpdotdev/Warp

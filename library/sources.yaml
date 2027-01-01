@@ -253,6 +253,7 @@ sources:
       Documentation, 2026.
     year: 2026
     title: Customize a model with reinforcement fine-tuning in Amazon Bedrock
+    reviewed: 2027-01-01
   amazon-web-services-2026-well-architected-framework:
     kind: framework
     citation: 'Amazon Web Services. *Well-Architected Framework: Agentic AI Lens*, practice AGENTPERF03-BP05.
@@ -723,8 +724,9 @@ sources:
     title: 'Mini Shai-Hulud: The Worm Returns and Goes Public'
   assistants-over-documents:
     kind: documentation
-    citation: 'Assistants over documents, from their documentation: AnythingLLM, Glean, Khoj, NotebookLM
-      Enterprise, Open WebUI, RAGFlow; LanceDB for vector search.'
+    citation: 'Assistants over documents, from their documentation: AnythingLLM, Glean, Khoj, Gemini Notebook
+      for business (formerly NotebookLM Enterprise), Open WebUI, RAGFlow; LanceDB for vector search.'
+    reviewed: 2027-01-01
   astronomer-astro-documentation:
     kind: documentation
     citation: Astronomer. *Astro Documentation*. astronomer.io/docs.
@@ -1906,6 +1908,7 @@ sources:
     kind: documentation
     citation: 'Configuration synchronizers, from their documentation: Ruler, Rulesync, skills (Vercel
       Labs).'
+    reviewed: 2027-01-01
   confluent-confluent-cloud-documentation:
     kind: documentation
     citation: Confluent. *Confluent Cloud Documentation*. docs.confluent.io.
@@ -2403,20 +2406,24 @@ sources:
     kind: documentation
     citation: Amazon Web Services. Documentation of Amazon Bedrock, Amazon Bedrock AgentCore, Amazon Bedrock
       Guardrails, Amazon OpenSearch Service and Amazon S3 Vectors.
+    reviewed: 2027-01-01
   documentation-google-ai-services:
     kind: documentation
     citation: Google. Documentation of Gemini Enterprise Agent Platform (formerly Vertex AI), Agent Development
       Kit, Model Armor and SynthID.
+    reviewed: 2027-01-01
   documentation-microsoft-ai-services:
     kind: documentation
     citation: Microsoft. Documentation of Microsoft Foundry, Foundry Agent Service, Azure AI Content Safety,
       Azure AI Search and Microsoft Agent Framework.
+    reviewed: 2027-01-01
   documentation-open-source-ai-projects:
     kind: documentation
     citation: 'Open-source projects, from their repositories: Arize Phoenix, CrewAI, DeepEval, Elasticsearch,
       Langfuse, LangGraph, Llama Guard, Paperclip, LlamaIndex, Milvus, MLflow, NeMo Guardrails, Ollama,
       OpenLIT, OpenSearch, pgvector, promptfoo, Qdrant, Ragas, Strands Agents, TrustMark, Vespa, vLLM,
       Weaviate.'
+    reviewed: 2027-01-01
   dodaf-2-02:
     kind: framework
     citation: US Department of Defense. *DoD Architecture Framework (DoDAF)*, version 2.02.
@@ -2524,6 +2531,7 @@ sources:
       Google Jules, GitHub Copilot (editor extensions, CLI, cloud agent), Goose, Harness Cosmos, JetBrains
       AI Assistant and Junie, Kiro and Kiro CLI, Mastra Factory, OpenCode, OpenHands, Paperclip, Roo Code,
       Warp and Warp Factories, Windsurf, Zed.'
+    reviewed: 2027-01-01
   edpb-2020-guidelines-05-2020:
     kind: guideline
     citation: European Data Protection Board. *Guidelines 05/2020 on Consent under Regulation 2016/679*.
@@ -2626,6 +2634,7 @@ sources:
     kind: documentation
     citation: 'Embedding models, from their documentation and model cards: BGE-M3 (BAAI), Cohere Embed,
       Gemini Embedding, Multilingual E5, Nomic Embed, OpenAI embeddings, Qwen3 Embedding, Voyage AI.'
+    reviewed: 2027-01-01
   en-18286:
     kind: standard
     citation: EN 18286:2026. *Artificial Intelligence — Quality Management System for EU AI Act Regulatory
@@ -3110,9 +3119,10 @@ sources:
   evaluation-tools:
     kind: documentation
     citation: 'Evaluation tools, from their documentation: Amazon Bedrock Evaluations, Arize Phoenix,
-      Braintrust, DeepEval, Gemini Enterprise Agent Platform evaluation service, Inspect (UK AI Security
+      Braintrust, DeepEval, Gemini Enterprise Agent Platform evaluations (formerly Gen AI evaluation service), Inspect (UK AI Security
       Institute), LangSmith, Langfuse, Microsoft Foundry evaluations, MLflow, OpenAI Evals, promptfoo,
       Ragas, Weights & Biases Weave.'
+    reviewed: 2027-01-01
   evans-2003-domain-driven-design:
     kind: book
     citation: 'Evans, E. *Domain-Driven Design: Tackling Complexity in the Heart of Software*. Addison-Wesley,
@@ -3131,6 +3141,7 @@ sources:
     kind: documentation
     citation: 'Extraction of documents, from their documentation: Amazon Textract, Azure Document Intelligence,
       Docling, Google Document AI, LlamaParse (LlamaIndex), Marker (Datalab), MinerU, Unstructured.'
+    reviewed: 2027-01-01
   falco-documentation:
     kind: documentation
     citation: Cloud Native Computing Foundation. *Falco documentation*. Current version (labelled example).
@@ -3958,6 +3969,7 @@ sources:
     kind: web
     citation: Herdr. *Herdr Documentation*. herdr.dev.
     title: Herdr Documentation
+    reviewed: 2027-01-01
   herlihy-1990-linearizability-correctness-condition:
     kind: article
     citation: 'Herlihy, M. P. and Wing, J. M. "Linearizability: A Correctness Condition for Concurrent
@@ -4357,6 +4369,7 @@ sources:
     kind: documentation
     citation: IPTC. *Digital Source Type* vocabulary.
     title: Digital Source Type
+    reviewed: 2027-01-01
   isaca-2018-cobit-2019-framework:
     kind: framework
     citation: 'ISACA. *COBIT 2019 Framework: Governance and Management Objectives*. 2018.'
@@ -5090,6 +5103,7 @@ sources:
     citation: 'Isolation and terminals, from their documentation: Daytona, Development Containers specification,
       Docker and Docker Sandboxes, E2B, Firecracker, GitHub Codespaces, gVisor, Herdr, Kata Containers,
       Modal Sandboxes, Podman, tmux, Zellij.'
+    reviewed: 2027-01-01
   it4it-3-0-1:
     kind: standard
     citation: The Open Group. *The IT4IT Standard*, version 3.0.1.
@@ -5927,6 +5941,7 @@ sources:
     kind: documentation
     citation: 'Applications for agents of several makers, from their documentation: Conductor (conductor.build),
       Emdash (General Action), Orca (Stably AI), Paradev, formerly Superset.'
+    reviewed: 2027-01-01
   market-ai-code-review:
     kind: documentation
     citation: 'Review of pull requests by AI, from their documentation: CodeRabbit, Codex (OpenAI), Copilot
@@ -5961,6 +5976,7 @@ sources:
     kind: documentation
     citation: 'Layers over coding agents, from their documentation: Agent OS (Builder Methods), ECC and
       AgentShield (ecc.tools), Gentle AI (Gentleman Programming), gstack, SuperClaude Framework, Superpowers.'
+    reviewed: 2027-01-01
   market-delivery-platforms:
     kind: documentation
     citation: 'Hosting and delivery platforms, from their documentation: Atlassian Bitbucket, Azure DevOps
@@ -6000,10 +6016,12 @@ sources:
     citation: 'Libraries for applications with models, from their documentation: Haystack (deepset), LangChain
       and LangGraph, LangChain4j, LlamaIndex, Pydantic AI, smolagents (Hugging Face), Spring AI, Vercel
       AI SDK.'
+    reviewed: 2027-01-01
   market-model-serving-software:
     kind: documentation
     citation: 'Serving software for models, from their documentation: Docker Model Runner, KServe, llama.cpp,
       LM Studio, Ollama, RamaLama, SGLang, TensorRT-LLM (NVIDIA), vLLM.'
+    reviewed: 2027-01-01
   market-open-source-dir:
     kind: documentation
     citation: 'Open-source projects: Autopsy and The Sleuth Kit, ClickHouse, Fluent Bit, GRR, MemProcFS,
@@ -6061,6 +6079,7 @@ sources:
     citation: 'Visual platforms for flows and agents, from their documentation: Boomi, Copilot Studio
       (Microsoft), Dify (LangGenius), Langflow, Make, MuleSoft Anypoint Platform (Salesforce), n8n, Power
       Automate (Microsoft), Workato, Zapier.'
+    reviewed: 2027-01-01
   market-waf-rule-engines:
     kind: documentation
     citation: OWASP Foundation. *OWASP Core Rule Set*; Coraza and ModSecurity projects.
@@ -6069,6 +6088,7 @@ sources:
     kind: documentation
     citation: 'Web crawling and extraction, from their documentation: Crawl4AI, Crawlee (Apify), Firecrawl,
       Scrapy, Trafilatura.'
+    reviewed: 2027-01-01
   market-workflow-engines-sw:
     kind: documentation
     citation: 'Workflow engines: AWS Step Functions, Azure Durable Functions and the Durable Task framework,
@@ -6117,6 +6137,7 @@ sources:
     citation: Martin, R. C. Short talk on the CRAP metric and coding agents. X, 24 April 2026. Transcript
       in the repository osolmaz/slophammer, GitHub.
     year: 2026
+    reviewed: 2027-01-01
   martraire-2019-living-documentation:
     kind: book
     citation: Martraire, C. *Living Documentation*. Addison-Wesley, 2019.
@@ -6133,6 +6154,7 @@ sources:
     citation: Mastercard. *Agent Pay*. 2025.
     year: 2025
     title: Agent Pay
+    reviewed: 2027-01-01
   materialize-materialize-documentation:
     kind: documentation
     citation: Materialize. *Materialize Documentation*. materialize.com/docs.
@@ -6193,6 +6215,7 @@ sources:
   memory-for-agents:
     kind: documentation
     citation: 'Memory for agents, from their documentation: Cognee, Graphiti and Zep, Letta, Mem0.'
+    reviewed: 2027-01-01
   merkle-1987-digital-signature-based:
     kind: article
     citation: Merkle, R. C. "A Digital Signature Based on a Conventional Encryption Function". *CRYPTO*,
@@ -6209,6 +6232,7 @@ sources:
     citation: Meta. *Video Seal* (open source). 2024.
     year: 2024
     title: Video Seal
+    reviewed: 2027-01-01
   meta-2025-agents-rule-two:
     kind: article
     citation: 'Meta. "Agents Rule of Two: A Practical Approach to AI Agent Security". October 2025.'
@@ -6542,6 +6566,7 @@ sources:
     kind: documentation
     citation: 'Model interfaces, from their documentation: Anthropic Claude API, Google Gemini API, OpenAI
       API.'
+    reviewed: 2027-01-01
   mokander-2023-auditing-large-language:
     kind: article
     citation: 'Mökander, J., Schuett, J., Kirk, H. R. and Floridi, L. "Auditing Large Language Models:
@@ -7541,6 +7566,7 @@ sources:
     kind: documentation
     citation: OpenAI. *Agents SDK* documentation.
     title: Agents SDK
+    reviewed: 2027-01-01
   openai-codex-documentation:
     kind: documentation
     citation: OpenAI. *Codex Documentation*. developers.openai.com.
@@ -7910,6 +7936,7 @@ sources:
     kind: web
     citation: Paperclip. *Paperclip README*. GitHub, paperclipai/paperclip.
     title: Paperclip README
+    reviewed: 2027-01-01
   parasuraman-1997-humans-automation-use:
     kind: article
     citation: 'Parasuraman, R. and Riley, V. "Humans and Automation: Use, Misuse, Disuse, Abuse". *Human
@@ -8401,6 +8428,7 @@ sources:
     citation: 'Repository context, diagrams and documentation, from their documentation: Aider (repository
       map), Archify, Code Wiki (Google), DeepWiki (Cognition), DeepWiki-Open, draw.io MCP server (JGraph),
       Fern, GitBook, Gitingest, Mintlify, ReadMe, Repomix.'
+    reviewed: 2027-01-01
   reproducible-builds:
     kind: documentation
     citation: Reproducible Builds project. *Reproducible Builds documentation*. Current version.
@@ -9020,6 +9048,7 @@ sources:
     citation: Savoia, A. and Evans, B. *CRAP metric and Crap4j*. 2007.
     year: 2007
     title: CRAP metric and Crap4j
+    reviewed: 2027-01-01
   scale-ai-documentation:
     kind: documentation
     citation: Scale AI. *Documentation*. scale.com/docs.
@@ -9379,6 +9408,7 @@ sources:
     kind: documentation
     citation: 'Specification tools, from their documentation: BMad Method, Kiro (Amazon Web Services),
       OpenSpec (Fission AI), Spec Kit (GitHub), Tessl Framework and Spec Registry.'
+    reviewed: 2027-01-01
   spiffe:
     kind: web
     citation: 'SPIFFE project. *Secure Production Identity Framework for Everyone (SPIFFE)*. Consulted December 2026.'
@@ -9702,6 +9732,7 @@ sources:
     citation: Thoughtworks. *Technology Radar*, Volume 34. April 2026.
     year: 2026
     title: Technology Radar
+    reviewed: 2027-01-01
   threathunter-playbook:
     kind: web
     citation: Rodriguez, R. and Open Threat Research Forge. *ThreatHunter Playbook*. Open-source project,
@@ -9966,6 +9997,7 @@ sources:
     kind: documentation
     citation: 'Vendors of services, from their documentation: Datadog LLM Observability, LangSmith, MongoDB
       Atlas Vector Search, Oracle AI Vector Search, Pinecone, Weights & Biases Weave.'
+    reviewed: 2027-01-01
   verbitski-2017-amazon-aurora-design:
     kind: article
     citation: 'Verbitski, A. et al. "Amazon Aurora: Design Considerations for High Throughput Cloud-Native
