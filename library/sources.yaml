@@ -2591,6 +2591,7 @@ sources:
       ENISA, 2019.
     year: 2019
     title: Pseudonymisation Techniques and Best Practices
+    reviewed: 2026-11-01
   enisa-2020-csirt-soc:
     kind: web
     citation: European Union Agency for Cybersecurity (ENISA). *How to Set Up CSIRT and SOC*. ENISA, 2020.
@@ -7138,6 +7139,7 @@ sources:
     year: 2022
     title: Kubernetes Hardening Guide
     label: Kubernetes Hardening Guide
+    reviewed: 2027-01-01
   ntia-2021-sbom-minimum-elements:
     kind: guideline
     citation: National Telecommunications and Information Administration. *The Minimum Elements for a
@@ -7250,6 +7252,7 @@ sources:
     label: OWASP Top 10 for Agentic Applications
     aliases:
     - Top 10 for Agentic Applications
+    reviewed: 2027-01-01
   ogsp-2026-agent-control-standard:
     kind: framework
     citation: OWASP GenAI Security Project. *Agent Control Standard*. 2026.
