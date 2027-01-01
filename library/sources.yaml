@@ -2058,6 +2058,7 @@ sources:
     aliases:
     - CVSS 4.0
     - CVSS
+    reviewed: 2027-01-01
   cwe-top-25-2025:
     kind: guideline
     citation: MITRE. *CWE Top 25 Most Dangerous Software Weaknesses*. MITRE, 2025.
@@ -3278,6 +3279,7 @@ sources:
     citation: FIRST. *Exploit Prediction Scoring System (EPSS)*. FIRST, current version.
     title: Exploit Prediction Scoring System (EPSS)
     label: EPSS
+    reviewed: 2027-01-01
   first-psirt-services-framework:
     kind: framework
     citation: FIRST. *PSIRT Services Framework*. Version 1.1, FIRST, 2020.
@@ -9829,6 +9831,7 @@ sources:
     citation: Verizon. *2026 Data Breach Investigations Report*. Verizon, 2026.
     year: 2026
     title: 2026 Data Breach Investigations Report
+    reviewed: 2027-01-01
   vernon-2013-implementing-domain-driven:
     kind: book
     citation: Vernon, V. *Implementing Domain-Driven Design*. Addison-Wesley, 2013.
@@ -10008,6 +10011,7 @@ sources:
     aliases:
     - WebAuthn
     - CTAP
+    reviewed: 2027-01-01
   weil-2006-ceph-scalable-high:
     kind: article
     citation: 'Weil, S. A. et al. "Ceph: A Scalable, High-Performance Distributed File System". *OSDI*,
