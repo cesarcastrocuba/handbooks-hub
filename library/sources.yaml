@@ -1412,6 +1412,7 @@ sources:
     kind: documentation
     citation: Cedar policy language. *Cedar documentation*.
     title: Cedar documentation
+    reviewed: 2027-01-01
   cel-spec:
     kind: specification
     citation: Common Expression Language project. *CEL specification*. Current version.
@@ -3075,6 +3076,7 @@ sources:
     kind: documentation
     citation: Cloud Native Computing Foundation. *Falco documentation*. Current version (labelled example).
     title: Falco documentation
+    reviewed: 2027-01-01
   fan-2023-large-language-models:
     kind: article
     citation: 'Fan, A. et al. "Large Language Models for Software Engineering: Survey and Open Problems".
@@ -3695,6 +3697,7 @@ sources:
     kind: documentation
     citation: Google. *OSS-Fuzz documentation*. Current version.
     title: OSS-Fuzz documentation
+    reviewed: 2027-01-01
   google-pair-people-ai-guidebook:
     kind: guideline
     citation: Google PAIR. *People + AI Guidebook*.
@@ -5343,10 +5346,12 @@ sources:
     citation: Kubernetes project. *Admission Control* and *Validating Admission Policy* documentation.
       Current version.
     title: Admission Control
+    reviewed: 2027-01-01
   kubernetes-auditing:
     kind: documentation
     citation: Kubernetes project. *Auditing*. Kubernetes documentation, current version.
     title: Auditing
+    reviewed: 2027-01-01
   kubernetes-documentation:
     kind: web
     citation: 'The Kubernetes Authors. *Kubernetes Documentation*. kubernetes.io, consulted December 2026.'
@@ -5370,6 +5375,7 @@ sources:
     citation: Kubernetes project. *Pod Security Standards* and *Pod Security Admission*. Current versions.
     title: Pod Security Standards
     label: Pod Security Standards
+    reviewed: 2027-01-01
   kubernetes-storage-documentation:
     kind: documentation
     citation: Kubernetes Documentation. Persistent Volumes, Storage Classes and Container Storage Interface.
@@ -6351,6 +6357,7 @@ sources:
     label: MITRE ATLAS
     aliases:
     - ATLAS
+    reviewed: 2027-01-01
   mitre-attack:
     kind: framework
     citation: 'MITRE. *ATT&CK: Adversarial Tactics, Techniques and Common Knowledge*. MITRE, current version.'
@@ -7383,6 +7390,7 @@ sources:
     citation: Open Policy Agent project. *Open Policy Agent documentation*, as a labelled example. Current
       version.
     title: Open Policy Agent documentation
+    reviewed: 2027-01-01
   open-weight-model-families:
     kind: documentation
     citation: 'Open-weight model families, from their model cards and licences: Gemma (Google), gpt-oss
@@ -7458,6 +7466,7 @@ sources:
     citation: OpenID Foundation. *Shared Signals Framework*, *Continuous Access Evaluation Profile* and
       *Risk Incident Sharing and Coordination Profile*. Current versions.
     title: Shared Signals Framework
+    reviewed: 2027-01-01
   openlineage-specification:
     kind: standard
     citation: OpenLineage. *OpenLineage Specification*. LF AI and Data Foundation.
@@ -7481,12 +7490,14 @@ sources:
       2023.
     year: 2023
     title: Concise Guide for Developing More Secure Software
+    reviewed: 2027-01-01
   openssf-2023-concise-guide-evaluating:
     kind: guideline
     citation: Open Source Security Foundation. *Concise Guide for Evaluating Open Source Software*. OpenSSF,
       2023.
     year: 2023
     title: Concise Guide for Evaluating Open Source Software
+    reviewed: 2027-01-01
   openssf-2025-security-focused-ai:
     kind: guideline
     citation: OpenSSF. *Security-Focused Guide for AI Code Assistant Instructions*. 2025.
@@ -7496,6 +7507,7 @@ sources:
     kind: guideline
     citation: Open Source Security Foundation. Guidance on secure use of AI code assistants. OpenSSF,
       current edition.
+    reviewed: 2027-01-01
   openssf-cisa-2024-package-repository-security:
     kind: guideline
     citation: Open Source Security Foundation Securing Software Repositories Working Group and CISA. *Principles
@@ -7508,11 +7520,13 @@ sources:
       version.
     title: Secure Supply Chain Consumption Framework (S2C2F)
     label: S2C2F
+    reviewed: 2027-01-01
   openssf-scorecard:
     kind: web
     citation: Open Source Security Foundation. *OpenSSF Scorecard*. OpenSSF, current version.
     title: OpenSSF Scorecard
     label: OpenSSF Scorecard
+    reviewed: 2027-01-01
   opentelemetry-2026-semantic-conventions-genai:
     kind: article
     citation: OpenTelemetry. "Semantic Conventions for GenAI agent and framework spans". Consulted December
@@ -7621,11 +7635,13 @@ sources:
     kind: guideline
     citation: OWASP Foundation. *OWASP Cheat Sheet Series*. OWASP, current edition.
     title: OWASP Cheat Sheet Series
+    reviewed: 2027-01-01
   owasp-code-review-guide-2:
     kind: guideline
     citation: OWASP Foundation. *OWASP Code Review Guide*, version 2.0. OWASP, 2017.
     year: 2017
     title: OWASP Code Review Guide
+    reviewed: 2027-01-01
   owasp-core-rule-set:
     kind: specification
     citation: OWASP Foundation. *OWASP Core Rule Set*. OWASP, current version.
@@ -7638,6 +7654,7 @@ sources:
     kind: documentation
     citation: OWASP Foundation. *OWASP Dependency-Track*. OWASP, current version.
     title: OWASP Dependency-Track
+    reviewed: 2027-01-01
   owasp-foundation-2025-agentic-ai-threats:
     kind: web
     citation: 'OWASP Foundation. *Agentic AI: Threats and Mitigations*. OWASP GenAI Security Project,
@@ -7679,6 +7696,7 @@ sources:
     label: OWASP SAMM
     aliases:
     - SAMM
+    reviewed: 2027-01-01
   owasp-scvs:
     kind: standard
     citation: OWASP Foundation. *Software Component Verification Standard (SCVS)*. Version 1.0, OWASP,
@@ -7686,6 +7704,7 @@ sources:
     year: 2020
     title: Software Component Verification Standard (SCVS)
     label: SCVS
+    reviewed: 2027-01-01
   owasp-secrets-management-cheat:
     kind: web
     citation: OWASP. *Secrets Management Cheat Sheet*. cheatsheetseries.owasp.org.
@@ -7709,6 +7728,7 @@ sources:
     year: 2022
     title: OWASP Top 10 CI/CD Security Risks
     label: OWASP Top 10 CI/CD Security Risks
+    reviewed: 2027-01-01
   owasp-wstg-4-2:
     kind: guideline
     citation: OWASP Foundation. *OWASP Web Security Testing Guide*, version 4.2. OWASP, 2020.
@@ -7745,6 +7765,7 @@ sources:
     year: 2017
     title: Alerting and Detection Strategy Framework
     label: Alerting and Detection Strategy Framework
+    reviewed: 2027-01-01
   pan-2024-survey-vector-database:
     kind: article
     citation: Pan, J. J., Wang, J. and Li, G. "Survey of Vector Database Management Systems". *The VLDB
@@ -9377,6 +9398,7 @@ sources:
     year: 2023
     title: Summiting the Pyramid
     label: Summiting the Pyramid
+    reviewed: 2027-01-01
   superannotate-documentation:
     kind: documentation
     citation: SuperAnnotate. *Documentation*. doc.superannotate.com.
@@ -10227,6 +10249,7 @@ sources:
     kind: documentation
     citation: Zeek Project. *Zeek documentation*. Current version (labelled example).
     title: Zeek documentation
+    reviewed: 2027-01-01
   zetland-2025-microsoft-copilot-studio:
     kind: article
     citation: 'Zetland, G. and Katz, K. "Microsoft Copilot Studio Security Risk: How Simple Prompt Injection
