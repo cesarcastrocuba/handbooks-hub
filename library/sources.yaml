@@ -717,6 +717,8 @@ sources:
       Akamai, 15 May 2026.'
     year: 2026
     title: 'Mini Shai-Hulud: The Worm Returns and Goes Public'
+    reviewed: 2027-01-01
+    url: https://www.akamai.com/blog/security-research/2026/may/mini-shai-hulud-worm-returns-goes-public
   assistants-over-documents:
     kind: documentation
     citation: 'Assistants over documents, from their documentation: AnythingLLM, Glean, Khoj, NotebookLM
@@ -1522,6 +1524,8 @@ sources:
     citation: 'Check Point. "HexStrike-AI: When LLMs Meet Zero-Day Exploitation". 2 September 2025.'
     year: 2025
     title: 'HexStrike-AI: When LLMs Meet Zero-Day Exploitation'
+    reviewed: 2027-01-01
+    url: https://blog.checkpoint.com/executive-insights/hexstrike-ai-when-llms-meet-zero-day-exploitation/
   chen-2018-metamorphic-testing-review:
     kind: article
     citation: 'Chen, T. Y. et al. "Metamorphic Testing: A Review of Challenges and Opportunities". *ACM
@@ -1670,12 +1674,16 @@ sources:
       npm Ecosystem". CISA alert, 23 September 2025.
     year: 2025
     title: Widespread Supply Chain Compromise Impacting npm Ecosystem
+    reviewed: 2027-01-01
+    url: https://www.cisa.gov/news-events/alerts/2025/09/23/widespread-supply-chain-compromise-impacting-npm-ecosystem
   cisa-2026-defending-against-malicious:
     kind: article
     citation: Cybersecurity and Infrastructure Security Agency. "Defending Against Malicious Use of Agentic
       Offensive Frameworks". Alert, 30 November 2026.
     year: 2026
     title: Defending Against Malicious Use of Agentic Offensive Frameworks
+    reviewed: 2027-01-01
+    url: https://content.govdelivery.com/accounts/USDHSCISA/bulletins/434989d
   cisa-fbi-2024-secure-by-demand:
     kind: guideline
     citation: 'Cybersecurity and Infrastructure Security Agency and Federal Bureau of Investigation. *Secure
@@ -1782,6 +1790,8 @@ sources:
       July 2026.'
     year: 2026
     title: 'JADEPUFFER: Agentic Ransomware for Automated Database Extortion'
+    reviewed: 2027-01-01
+    url: https://www.sysdig.com/blog/agentic-ransomware-for-automated-database-extortion
   clements-2000-active-reviews-intermediate:
     kind: web
     citation: Clements, P. *Active Reviews for Intermediate Designs*. Technical Note CMU/SEI-2000-TN-009,
@@ -1815,6 +1825,8 @@ sources:
     citation: 'Cline. "Post-Mortem: Unauthorized Cline CLI npm Publish". February 2026.'
     year: 2026
     title: 'Post-Mortem: Unauthorized Cline CLI npm Publish'
+    reviewed: 2027-01-01
+    url: https://cline.bot/blog/post-mortem-unauthorized-cline-cli-npm
   cloud-audit-logging-docs:
     kind: documentation
     citation: Cloud providers' audit logging and threat detection documentation. Current versions (labelled
@@ -3863,6 +3875,8 @@ sources:
       a Significant Threshold". 16 November 2026.'
     year: 2026
     title: 'GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold'
+    reviewed: 2027-01-01
+    url: https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold
   gu-2025-auditing-prompt-caching:
     kind: article
     citation: Gu, C. et al. "Auditing Prompt Caching in Language Model APIs". arXiv 2502.07776, 2025.
@@ -6406,6 +6420,8 @@ sources:
       Engineering Technique". 21 August 2025.'
     year: 2025
     title: 'Think Before You Click(Fix): Analyzing the ClickFix Social Engineering Technique'
+    reviewed: 2027-01-01
+    url: https://www.microsoft.com/en-us/security/blog/2025/08/21/think-before-you-clickfix-analyzing-the-clickfix-social-engineering-technique
   microsoft-threat-intelligence-2026-agentic-offensive-framework:
     kind: article
     citation: Microsoft Threat Intelligence. "Agentic Offensive Framework Used in Software Supply Chain
@@ -6418,12 +6434,16 @@ sources:
       Reveal". 23 December 2026.'
     year: 2026
     title: 'Behind the Prompts: What Agentic Attackers'' Own Conversations Reveal'
+    reviewed: 2027-01-01
+    url: https://microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal
   microsoft-threat-intelligence-2026-beyond-artex-what:
     kind: article
     citation: 'Microsoft Threat Intelligence. "Beyond ARTEX: What CyberStrikeAI Teaches Defenders About
       Agentic Offensive Frameworks". 21 December 2026.'
     year: 2026
     title: 'Beyond ARTEX: What CyberStrikeAI Teaches Defenders About Agentic Offensive Frameworks'
+    reviewed: 2027-01-01
+    url: https://microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks
   microsoft-vector-search-azure:
     kind: documentation
     citation: Microsoft. *Vector Search in Azure AI Search*. learn.microsoft.com.
@@ -9645,6 +9665,8 @@ sources:
     citation: Team Cymru. "Tracking CyberStrikeAI Usage". 2 March 2026.
     year: 2026
     title: Tracking CyberStrikeAI Usage
+    reviewed: 2027-01-01
+    url: https://www.team-cymru.com/post/tracking-cyberstrikeai-usage
   tecton-documentation:
     kind: documentation
     citation: Tecton. *Documentation*. docs.tecton.ai.
