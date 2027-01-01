@@ -4546,6 +4546,7 @@ products:
     status: active
     aliases:
     - Azure Service Bus queues
+    reviewed: 2027-01-01
   azure-virtual-machines:
     name: Azure Virtual Machines
     url: https://azure.microsoft.com/en-us/products/virtual-machines
@@ -4756,6 +4757,7 @@ products:
     status: active
     aliases:
     - Google Cloud Managed Service for Apache Kafka
+    reviewed: 2026-10-26
   mercurial:
     name: Mercurial
     url: https://www.mercurial-scm.org/
@@ -4840,6 +4842,7 @@ products:
     status: active
     aliases:
     - Google Cloud Pub/Sub
+    reviewed: 2026-10-16
   pulumi-neo:
     name: Pulumi Neo
     url: https://www.pulumi.com/product/neo/
@@ -5034,6 +5037,7 @@ products:
     category: workflow-engines
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   azure-durable-functions:
     name: Azure Durable Functions
     url: https://learn.microsoft.com/en-us/azure/azure-functions/durable/durable-functions-overview
@@ -5043,6 +5047,7 @@ products:
     aliases:
     - Durable Functions
     - Durable Task framework
+    reviewed: 2026-12-20
   inngest:
     name: Inngest
     url: https://www.inngest.com/
@@ -5205,6 +5210,7 @@ products:
     category: work-tracking
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   github-issues:
     name: GitHub Issues
     url: https://github.com/features/issues
