@@ -1325,6 +1325,7 @@ sources:
     label: CACAO 2.0
     aliases:
     - CACAO
+    reviewed: 2027-01-01
   caelen-2023-developing-apps-gpt:
     kind: book
     citation: Caelen, O. and Blete, M.-A. *Developing Apps with GPT-4 and ChatGPT*. O'Reilly Media, 2023.
@@ -8572,6 +8573,7 @@ sources:
     label: RFC 9116
     aliases:
     - security.txt
+    reviewed: 2027-01-01
   rfc-9293:
     kind: standard
     citation: 'Eddy, W. (ed.). *Transmission Control Protocol (TCP)*. RFC 9293. IETF, 2022.'
@@ -9522,6 +9524,7 @@ sources:
     title: 'TIBER-EU Framework: How to implement the European framework for Threat Intelligence-based
       Ethical Red Teaming'
     label: TIBER-EU
+    reviewed: 2026-11-22
   tidwell-2011-designing-interfaces:
     kind: book
     citation: Tidwell, J. *Designing Interfaces*, 2nd ed. O’Reilly, 2011.
