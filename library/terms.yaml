@@ -38,6 +38,7 @@ terms:
     - architecture
     - ai
     full_name: Agent2Agent Protocol
+    reviewed: 2027-01-01
   abac:
     term: ABAC
     definition: 'Attribute-based access control: authorization decided by policies over attributes of the
@@ -96,6 +97,7 @@ terms:
     source: book:AIG:13.5.3
     areas:
     - governance-compliance
+    reviewed: 2027-01-01
   acceptance-rate:
     term: Acceptance rate
     definition: The minimum share of acceptable results, stated together with the size of the sample.
@@ -747,6 +749,7 @@ terms:
     - security
     - ai
     - governance-compliance
+    reviewed: 2027-01-01
   agent-runtime:
     term: Agent runtime
     definition: A tool that keeps agent sessions running on a server, restores them and shows whether each
@@ -946,6 +949,7 @@ terms:
     areas:
     - ai
     - governance-compliance
+    reviewed: 2027-01-01
   ai-economics:
     term: AI economics
     definition: The analysis of what a successful AI outcome costs and which design levers change that cost
@@ -967,6 +971,7 @@ terms:
     areas:
     - ai
     - governance-compliance
+    reviewed: 2027-01-01
   ai-hub:
     term: AI hub
     definition: A small central team that provides scarce abilities to the domains and does not own their
@@ -975,6 +980,7 @@ terms:
     areas:
     - architecture
     - ai
+    reviewed: 2027-01-01
   ai-incident:
     term: AI incident
     definition: An event in which the results, actions or absence of a system cause damage or almost cause
@@ -1008,7 +1014,7 @@ terms:
     reviewed: 2026-12-29
   ai-literacy:
     term: AI literacy
-    definition: The ability of people to use, question and limit AI in their own tasks.
+    definition: The ability to use AI sensibly and to recognize its limits in one's own work.
     source: book:AIG:8.2
     areas:
     - ai
@@ -1016,6 +1022,7 @@ terms:
     book_definitions:
       DG: AI literacy is the ability of staff to understand how AI systems use data, what they can do and which
         rules apply.
+    reviewed: 2027-01-01
   ai-management-system:
     term: AI management system
     definition: The policies, objectives, processes and reviews with which an organization directs its
@@ -1024,6 +1031,7 @@ terms:
     areas:
     - ai
     - governance-compliance
+    reviewed: 2027-01-01
   ai-observability:
     term: AI observability
     definition: The tracing and measurement of a request across authorization, retrieval, reranking, model,
@@ -1059,6 +1067,7 @@ terms:
     areas:
     - ai
     - governance-compliance
+    reviewed: 2027-01-01
   ai-quality-attribute:
     term: AI quality attribute
     definition: 'AI-specific quality attributes are the measurable properties that decide whether an AI
@@ -1082,6 +1091,7 @@ terms:
     - ai
     - governance-compliance
     full_name: Artificial Intelligence Risk Management Framework
+    reviewed: 2027-01-01
   ai-solution:
     term: AI solution
     definition: The arrangement of data sources, ingestion, retrieval, a model, orchestration, tools, guardrails,
@@ -1519,6 +1529,7 @@ terms:
     source: book:AIG:11.6
     areas:
     - governance-compliance
+    reviewed: 2027-01-01
   application-inventory:
     term: Application inventory
     definition: The authoritative list of applications with a defined set of mandatory attributes, used
@@ -2210,6 +2221,7 @@ terms:
     source: book:AIG:21.1
     areas:
     - governance-compliance
+    reviewed: 2027-01-01
   assurance-evidence:
     term: Assurance evidence
     definition: The independent report or certificate that shows a supplier’s controls were designed and
@@ -2475,6 +2487,7 @@ terms:
     areas:
     - ai
     - governance-compliance
+    reviewed: 2027-01-01
   authorization:
     term: Authorization
     definition: The decision that a principal may perform a specific action on a specific resource in a
@@ -2509,6 +2522,7 @@ terms:
     source: book:AIG:11.3.3
     areas:
     - ai
+    reviewed: 2027-01-01
   automated-discovery:
     term: Automated Discovery
     definition: Automated discovery is the use of tools to find data stores and their contents by connecting
@@ -2885,6 +2899,7 @@ terms:
     source: book:AIG:4.4.5
     areas:
     - governance-compliance
+    reviewed: 2027-01-01
   bff:
     term: BFF
     definition: 'Backend for frontend: a service that adapts internal APIs to the needs of one client experience.'
@@ -2967,6 +2982,7 @@ terms:
     book_definitions:
       EA: 'Business Architecture Body of Knowledge: the Business Architecture Guild''s guide to business architecture
         practice.'
+    reviewed: 2027-01-01
   blameless-review:
     term: Blameless review
     definition: A review that examines how the system made an action reasonable at the time, rather than
@@ -3173,10 +3189,12 @@ terms:
     reviewed: 2026-12-29
   break-even-point:
     term: Break-even point
-    definition: The rate of successful outcomes at which a use covers its cost.
+    definition: The value of the main assumption, such as the share of successful outcomes, at which the
+      benefits of a use equal its costs.
     source: book:AIG:4.3.2
     areas:
     - governance-compliance
+    reviewed: 2027-01-01
   break-glass:
     term: Break-glass
     definition: An audited emergency path that bypasses a normal control for a limited time.
@@ -3997,6 +4015,7 @@ terms:
     source: book:AIG:13.5.5
     areas:
     - governance-compliance
+    reviewed: 2027-01-01
   central-model:
     term: Central Model
     definition: In a central model, one data office sets the rules, makes most decisions and performs much
@@ -4035,6 +4054,7 @@ terms:
     areas:
     - governance-compliance
     full_name: Council of Europe Treaty Series
+    reviewed: 2027-01-01
   chain-of-custody:
     term: Chain of custody
     definition: The record of who collected, held and transferred an item of evidence, and when.
@@ -4391,6 +4411,7 @@ terms:
     source: book:AIG:5.3.2
     areas:
     - governance-compliance
+    reviewed: 2027-01-01
   cloud-centre-of-excellence:
     term: Cloud centre of excellence
     definition: A cross-functional group that sets cloud standards, builds shared foundations and helps teams adopt the cloud.
@@ -4462,6 +4483,7 @@ terms:
     book_definitions:
       EA: A framework of governance and management objectives for enterprise information and technology, published
         by ISACA.
+    reviewed: 2027-01-01
   code-owners:
     term: Code owners
     definition: A file that names the people or teams whose review is required for changes to given paths.
@@ -5023,6 +5045,7 @@ terms:
     source: book:AIG:21.2
     areas:
     - governance-compliance
+    reviewed: 2027-01-01
   connascence:
     term: Connascence
     definition: 'A measure of coupling: two elements are connascent if a change in one requires a change
@@ -5523,6 +5546,7 @@ terms:
     - architecture
     - security
     - ai
+    reviewed: 2027-01-01
   control-loop:
     term: Control loop
     definition: The alternation of a decision of the model, an action by a tool and an observation of the
@@ -5553,6 +5577,7 @@ terms:
     source: book:AIG:12.4.4
     areas:
     - governance-compliance
+    reviewed: 2027-01-01
   control-testing:
     term: Control Testing
     definition: Control testing is the evaluation of whether a control is designed correctly and operates
@@ -5667,6 +5692,7 @@ terms:
     source: book:AIG:6.1.2
     areas:
     - governance-compliance
+    reviewed: 2027-01-01
   cost-per-lasting-change:
     term: Cost per lasting change
     definition: All costs of development in a period, divided by the changes that are still in place later.
@@ -5694,6 +5720,7 @@ terms:
     areas:
     - ai
     - cloud-infrastructure
+    reviewed: 2027-01-01
   counterpart:
     term: Counterpart
     definition: A second figure that gets worse when the first is improved at its expense.
@@ -5713,6 +5740,7 @@ terms:
     source: book:AIG:22.5.1
     areas:
     - governance-compliance
+    reviewed: 2027-01-01
   coupling:
     term: Coupling
     definition: The degree to which a change in one element forces changes in another.
@@ -6420,6 +6448,7 @@ terms:
         freshness, permitted use and compatibility.
       AIS: An agreement between a source owner and an AI team on content, quality, timing, changes and permitted
         use.
+    reviewed: 2027-01-01
   data-custodian:
     term: Data Custodian
     definition: A data custodian is the person or team that runs the systems holding a data set and implements
@@ -6897,6 +6926,7 @@ terms:
       DA: A data set with an owner, a contract, guarantees and consumers.
       EA: A data set published by a domain for others to use, with an owner, a contract, documentation and service
         levels.
+    reviewed: 2027-01-01
   data-product-owner:
     term: Data Product Owner
     definition: 'A data product owner is the person accountable for a data product: its consumers, its interface,
@@ -7403,6 +7433,7 @@ terms:
     source: book:AIG:9.2.1
     areas:
     - governance-compliance
+    reviewed: 2027-01-01
   decision-paper:
     term: Decision paper
     definition: A short, pre-drafted brief for a recurring crisis decision, listing options, criteria and
@@ -7422,6 +7453,7 @@ terms:
     areas:
     - architecture
     - ai
+    reviewed: 2027-01-01
   decision-record:
     term: Decision record
     definition: A short document recording a decision, its context, the options considered and its consequences.
@@ -8041,6 +8073,7 @@ terms:
     areas:
     - cloud-infrastructure
     - governance-compliance
+    reviewed: 2027-01-01
   dimensional-model:
     term: Dimensional model
     definition: A model of facts at a grain with dimensions that describe them.
@@ -8196,6 +8229,7 @@ terms:
     areas:
     - architecture
     full_name: Decision Model and Notation
+    reviewed: 2027-01-01
   docs-as-code:
     term: Docs as code
     definition: Keeping documentation as plain-text sources in version control, changed through the same
@@ -8342,6 +8376,7 @@ terms:
       DIR: EU Regulation 2022/2554 on digital operational resilience for financial entities; not applicable
         to the reference retailer.
       AIE: A research programme on software delivery at Google Cloud
+    reviewed: 2027-01-01
   dora-metrics:
     term: DORA metrics
     definition: 'Delivery performance measures in DORA''s current model: change lead time, deployment frequency
@@ -8406,6 +8441,7 @@ terms:
     not_confused_with:
     - freshness
     - context-degradation
+    reviewed: 2027-01-01
   drift-between-text-and-code:
     term: Drift between text and code
     definition: A specification or instruction that no longer describes what the code does.
@@ -8637,6 +8673,7 @@ terms:
     - data
     - governance-compliance
     full_name: European Data Protection Board
+    reviewed: 2027-01-01
   edr:
     term: EDR
     definition: 'Endpoint detection and response: agent-based telemetry, detection and response actions
@@ -8665,6 +8702,7 @@ terms:
     source: book:AIG:9.3.2
     areas:
     - governance-compliance
+    reviewed: 2027-01-01
   efferent-coupling:
     term: Efferent coupling
     definition: The number of modules that a given module depends on.
@@ -8721,6 +8759,7 @@ terms:
     areas:
     - architecture
     - ai
+    reviewed: 2027-01-01
   embedding:
     term: Embedding
     definition: A vector that represents the meaning of a text, so that similar texts lie close together.
@@ -9556,6 +9595,7 @@ terms:
     - governance-compliance
     book_definitions:
       EA: A tested plan for moving a service away from a provider within an acceptable time and cost.
+    reviewed: 2027-01-01
   exit-strategy:
     term: Exit strategy
     definition: The conditions under which the enterprise would leave a provider, and the general approach for doing so.
@@ -9637,6 +9677,7 @@ terms:
     areas:
     - architecture
     - ai
+    reviewed: 2027-01-01
   external-code-lists:
     term: External Code Lists
     definition: External code lists are reference data defined and maintained by standards bodies or authorities.
@@ -9912,6 +9953,7 @@ terms:
     source: book:AIG:14.5.4
     areas:
     - architecture
+    reviewed: 2027-01-01
   fault-domain:
     term: Fault domain
     definition: A set of components that can fail together; high availability requires a path outside each
@@ -10188,12 +10230,14 @@ terms:
         engineering, finance and business.
       SA: The practice that links cloud consumption to accountable teams and business value through cost allocation,
         optimization and forecasting.
+    reviewed: 2027-01-01
   fitness-for-use:
     term: Fitness for use
     definition: The quality of data in relation to one purpose, and not in general.
     source: book:AIG:17.5.1
     areas:
     - data
+    reviewed: 2027-01-01
   fitness-function:
     term: Fitness function
     definition: A repeatable, preferably automated, check of an architectural characteristic.
@@ -10284,6 +10328,7 @@ terms:
     areas:
     - architecture
     - ai
+    reviewed: 2027-01-01
   foundation-model:
     term: Foundation model
     definition: A model trained on broad data that can be adapted to many tasks; the AI Act speaks of
@@ -10291,6 +10336,7 @@ terms:
     source: book:AIG:1.2.2
     areas:
     - ai
+    reviewed: 2027-01-01
   fpe-acronym:
     term: FPE
     definition: Format-preserving encryption
@@ -10347,6 +10393,7 @@ terms:
     areas:
     - ai
     - governance-compliance
+    reviewed: 2027-01-01
   full-refresh:
     term: Full refresh
     definition: Rebuilding a model from all of its input.
@@ -10378,6 +10425,7 @@ terms:
     - ai
     - governance-compliance
     abbreviation: FRIA
+    reviewed: 2027-01-01
   fuzzing:
     term: Fuzzing
     definition: Feeding a program with many unexpected and broken inputs to find crashes and violated limits.
@@ -10448,6 +10496,7 @@ terms:
     book_definitions:
       SA: 'General Data Protection Regulation (EU Regulation 2016/679): the EU law governing processing of personal
         data.'
+    reviewed: 2027-01-01
   general-purpose-technology:
     term: General-purpose technology
     definition: A technology that spreads widely, keeps improving and depends on complementary changes
@@ -10455,6 +10504,7 @@ terms:
     source: book:AIG:1.3.1
     areas:
     - ai
+    reviewed: 2027-01-01
   generative-ai:
     term: Generative AI
     definition: AI that produces new content such as text, images, code or speech.
@@ -10572,6 +10622,7 @@ terms:
       SA: A supported, opinionated route for a common task that produces a result conforming to the organization’s
         standards by default.
       SSD: See paved road.
+    reviewed: 2027-01-01
   golden-record:
     term: Golden Record
     definition: A golden record is the best available version of a master data entity, assembled from all
@@ -10633,6 +10684,7 @@ terms:
     areas:
     - ai
     full_name: General-purpose artificial intelligence
+    reviewed: 2027-01-01
   gql-acronym:
     term: GQL
     definition: Graph Query Language
@@ -10734,6 +10786,7 @@ terms:
     areas:
     - architecture
     - ai
+    reviewed: 2027-01-01
   grounding:
     term: Grounding
     definition: The comparison of statements in an output with the data on which they should rest.
@@ -11084,6 +11137,7 @@ terms:
     book_definitions:
       DG: Horizon scanning watches law, technology and practice for changes that will affect data governance,
         and decides when to act on each.
+    reviewed: 2027-01-01
   horizontal-pod-autoscaling:
     term: 'Horizontal pod autoscaling'
     definition: 'Kubernetes feature that changes the number of replicas of a workload based on observed metrics.'
@@ -11163,6 +11217,7 @@ terms:
     book_definitions:
       SA: 'The allocation of decision authority: which decisions may be automated, which need review, who is
         accountable and how a person can contest an outcome.'
+    reviewed: 2027-01-01
   hunt-hypothesis:
     term: Hunt hypothesis
     definition: A testable statement that a specific adversary behaviour may be present, which a threat
@@ -11499,6 +11554,7 @@ terms:
     areas:
     - governance-compliance
     full_name: Institute of Internal Auditors
+    reviewed: 2027-01-01
   image-based-operating-system:
     term: 'Image-based operating system'
     definition: 'An operating system installed and updated as a whole image with a read-only system partition, so that updates are atomic and can be rolled back.'
@@ -11513,6 +11569,7 @@ terms:
     - ai
     - governance-compliance
     full_name: Infocomm Media Development Authority
+    reviewed: 2027-01-01
   imds:
     term: IMDS
     definition: 'Instance metadata service: the cloud endpoint that provides credentials to workloads, a
@@ -12130,6 +12187,7 @@ terms:
     areas:
     - ai
     - governance-compliance
+    reviewed: 2027-01-01
   interface-segregation-principle:
     term: Interface segregation principle
     definition: Clients should not depend on operations they do not use.
@@ -12683,6 +12741,7 @@ terms:
     source: book:AIG:17.3.2
     areas:
     - data
+    reviewed: 2027-01-01
   kubernetes-operator:
     term: 'Kubernetes operator'
     definition: 'Controller that manages an application or service through custom resources, encoding operational knowledge in code.'
@@ -13585,6 +13644,7 @@ terms:
     source: book:AIG:3.2.1
     areas:
     - governance-compliance
+    reviewed: 2027-01-01
   maturity-models:
     term: Maturity Models
     definition: A data management maturity model describes stages of capability in governance and data management,
@@ -14182,6 +14242,7 @@ terms:
         risks.'
     not_confused_with:
     - system-card
+    reviewed: 2027-01-01
   model-catalogue:
     term: Model catalogue
     definition: The list of approved models with versions, data classes, conditions and recommendations.
@@ -14189,6 +14250,7 @@ terms:
     areas:
     - architecture
     - ai
+    reviewed: 2027-01-01
   model-context-protocol-mcp:
     term: Model Context Protocol (MCP)
     definition: An open protocol that connects AI applications with tools and data sources.
@@ -14200,6 +14262,7 @@ terms:
     book_definitions:
       SA: 'Model Context Protocol: an open protocol connecting AI host applications to servers that expose tools,
         resources and prompts.'
+    reviewed: 2027-01-01
   model-extraction:
     term: Model extraction
     definition: Reconstructing the abilities or decision rules of a model from its answers, often by training
@@ -14591,6 +14654,7 @@ terms:
     - governance-compliance
     book_definitions:
       DIR: An event that could have become an incident but did not, recorded for learning.
+    reviewed: 2027-01-01
   neighbouring-disciplines:
     term: Neighbouring Disciplines
     definition: 'Neighbouring disciplines are functions that govern aspects of data under their own mandates:
@@ -14688,6 +14752,7 @@ terms:
       DG: National Institute of Standards and Technology
       SA: 'National Institute of Standards and Technology: the US body whose frameworks and special publications
         the book cites.'
+    reviewed: 2027-01-01
   noisy-neighbor:
     term: Noisy neighbor
     definition: A tenant whose workload degrades the service other tenants receive from shared resources.
@@ -14803,6 +14868,7 @@ terms:
     source: book:AIG:21.2.2
     areas:
     - governance-compliance
+    reviewed: 2027-01-01
   oais-acronym:
     term: OAIS
     definition: Open Archival Information System
@@ -14905,6 +14971,7 @@ terms:
     areas:
     - governance-compliance
     full_name: Organisation for Economic Co-operation and Development
+    reviewed: 2027-01-01
   off-switch:
     term: Off switch
     definition: The tested ability of named roles to stop a system or an agent immediately.
@@ -14912,6 +14979,7 @@ terms:
     areas:
     - security
     - ai
+    reviewed: 2027-01-01
   offline-and-online-evaluation:
     term: Offline and online evaluation
     definition: Tests of a version with collected cases before use, and assessment with real cases during
@@ -15279,6 +15347,7 @@ terms:
         and guides.'
       SA: 'Open Worldwide Application Security Project: the community that publishes the Top 10, ASVS, WSTG
         and related guidance.'
+    reviewed: 2027-01-01
   owner-self-assessment:
     term: Owner Self-Assessment
     definition: Owner self-assessment is a periodic review by data owners of the controls over their data
@@ -15668,6 +15737,7 @@ terms:
     areas:
     - ai
     - data
+    reviewed: 2027-01-01
   persistence:
     term: Persistence
     definition: Mechanisms an adversary uses to keep access across reboots and credential changes.
@@ -15876,6 +15946,7 @@ terms:
     areas:
     - ai
     - governance-compliance
+    reviewed: 2027-01-01
   platform-as-a-product:
     term: Platform as a product
     definition: Running a platform with identified users, a value proposition, a needs-based roadmap and
@@ -16092,6 +16163,7 @@ terms:
     - cloud-infrastructure
     book_definitions:
       SA: The degree to which a solution can move between providers or platforms without redesign.
+    reviewed: 2027-01-01
   portfolio-review:
     term: Portfolio Review
     definition: A storage portfolio review is a periodic assessment of platforms, tiers, costs, copies and
@@ -16121,6 +16193,7 @@ terms:
     areas:
     - ai
     - governance-compliance
+    reviewed: 2027-01-01
   post-quantum-algorithms:
     term: ML-KEM, ML-DSA, SLH-DSA
     definition: The post-quantum key encapsulation and signature algorithms standardized in FIPS 203, 204
@@ -16210,6 +16283,7 @@ terms:
     source: book:AIG:1.2.3
     areas:
     - ai
+    reviewed: 2027-01-01
   prefix-caching:
     term: Prefix caching
     definition: Reuse of the processed beginning of an input, so that it does not have to be read again.
@@ -16253,6 +16327,7 @@ terms:
     areas:
     - security
     - ai
+    reviewed: 2027-01-01
   principle:
     term: Principle
     definition: A durable preference for making decisions that applies across many cases without prescribing
@@ -16569,6 +16644,7 @@ terms:
     source: book:AIG:1.3.2
     areas:
     - ai
+    reviewed: 2027-01-01
   profiling:
     term: Profiling
     definition: Measuring where a running program spends time or allocates memory, by sampling or instrumentation.
@@ -16614,6 +16690,7 @@ terms:
     areas:
     - ai
     - governance-compliance
+    reviewed: 2027-01-01
   projection:
     term: Projection
     definition: A process that builds a read model from a stream of events.
@@ -16914,6 +16991,7 @@ terms:
     areas:
     - ai
     - governance-compliance
+    reviewed: 2027-01-01
   purple-team:
     term: Purple team
     definition: A joint exercise in which attackers and defenders work together to test and improve detection
@@ -16983,6 +17061,7 @@ terms:
     areas:
     - governance-compliance
     full_name: Quality management system
+    reviewed: 2027-01-01
   quality-dashboards:
     term: Quality Dashboards
     definition: A quality dashboard shows quality scores, trends and open issues to the people responsible
@@ -17226,6 +17305,7 @@ terms:
     areas:
     - ai
     - governance-compliance
+    reviewed: 2027-01-01
   re-identification:
     term: Re-identification
     definition: Re-identification is the process of linking de-identified data back to the people it describes.
@@ -17761,6 +17841,7 @@ terms:
     areas:
     - ai
     - governance-compliance
+    reviewed: 2027-01-01
   rehost:
     term: Rehost
     definition: Moving an application to new infrastructure without changing it.
@@ -17908,6 +17989,7 @@ terms:
     source: book:AIG:23.3.1
     areas:
     - governance-compliance
+    reviewed: 2027-01-01
   repatriation:
     term: Repatriation
     definition: Moving a workload from a public cloud to owned, colocated or dedicated infrastructure.
@@ -18395,6 +18477,7 @@ terms:
     source: book:AIG:13.1.5
     areas:
     - governance-compliance
+    reviewed: 2027-01-01
   risk-theme:
     term: Risk theme
     definition: A group of related evaluation risks stated against the business driver they endanger.
@@ -18982,6 +19065,7 @@ terms:
     source: book:AIG:1.4.4
     areas:
     - architecture
+    reviewed: 2027-01-01
   search-engine:
     term: Search engine
     definition: A store that indexes text for relevance-ranked search.
@@ -19574,6 +19658,7 @@ terms:
     - security
     - ai
     - governance-compliance
+    reviewed: 2027-01-01
   shadow-it:
     term: Shadow IT
     definition: Technology acquired or built without the knowledge or approval of the IT function.
@@ -20442,6 +20527,7 @@ terms:
     source: book:AIG:6.3.1
     areas:
     - governance-compliance
+    reviewed: 2027-01-01
   stage-of-adoption:
     term: Stage of adoption
     definition: One of four stages, from assistants for individuals to parallel and scheduled agents.
@@ -20598,6 +20684,7 @@ terms:
     source: book:AIG:5.5.3
     areas:
     - governance-compliance
+    reviewed: 2027-01-01
   stop-switch:
     term: Stop switch
     definition: A means outside a system to end its activity or a part of it immediately.
@@ -21523,6 +21610,7 @@ terms:
     - governance-compliance
     book_definitions:
       SA: A model that separates control owners in delivery, oversight functions and independent internal audit.
+    reviewed: 2027-01-01
   threshold:
     term: Threshold
     definition: The value from which a result is used, shown to a person, rejected or assigned to a class.
@@ -21657,6 +21745,7 @@ terms:
       EA: The Open Group's enterprise architecture framework, comprising the ADM, content and capability guidance.
       SA: 'The Open Group Architecture Framework: an enterprise architecture standard with concepts, governance
         guidance and the ADM.'
+    reviewed: 2027-01-01
   toil:
     term: 'Toil'
     definition: 'Manual, repetitive, automatable work that grows with the size of the estate and adds no lasting value.'
@@ -21675,6 +21764,7 @@ terms:
       AIS: The unit of text that a model reads and writes and for which a provider charges.
     not_confused_with:
     - context-window
+    reviewed: 2027-01-01
   token-exchange:
     term: Token exchange
     definition: An OAuth flow in which a service exchanges a token for another restricted to a new audience
@@ -21954,6 +22044,7 @@ terms:
     - architecture
     book_definitions:
       EA: A stable, valuable intermediate state between baseline and target architectures.
+    reviewed: 2027-01-01
   transparency:
     term: Transparency
     definition: Transparency is the provision of clear, accessible information about how data is collected,
@@ -21978,6 +22069,7 @@ terms:
     - governance-compliance
     book_definitions:
       SSD: The initial assessment of a finding to confirm validity, applicability and class.
+    reviewed: 2027-01-01
   triage-questions:
     term: Triage Questions
     definition: Triage questions are short screening questions that decide which data proposals need a full
@@ -22077,6 +22169,7 @@ terms:
     areas:
     - architecture
     - security
+    reviewed: 2027-01-01
   trusted-build-template:
     term: Trusted build template
     definition: A reusable, platform-owned pipeline definition that builds, signs and attests artefacts.
@@ -22377,6 +22470,7 @@ terms:
     areas:
     - ai
     - governance-compliance
+    reviewed: 2027-01-01
   value-object:
     term: Value object
     definition: An immutable domain object defined only by its attributes.
@@ -22722,6 +22816,7 @@ terms:
     source: book:AIG:16.4.3
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   warm-standby:
     term: 'Warm standby'
     definition: 'A recovery topology that runs a smaller, working copy of a solution in the recovery region, scaled up at failover.'
@@ -23169,6 +23264,7 @@ terms:
     areas:
     - architecture
     - ai
+    reviewed: 2027-01-01
   ztna-acronym:
     term: ZTNA
     definition: Zero trust network access
