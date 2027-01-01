@@ -8378,6 +8378,14 @@ sources:
     year: 2011
     title: The WebSocket Protocol
     label: RFC 6455
+  rfc-6585:
+    kind: standard
+    citation: 'Nottingham, M. and Fielding, R. *RFC 6585: Additional HTTP Status Codes*. IETF, April 2012.'
+    label: 'RFC 6585'
+    year: 2012
+    title: 'RFC 6585: Additional HTTP Status Codes'
+    url: https://www.rfc-editor.org/rfc/rfc6585
+    reviewed: 2027-01-01
   rfc-6598:
     kind: standard
     citation: 'Weil, J. et al. *IANA-Reserved IPv4 Prefix for Shared Address Space*. RFC 6598. IETF, 2012.'
