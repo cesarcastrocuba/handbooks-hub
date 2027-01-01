@@ -5802,6 +5802,7 @@ sources:
       Security Hub, Security Lake, IAM Identity Center), Google Cloud (Cloud Audit Logs, Security Command
       Center, Google Security Operations and its SOAR, YARA-L), Microsoft (Activity log, Microsoft Entra
       logs, Microsoft Defender for Cloud, Microsoft Defender XDR, Microsoft Sentinel, KQL).'
+    reviewed: 2027-01-01
   market-cloud-providers-sa:
     kind: documentation
     citation: Amazon Web Services, Google Cloud, Microsoft Azure and Oracle Cloud Infrastructure. Product
@@ -5811,6 +5812,7 @@ sources:
     citation: 'Cloud Native Computing Foundation and open-source projects: Argo CD, cdxgen, Checkov, CodeQL,
       Conftest, Dependabot, Flux, Gatekeeper, Gitleaks, Grype, KICS, Kyverno, Open Policy Agent, OSV-Scanner,
       OWASP Dependency-Check, Renovate, Semgrep, SonarQube, Syft, Tekton, Trivy, TruffleHog.'
+    reviewed: 2027-01-01
   market-cncf-projects-sa:
     kind: documentation
     citation: 'Cloud Native Computing Foundation projects: Argo CD, Backstage, containerd, CRI-O, Crossplane,
@@ -5824,6 +5826,7 @@ sources:
     citation: 'Hosting and delivery platforms, from their documentation: Atlassian Bitbucket, Azure DevOps
       (Azure Pipelines and Azure Repos), Buildkite, CircleCI, GitHub (Actions, Advanced Security, Copilot,
       secret scanning), GitLab, Jenkins.'
+    reviewed: 2027-01-01
   market-ea-vendors:
     kind: documentation
     citation: 'Vendors and projects, from their documentation: Archi, Ardoq, Avolution ABACUS, Bizzdesign
@@ -5867,6 +5870,7 @@ sources:
     citation: 'Open-source projects: Autopsy and The Sleuth Kit, ClickHouse, Fluent Bit, GRR, MemProcFS,
       OCSF, OpenSearch, OpenTelemetry Collector, Plaso, Shuffle, Sigma (SigmaHQ), Snort, Suricata, Timesketch,
       Vector, Velociraptor, Volatility 3, Wazuh, YARA and YARA-X, Zeek.'
+    reviewed: 2027-01-01
   market-open-source-sa:
     kind: documentation
     citation: 'Open-source projects, from their repositories: C4-PlantUML, Ceph, Cloud Hypervisor, D2,
@@ -5893,17 +5897,19 @@ sources:
     kind: documentation
     citation: 'Security vendors, from their product documentation: Cellebrite, Cribl (Stream, Lake), CrowdStrike
       (Falcon, Next-Gen SIEM), Databricks, Elastic (Elastic Security, ES|QL, EQL), Kroll (KAPE), Magnet
-      Forensics (AXIOM, GrayKey), MSAB (XRY), OpenText (EnCase Forensic), Palo Alto Networks (Cortex XDR,
+      Forensics (Axiom, Graykey), MSAB (XRY), OpenText (OpenText Forensic, formerly EnCase), Palo Alto Networks (Cortex XDR,
       Cortex XSOAR), SentinelOne (Singularity), Snowflake, Splunk (Enterprise Security, SOAR, SPL), Sumo
-      Logic, Tines, Torq, Trend Micro (Vision One), X-Ways Forensics.'
+      Logic, Tines, Torq, TrendAI (Vision One), X-Ways Forensics.'
+    reviewed: 2027-01-01
   market-specification-languages-sw:
     kind: documentation
     citation: 'Specification languages: Smithy, TypeSpec.'
   market-ssd-vendors:
     kind: documentation
     citation: 'Vendors, from their product documentation: Anthropic (Claude Code), Black Duck, Checkmarx,
-      Cognition (Devin), Cursor, GitGuardian, Google (Gemini CLI, Jules), HashiCorp Sentinel, JetBrains,
-      Mend, OpenAI (Codex CLI), Snyk, Sonatype, Veracode, Windsurf.'
+      Cognition (Devin, Devin Desktop), Cursor, GitGuardian, Google (Gemini CLI, Jules), HashiCorp Sentinel, JetBrains,
+      Mend, OpenAI (Codex CLI), Snyk, Sonatype, Veracode.'
+    reviewed: 2027-01-01
   market-tracking-tools-sw:
     kind: documentation
     citation: 'Tracking tools: Azure Boards, GitHub Issues and Projects, GitLab, Jira, Linear, OpenProject,
