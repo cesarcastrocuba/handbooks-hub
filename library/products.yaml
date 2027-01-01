@@ -594,6 +594,7 @@ products:
     category: lightweight-kubernetes-for-the-edge
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   kepler:
     name: Kepler
     url: https://sustainable-computing.io/
@@ -1042,6 +1043,7 @@ products:
     category: kubernetes-fleet
     licence: 'Apache-2.0; commercial support'
     status: active
+    reviewed: 2027-01-01
   amazon-eks:
     name: 'Amazon EKS'
     url: https://aws.amazon.com/eks/
@@ -1078,6 +1080,7 @@ products:
     category: kubernetes-distribution
     licence: 'commercial subscription'
     status: active
+    reviewed: 2027-01-01
   rke2:
     name: RKE2
     url: https://docs.rke2.io/
@@ -1086,6 +1089,7 @@ products:
     status: active
     aliases:
     - SUSE Rancher Kubernetes Engine
+    reviewed: 2027-01-01
   longhorn:
     name: 'Longhorn'
     url: https://longhorn.io/
@@ -4775,6 +4779,7 @@ products:
     category: application-platforms
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   kubevela:
     name: KubeVela
     url: https://kubevela.io/
@@ -4923,6 +4928,7 @@ products:
     category: kubernetes-fleet
     licence: proprietary
     status: active
+    reviewed: 2026-12-24
   roadie:
     name: Roadie
     url: https://roadie.io/
@@ -4950,6 +4956,7 @@ products:
     category: container-platforms
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   splunk-observability-cloud:
     name: Splunk Observability Cloud
     url: https://www.splunk.com/en_us/products/observability-cloud.html
