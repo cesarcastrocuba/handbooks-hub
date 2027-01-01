@@ -35,3 +35,8 @@ Books that cite these records pick up the changes at their next `library lock` a
 
 - `library.record_problems(load_hub("library"))`: no problems (HandbookForge branch feat/book-figure-types, Python 3.14).
 - `make check`: see the pull request.
+- PHP2Shell: the record `watchtowr-2026-php2shell-php-remote` credited watchTowr with an article that
+  could not be found. The facts the books cite (leak, release brought forward to 21 October 2026,
+  attacks on the day) come from James Walker's TechTarget report of 22 October 2026, added as
+  `walker-2026-php2shell-disclosure-unravels` (checked at origin 2027-01-01); the old record is
+  marked superseded by it. DIR still cites the old key and gets a warning until its next edition.

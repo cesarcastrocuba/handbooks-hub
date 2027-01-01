@@ -9873,11 +9873,22 @@ sources:
       *IEEE Computer*, 2022.
     year: 2022
     title: Software-Engineering Design Patterns for Machine Learning Applications
+  walker-2026-php2shell-disclosure-unravels:
+    kind: article
+    citation: 'Walker, James. "PHP2Shell disclosure unravels after leaks forced early patch drop". TechTarget,
+      22 October 2026.'
+    year: 2026
+    title: PHP2Shell disclosure unravels after leaks forced early patch drop
+    url: https://www.techtarget.com/cybersecurity/news/366652613/PHP2Shell-disclosure-unravels-after-leaks-forced-early-patch-drop
+    accessed: 2027-01-01
+    reviewed: 2027-01-01
   watchtowr-2026-php2shell-php-remote:
     kind: article
     citation: 'watchTowr. "PHP2Shell: PHP Remote Code Execution (CVE-2026-109618)". 2026.'
     year: 2026
     title: 'PHP2Shell: PHP Remote Code Execution (CVE-2026-109618)'
+    status: superseded
+    superseded_by: walker-2026-php2shell-disclosure-unravels
   weaviate-documentation:
     kind: documentation
     citation: Weaviate. *Documentation*. docs.weaviate.io.
