@@ -156,6 +156,7 @@ sources:
     citation: Aim Security. "EchoLeak" (CVE-2025-32711). June 2025.
     year: 2025
     title: EchoLeak
+    reviewed: 2027-01-01
   airbyte-airbyte-documentation:
     kind: documentation
     citation: Airbyte. *Airbyte Documentation*. docs.airbyte.com.
@@ -226,10 +227,12 @@ sources:
     - Generative AI Lens
   amazon-web-services-2025-security-bulletin-aws:
     kind: article
-    citation: 'Amazon Web Services. "Security Bulletin AWS-2025-015: Amazon Q Developer for VS Code Extension"
-      (CVE-2025-8217). 23 July 2025.'
+    citation: 'Amazon Web Services. "Security Update for Amazon Q Developer Extension for Visual Studio Code
+      (Version #1.84)". Security bulletin AWS-2025-015 (CVE-2025-8217), 23 July 2025.'
     year: 2025
-    title: 'Security Bulletin AWS-2025-015: Amazon Q Developer for VS Code Extension'
+    title: Security Update for Amazon Q Developer Extension for Visual Studio Code (Version #1.84)
+    reviewed: 2027-01-01
+    url: https://aws.amazon.com/security/security-bulletins/AWS-2025-015/
   amazon-web-services-2026-aws-agent-registry:
     kind: article
     citation: 'Amazon Web Services. "AWS Agent Registry: Discover and manage agents, tools, and resources".
@@ -449,6 +452,8 @@ sources:
     citation: Anthropic. "Disrupting an AI-Orchestrated Cyber Espionage Campaign". 13 November 2025.
     year: 2025
     title: Disrupting an AI-Orchestrated Cyber Espionage Campaign
+    reviewed: 2027-01-01
+    url: https://www.anthropic.com/news/disrupting-AI-espionage
   anthropic-2025-effective-context-engineering:
     kind: article
     citation: Anthropic. "Effective Context Engineering for AI Agents". 2025.
@@ -857,6 +862,8 @@ sources:
       *ICSE*, 2013.
     year: 2013
     title: Expectations, Outcomes, and Challenges of Modern Code Review
+    reviewed: 2027-01-01
+    url: https://doi.org/10.1109/ICSE.2013.6606617
   bailis-2013-highly-available-transactions:
     kind: article
     citation: 'Bailis, P. et al. "Highly Available Transactions: Virtues and Limitations". *PVLDB*, 2013.'
@@ -880,6 +887,8 @@ sources:
       27 August 2025, updated 29 August 2025.'
     year: 2025
     title: 's1ngularity: Supply Chain Attack Leaks Secrets on GitHub'
+    reviewed: 2027-01-01
+    url: https://www.wiz.io/blog/s1ngularity-supply-chain-attack
   barbacci-2003-quality-attribute-workshops:
     kind: web
     citation: Barbacci, M. et al. *Quality Attribute Workshops (QAWs), Third Edition*. Technical Report
@@ -1070,6 +1079,8 @@ sources:
     citation: Bianco, D. J. "The Pyramid of Pain". Blog post, 2013.
     year: 2013
     title: The Pyramid of Pain
+    reviewed: 2027-01-01
+    url: https://detect-respond.blogspot.com/2013/03/the-pyramid-of-pain.html
   bigeye-documentation:
     kind: documentation
     citation: Bigeye. *Documentation*. docs.bigeye.com.
@@ -1084,6 +1095,8 @@ sources:
       Companies". 2021.'
     year: 2021
     title: 'Dependency Confusion: How I Hacked Into Apple, Microsoft and Dozens of Other Companies'
+    reviewed: 2027-01-01
+    url: https://medium.com/@alex.birsan/dependency-confusion-4a5d60fec610
   bitol-odcs-odps:
     kind: standard
     citation: Bitol project, Linux Foundation AI and Data. Open Data Contract Standard and Open Data Product
@@ -6689,6 +6702,8 @@ sources:
       *ACM Conference on Computer and Communications Security*, 2022.'
     year: 2022
     title: 'Sigstore: Software Signing for Everybody'
+    reviewed: 2027-01-01
+    url: https://par.nsf.gov/biblio/10470793
   nftables-wiki:
     kind: web
     citation: 'Netfilter project. *nftables wiki*. Consulted December 2026.'
@@ -7907,6 +7922,8 @@ sources:
       Factors*, 39(2), 1997.'
     year: 1997
     title: 'Humans and Automation: Use, Misuse, Disuse, Abuse'
+    reviewed: 2027-01-01
+    url: https://doi.org/10.1518/001872097778543886
   parasuraman-2000-model-types-levels:
     kind: article
     citation: Parasuraman, R., Sheridan, T. B. and Wickens, C. D. "A Model for Types and Levels of Human
@@ -8030,6 +8047,8 @@ sources:
       Contributions". *IEEE Symposium on Security and Privacy*, 2022.
     year: 2022
     title: Asleep at the Keyboard? Assessing the Security of GitHub Copilot's Code Contributions
+    reviewed: 2027-01-01
+    url: https://arxiv.org/abs/2108.09293
   pelkonen-2015-gorilla-fast-scalable:
     kind: article
     citation: 'Pelkonen, T. et al. "Gorilla: A Fast, Scalable, In-Memory Time Series Database". *PVLDB*,
@@ -8081,6 +8100,8 @@ sources:
     citation: Perry, N. et al. "Do Users Write More Insecure Code with AI Assistants?". *ACM CCS*, 2023.
     year: 2023
     title: Do Users Write More Insecure Code with AI Assistants?
+    reviewed: 2027-01-01
+    url: https://arxiv.org/abs/2211.03622
   petrov-2019-database-internals:
     kind: web
     citation: Petrov, A. *Database Internals*. O’Reilly, 2019.
@@ -9799,6 +9820,8 @@ sources:
       Bytes". *USENIX Security Symposium*, 2019.'
     year: 2019
     title: 'in-toto: Providing Farm-to-Table Guarantees for Bits and Bytes'
+    reviewed: 2027-01-01
+    url: https://www.usenix.org/conference/usenixsecurity19/presentation/torres-arias
   tpc-benchmarks:
     kind: standard
     citation: Transaction Processing Performance Council. TPC Benchmarks. tpc.org.
