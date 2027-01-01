@@ -1245,12 +1245,13 @@ sources:
     title: Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence
   bsimm16:
     kind: framework
-    citation: Black Duck. *Building Security In Maturity Model (BSIMM16)*. 2025.
-    year: 2025
+    citation: Black Duck. *Building Security In Maturity Model (BSIMM16)*. February 2026.
+    year: 2026
     title: Building Security In Maturity Model (BSIMM16)
     label: BSIMM
     aliases:
     - BSIMM16
+    reviewed: 2027-01-01
   bu-inca-2021-trust-or-think:
     kind: article
     citation: 'Buçinca, Z., Malaya, M. B. and Gajos, K. Z. "To Trust or to Think: Cognitive Forcing Functions
@@ -1987,6 +1988,7 @@ sources:
     year: 2022
     title: Common Security Advisory Framework (CSAF) Version 2.0
     label: CSAF
+    reviewed: 2027-01-01
   ctad-2023-cncf-platforms-white:
     kind: web
     citation: CNCF TAG App Delivery. *CNCF Platforms White Paper*. Cloud Native Computing Foundation,
@@ -2050,6 +2052,18 @@ sources:
     year: 2025
     title: CWE Top 25 Most Dangerous Software Weaknesses
     label: CWE Top 25
+    status: superseded
+    superseded_by: cwe-top-25-2026
+    reviewed: 2027-01-01
+  cwe-top-25-2026:
+    kind: guideline
+    citation: MITRE. *2026 CWE Top 25 Most Dangerous Software Weaknesses*. MITRE, December 2026.
+    year: 2026
+    title: 2026 CWE Top 25 Most Dangerous Software Weaknesses
+    label: CWE Top 25
+    url: https://cwe.mitre.org/top25/archive/2026/2026_cwe_top25.html
+    accessed: 2027-01-01
+    reviewed: 2027-01-01
   cyclonedx-machine-learning-bill:
     kind: specification
     citation: CycloneDX. *Machine Learning Bill of Materials (ML-BOM)*. CycloneDX specification, version
@@ -2443,13 +2457,14 @@ sources:
     - Dataspace Protocol
   ecma-424:
     kind: standard
-    citation: 'Ecma International. *ECMA-424: CycloneDX Bill of Materials Specification*. 1st edition,
-      2024.'
-    year: 2024
+    citation: 'Ecma International. *ECMA-424: CycloneDX Bill of Materials Specification*. 2nd edition
+      (CycloneDX 1.7), December 2025.'
+    year: 2025
     title: 'ECMA-424: CycloneDX Bill of Materials Specification'
     label: ECMA-424
     aliases:
     - CycloneDX
+    reviewed: 2027-01-01
   edge-2024-local-global-graph:
     kind: article
     citation: 'Edge, D. et al. "From Local to Global: A Graph RAG Approach to Query-Focused Summarization".
@@ -4317,6 +4332,7 @@ sources:
     edition: '2022'
     year: 2022
     title: Security and Resilience — Crisis Management — Guidelines
+    reviewed: 2027-01-01
   iso-31000:
     kind: standard
     citation: ISO 31000:2018. *Risk Management — Guidelines*.
@@ -4594,6 +4610,7 @@ sources:
     title: 'ISO/IEC 27035-1:2023 Information technology — Information security incident management — Part
       1: Principles and process'
     label: ISO/IEC 27035-1
+    reviewed: 2026-12-31
   iso-iec-27035-2:
     kind: standard
     citation: 'International Organization for Standardization. *ISO/IEC 27035-2:2023 Information technology
@@ -4603,6 +4620,7 @@ sources:
     title: 'ISO/IEC 27035-2:2023 Information technology — Information security incident management — Part
       2: Guidelines to plan and prepare for incident response'
     label: ISO/IEC 27035-2
+    reviewed: 2027-01-01
   iso-iec-27036-series:
     kind: standard
     citation: ISO/IEC 27036 series. *Cybersecurity — Supplier Relationships*.
@@ -4620,6 +4638,7 @@ sources:
     year: 2012
     title: Information technology — Security techniques — Guidelines for identification, collection, acquisition
       and preservation of digital evidence
+    reviewed: 2027-01-01
   iso-iec-27040:
     kind: standard
     citation: ISO/IEC 27040:2024. *Information technology — Security techniques — Storage security*. ISO,
@@ -4636,6 +4655,7 @@ sources:
     edition: '2015'
     year: 2015
     title: Guidance on assuring suitability and adequacy of incident investigative method
+    reviewed: 2027-01-01
   iso-iec-27042:
     kind: standard
     citation: ISO/IEC 27042:2015. *Guidelines for the analysis and interpretation of digital evidence*.
@@ -4643,6 +4663,7 @@ sources:
     edition: '2015'
     year: 2015
     title: Guidelines for the analysis and interpretation of digital evidence
+    reviewed: 2027-01-01
   iso-iec-27043:
     kind: standard
     citation: ISO/IEC 27043:2015. *Incident investigation principles and processes*.
@@ -4650,6 +4671,7 @@ sources:
     edition: '2015'
     year: 2015
     title: Incident investigation principles and processes
+    reviewed: 2026-12-30
   iso-iec-27701:
     kind: standard
     citation: ISO/IEC 27701:2025. *Privacy Information Management Systems — Requirements and Guidance*.
@@ -4667,6 +4689,7 @@ sources:
     edition: '2018'
     year: 2018
     title: Information technology — Security techniques — Vulnerability disclosure
+    reviewed: 2027-01-01
   iso-iec-30111:
     kind: standard
     citation: ISO/IEC 30111:2019. *Information technology — Security techniques — Vulnerability handling
@@ -4675,6 +4698,7 @@ sources:
     edition: '2019'
     year: 2019
     title: Information technology — Security techniques — Vulnerability handling processes
+    reviewed: 2027-01-01
   iso-iec-30134-2:
     kind: standard
     citation: 'ISO/IEC 30134-2:2016. *Information Technology — Data Centres — Key Performance Indicators — Part 2: Power Usage Effectiveness (PUE)*.'
@@ -6603,6 +6627,7 @@ sources:
     aliases:
     - SSDF
     - NIST SP 800-218
+    reviewed: 2026-12-18
   nist-2023-artificial-intelligence-risk:
     kind: framework
     citation: National Institute of Standards and Technology. *Artificial Intelligence Risk Management
@@ -6643,6 +6668,7 @@ sources:
     label: NIST SP 800-218A
     aliases:
     - SP 800-218A
+    reviewed: 2026-12-18
   nist-2025-cybersecurity-framework-profile:
     kind: report
     citation: National Institute of Standards and Technology. *Cybersecurity Framework Profile for Artificial
@@ -6927,6 +6953,7 @@ sources:
     label: SSDF 1.2
     aliases:
     - SSDF Version 1.2
+    reviewed: 2026-12-18
   nist-sp-800-30r1:
     kind: guideline
     citation: Joint Task Force Transformation Initiative. *Guide for Conducting Risk Assessments*. NIST
@@ -7090,6 +7117,7 @@ sources:
     label: NIST SP 800-92
     aliases:
     - SP 800-92
+    reviewed: 2026-12-24
   nist-sp-800-92r1:
     kind: guideline
     citation: Scarfone, K. and Souppaya, M. *Cybersecurity Log Management Planning Guide*. NIST SP 800-92
@@ -7099,6 +7127,7 @@ sources:
     label: NIST SP 800-92r1
     aliases:
     - SP 800-92 Revision 1
+    reviewed: 2026-12-24
   nistir-8397:
     kind: guideline
     citation: Black, P. E., Guttman, B. and Okun, V. *Guidelines on Minimum Standards for Developer Verification
@@ -7543,6 +7572,7 @@ sources:
     year: 2026
     title: OWASP Agentic Skills Top 10
     label: OWASP Agentic Skills Top 10
+    reviewed: 2027-01-01
   owasp-api-security-top-10-2023:
     kind: guideline
     citation: OWASP Foundation. *OWASP API Security Top 10 2023*. OWASP, 2023.
@@ -7658,6 +7688,7 @@ sources:
     label: OWASP Web Security Testing Guide
     aliases:
     - WSTG
+    reviewed: 2026-10-27
   ozkaya-2020-what-is-really:
     kind: article
     citation: Ozkaya, I. "What Is Really Different in Engineering AI-Enabled Systems?". *IEEE Software*,
@@ -8495,6 +8526,7 @@ sources:
     year: 2020
     title: JSON Web Token Best Current Practices
     label: RFC 8725
+    reviewed: 2026-12-31
   rfc-8878:
     kind: standard
     citation: Collet, Y. and Kucherawy, M. *Zstandard Compression and the 'application/zstd' Media Type*.
