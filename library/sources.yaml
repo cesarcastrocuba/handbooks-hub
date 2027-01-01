@@ -2415,6 +2415,7 @@ sources:
     citation: DORA. *Accelerate State of DevOps Report*. Google Cloud, 2024.
     year: 2024
     title: Accelerate State of DevOps Report
+    reviewed: 2027-01-01
   dora-2025-dora-ai-capabilities:
     kind: report
     citation: DORA. *DORA AI Capabilities Model*. Google Cloud, 2025.
@@ -5804,6 +5805,7 @@ sources:
     citation: Mandiant. *M-Trends 2026*. Google Cloud, 2026.
     year: 2026
     title: M-Trends 2026
+    reviewed: 2027-01-01
   manning-2008-introduction-information-retrieval:
     kind: book
     citation: Manning, C. D., Raghavan, P. and Schütze, H. *Introduction to Information Retrieval*. Cambridge
@@ -6916,6 +6918,7 @@ sources:
     label: NIST SP 800-167
     aliases:
     - SP 800-167
+    reviewed: 2027-01-01
   nist-sp-800-175b-r1:
     kind: standard
     citation: 'NIST. *Guideline for Using Cryptographic Standards in the Federal Government: Cryptographic
@@ -7383,6 +7386,18 @@ sources:
     year: 2021
     title: Improving the Federal Government's Investigative and Remediation Capabilities Related to Cybersecurity
       Incidents
+    status: superseded
+    superseded_by: omb-m-26-14
+    reviewed: 2027-01-01
+  omb-m-26-14:
+    kind: web
+    citation: Office of Management and Budget. *Ensuring Effective and Efficient Agency Logging and Network Visibility
+      to Defend Against Evolving Cyber Threats*. Memorandum M-26-14, May 2026.
+    year: 2026
+    title: Ensuring Effective and Efficient Agency Logging and Network Visibility to Defend Against Evolving Cyber
+      Threats
+    url: https://www.whitehouse.gov/wp-content/uploads/2026/05/M-26-14-Ensuring-Effective-and-Efficient-Agency-Logging-and-Network-Visibility-to-Defend-Against-Evolving-Cyber-Threats.pdf
+    reviewed: 2027-01-01
   omg-arts-retail-standards:
     kind: standard
     citation: Object Management Group. *ARTS* retail standards.
