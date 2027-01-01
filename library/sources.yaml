@@ -6385,11 +6385,13 @@ sources:
     label: MITRE D3FEND
     aliases:
     - D3FEND
+    reviewed: 2027-01-01
   mitre-engage:
     kind: framework
     citation: MITRE. *MITRE Engage*. Current version.
     title: MITRE Engage
     label: MITRE Engage
+    reviewed: 2027-01-01
   mlcommons-2024-croissant:
     kind: standard
     citation: MLCommons. *Croissant Format Specification*, version 1.0. 2024.
@@ -8885,6 +8887,7 @@ sources:
     year: 2020
     title: Static Analysis Results Interchange Format (SARIF) Version 2.1.0
     label: SARIF
+    reviewed: 2027-01-01
   sato-2014-parallel-change:
     kind: article
     citation: Sato, D. "Parallel Change". martinfowler.com, 2014.
@@ -9249,6 +9252,7 @@ sources:
     label: SPDX 3.0
     aliases:
     - SPDX
+    reviewed: 2027-01-01
   specification-tools:
     kind: documentation
     citation: 'Specification tools, from their documentation: BMad Method, Kiro (Amazon Web Services),
@@ -9348,6 +9352,7 @@ sources:
     label: STIX 2.1
     aliases:
     - STIX
+    reviewed: 2027-01-01
   stonebraker-2005-c-store-column:
     kind: article
     citation: 'Stonebraker, M. et al. "C-Store: A Column-oriented DBMS". *VLDB*, 2005.'
@@ -9479,6 +9484,7 @@ sources:
     label: TAXII 2.1
     aliases:
     - TAXII
+    reviewed: 2027-01-01
   team-cymru-2026-tracking-cyberstrikeai-usage:
     kind: article
     citation: Team Cymru. "Tracking CyberStrikeAI Usage". 2 March 2026.
