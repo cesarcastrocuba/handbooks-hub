@@ -2082,7 +2082,7 @@ sources:
     citation: Dagster Labs. *Dagster Documentation*. docs.dagster.io.
     title: Dagster Documentation
   dahlquist-2022-principles-finance:
-    kind: web
+    kind: book
     citation: Dahlquist, J. and Knight, R. *Principles of Finance*. OpenStax, 2022.
     year: 2022
     title: Principles of Finance
@@ -2552,7 +2552,7 @@ sources:
     aliases:
     - Electronic Discovery Reference Model
   eitel-porter-2025-governing-machine-how:
-    kind: web
+    kind: book
     citation: 'Eitel-Porter, R., Dongha, P. and Vogel, M. *Governing the Machine: How to Navigate the
       Risks of AI and Unlock Its True Potential*. Bloomsbury, 2025.'
     year: 2025
@@ -3451,8 +3451,10 @@ sources:
     kind: documentation
     citation: 'Frontier safety policies, from the developers'' websites: Amazon Frontier Model Safety
       Framework, Anthropic Responsible Scaling Policy, Google DeepMind Frontier Safety Framework, Meta
-      Frontier AI Framework, Microsoft Frontier Governance Framework, OpenAI Preparedness Framework, xAI
-      Risk Management Framework.'
+      Superintelligence Scaling Framework, Microsoft Frontier Governance Framework, OpenAI Preparedness
+      Framework, xAI Frontier Artificial Intelligence Framework.'
+    url: https://metr.org/fsp
+    reviewed: 2027-01-01
   gama-2014-survey-concept-drift:
     kind: article
     citation: Gama, J. et al. "A Survey on Concept Drift Adaptation". *ACM Computing Surveys*, 46(4),
@@ -3966,7 +3968,7 @@ sources:
     title: The Software Architect Elevator
     reviewed: 2027-01-01
   hohpe-2024-platform-strategy-innovation:
-    kind: web
+    kind: book
     citation: 'Hohpe, G. *Platform Strategy: Innovation Through Harmonization*. Leanpub, 2024.'
     year: 2024
     title: 'Platform Strategy: Innovation Through Harmonization'
@@ -4071,7 +4073,7 @@ sources:
     year: 2010
     title: Continuous Delivery
   humlum-2025-still-waters-rapid:
-    kind: web
+    kind: report
     citation: 'Humlum, A. and Vestergaard, E. *Still Waters, Rapid Currents: Early Labor Market Transformation
       under Generative AI*. NBER Working Paper 33777, 2025.'
     year: 2025
@@ -4124,6 +4126,7 @@ sources:
     citation: IMDA and AI Verify Foundation. *Model AI Governance Framework for Generative AI*. 2024.
     year: 2024
     title: Model AI Governance Framework for Generative AI
+    reviewed: 2027-01-01
   ibryam-2019-kubernetes-patterns:
     kind: book
     citation: Ibryam, B. and Huß, R. *Kubernetes Patterns*. O’Reilly, 2019.
@@ -5758,6 +5761,7 @@ sources:
     citation: 'Model services and platforms, from their documentation: Amazon Bedrock, Anthropic API,
       Cohere, Gemini Enterprise Agent Platform and Google Gemini API, Hugging Face Hub, IBM watsonx.ai,
       Microsoft Foundry Models, Mistral AI, OpenAI API, Oracle Cloud Infrastructure Generative AI.'
+    reviewed: 2027-01-01
   ma-2026-demystifying-lifecycle-failures:
     kind: article
     citation: Ma, X. et al. "Demystifying the Lifecycle of Failures in Platform-Orchestrated Agentic Workflows".
@@ -6012,7 +6016,7 @@ sources:
     year: 2011
     title: 'The Clean Coder: A Code of Conduct for Professional Programmers'
   martin-2013-value-stream-mapping:
-    kind: web
+    kind: book
     citation: Martin, K. and Osterling, M. *Value Stream Mapping*. McGraw-Hill, 2013.
     year: 2013
     title: Value Stream Mapping
@@ -6444,6 +6448,7 @@ sources:
     kind: documentation
     citation: 'Model gateways, from their documentation: Cloudflare AI Gateway, Kong AI Gateway, LiteLLM,
       OpenRouter, Portkey Gateway, Vercel AI Gateway.'
+    reviewed: 2027-01-01
   model-interfaces:
     kind: documentation
     citation: 'Model interfaces, from their documentation: Anthropic Claude API, Google Gemini API, OpenAI
@@ -6455,7 +6460,7 @@ sources:
     year: 2023
     title: 'Auditing Large Language Models: A Three-Layered Approach'
   mollick-2024-co-intelligence-living:
-    kind: web
+    kind: book
     citation: 'Mollick, E. *Co-Intelligence: Living and Working with AI*. Portfolio, 2024.'
     year: 2024
     title: 'Co-Intelligence: Living and Working with AI'
@@ -7265,6 +7270,7 @@ sources:
     kind: framework
     citation: Object Management Group. *Business Motivation Model (BMM)*.
     title: Business Motivation Model (BMM)
+    reviewed: 2027-01-01
   object-management-group-business-process-model:
     kind: framework
     citation: Object Management Group. *Business Process Model and Notation (BPMN)*.
@@ -7274,6 +7280,7 @@ sources:
     kind: framework
     citation: Object Management Group. *Decision Model and Notation (DMN)*.
     title: Decision Model and Notation (DMN)
+    reviewed: 2027-01-01
   oci-image-spec:
     kind: standard
     citation: 'Open Container Initiative. *OCI Image Format Specification*, version 1.1. 2024.'
@@ -7416,6 +7423,7 @@ sources:
     kind: documentation
     citation: 'Open-weight model families, from their model cards and licences: Gemma (Google), gpt-oss
       (OpenAI), Llama (Meta), Mistral (Mistral AI), Qwen (Alibaba Cloud).'
+    reviewed: 2027-01-01
   openai-2026-separating-signal-noise:
     kind: article
     citation: OpenAI. "Separating Signal from Noise in Coding Evaluations". July 2026.
@@ -7692,6 +7700,7 @@ sources:
     label: OWASP AI Exchange
     aliases:
     - AI Exchange
+    reviewed: 2027-01-01
   owasp-masvs:
     kind: standard
     citation: OWASP Foundation. *Mobile Application Security Verification Standard (MASVS)*, MASVS-RESILIENCE.
@@ -8136,6 +8145,7 @@ sources:
       version. 2025.
     year: 2025
     title: EU Model Contractual Clauses for the Procurement of AI
+    reviewed: 2027-01-01
   pushkarna-2022-data-cards-purposeful:
     kind: article
     citation: 'Pushkarna, M., Zaldivar, A. and Kjartansson, O. "Data Cards: Purposeful and Transparent
@@ -8815,7 +8825,7 @@ sources:
     citation: RudderStack. *Reverse ETL*. rudderstack.com/docs.
     title: Reverse ETL
   rumelt-2011-good-strategy-bad:
-    kind: web
+    kind: book
     citation: 'Rumelt, R. *Good Strategy/Bad Strategy: The Difference and Why It Matters*. Crown Business,
       2011.'
     year: 2011
@@ -9766,13 +9776,15 @@ sources:
     title: Justice Department Announces Coordinated, Nationwide Actions to Combat North Korean Remote
       Information Technology Workers' Illicit Revenue Generation Schemes
   usec-2024-sec-charges-two:
-    kind: book
+    kind: web
+    url: https://www.sec.gov/newsroom/press-releases/2024-36
     citation: US Securities and Exchange Commission. *SEC Charges Two Investment Advisers with Making
       False and Misleading Statements about Their Use of Artificial Intelligence*. Press release 2024-36,
       March 2024.
     year: 2024
     title: SEC Charges Two Investment Advisers with Making False and Misleading Statements about Their
       Use of Artificial Intelligence
+    reviewed: 2027-01-01
   van-der-aalst-2016-process-mining:
     kind: book
     citation: 'van der Aalst, W. M. P. *Process Mining: Data Science in Action*, 2nd ed. Springer, 2016.'
@@ -10034,6 +10046,7 @@ sources:
     title: Building Enterprise AI Maturity
     aliases:
     - MIT CISR briefing of 2024
+    reviewed: 2027-01-01
   wenger-2002-cultivating-communities-practice:
     kind: book
     citation: Wenger, E., McDermott, R. and Snyder, W. M. *Cultivating Communities of Practice*. Harvard
@@ -10122,6 +10135,7 @@ sources:
     title: Grow Enterprise AI Maturity for Bottom-Line Impact
     aliases:
     - update in 2025
+    reviewed: 2027-01-01
   woods-2010-behind-human-error:
     kind: web
     citation: Woods, D. D., Dekker, S., Cook, R., Johannesen, L. and Sarter, N. *Behind Human Error*.
