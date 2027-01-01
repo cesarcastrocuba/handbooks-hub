@@ -801,6 +801,7 @@ sources:
     aliases:
     - 'AWS Cloud Adoption Framework'
     - 'AWS CAF'
+    reviewed: 2026-12-19
   aws-european-sovereign-cloud:
     kind: documentation
     citation: Amazon Web Services. *AWS European Sovereign Cloud* documentation.
@@ -815,6 +816,7 @@ sources:
     year: 2026
     title: 'AWS Well-Architected Framework'
     url: https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html
+    reviewed: 2026-12-26
   awsl-deequ:
     kind: web
     citation: Amazon Web Services Labs. *Deequ*. github.com/awslabs/deequ.
@@ -841,6 +843,7 @@ sources:
     year: 2026
     title: 'Azure Well-Architected Framework'
     url: https://learn.microsoft.com/azure/well-architected/
+    reviewed: 2027-01-01
   baai-bge-reranker-models:
     kind: web
     citation: BAAI. *BGE Reranker Models*. huggingface.co/BAAI.
@@ -3195,6 +3198,7 @@ sources:
     year: 2026
     title: 'FinOps Framework'
     url: https://www.finops.org/framework/
+    reviewed: 2027-01-01
   fips-140-3:
     kind: standard
     citation: National Institute of Standards and Technology. *Security Requirements for Cryptographic
@@ -3288,6 +3292,7 @@ sources:
     year: 2026
     title: 'FinOps Open Cost and Usage Specification (FOCUS)'
     url: https://focus.finops.org/
+    reviewed: 2027-01-01
   ford-2021-software-architecture-hard:
     kind: book
     citation: 'Ford, N., Richards, M., Sadalage, P. and Dehghani, Z. *Software Architecture: The Hard
@@ -3493,6 +3498,7 @@ sources:
     aliases:
     - 'GHG Protocol Corporate Standard'
     - 'GHG Protocol'
+    reviewed: 2027-01-01
   ghg-protocol-scope-2-guidance:
     kind: standard
     citation: 'Sotos, M. *GHG Protocol Scope 2 Guidance*. World Resources Institute, 2015.'
@@ -3562,6 +3568,7 @@ sources:
     url: https://cloud.google.com/adoption-framework
     aliases:
     - 'Google Cloud Adoption Framework'
+    reviewed: 2026-10-25
   google-cloud-agent-search-gemini:
     kind: documentation
     citation: Google Cloud. "Agent Search on Gemini Enterprise Agent Platform". cloud.google.com.
@@ -6206,6 +6213,7 @@ sources:
     url: https://learn.microsoft.com/azure/cloud-adoption-framework/
     aliases:
     - 'Microsoft Cloud Adoption Framework'
+    reviewed: 2027-01-01
   microsoft-durable-functions-overview:
     kind: web
     citation: Microsoft. *Durable Functions Overview*. Microsoft Learn.
@@ -7409,6 +7417,7 @@ sources:
     year: 2021
     title: 'GitOps Principles'
     url: https://opengitops.dev/
+    reviewed: 2027-01-01
   openid-connect-core:
     kind: standard
     citation: Sakimura, N., Bradley, J., Jones, M., de Medeiros, B. and Mortimore, C. *OpenID Connect Core 1.0
@@ -7502,6 +7511,7 @@ sources:
     url: https://opentelemetry.io/docs/specs/otel/
     aliases:
     - 'OpenTelemetry'
+    reviewed: 2027-01-01
   oracle-ai-vector-search:
     kind: documentation
     citation: Oracle. *AI Vector Search User's Guide*. docs.oracle.com.
@@ -9117,6 +9127,7 @@ sources:
     year: 2025
     title: 'Supply-chain Levels for Software Artifacts (SLSA) Specification'
     url: https://slsa.dev/spec/v1.2/
+    reviewed: 2027-01-01
   smart-2015-bdd-action:
     kind: book
     citation: Smart, J. F. *BDD in Action*. Manning, 2015.
@@ -9823,6 +9834,7 @@ sources:
     aliases:
     - WCAG
     - Web Content Accessibility Guidelines
+    reviewed: 2027-01-01
   w3c-dcat-3:
     kind: standard
     citation: W3C. *Data Catalog Vocabulary (DCAT) — Version 3*. W3C Recommendation, 2024.
