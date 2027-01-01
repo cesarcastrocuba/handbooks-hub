@@ -5833,7 +5833,7 @@ sources:
   market-ea-vendors:
     kind: documentation
     citation: 'Vendors and projects, from their documentation: Archi, Ardoq, Avolution ABACUS, Bizzdesign
-      Horizzon, Delos Cloud, IONOS, MEGA HOPEX, Orbus iServer, OVHcloud, S3NS, SAP LeanIX, Scaleway, Sparx
+      Hopex, Bizzdesign Horizzon, Delos Cloud, IONOS, OrbusInfinity, OVHcloud, S3NS, SAP LeanIX, Scaleway, Sparx
       Systems Enterprise Architect, STACKIT, Structurizr, Visual Paradigm.'
   market-front-end-frameworks-sw:
     kind: documentation

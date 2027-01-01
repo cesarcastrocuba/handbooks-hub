@@ -1725,6 +1725,7 @@ products:
     status: active
     aliases:
     - Structurizr DSL
+    reviewed: 2027-01-01
   chef:
     name: 'Chef'
     url: https://www.chef.io/
@@ -5276,54 +5277,67 @@ products:
     category: ea-modelling-tools
     licence: open source; licence file not read from this environment
     status: active
+    reviewed: 2026-12-31
   ardoq:
     name: Ardoq
     url: https://www.ardoq.com/
     category: ea-management-tools
     licence: proprietary subscription
     status: active
+    reviewed: 2027-01-01
   avolution-abacus:
     name: Avolution ABACUS
     url: https://www.avolutionsoftware.com/
     category: ea-management-tools
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   bizzdesign-horizzon:
     name: Bizzdesign Horizzon
     url: https://bizzdesign.com/
     category: ea-management-tools
     licence: proprietary subscription
     status: active
+    reviewed: 2027-01-01
   mega-hopex:
-    name: MEGA HOPEX
-    url: https://www.mega.com/
+    name: Bizzdesign Hopex
+    url: https://bizzdesign.com/
     category: ea-management-tools
     licence: proprietary
     status: active
+    aliases:
+    - MEGA HOPEX
+    reviewed: 2027-01-01
   orbus-iserver:
-    name: Orbus iServer
+    name: OrbusInfinity
     url: https://www.orbussoftware.com/
     category: ea-management-tools
     licence: proprietary subscription
     status: active
+    aliases:
+    - Orbus iServer
+    reviewed: 2027-01-01
   sap-leanix:
     name: SAP LeanIX
     url: https://www.leanix.net/
     category: ea-management-tools
     licence: proprietary subscription
     status: active
+    reviewed: 2027-01-01
   sparx-enterprise-architect:
     name: Sparx Systems Enterprise Architect
     url: https://sparxsystems.com/
     category: ea-modelling-tools
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   visual-paradigm:
     name: Visual Paradigm
     url: https://www.visual-paradigm.com/
     category: ea-modelling-tools
     licence: proprietary; free community edition for non-commercial use
     status: active
+    reviewed: 2026-12-31
   microsoft-sovereign-cloud:
     name: Microsoft Sovereign Cloud
     url: https://www.microsoft.com/en-us/industry/sovereignty/cloud
