@@ -1181,10 +1181,11 @@ products:
     reviewed: 2027-01-01
   docker-sandboxes:
     name: 'Docker Sandboxes'
-    url: https://docs.docker.com/ai/sandboxes/
+    url: https://docs.docker.com/sandboxes/
     category: agent-sandbox
     licence: 'proprietary'
     status: active
+    reviewed: 2027-01-01
   e2b:
     name: 'E2B'
     url: https://e2b.dev/
@@ -1198,6 +1199,7 @@ products:
     category: agent-sandbox
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-01
   litert:
     name: 'LiteRT'
     url: https://ai.google.dev/edge/litert
@@ -1771,6 +1773,7 @@ products:
     category: development-environments
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-01
   k9s:
     name: 'k9s'
     url: https://k9scli.io/
@@ -2502,11 +2505,15 @@ products:
     status: active
     reviewed: 2027-01-01
   google-gen-ai-evaluation-service:
-    name: Gen AI evaluation service
-    url: https://cloud.google.com/vertex-ai/generative-ai/docs/models/evaluation-overview
+    name: Agent Platform evaluations
+    url: https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/evaluation-overview
     category: evaluation
     licence: commercial service
     status: active
+    aliases:
+    - Gen AI evaluation service
+    - Vertex AI Gen AI evaluation service
+    reviewed: 2027-01-01
   microsoft-foundry-evaluations:
     name: Foundry evaluations
     url: https://learn.microsoft.com/azure/foundry/concepts/observability
@@ -2588,6 +2595,7 @@ products:
     category: local-model-runtime
     licence: 'proprietary, free for use at work'
     status: active
+    reviewed: 2027-01-01
   ollama:
     name: Ollama
     url: https://ollama.com/
@@ -2692,36 +2700,42 @@ products:
     category: document-extraction
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   llamaparse:
     name: LlamaParse
     url: https://www.llamaindex.ai/llamaparse
     category: document-extraction
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   cohere-embed:
     name: Cohere Embed
     url: https://cohere.com/embed
     category: embedding-models
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   gemini-embedding:
     name: Gemini Embedding
     url: https://ai.google.dev/gemini-api/docs/embeddings
     category: embedding-models
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   openai-embeddings:
     name: OpenAI embeddings
     url: https://platform.openai.com/docs/guides/embeddings
     category: embedding-models
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   voyage-ai:
     name: Voyage AI
     url: https://www.voyageai.com/
     category: embedding-models
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   bge-m3:
     name: BGE-M3
     url: https://huggingface.co/BAAI/bge-m3
@@ -2756,12 +2770,16 @@ products:
     category: vector-search
     licence: commercial service
     status: active
+    aliases:
+    - MongoDB Vector Search
+    reviewed: 2027-01-01
   oracle-ai-vector-search:
     name: Oracle AI Vector Search
     url: https://www.oracle.com/database/ai-vector-search/
     category: vector-search
     licence: commercial
     status: active
+    reviewed: 2027-01-01
   pgvector:
     name: pgvector
     url: https://github.com/pgvector/pgvector
@@ -2811,6 +2829,7 @@ products:
     category: vector-search
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   qdrant:
     name: Qdrant
     url: https://qdrant.tech/
@@ -2859,6 +2878,7 @@ products:
     category: document-assistants
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   notebooklm-enterprise:
     name: Gemini Notebook for business
     url: https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs
@@ -2875,6 +2895,7 @@ products:
     category: visual-flow-platforms
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   n8n:
     name: n8n
     url: https://n8n.io/
@@ -2895,6 +2916,7 @@ products:
     category: visual-flow-platforms
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   copilot-studio:
     name: Copilot Studio
     url: https://www.microsoft.com/microsoft-copilot/microsoft-copilot-studio
@@ -2922,18 +2944,21 @@ products:
     category: integration-platforms
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   mulesoft-anypoint-platform:
     name: MuleSoft Anypoint Platform
     url: https://www.mulesoft.com/platform/enterprise-integration
     category: integration-platforms
     licence: commercial
     status: active
+    reviewed: 2027-01-01
   workato:
     name: Workato
     url: https://www.workato.com/
     category: integration-platforms
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   crewai:
     name: CrewAI
     url: https://www.crewai.com/
@@ -2961,6 +2986,7 @@ products:
     category: agent-framework
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   paperclip:
     name: Paperclip
     url: https://github.com/paperclipai/paperclip
@@ -2988,6 +3014,7 @@ products:
     category: agent-memory
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   graphiti:
     name: Graphiti
     url: https://github.com/getzep/graphiti
@@ -3007,6 +3034,7 @@ products:
     category: content-provenance
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   synthid-text:
     name: SynthID Text
     url: https://github.com/google-deepmind/synthid-text
@@ -3062,12 +3090,14 @@ products:
     category: llm-observability
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   langsmith:
     name: LangSmith
     url: https://www.langchain.com/langsmith
     category: llm-observability
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   weights-biases-weave:
     name: Weights & Biases Weave
     url: https://wandb.ai/site/weave/
@@ -3097,6 +3127,7 @@ products:
     category: coding-agents
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   archify:
     name: Archify
     url: https://github.com/tt-a1i/archify
@@ -3124,6 +3155,7 @@ products:
     category: llm-observability
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   cline:
     name: Cline
     url: https://github.com/cline/cline
@@ -3137,6 +3169,7 @@ products:
     category: agent-desktop-apps
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   continue-dev:
     name: Continue
     url: https://github.com/continuedev/continue
@@ -3159,12 +3192,14 @@ products:
     category: desktop-operating-systems
     licence: GPL-3.0 (desktop environment)
     status: active
+    reviewed: 2027-01-01
   deepwiki:
     name: DeepWiki
     url: https://deepwiki.com/
     category: repository-context
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   deepwiki-open:
     name: DeepWiki-Open
     url: https://github.com/AsyncFuncAI/deepwiki-open
@@ -3213,12 +3248,14 @@ products:
     category: software-factory
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   fern:
     name: Fern
     url: https://buildwithfern.com/
     category: documentation-platforms
-    licence: commercial service
+    licence: Apache-2.0 (CLI and generators); hosting is a commercial service
     status: active
+    reviewed: 2027-01-01
   gentle-ai:
     name: Gentle AI
     url: https://github.com/Gentleman-Programming/gentle-ai
@@ -3232,6 +3269,7 @@ products:
     category: documentation-platforms
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   github-copilot:
     name: GitHub Copilot
     url: https://github.com/features/copilot
@@ -3293,6 +3331,7 @@ products:
     category: software-factory
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   haystack:
     name: Haystack
     url: https://github.com/deepset-ai/haystack
@@ -3328,6 +3367,7 @@ products:
     category: coding-agents
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   kiro:
     name: Kiro
     url: https://kiro.dev/
@@ -3336,6 +3376,7 @@ products:
     status: active
     aliases:
     - Kiro CLI
+    reviewed: 2027-01-01
   langchain:
     name: LangChain
     url: https://github.com/langchain-ai/langchain
@@ -3363,6 +3404,7 @@ products:
     category: desktop-operating-systems
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   mastra:
     name: Mastra Factory
     url: https://github.com/mastra-ai/mastra
@@ -3385,6 +3427,7 @@ products:
     category: documentation-platforms
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   omarchy:
     name: Omarchy
     url: https://github.com/basecamp/omarchy
@@ -3456,6 +3499,7 @@ products:
     category: documentation-platforms
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   repomix:
     name: Repomix
     url: https://github.com/yamadashy/repomix
@@ -3527,6 +3571,7 @@ products:
     category: spec-driven-tools
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   tmux:
     name: tmux
     url: https://github.com/tmux/tmux
@@ -3564,6 +3609,7 @@ products:
     category: desktop-operating-systems
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   windsurf:
     name: Windsurf
     url: https://windsurf.com/
