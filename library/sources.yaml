@@ -7183,6 +7183,19 @@ sources:
     year: 2021
     title: The Minimum Elements for a Software Bill of Materials (SBOM)
     label: NTIA minimum elements
+    status: superseded
+    superseded_by: cisa-2026-sbom-minimum-elements
+    reviewed: 2027-01-01
+  cisa-2026-sbom-minimum-elements:
+    kind: guideline
+    citation: Cybersecurity and Infrastructure Security Agency, NSA, FBI and international partners. *2026
+      Minimum Elements for a Software Bill of Materials (SBOM)*. July 2026.
+    year: 2026
+    title: 2026 Minimum Elements for a Software Bill of Materials (SBOM)
+    label: SBOM minimum elements
+    url: https://www.cyber.gov.au/publication/2026-minimum-elements-for-a-software-bill-of-materials-sbom
+    accessed: 2027-01-01
+    reviewed: 2027-01-01
   nygard-2011-documenting-architecture-decisions:
     kind: article
     citation: Nygard, M. "Documenting Architecture Decisions". Cognitect blog, 2011.
