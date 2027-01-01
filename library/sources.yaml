@@ -135,6 +135,7 @@ sources:
       Architecture Management*. Springer, 2012.
     year: 2012
     title: Strategic Enterprise Architecture Management
+    reviewed: 2027-01-01
   aicpa-2022-trust-services-criteria:
     kind: web
     citation: AICPA. *Trust Services Criteria for Security, Availability, Processing Integrity, Confidentiality,
@@ -490,6 +491,7 @@ sources:
     citation: Anthropic. "Detecting and Preventing Distillation Attacks". 23 February 2026.
     year: 2026
     title: Detecting and Preventing Distillation Attacks
+    reviewed: 2027-01-01
   anthropic-2026-hooks-reference:
     kind: article
     citation: Anthropic. "Hooks reference". Claude Code documentation, consulted December 2026.
@@ -729,6 +731,7 @@ sources:
       in the Cloud*. 2nd edition. O''Reilly, 2020.'
     year: 2020
     title: 'Architecting for Scale: How to Maintain High Availability and Manage Risk in the Cloud'
+    reviewed: 2027-01-01
   athey-2024-machine-learning-who:
     kind: article
     citation: 'Athey, S., Keleher, N. and Spiess, J. "Machine Learning Who to Nudge: Causal vs Predictive
@@ -862,6 +865,7 @@ sources:
       2022.'
     year: 2022
     title: 'Hacking APIs: Breaking Web Application Programming Interfaces'
+    reviewed: 2027-01-01
   bar-2025-s1ngularity-supply-chain:
     kind: article
     citation: 'Bar, M. and McCarthy, R. "s1ngularity: Supply Chain Attack Leaks Secrets on GitHub". Wiz,
@@ -960,6 +964,7 @@ sources:
       Standards*. Springer, 2015.'
     year: 2015
     title: 'Pattern and Security Requirements: Engineering-Based Establishment of Security Standards'
+    reviewed: 2027-01-01
   begimher-2026-balancing-speed-safety:
     kind: article
     citation: 'Begimher, D. and Cortegaca, D. "Balancing Speed and Safety: A Control Framework for AI
@@ -1136,6 +1141,7 @@ sources:
       Organizations*. NIST SP 800-161 Revision 1, 2022.
     year: 2022
     title: Cybersecurity Supply Chain Risk Management Practices for Systems and Organizations
+    reviewed: 2027-01-01
   bozdag-ai-governance-engineering:
     kind: book
     citation: Bozdag, E. and Bennati, S. *AI Governance Engineering*. Manning, early access.
@@ -1272,6 +1278,7 @@ sources:
       World*. O''Reilly, 2018.'
     year: 2018
     title: 'Managing Kubernetes: Operating Kubernetes Clusters in the Real World'
+    reviewed: 2027-01-01
   bursuc-2025-benchmark-vericoding-formally:
     kind: article
     citation: 'Bursuc, S. et al. "A benchmark for vericoding: formally verified program synthesis". arXiv
@@ -1301,6 +1308,7 @@ sources:
       TLS Server Certificates*. Current version.
     title: Baseline Requirements for the Issuance and Management of Publicly-Trusted TLS Server Certificates
     label: CA/Browser Forum Baseline Requirements
+    reviewed: 2027-01-01
   cabforum-sc081:
     kind: guideline
     citation: 'CA/Browser Forum. *Ballot SC-081v3: Introduce Schedule of Reducing Validity and Data Reuse Periods*. April 2025.'
@@ -1547,6 +1555,7 @@ sources:
     year: 2026
     title: 'CIS Benchmarks'
     url: https://www.cisecurity.org/cis-benchmarks
+    reviewed: 2026-12-31
   cis-controls-8-1:
     kind: framework
     citation: Center for Internet Security. *CIS Critical Security Controls Version 8.1*. CIS, 2024.
@@ -1555,6 +1564,7 @@ sources:
     label: CIS Critical Security Controls
     aliases:
     - CIS Controls
+    reviewed: 2027-01-01
   cis-kubernetes-benchmark:
     kind: guideline
     citation: Center for Internet Security. *CIS Kubernetes Benchmark* and provider-specific managed Kubernetes
@@ -1670,6 +1680,7 @@ sources:
     year: 2023
     title: Zero Trust Maturity Model
     label: Zero Trust Maturity Model
+    reviewed: 2027-01-01
   cisansa-2023-identity-access-management:
     kind: web
     citation: Cybersecurity and Infrastructure Security Agency and National Security Agency. *Identity
@@ -1773,6 +1784,7 @@ sources:
     aliases:
     - 'Cloud Controls Matrix'
     - 'CCM'
+    reviewed: 2026-12-31
   cloudera-cloudera-data-platform:
     kind: documentation
     citation: Cloudera. *Cloudera Data Platform Documentation*. docs.cloudera.com.
@@ -1968,6 +1980,7 @@ sources:
     year: 2024
     title: Security Guidance for Critical Areas of Focus in Cloud Computing, Version 5
     label: CSA Security Guidance
+    reviewed: 2026-12-31
   csaf-2-0:
     kind: standard
     citation: OASIS. *Common Security Advisory Framework (CSAF) Version 2.0*. OASIS Standard, 2022.
@@ -2076,6 +2089,7 @@ sources:
       2nd edition, 2017.'
     year: 2017
     title: 'DAMA-DMBOK: Data Management Body of Knowledge'
+    reviewed: 2027-01-01
   damji-2020-learning-spark:
     kind: book
     citation: Damji, J. S. et al. *Learning Spark*, 2nd ed. O'Reilly Media, 2020.
@@ -2158,10 +2172,11 @@ sources:
     title: Orientierungshilfe zu datenschutzrechtlichen Besonderheiten generativer KI-Systeme mit RAG-Methode
   datta-2026-waaa-web-adversaries:
     kind: article
-    citation: Datta, S., Nahapetyan, A., Enck, W. and Kapravelos, A. "WAAA! Web Adversaries Against Web
-      Agents". arXiv:2605.05509, 2026.
+    citation: Datta, S., Nahapetyan, A., Enck, W. and Kapravelos, A. "WAAA! Web Adversaries Against Agentic
+      Browsers". arXiv:2605.05509, May 2026.
     year: 2026
-    title: WAAA! Web Adversaries Against Web Agents
+    title: WAAA! Web Adversaries Against Agentic Browsers
+    reviewed: 2027-01-01
   davenport-2023-all-ai-how:
     kind: book
     citation: 'Davenport, T. H. and Mittal, N. *All-in on AI: How Smart Companies Win Big with Artificial
@@ -2405,6 +2420,7 @@ sources:
       and Trends in Theoretical Computer Science, 2014.
     year: 2014
     title: The Algorithmic Foundations of Differential Privacy
+    reviewed: 2027-01-01
   dynatrace-documentation:
     kind: documentation
     citation: Dynatrace. *Documentation*. docs.dynatrace.com.
@@ -2454,6 +2470,7 @@ sources:
       2020.
     year: 2020
     title: Guidelines 05/2020 on Consent under Regulation 2016/679
+    reviewed: 2026-12-03
   edpb-2024-opinion-28-2024:
     kind: guideline
     citation: European Data Protection Board. *Opinion 28/2024 on Certain Data Protection Aspects Related
@@ -2574,6 +2591,7 @@ sources:
       ENISA, 2019.
     year: 2019
     title: Pseudonymisation Techniques and Best Practices
+    reviewed: 2026-11-01
   enisa-2020-csirt-soc:
     kind: web
     citation: European Union Agency for Cybersecurity (ENISA). *How to Set Up CSIRT and SOC*. ENISA, 2020.
@@ -2610,6 +2628,8 @@ sources:
     label: European Cybersecurity Skills Framework
     aliases:
     - ECSF
+    reviewed: 2026-10-27
+    review_every: 6
   enisa-euvd:
     kind: web
     citation: ENISA. *European Vulnerability Database (EUVD)*. euvd.enisa.europa.eu, since 2025.
@@ -2656,6 +2676,7 @@ sources:
       Internet of Things — Baseline Requirements*. ETSI, current version.'
     title: 'ETSI EN 303 645: Cyber Security for Consumer Internet of Things — Baseline Requirements'
     label: ETSI EN 303 645
+    reviewed: 2027-01-01
   etsi-en-304-223:
     kind: standard
     citation: ETSI EN 304 223 V2.1.1. *Securing Artificial Intelligence (SAI); Baseline Cyber Security
@@ -2665,6 +2686,7 @@ sources:
     title: Securing Artificial Intelligence (SAI); Baseline Cyber Security Requirements for AI Models
       and Systems
     url: https://www.etsi.org/deliver/etsi_en/304200_304299/304223/02.01.01_60/en_304223v020101p.pdf
+    reviewed: 2027-01-01
   eu-2025-cyber-blueprint:
     kind: web
     citation: Council of the European Union. *Council Recommendation on an EU Blueprint for cyber crisis
@@ -2749,6 +2771,7 @@ sources:
     aliases:
     - 'NIS2'
     - 'NIS2 Directive'
+    reviewed: 2026-12-31
   eu-directive-2023-1791:
     kind: law
     citation: Directive (EU) 2023/1791 of the European Parliament and of the Council of 13 September 2023 on energy efficiency (Energy Efficiency Directive).
@@ -2796,6 +2819,7 @@ sources:
     aliases:
     - GDPR
     url: https://eur-lex.europa.eu/eli/reg/2016/679/oj
+    reviewed: 2026-12-31
   eu-regulation-2022-2065:
     kind: law
     citation: European Parliament and Council. *Regulation (EU) 2022/2065 (Digital Services Act)*. Official
@@ -2815,6 +2839,7 @@ sources:
     aliases:
     - 'Digital Operational Resilience Act'
     - 'DORA'
+    reviewed: 2026-10-19
   eu-regulation-2022-868:
     kind: law
     citation: European Parliament and Council. *Regulation (EU) 2022/868 (Data Governance Act)*. Official
@@ -2849,6 +2874,7 @@ sources:
     url: https://eur-lex.europa.eu/eli/reg/2023/2854/oj
     aliases:
     - 'Data Act'
+    reviewed: 2026-12-31
   eu-regulation-2023-988:
     kind: law
     citation: Regulation (EU) 2023/988 on general product safety.
@@ -2866,6 +2892,7 @@ sources:
     label: Regulation (EU) 2024/1183
     aliases:
     - eIDAS 2.0
+    reviewed: 2026-10-18
   eu-regulation-2024-1364:
     kind: law
     citation: Commission Delegated Regulation (EU) 2024/1364 of 14 March 2024 on the first phase of the establishment of a common Union rating scheme for data centres.
@@ -2884,6 +2911,7 @@ sources:
     - Regulation (EU) 2024/1689
     status: current
     url: https://eur-lex.europa.eu/eli/reg/2024/1689/oj
+    reviewed: 2027-01-01
   eu-regulation-2024-1781:
     kind: law
     citation: European Union. *Regulation (EU) 2024/1781 establishing a framework for the setting of ecodesign
@@ -2923,6 +2951,7 @@ sources:
     url: https://eur-lex.europa.eu/eli/reg/2024/2847/oj
     aliases:
     - Cyber Resilience Act
+    reviewed: 2026-10-19
   european-commission-2025-general-purpose-ai:
     kind: guideline
     citation: European Commission. *The General-Purpose AI Code of Practice*. July 2025.
@@ -3032,6 +3061,17 @@ sources:
       *ICSE, Future of Software Engineering*, 2023.'
     year: 2023
     title: 'Large Language Models for Software Engineering: Survey and Open Problems'
+  fapi-2-0-security-profile:
+    kind: specification
+    citation: Fett, D., Tonge, D. and Heenan, J. *FAPI 2.0 Security Profile*. OpenID Foundation, Final, 22 February
+      2025.
+    year: 2025
+    title: FAPI 2.0 Security Profile
+    label: FAPI 2.0
+    aliases:
+    - FAPI 2.0 Security Profile
+    url: https://openid.net/specs/fapi-security-profile-2_0-final.html
+    reviewed: 2026-12-31
   farley-2022-modern-software-engineering:
     kind: book
     citation: Farley, D. *Modern Software Engineering*. Addison-Wesley, 2022.
@@ -3083,6 +3123,7 @@ sources:
       Patterns*. Wiley, 2013.'
     year: 2013
     title: 'Security Patterns in Practice: Designing Secure Architectures Using Software Patterns'
+    reviewed: 2027-01-01
   fernando-2023-solution-architecture-patterns:
     kind: book
     citation: Fernando, C. *Solution Architecture Patterns for Enterprise*. Apress, 2023.
@@ -3094,6 +3135,7 @@ sources:
       Artech House, 2007.
     year: 2007
     title: Role-Based Access Control
+    reviewed: 2027-01-01
   fhs-3-0:
     kind: standard
     citation: 'Linux Foundation. *Filesystem Hierarchy Standard*, version 3.0. 2015.'
@@ -3153,6 +3195,7 @@ sources:
     year: 2019
     title: Security Requirements for Cryptographic Modules
     label: FIPS 140-3
+    reviewed: 2026-12-30
   fips-197:
     kind: standard
     citation: National Institute of Standards and Technology. *Advanced Encryption Standard (AES)*, FIPS
@@ -3171,6 +3214,7 @@ sources:
     label: FIPS 203
     aliases:
     - ML-KEM
+    reviewed: 2027-01-01
   fips-204:
     kind: standard
     citation: National Institute of Standards and Technology. *Module-Lattice-Based Digital Signature
@@ -3180,6 +3224,7 @@ sources:
     label: FIPS 204
     aliases:
     - ML-DSA
+    reviewed: 2026-12-31
   fips-205:
     kind: standard
     citation: National Institute of Standards and Technology. *Stateless Hash-Based Digital Signature
@@ -3189,6 +3234,7 @@ sources:
     label: FIPS 205
     aliases:
     - SLH-DSA
+    reviewed: 2027-01-01
   first-csirt-services-framework:
     kind: framework
     citation: Forum of Incident Response and Security Teams. *Computer Security Incident Response Team
@@ -3283,6 +3329,7 @@ sources:
       People Leaders*. O''Reilly Media, 2024.'
     year: 2024
     title: 'Platform Engineering: A Guide for Technical, Product, and People Leaders'
+    reviewed: 2027-01-01
   fowler-1999-refactoring-improving-design:
     kind: book
     citation: 'Fowler, M. *Refactoring: Improving the Design of Existing Code*. Addison-Wesley, 1999.'
@@ -3347,6 +3394,18 @@ sources:
       2014.'
     year: 2014
     title: 'Measuring and Managing Information Risk: A FAIR Approach'
+    status: superseded
+    superseded_by: freund-2025-measuring-managing-information
+    reviewed: 2026-12-17
+  freund-2025-measuring-managing-information:
+    kind: book
+    citation: 'Freund, J. and Jones, J. *Measuring and Managing Information Risk: A FAIR Approach*, 2nd edition.
+      Elsevier, 2025.'
+    year: 2025
+    title: 'Measuring and Managing Information Risk: A FAIR Approach'
+    edition: 2nd
+    url: https://shop.elsevier.com/books/measuring-and-managing-information-risk/freund/978-0-443-13484-5
+    reviewed: 2026-12-17
   frontier-safety-policies:
     kind: documentation
     citation: 'Frontier safety policies, from the developers'' websites: Amazon Frontier Model Safety
@@ -3739,6 +3798,7 @@ sources:
       Cyber Security Centre UK, 1 December 2026.
     year: 2026
     title: A Major Step Change in AI's Offensive Cyber Capability Demands a Response
+    reviewed: 2027-01-01
   halevy-2016-goods-organizing-google:
     kind: article
     citation: 'Halevy, A. et al. "Goods: Organizing Google''s Datasets". *Proceedings of SIGMOD*, 2016.'
@@ -3862,6 +3922,7 @@ sources:
     citation: Hohpe, G. *The Software Architect Elevator*. O'Reilly Media, 2020.
     year: 2020
     title: The Software Architect Elevator
+    reviewed: 2027-01-01
   hohpe-2024-platform-strategy-innovation:
     kind: web
     citation: 'Hohpe, G. *Platform Strategy: Innovation Through Harmonization*. Leanpub, 2024.'
@@ -3934,6 +3995,7 @@ sources:
       Wiley, 2023.
     year: 2023
     title: How to Measure Anything in Cybersecurity Risk
+    reviewed: 2027-01-01
   hueske-2019-stream-processing-apache:
     kind: book
     citation: Hueske, F. and Kalavri, V. *Stream Processing with Apache Flink*. O'Reilly Media, 2019.
@@ -3996,6 +4058,7 @@ sources:
       2025.'
     year: 2025
     title: 'AI Engineering: Building Applications with Foundation Models'
+    reviewed: 2027-01-01
   hyndman-2021-forecasting-principles-practice:
     kind: book
     citation: 'Hyndman, R. and Athanasopoulos, G. *Forecasting: Principles and Practice*, 3rd ed. OTexts,
@@ -4237,7 +4300,8 @@ sources:
     - PDF/A-4
   iso-22301:
     kind: standard
-    citation: ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*.
+    citation: ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*,
+      with Amendment 1:2024 (climate action changes).
     label: ISO 22301:2019
     edition: '2019'
     year: 2019
@@ -4245,6 +4309,7 @@ sources:
     url: https://www.iso.org/standard/22301
     aliases:
     - 'ISO 22301'
+    reviewed: 2027-01-01
   iso-22361:
     kind: standard
     citation: ISO 22361:2022. *Security and Resilience — Crisis Management — Guidelines*.
@@ -4459,6 +4524,7 @@ sources:
     aliases:
     - ISO/IEC 27001
     url: https://www.iso.org/standard/27001
+    reviewed: 2027-01-01
   iso-iec-27002:
     kind: standard
     citation: ISO/IEC 27002:2022. *Information Security, Cybersecurity and Privacy Protection — Information
@@ -4468,6 +4534,9 @@ sources:
     year: 2022
     title: Information Security, Cybersecurity and Privacy Protection — Information Security Controls
     url: https://www.iso.org/standard/75652.html
+    reviewed: 2027-01-01
+    aliases:
+    - ISO/IEC 27002
   iso-iec-27004:
     kind: standard
     citation: ISO/IEC 27004:2016, *Information technology — Security techniques — Information security
@@ -4477,6 +4546,7 @@ sources:
     year: 2016
     title: Information technology — Security techniques — Information security management — Monitoring,
       measurement, analysis and evaluation
+    reviewed: 2026-12-31
   iso-iec-27005:
     kind: standard
     citation: ISO/IEC 27005:2022. *Guidance on Managing Information Security Risks*.
@@ -4485,6 +4555,9 @@ sources:
     year: 2022
     title: Guidance on Managing Information Security Risks
     url: https://www.iso.org/standard/80585.html
+    reviewed: 2027-01-01
+    aliases:
+    - ISO/IEC 27005
   iso-iec-27017:
     kind: standard
     citation: 'ISO/IEC 27017:2026. *Information Security, Cybersecurity and Privacy Protection — Information Security Controls Based on ISO/IEC 27002 for Cloud Services*.'
@@ -4492,6 +4565,9 @@ sources:
     year: 2026
     title: Information Security, Cybersecurity and Privacy Protection — Information Security Controls Based on ISO/IEC 27002 for Cloud Services
     url: https://www.iso.org/standard/27017
+    reviewed: 2027-01-01
+    aliases:
+    - ISO/IEC 27017
   iso-iec-27018:
     kind: standard
     citation: 'ISO/IEC 27018:2025. *Information Security, Cybersecurity and Privacy Protection — Code of Practice for Protection of PII in Public Clouds Acting as PII Processors*.'
@@ -4499,6 +4575,9 @@ sources:
     year: 2025
     title: Information Security, Cybersecurity and Privacy Protection — Code of Practice for Protection of PII in Public Clouds Acting as PII Processors
     url: https://www.iso.org/standard/27018
+    aliases:
+    - ISO/IEC 27018
+    reviewed: 2027-01-01
   iso-iec-27031:
     kind: standard
     citation: ISO/IEC 27031:2025. *Cybersecurity — Information and communication technology readiness
@@ -4531,6 +4610,7 @@ sources:
     title: Cybersecurity — Supplier Relationships
     aliases:
     - 'ISO/IEC 27036'
+    reviewed: 2026-12-31
   iso-iec-27037:
     kind: standard
     citation: ISO/IEC 27037:2012. *Information technology — Security techniques — Guidelines for identification,
@@ -4577,6 +4657,9 @@ sources:
     edition: '2025'
     year: 2025
     title: Privacy Information Management Systems — Requirements and Guidance
+    aliases:
+    - ISO/IEC 27701
+    reviewed: 2027-01-01
   iso-iec-29147:
     kind: standard
     citation: ISO/IEC 29147:2018. *Information technology — Security techniques — Vulnerability disclosure*.
@@ -4603,13 +4686,14 @@ sources:
     - 'ISO/IEC 30134-2'
   iso-iec-31700-1:
     kind: standard
-    citation: 'ISO/IEC 31700-1:2023, *Consumer protection — Privacy by design for consumer goods and services
-      — Part 1: High-level requirements*.'
-    label: ISO/IEC 31700-1
+    citation: 'ISO 31700-1:2023, *Consumer protection — Privacy by design for consumer goods and services —
+      Part 1: High-level requirements*.'
+    label: ISO 31700-1
     edition: '2023'
     year: 2023
     title: 'Consumer protection — Privacy by design for consumer goods and services — Part 1: High-level
       requirements'
+    reviewed: 2027-01-01
   iso-iec-38500:
     kind: standard
     citation: ISO/IEC 38500:2024. *Information Technology — Governance of IT for the Organization*.
@@ -4657,6 +4741,7 @@ sources:
     aliases:
     - ISO/IEC 42001
     url: https://www.iso.org/standard/42001
+    reviewed: 2026-12-31
   iso-iec-42005:
     kind: standard
     citation: ISO/IEC 42005:2025. *Information Technology — Artificial Intelligence — AI System Impact
@@ -4668,6 +4753,7 @@ sources:
     aliases:
     - ISO/IEC 42005
     url: https://www.iso.org/standard/42005
+    reviewed: 2026-12-31
   iso-iec-42006:
     kind: standard
     citation: ISO/IEC 42006:2025. *Requirements for Bodies Providing Audit and Certification of Artificial
@@ -4916,6 +5002,7 @@ sources:
     citation: Johnsson, D. B., Deogun, D. and Sawano, D. *Secure by Design*. Manning, 2019.
     year: 2019
     title: Secure by Design
+    reviewed: 2027-01-01
   johnston-2014-bitemporal-data-theory:
     kind: book
     citation: 'Johnston, T. *Bitemporal Data: Theory and Practice*. Morgan Kaufmann, 2014.'
@@ -4927,6 +5014,7 @@ sources:
       IETF RFC 8693, 2020.
     year: 2020
     title: OAuth 2.0 Token Exchange
+    reviewed: 2026-12-31
   jones-2023-driving-data-quality:
     kind: web
     citation: Jones, A. *Driving Data Quality with Data Contracts*. Packt, 2023.
@@ -5549,6 +5637,17 @@ sources:
     citation: Lukša, M. *Kubernetes in Action*. Manning, 2018.
     year: 2018
     title: Kubernetes in Action
+    status: superseded
+    superseded_by: luksa-2026-kubernetes-action-second
+    reviewed: 2027-01-01
+  luksa-2026-kubernetes-action-second:
+    kind: book
+    citation: Lukša, M. and Conner, K. *Kubernetes in Action*, 2nd edition. Manning, 2026.
+    year: 2026
+    title: Kubernetes in Action
+    edition: 2nd
+    url: https://www.manning.com/books/kubernetes-in-action-second-edition
+    reviewed: 2027-01-01
   lundberg-2017-unified-approach-interpreting:
     kind: article
     citation: Lundberg, S. and Lee, S.-I. "A Unified Approach to Interpreting Model Predictions". *Advances
@@ -5606,6 +5705,7 @@ sources:
     citation: Madden, N. *API Security in Action*. Manning, 2020.
     year: 2020
     title: API Security in Action
+    reviewed: 2027-01-01
   madr-contributors-markdown-architectural-decision:
     kind: web
     citation: MADR contributors. *Markdown Architectural Decision Records (MADR)*, version 4.0.0.
@@ -5969,6 +6069,7 @@ sources:
       draft-ietf-webbotauth-httpsig-protocol-01, October 2026.
     year: 2026
     title: HTTP Message Signatures for Automated Traffic
+    reviewed: 2027-01-01
   meyer-1992-applying-design-contract:
     kind: article
     citation: Meyer, B. "Applying Design by Contract". *IEEE Computer*, 1992.
@@ -5980,6 +6081,7 @@ sources:
       29 October 2026.
     year: 2026
     title: When Malware Borrows Your AI Coding Agent to Find Your Secrets
+    reviewed: 2027-01-01
   mezzalira-2021-building-micro-frontends:
     kind: book
     citation: Mezzalira, L. *Building Micro-Frontends*. O’Reilly, 2021.
@@ -6009,6 +6111,7 @@ sources:
       2026.
     year: 2026
     title: Lessons from 59 Linux Kernel Bug Reports
+    reviewed: 2027-01-01
   microsoft-2026-overview-microsoft-agent:
     kind: article
     citation: Microsoft. "Overview of Microsoft Agent 365". Microsoft Learn, consulted December 2026.
@@ -6219,6 +6322,7 @@ sources:
     label: MITRE ATT&CK
     aliases:
     - ATT&CK
+    reviewed: 2027-01-01
   mitre-attack-evaluations:
     kind: web
     citation: MITRE. *ATT&CK Evaluations* methodology. Online.
@@ -6318,6 +6422,7 @@ sources:
     year: 2025
     title: 'Infrastructure as Code: Designing and Delivering Dynamic Systems for the Cloud Age'
     url: https://www.thoughtworks.com/insights/books/infrastructure-as-code-3rd-ed
+    reviewed: 2027-01-01
   morrow-2021-be-data-literate:
     kind: book
     citation: 'Morrow, J. *Be Data Literate: The Data Literacy Skills Everyone Needs to Succeed*. Kogan
@@ -6480,11 +6585,14 @@ sources:
     title: Scaling Memcache at Facebook
   nist-2020-nist-privacy-framework:
     kind: framework
-    citation: 'National Institute of Standards and Technology. *NIST Privacy Framework: A Tool for Improving
-      Privacy through Enterprise Risk Management*, version 1.0. 2020.'
-    year: 2020
     title: 'NIST Privacy Framework: A Tool for Improving Privacy through Enterprise Risk Management'
-    label: NIST Privacy Framework 1.0
+    reviewed: 2026-12-30
+    label: NIST Privacy Framework 1.1
+    aliases:
+    - NIST Privacy Framework
+    - NIST Privacy Framework 1.0
+    citation: National Institute of Standards and Technology. *NIST Privacy Framework*, Version 1.1. NIST CSWP 40, December 2026 (Version 1.0, January 2020, archived).
+    year: 2026
   nist-2022-secure-software-development:
     kind: framework
     citation: National Institute of Standards and Technology. *Secure Software Development Framework (SSDF)
@@ -6507,6 +6615,7 @@ sources:
     - NIST's AI Risk Management Framework
     - AI RMF 1.0
     url: https://www.nist.gov/itl/ai-risk-management-framework
+    reviewed: 2026-12-31
   nist-2024-artificial-intelligence-risk:
     kind: framework
     label: NIST AI 600-1
@@ -6516,12 +6625,14 @@ sources:
     title: 'Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile'
     aliases:
     - Generative AI Profile
+    reviewed: 2027-01-01
   nist-2024-measurement-information-security:
     kind: report
     citation: 'National Institute of Standards and Technology. *Measurement Guide for Information Security,
       Volume 1: Identifying and Selecting Measures*. NIST SP 800-55 Volume 1, 2024.'
     year: 2024
     title: 'Measurement Guide for Information Security, Volume 1: Identifying and Selecting Measures'
+    reviewed: 2026-12-31
   nist-2024-secure-software-development:
     kind: guideline
     citation: 'National Institute of Standards and Technology. *Secure Software Development Practices
@@ -6538,6 +6649,7 @@ sources:
       Intelligence (Cyber AI Profile)*. NIST IR 8596, preliminary draft, 2025.
     year: 2025
     title: Cybersecurity Framework Profile for Artificial Intelligence (Cyber AI Profile)
+    reviewed: 2026-12-31
   nist-2025-national-vulnerability-database:
     kind: dataset
     citation: National Institute of Standards and Technology. *National Vulnerability Database*, CVE-2025-68613.
@@ -6581,6 +6693,7 @@ sources:
     - CSF 2.0
     - NIST CSF 2.0
     - NIST Cybersecurity Framework
+    reviewed: 2026-12-31
   nist-ir-8006:
     kind: guideline
     citation: NIST Cloud Computing Forensic Science Working Group. *NIST Cloud Computing Forensic Science
@@ -6611,12 +6724,14 @@ sources:
     year: 2026
     title: Transition to Post-Quantum Cryptography Standards
     label: NIST IR 8547
+    reviewed: 2027-01-01
   nist-oscal:
     kind: specification
     citation: National Institute of Standards and Technology. *Open Security Controls Assessment Language
       (OSCAL)*. NIST, current version.
     title: Open Security Controls Assessment Language (OSCAL)
     label: OSCAL
+    reviewed: 2026-12-24
   nist-sp-1800-11:
     kind: standard
     citation: 'NIST. *Data Integrity: Recovering from Ransomware and Other Destructive Events*. SP 1800-11,
@@ -6632,6 +6747,7 @@ sources:
     label: NIST SP 1800-35
     aliases:
     - SP 1800-35
+    reviewed: 2027-01-01
   nist-sp-800-101r1:
     kind: guideline
     citation: Ayers, R., Brothers, S. and Jansen, W. *Guidelines on Mobile Device Forensics*. NIST SP
@@ -6650,6 +6766,7 @@ sources:
     label: NIST SP 800-111
     aliases:
     - SP 800-111
+    reviewed: 2026-12-31
   nist-sp-800-115:
     kind: guideline
     citation: Scarfone, K. and others. *Technical Guide to Information Security Testing and Assessment*.
@@ -6682,6 +6799,7 @@ sources:
     label: NIST SP 800-131A
     aliases:
     - SP 800-131A
+    reviewed: 2026-12-28
   nist-sp-800-145:
     kind: standard
     citation: 'Mell, P. and Grance, T. *The NIST Definition of Cloud Computing*. NIST SP 800-145, September 2011.'
@@ -6698,6 +6816,7 @@ sources:
     label: NIST SP 800-160 Volume 1
     aliases:
     - SP 800-160
+    reviewed: 2026-12-29
   nist-sp-800-160v2r1:
     kind: guideline
     citation: 'Ross, R., Pillitteri, V., Graubart, R., Bodeau, D. and McQuaid, R. *Developing Cyber-Resilient
@@ -6708,6 +6827,7 @@ sources:
     label: NIST SP 800-160 Volume 2
     aliases:
     - SP 800-160 Volume 2
+    reviewed: 2027-01-01
   nist-sp-800-162:
     kind: guideline
     citation: Hu, V. C., Ferraiolo, D., Kuhn, R., Schnitzer, A., Sandlin, K., Miller, R. and Scarfone,
@@ -6718,6 +6838,7 @@ sources:
     label: NIST SP 800-162
     aliases:
     - SP 800-162
+    reviewed: 2026-12-28
   nist-sp-800-167:
     kind: guideline
     citation: Sedgewick, A., Souppaya, M. and Scarfone, K. *Guide to Application Whitelisting*. NIST SP
@@ -6753,6 +6874,7 @@ sources:
     label: NIST SP 800-184
     aliases:
     - SP 800-184
+    reviewed: 2026-12-27
   nist-sp-800-188:
     kind: standard
     citation: 'Garfinkel, S. et al. *De-Identifying Government Datasets: Techniques and Governance*. NIST
@@ -6767,6 +6889,7 @@ sources:
     year: 2017
     title: 'Application Container Security Guide'
     url: https://csrc.nist.gov/pubs/sp/800/190/final
+    reviewed: 2027-01-01
   nist-sp-800-204a:
     kind: standard
     citation: 'Chandramouli, R. and Butcher, Z. *NIST SP 800-204A: Building Secure Microservices-based Applications Using Service-Mesh Architecture*. NIST, May 2020.'
@@ -6781,6 +6904,7 @@ sources:
     year: 2020
     title: Zero Trust Architecture
     url: https://doi.org/10.6028/NIST.SP.800-207
+    reviewed: 2027-01-01
   nist-sp-800-209:
     kind: standard
     citation: NIST. *Security Guidelines for Storage Infrastructure*. SP 800-209, 2020.
@@ -6812,6 +6936,7 @@ sources:
     label: NIST SP 800-30
     aliases:
     - SP 800-30
+    reviewed: 2027-01-01
   nist-sp-800-34r1:
     kind: standard
     citation: 'Swanson, M. et al. *NIST SP 800-34 Rev. 1: Contingency Planning Guide for Federal Information Systems*. NIST, May 2010.'
@@ -6837,6 +6962,7 @@ sources:
     label: NIST SP 800-38G
     aliases:
     - SP 800-38G
+    reviewed: 2027-01-01
   nist-sp-800-41r1:
     kind: guideline
     citation: Scarfone, K. and Hoffman, P. *Guidelines on Firewalls and Firewall Policy*. NIST Special
@@ -6846,6 +6972,7 @@ sources:
     label: NIST SP 800-41
     aliases:
     - SP 800-41
+    reviewed: 2027-01-01
   nist-sp-800-53b:
     kind: guideline
     citation: Joint Task Force. *Control Baselines for Information Systems and Organizations*. NIST Special
@@ -6855,6 +6982,7 @@ sources:
     label: NIST SP 800-53B
     aliases:
     - SP 800-53B
+    reviewed: 2026-12-24
   nist-sp-800-53r5:
     kind: guideline
     citation: Joint Task Force. *Security and Privacy Controls for Information Systems and Organizations*.
@@ -6865,6 +6993,7 @@ sources:
     aliases:
     - SP 800-53
     - NIST SP 800-53 Revision 5
+    reviewed: 2026-12-31
   nist-sp-800-55v2:
     kind: guideline
     citation: 'National Institute of Standards and Technology. *Measurement Guide for Information Security,
@@ -6874,6 +7003,9 @@ sources:
     title: 'Measurement Guide for Information Security, Volume 2: Developing an Information Security Measurement
       Program'
     label: NIST SP 800-55 Volume 2
+    reviewed: 2026-12-21
+    aliases:
+    - NIST SP 800-55
   nist-sp-800-57p1:
     kind: standard
     citation: 'Barker, E. *NIST SP 800-57 Part 1 Rev. 5: Recommendation for Key Management: Part 1 – General*. NIST, May 2020.'
@@ -6881,6 +7013,7 @@ sources:
     year: 2020
     title: 'NIST SP 800-57 Part 1 Rev. 5: Recommendation for Key Management: Part 1 – General'
     url: https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final
+    reviewed: 2026-12-29
   nist-sp-800-57p2:
     kind: standard
     citation: 'NIST. *Recommendation for Key Management: Part 2 — Best Practices for Key Management Organizations*.
@@ -6919,6 +7052,7 @@ sources:
     - SP 800-63-4
     - SP 800-63
     - NIST SP 800-63
+    reviewed: 2026-12-31
   nist-sp-800-82r3:
     kind: guideline
     citation: Stouffer, K. et al. *Guide to Operational Technology (OT) Security*. NIST Special Publication
@@ -6928,6 +7062,7 @@ sources:
     label: NIST SP 800-82
     aliases:
     - SP 800-82
+    reviewed: 2026-12-31
   nist-sp-800-86:
     kind: guideline
     citation: Kent, K., Chevalier, S., Grance, T. and Dang, H. *Guide to Integrating Forensic Techniques
@@ -6946,6 +7081,7 @@ sources:
     label: NIST SP 800-88
     aliases:
     - SP 800-88
+    reviewed: 2026-12-31
   nist-sp-800-92:
     kind: guideline
     citation: Kent, K. and Souppaya, M. *Guide to Computer Security Log Management*. NIST SP 800-92, 2006.
@@ -7003,6 +7139,7 @@ sources:
     year: 2022
     title: Kubernetes Hardening Guide
     label: Kubernetes Hardening Guide
+    reviewed: 2027-01-01
   ntia-2021-sbom-minimum-elements:
     kind: guideline
     citation: National Telecommunications and Information Administration. *The Minimum Elements for a
@@ -7115,6 +7252,7 @@ sources:
     label: OWASP Top 10 for Agentic Applications
     aliases:
     - Top 10 for Agentic Applications
+    reviewed: 2027-01-01
   ogsp-2026-agent-control-standard:
     kind: framework
     citation: OWASP GenAI Security Project. *Agent Control Standard*. 2026.
@@ -7129,6 +7267,7 @@ sources:
     label: OWASP Top 10 for LLM Applications
     aliases:
     - Top 10 for LLM Applications
+    reviewed: 2027-01-01
   olesen-bagneux-2023-enterprise-data-catalog:
     kind: book
     citation: 'Olesen-Bagneux, O. *The Enterprise Data Catalog: Improve Data Discovery, Ensure Data Governance,
@@ -7248,12 +7387,14 @@ sources:
     url: https://opengitops.dev/
   openid-connect-core:
     kind: standard
-    citation: OpenID Foundation. *OpenID Connect Core 1.0*.
+    citation: Sakimura, N., Bradley, J., Jones, M., de Medeiros, B. and Mortimore, C. *OpenID Connect Core 1.0
+      incorporating errata set 2*. OpenID Foundation, Final, 15 December 2023.
     title: OpenID Connect Core 1.0
     label: OpenID Connect Core 1.0
     aliases:
     - OpenID Connect
     - OIDC
+    reviewed: 2027-01-01
   openid-shared-signals:
     kind: framework
     citation: OpenID Foundation. *Shared Signals Framework*, *Continuous Access Evaluation Profile* and
@@ -7394,6 +7535,7 @@ sources:
     label: Application Security Verification Standard
     aliases:
     - ASVS
+    reviewed: 2027-01-01
   owasp-agentic-skills-top-10:
     kind: guideline
     citation: OWASP Foundation. *OWASP Agentic Skills Top 10*, version 1.0 (draft under review). OWASP,
@@ -7409,11 +7551,13 @@ sources:
     label: OWASP API Security Top 10
     aliases:
     - API Security Top 10
+    reviewed: 2027-01-01
   owasp-automated-threats:
     kind: guideline
     citation: OWASP Foundation. *OWASP Automated Threats to Web Applications*. OWASP, current version.
     title: OWASP Automated Threats to Web Applications
     label: OWASP Automated Threats to Web Applications
+    reviewed: 2027-01-01
   owasp-cheat-sheet-series:
     kind: guideline
     citation: OWASP Foundation. *OWASP Cheat Sheet Series*. OWASP, current edition.
@@ -7430,6 +7574,7 @@ sources:
     label: OWASP Core Rule Set
     aliases:
     - Core Rule Set
+    reviewed: 2027-01-01
   owasp-dependency-track:
     kind: documentation
     citation: OWASP Foundation. *OWASP Dependency-Track*. OWASP, current version.
@@ -7465,6 +7610,7 @@ sources:
     label: MASVS
     aliases:
     - Mobile Application Security Verification Standard
+    reviewed: 2027-01-01
   owasp-samm-2:
     kind: framework
     citation: OWASP Foundation. *Software Assurance Maturity Model (SAMM) version 2*. OWASP, 2020 and
@@ -7497,6 +7643,7 @@ sources:
     label: OWASP Top 10:2025
     aliases:
     - OWASP Top 10
+    reviewed: 2027-01-01
   owasp-top-10-ci-cd-2022:
     kind: guideline
     citation: OWASP Foundation. *OWASP Top 10 CI/CD Security Risks*. OWASP, 2022.
@@ -7550,6 +7697,7 @@ sources:
       Annual Technical Conference*, 2019.'
     year: 2019
     title: 'Zanzibar: Google''s Consistent, Global Authorization System'
+    reviewed: 2027-01-01
   papapanagiotou-2026-ai-sre-how:
     kind: article
     citation: 'Papapanagiotou, I. et al. "AI in SRE: How Google is Engineering the Future of Reliable
@@ -7591,6 +7739,7 @@ sources:
       8 December 2025 (labelled example).
     year: 2025
     title: Architecting Security for Agentic Capabilities in Chrome
+    reviewed: 2027-01-01
   parnas-1972-criteria-be-used:
     kind: article
     citation: Parnas, D. L. "On the Criteria To Be Used in Decomposing Systems into Modules". *Communications
@@ -7636,6 +7785,7 @@ sources:
     aliases:
     - PCI DSS 4.0.1
     - Payment Card Industry Data Security Standard
+    reviewed: 2027-01-01
   pci-dss-tokenization-guidelines:
     kind: guideline
     citation: 'PCI Security Standards Council. *Information Supplement: PCI DSS Tokenization Guidelines*.
@@ -7659,6 +7809,7 @@ sources:
     label: P2PE
     aliases:
     - PCI P2PE
+    reviewed: 2026-12-31
   pci-pfi-program-guide:
     kind: web
     citation: PCI Security Standards Council. *PCI Forensic Investigator (PFI) Program Guide*.
@@ -7671,6 +7822,7 @@ sources:
     label: PCI PTS POI
     aliases:
     - PTS POI
+    reviewed: 2027-01-01
   peak-threat-hunting:
     kind: framework
     citation: Bianco, D. J. and others. *The PEAK Threat Hunting Framework*. Splunk, 2023.
@@ -7935,6 +8087,7 @@ sources:
       in Untrusted Networks*, 2nd ed. O''Reilly, 2024.'
     year: 2024
     title: 'Zero Trust Networks: Building Secure Systems in Untrusted Networks'
+    reviewed: 2027-01-01
   raja-sp-2025-ai-driven-development:
     kind: article
     citation: 'Raja SP. "AI-Driven Development Life Cycle: Reimagining Software Engineering". AWS DevOps
@@ -7964,12 +8117,14 @@ sources:
     citation: 'Ray, J. *Policy as Code: Improving Cloud Native Security*. O''Reilly, 2024.'
     year: 2024
     title: 'Policy as Code: Improving Cloud Native Security'
+    reviewed: 2027-01-01
   react-team-2025-critical-security-vulnerability:
     kind: article
     citation: React Team. "Critical Security Vulnerability in React Server Components". React Blog, 3
       December 2025.
     year: 2025
     title: Critical Security Vulnerability in React Server Components
+    reviewed: 2027-01-01
   reason-2000-human-error-models:
     kind: article
     citation: 'Reason, J. "Human Error: Models and Management". *BMJ*, 320, 2000.'
@@ -8211,7 +8366,10 @@ sources:
     title: Domain-based Message Authentication, Reporting, and Conformance (DMARC)
     label: RFC 7489
     aliases:
-    - DMARC
+    - DMARC (2015)
+    status: superseded
+    superseded_by: rfc-9989
+    reviewed: 2027-01-01
   rfc-7636:
     kind: standard
     citation: IETF. RFC 7636, *Proof Key for Code Exchange by OAuth Public Clients (PKCE)*, 2015.
@@ -8229,6 +8387,7 @@ sources:
     label: RFC 7643
     aliases:
     - SCIM
+    reviewed: 2027-01-01
   rfc-791:
     kind: standard
     citation: 'Postel, J. *Internet Protocol*. RFC 791. IETF, 1981.'
@@ -8300,6 +8459,7 @@ sources:
     label: RFC 8461
     aliases:
     - MTA-STS
+    reviewed: 2027-01-01
   rfc-8555:
     kind: standard
     citation: 'Barnes, R., Hoffman-Andrews, J., McCarney, D. and Kasten, J. *Automatic Certificate Management Environment (ACME)*. RFC 8555. IETF, 2019.'
@@ -8307,6 +8467,7 @@ sources:
     year: 2019
     title: 'Automatic Certificate Management Environment (ACME)'
     url: https://www.rfc-editor.org/rfc/rfc8555
+    reviewed: 2026-12-30
   rfc-8594:
     kind: standard
     citation: IETF. RFC 8594, *The Sunset HTTP Header Field*, 2019.
@@ -8326,6 +8487,7 @@ sources:
     year: 2020
     title: OAuth 2.0 Mutual-TLS Client Authentication and Certificate-Bound Access Tokens
     label: RFC 8705
+    reviewed: 2027-01-01
   rfc-8725:
     kind: standard
     citation: Sheffer, Y., Hardt, D. and Jones, M. *JSON Web Token Best Current Practices*. RFC 8725,
@@ -8354,6 +8516,7 @@ sources:
     year: 2021
     title: JSON Web Token (JWT) Profile for OAuth 2.0 Access Tokens
     label: RFC 9068
+    reviewed: 2027-01-01
   rfc-9110:
     kind: standard
     citation: 'Fielding, R., Nottingham, M. and Reschke, J. (eds.). *RFC 9110: HTTP Semantics*. IETF, June 2022.'
@@ -8400,6 +8563,7 @@ sources:
     label: RFC 9449
     aliases:
     - DPoP
+    reviewed: 2026-12-30
   rfc-9457:
     kind: standard
     citation: IETF. RFC 9457, *Problem Details for HTTP APIs*, 2023.
@@ -8419,12 +8583,24 @@ sources:
     year: 2025
     title: Best Current Practice for OAuth 2.0 Security
     label: RFC 9700
+    reviewed: 2027-01-01
   rfc-9745:
     kind: standard
     citation: IETF. RFC 9745, *The Deprecation HTTP Response Header Field*, 2025.
     year: 2025
     title: The Deprecation HTTP Response Header Field
     label: RFC 9745
+  rfc-9989:
+    kind: standard
+    citation: Herr, T. and Levine, J. (eds.). *Domain-Based Message Authentication, Reporting, and Conformance
+      (DMARC)*. IETF RFC 9989, May 2026 (obsoletes RFC 7489; reporting in RFC 9990 and RFC 9991).
+    year: 2026
+    title: Domain-Based Message Authentication, Reporting, and Conformance (DMARC)
+    label: RFC 9989
+    aliases:
+    - DMARC
+    url: https://datatracker.ietf.org/doc/rfc9989/
+    reviewed: 2027-01-01
   ribeiro-2020-beyond-accuracy-behavioral:
     kind: article
     citation: 'Ribeiro, M. T. et al. "Beyond Accuracy: Behavioral Testing of NLP Models with CheckList".
@@ -8463,6 +8639,8 @@ sources:
     citation: Richer, J. and Sanso, A. *OAuth 2 in Action*. Manning, 2017.
     year: 2017
     title: OAuth 2 in Action
+    reviewed: 2027-01-01
+    review_every: 3
   riedesel-2021-software-telemetry:
     kind: book
     citation: Riedesel, J. *Software Telemetry*. Manning, 2021.
@@ -8789,6 +8967,7 @@ sources:
       Approach*. CRC Press, 2005.'
     year: 2005
     title: 'Enterprise Security Architecture: A Business-Driven Approach'
+    reviewed: 2027-01-01
   shiran-2024-apache-iceberg-definitive:
     kind: book
     citation: 'Shiran, T., Hughes, J. and Merced, A. *Apache Iceberg: The Definitive Guide*. O''Reilly,
@@ -8806,6 +8985,8 @@ sources:
     citation: 'Shostack, A. *Threat Modeling: Designing for Security*. Wiley, 2014.'
     year: 2014
     title: 'Threat Modeling: Designing for Security'
+    reviewed: 2027-01-01
+    review_every: 2
   shvachko-2010-hadoop-distributed-file:
     kind: article
     citation: Shvachko, K. et al. "The Hadoop Distributed File System". *IEEE MSST*, 2010.
@@ -8860,11 +9041,13 @@ sources:
     citation: Siriwardena, P. and Dias, N. *Microservices Security in Action*. Manning, 2020.
     year: 2020
     title: Microservices Security in Action
+    reviewed: 2027-01-01
   siriwardena-2023-openid-connect-action:
     kind: book
     citation: Siriwardena, P. *OpenID Connect in Action*. Manning, 2023.
     year: 2023
     title: OpenID Connect in Action
+    reviewed: 2027-01-01
   skelton-2019-team-topologies:
     kind: book
     citation: Skelton, M. and Pais, M. *Team Topologies*. IT Revolution, 2019.
@@ -8876,6 +9059,7 @@ sources:
       Fast Flow*, 2nd ed. IT Revolution, 2025.'
     year: 2025
     title: 'Team Topologies: Organizing Business and Technology Teams for Fast Flow'
+    reviewed: 2027-01-01
   slater-2025-quantitative-analysis-technical:
     kind: article
     citation: Slater, T. "Quantitative Analysis of Technical Debt and Pattern Violation in Large Language
@@ -8989,6 +9173,7 @@ sources:
     citation: SPIFFE Project. *SPIFFE Specification*. Cloud Native Computing Foundation, current version.
     title: SPIFFE Specification
     label: SPIFFE
+    reviewed: 2027-01-01
   splunk-splunk-observability-cloud:
     kind: documentation
     citation: Splunk. *Splunk Observability Cloud*. help.splunk.com.
@@ -9019,6 +9204,7 @@ sources:
       2023.'
     year: 2023
     title: 'Cryptography and Network Security: Principles and Practice'
+    reviewed: 2027-01-01
   starke-2023-arc42-by-example:
     kind: documentation
     citation: Starke, G., Lösch, H., Simons, M., Müller, R. D. and Zörner, S. *arc42 by Example*. Leanpub,
@@ -9191,6 +9377,7 @@ sources:
       O''Reilly, 2020.'
     year: 2020
     title: 'Threat Modeling: A Practical Guide for Development Teams'
+    reviewed: 2027-01-01
   taxii-2-1:
     kind: standard
     citation: OASIS. *TAXII Version 2.1*. OASIS Standard, 2021.
@@ -9278,6 +9465,7 @@ sources:
       2nd ed. Packt, 2023. (Labelled product example.)
     year: 2023
     title: Keycloak — Identity and Access Management for Modern Applications
+    reviewed: 2027-01-01
   thoughtworks-2026-technology-radar:
     kind: web
     citation: Thoughtworks. *Technology Radar*, Volume 34. April 2026.
@@ -9388,6 +9576,7 @@ sources:
       Platforms*. O'Reilly Media, 2023.
     year: 2023
     title: Architecting Data and Machine Learning Platforms
+    reviewed: 2027-01-01
   trino-software-foundation-trino-documentation:
     kind: documentation
     citation: Trino Software Foundation. *Trino Documentation*. trino.io.
@@ -9497,6 +9686,7 @@ sources:
       and Mitigations*. NIST AI 100-2 E2025, 2025.'
     year: 2025
     title: 'Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations'
+    reviewed: 2027-01-01
   vassilev-2026-adversarial-machine-learning:
     kind: report
     citation: 'Vassilev, A. et al. *Adversarial Machine Learning: A Taxonomy and Terminology of Attacks
@@ -9634,9 +9824,21 @@ sources:
       2021.'
     year: 2021
     title: 'Web Authentication: An API for accessing Public Key Credentials, Level 2'
+    label: WebAuthn Level 2
+    status: superseded
+    superseded_by: w3c-webauthn-level-3
+    reviewed: 2027-01-01
+  w3c-webauthn-level-3:
+    kind: standard
+    citation: 'W3C. *Web Authentication: An API for accessing Public Key Credentials, Level 3*. W3C Recommendation,
+      August 2026.'
+    year: 2026
+    title: 'Web Authentication: An API for accessing Public Key Credentials, Level 3'
     label: WebAuthn
     aliases:
     - Web Authentication
+    url: https://www.w3.org/TR/webauthn-3/
+    reviewed: 2027-01-01
   wang-1996-beyond-accuracy-what:
     kind: article
     citation: 'Wang, R. Y. and Strong, D. M. "Beyond Accuracy: What Data Quality Means to Data Consumers".
@@ -9655,6 +9857,7 @@ sources:
       for Real-World Web Agents". arXiv:2606.13385, 2026.
     year: 2026
     title: Who Pays the Price? Stakeholder-Centric Prompt Injection Benchmarking for Real-World Web Agents
+    reviewed: 2027-01-01
   wardley-wardley-maps:
     kind: web
     citation: Wardley, S. *Wardley Maps*. Published online under a Creative Commons licence.
@@ -9670,11 +9873,22 @@ sources:
       *IEEE Computer*, 2022.
     year: 2022
     title: Software-Engineering Design Patterns for Machine Learning Applications
+  walker-2026-php2shell-disclosure-unravels:
+    kind: article
+    citation: 'Walker, James. "PHP2Shell disclosure unravels after leaks forced early patch drop". TechTarget,
+      22 October 2026.'
+    year: 2026
+    title: PHP2Shell disclosure unravels after leaks forced early patch drop
+    url: https://www.techtarget.com/cybersecurity/news/366652613/PHP2Shell-disclosure-unravels-after-leaks-forced-early-patch-drop
+    accessed: 2027-01-01
+    reviewed: 2027-01-01
   watchtowr-2026-php2shell-php-remote:
     kind: article
     citation: 'watchTowr. "PHP2Shell: PHP Remote Code Execution (CVE-2026-109618)". 2026.'
     year: 2026
     title: 'PHP2Shell: PHP Remote Code Execution (CVE-2026-109618)'
+    status: superseded
+    superseded_by: walker-2026-php2shell-disclosure-unravels
   weaviate-documentation:
     kind: documentation
     citation: Weaviate. *Documentation*. docs.weaviate.io.
@@ -9748,6 +9962,7 @@ sources:
       UK, 1 May 2026.
     year: 2026
     title: Preparing for a 'Vulnerability Patch Wave'
+    reviewed: 2027-01-01
   wiegers-2013-software-requirements:
     kind: book
     citation: Wiegers, K. and Beatty, J. *Software Requirements*, 3rd ed. Microsoft Press, 2013.
@@ -9935,6 +10150,7 @@ sources:
       Press, 2011.'
     year: 2011
     title: 'The Tangled Web: A Guide to Securing Modern Web Applications'
+    reviewed: 2027-01-01
   zamfirescu-pereira-2023-why-johnny-can:
     kind: article
     citation: 'Zamfirescu-Pereira, J. D., Wong, R. Y., Hartmann, B. and Yang, Q. "Why Johnny Can''t Prompt:
@@ -9958,6 +10174,7 @@ sources:
       Adaptive Visual Prompt Injection". arXiv:2611.29268, 2026.
     year: 2026
     title: Benchmarking Web Agent Defenses Against Adaptive Visual Prompt Injection
+    reviewed: 2027-01-01
   zheng-2023-judging-llm-as:
     kind: article
     citation: Zheng, L. et al. "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena". *NeurIPS*, 2023.
