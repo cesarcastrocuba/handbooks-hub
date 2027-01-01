@@ -457,6 +457,7 @@ products:
     category: fleet-gitops-and-configuration
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   fortinet-secure-sd-wan:
     name: Fortinet Secure SD-WAN
     url: https://www.fortinet.com/products/sd-wan
@@ -726,6 +727,7 @@ products:
     category: open-source-policy-engines-for-guardrails
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   open5gs:
     name: Open5GS
     url: https://open5gs.org/
@@ -1221,6 +1223,7 @@ products:
     category: gitops
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-01
   kubeedge:
     name: 'KubeEdge'
     url: https://kubeedge.io/
@@ -1542,6 +1545,7 @@ products:
     category: telemetry
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-01
   prometheus:
     name: 'Prometheus'
     url: https://prometheus.io/
@@ -1888,18 +1892,21 @@ products:
     category: image-scanners
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-01
   syft:
     name: 'Syft'
     url: https://github.com/anchore/syft
     category: image-scanners
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-01
   trivy:
     name: 'Trivy'
     url: https://trivy.dev/
     category: image-scanners
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-01
   amazon-ecr:
     name: 'Amazon ECR'
     url: https://aws.amazon.com/ecr/
@@ -1966,6 +1973,7 @@ products:
     category: secret-scanning
     licence: 'MIT'
     status: active
+    reviewed: 2027-01-01
   sops:
     name: 'SOPS'
     url: https://getsops.io/
@@ -1978,6 +1986,7 @@ products:
     category: secret-scanning
     licence: 'AGPL-3.0'
     status: active
+    reviewed: 2027-01-01
   aws-account-factory-for-terraform:
     name: 'AWS Control Tower Account Factory for Terraform'
     url: https://docs.aws.amazon.com/controltower/latest/userguide/aft-overview.html
@@ -2020,24 +2029,28 @@ products:
     category: infrastructure-security-scanners
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-01
   kics:
     name: 'KICS'
     url: https://kics.io/
     category: infrastructure-security-scanners
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-01
   conftest:
     name: 'Conftest'
     url: https://www.conftest.dev/
     category: policy-engines
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-01
   kyverno:
     name: 'Kyverno'
     url: https://kyverno.io/
     category: kubernetes-admission-policies
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-01
   opa-gatekeeper:
     name: OPA Gatekeeper
     url: https://open-policy-agent.github.io/gatekeeper/
@@ -2046,6 +2059,7 @@ products:
     status: active
     aliases:
     - Gatekeeper
+    reviewed: 2027-01-01
   azure-policy:
     name: 'Azure Policy'
     url: https://learn.microsoft.com/azure/governance/policy/
@@ -2287,12 +2301,14 @@ products:
     category: telemetry
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-01
   vector:
     name: 'Vector'
     url: https://vector.dev/
     category: telemetry
     licence: 'MPL-2.0'
     status: active
+    reviewed: 2027-01-01
   grafana-loki:
     name: 'Grafana Loki'
     url: https://grafana.com/oss/loki/
@@ -2319,20 +2335,24 @@ products:
     status: active
   claude-code:
     name: Claude Code
-    url: https://www.anthropic.com/claude-code
+    url: https://claude.com/product/claude-code
     category: coding-agents
     licence: Commercial
     status: active
     aliases:
     - Claude Code on the web
+    reviewed: 2027-01-01
   github-copilot-coding-agent:
-    name: GitHub Copilot coding agent
-    url: https://docs.github.com/en/copilot/concepts/agents/coding-agent
+    name: GitHub Copilot cloud agent
+    aliases:
+    - GitHub Copilot coding agent
+    - Copilot coding agent
+    url: https://docs.github.com/en/copilot/concepts/agents/cloud-agent/about-cloud-agent
     category: coding-agents
     licence: Commercial
     status: active
-    aliases:
-    - Copilot coding agent
+    reviewed: 2027-01-01
+    notes: Renamed from Copilot coding agent to Copilot cloud agent in 2026 (GitHub changelog).
   openai-codex:
     name: OpenAI Codex
     url: https://openai.com/codex/
@@ -2343,12 +2363,14 @@ products:
     - Codex CLI
     - Codex cloud
     - Codex
+    reviewed: 2026-12-19
   gemini-cli:
     name: 'Gemini CLI'
     url: https://github.com/google-gemini/gemini-cli
     category: coding-agents
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-01
   terraform-mcp-server:
     name: 'Terraform MCP Server'
     url: https://github.com/hashicorp/terraform-mcp-server
@@ -2397,12 +2419,14 @@ products:
     category: dependency-updates
     licence: 'AGPL-3.0'
     status: active
+    reviewed: 2027-01-01
   dependabot:
     name: 'Dependabot'
     url: https://docs.github.com/en/code-security/dependabot
     category: dependency-updates
     licence: 'Commercial (included in GitHub)'
     status: active
+    reviewed: 2026-11-02
   # AI Systems Architecture market examples (AIS 4, 5, 6, 10, 11, 12, 13, 21). Licences of open-source
   # projects read from each repository's LICENSE file on 2026-12-29; not yet reviewed by a person.
   model-garden:
@@ -2735,6 +2759,7 @@ products:
     category: search-engine
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   vespa:
     name: Vespa
     url: https://vespa.ai/
@@ -3065,6 +3090,7 @@ products:
     aliases:
     - Cursor CLI
     - Cursor background agents
+    reviewed: 2026-10-27
   deepin:
     name: deepin
     url: https://www.deepin.org/
@@ -3089,6 +3115,7 @@ products:
     category: coding-agents
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   docker:
     name: Docker
     url: https://www.docker.com/
@@ -3149,6 +3176,7 @@ products:
     aliases:
     - GitHub Copilot CLI
     - GitHub Copilot cloud agent
+    reviewed: 2026-12-08
   gitingest:
     name: Gitingest
     url: https://github.com/coderamp-labs/gitingest
@@ -3178,6 +3206,7 @@ products:
     status: active
     aliases:
     - Jules
+    reviewed: 2027-01-01
   goose:
     name: Goose
     url: https://github.com/block/goose
@@ -3222,6 +3251,7 @@ products:
     category: coding-agents
     licence: commercial service
     status: active
+    reviewed: 2026-10-04
   junie:
     name: Junie
     url: https://www.jetbrains.com/junie/
@@ -3440,11 +3470,15 @@ products:
     licence: proprietary
     status: active
   windsurf:
-    name: Windsurf
-    url: https://windsurf.com/
+    name: Devin Desktop
+    aliases:
+    - Windsurf
+    url: https://devin.ai/desktop
     category: coding-agents
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
+    notes: Windsurf was renamed Devin Desktop (Cognition).
   zed:
     name: Zed
     url: https://github.com/zed-industries/zed
@@ -3772,30 +3806,36 @@ products:
     category: application-security-testing
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   checkmarx-one:
     name: Checkmarx One
     url: https://checkmarx.com/
     category: application-security-testing
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   claude-security:
     name: Claude Security
     url: https://claude.com/solutions/cybersecurity
     category: security-agents
     licence: proprietary service
     status: active
+    reviewed: 2026-12-18
   codemender:
     name: CodeMender
     url: https://blog.google/technology/safety-security/ai-security-frontier-strategy-tools/
     category: security-agents
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   codex-security:
     name: Codex Security
-    url: https://openai.com/codex/
+    url: https://openai.com/index/codex-security-now-in-research-preview/
     category: security-agents
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
+    notes: Research preview.
   codeql:
     name: CodeQL
     url: https://codeql.github.com/
@@ -3803,114 +3843,134 @@ products:
     licence: MIT (queries and libraries); CodeQL CLI under GitHub terms
     free for public code: null
     status: active
+    reviewed: 2027-01-01
   coderabbit:
     name: CodeRabbit
     url: https://www.coderabbit.ai/
     category: ai-code-review
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   copilot-code-review:
     name: Copilot code review
     url: https://docs.github.com/en/copilot/concepts/agents/code-review
     category: ai-code-review
     licence: proprietary service
     status: active
+    reviewed: 2026-10-15
   gitguardian:
     name: GitGuardian
     url: https://www.gitguardian.com/
     category: secrets-detection
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   github-advanced-security:
     name: GitHub Advanced Security
     url: https://github.com/security/advanced-security
     category: application-security-testing
     licence: proprietary service
     status: active
+    reviewed: 2026-11-29
+    notes: Sold as GitHub Secret Protection and GitHub Code Security.
   github-secret-scanning:
     name: GitHub secret scanning
     url: https://docs.github.com/en/code-security/secret-scanning
     category: secrets-detection
     licence: proprietary service
     status: active
+    reviewed: 2026-12-09
   greptile:
     name: Greptile
     url: https://www.greptile.com/
     category: ai-code-review
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   mend:
     name: Mend
     url: https://www.mend.io/
     category: application-security-testing
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   osv-scanner:
     name: OSV-Scanner
     url: https://github.com/google/osv-scanner
     category: application-security-testing
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   owasp-dependency-check:
     name: OWASP Dependency-Check
     url: https://github.com/jeremylong/DependencyCheck
     category: application-security-testing
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   pr-agent:
     name: PR-Agent
     url: https://github.com/qodo-ai/pr-agent
     category: ai-code-review
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   semgrep-ce:
     name: Semgrep Community Edition
     url: https://github.com/semgrep/semgrep
     category: application-security-testing
     licence: LGPL-2.1
     status: active
+    reviewed: 2027-01-01
   snyk-code:
     name: Snyk Code
     url: https://snyk.io/product/snyk-code/
     category: application-security-testing
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   snyk-open-source:
     name: Snyk Open Source
     url: https://snyk.io/product/open-source-security-management/
     category: application-security-testing
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   sonarqube-community-build:
     name: SonarQube Community Build
     url: https://github.com/SonarSource/sonarqube
     category: application-security-testing
     licence: LGPL-3.0
     status: active
+    reviewed: 2027-01-01
   sonatype-lifecycle:
     name: Sonatype Lifecycle
     url: https://www.sonatype.com/products/sonatype-lifecycle
     category: application-security-testing
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   veracode:
     name: Veracode
     url: https://www.veracode.com/
     category: application-security-testing
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   cdxgen:
     name: cdxgen
     url: https://github.com/CycloneDX/cdxgen
     category: sbom-tools
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   cedar:
     name: Cedar
     url: https://www.cedarpolicy.com/
     category: policy-engines
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   hashicorp-sentinel:
     name: HashiCorp Sentinel
     url: https://developer.hashicorp.com/sentinel
@@ -3919,6 +3979,7 @@ products:
     status: active
     aliases:
     - Sentinel
+    reviewed: 2026-12-28
   azure-pipelines:
     name: Azure Pipelines
     url: https://azure.microsoft.com/en-us/products/devops/pipelines
@@ -3934,60 +3995,70 @@ products:
     category: delivery-platforms
     licence: proprietary service
     status: active
+    reviewed: 2026-10-15
   bitbucket:
     name: Bitbucket
     url: https://bitbucket.org/
     category: delivery-platforms
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   github:
     name: GitHub
     url: https://github.com/
     category: delivery-platforms
     licence: proprietary service
     status: active
+    reviewed: 2026-12-25
   gitlab:
     name: GitLab
     url: https://about.gitlab.com/
     category: delivery-platforms
     licence: MIT (Community Edition); enterprise editions are commercial
     status: active
+    reviewed: 2027-01-01
   github-actions:
     name: GitHub Actions
     url: https://github.com/features/actions
     category: delivery-platforms
     licence: proprietary service
     status: active
+    reviewed: 2026-12-18
   gitlab-ci-cd:
     name: GitLab CI/CD
     url: https://docs.gitlab.com/ci/
     category: delivery-platforms
     licence: MIT (Community Edition); enterprise editions are commercial
     status: active
+    reviewed: 2027-01-01
   jenkins:
     name: Jenkins
     url: https://www.jenkins.io/
     category: delivery-platforms
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   buildkite:
     name: Buildkite
     url: https://buildkite.com/
     category: delivery-platforms
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   circleci:
     name: CircleCI
     url: https://circleci.com/
     category: delivery-platforms
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   tekton:
     name: Tekton
     url: https://tekton.dev/
     category: delivery-platforms
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   google-security-operations:
     name: Google Security Operations
     url: https://cloud.google.com/security/products/security-operations
@@ -3996,144 +4067,173 @@ products:
     status: active
     aliases:
     - Google Security Operations SOAR
+    reviewed: 2026-10-27
   microsoft-sentinel:
     name: Microsoft Sentinel
     url: https://www.microsoft.com/en-us/security/business/siem-and-xdr/microsoft-sentinel
     category: siem
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
+    notes: Runs in the Microsoft Defender portal; Sentinel in the Azure portal ends 31 March 2027.
   crowdstrike-falcon-next-gen-siem:
     name: CrowdStrike Falcon Next-Gen SIEM
     url: https://www.crowdstrike.com/platform/next-gen-siem/
     category: siem
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   elastic-security:
     name: Elastic Security
     url: https://www.elastic.co/security
     category: siem
     licence: Elastic License 2.0, SSPL or AGPL-3.0; hosted service commercial
     status: active
+    reviewed: 2027-01-01
   splunk-enterprise-security:
     name: Splunk Enterprise Security
     url: https://www.splunk.com/en_us/products/enterprise-security.html
     category: siem
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   sumo-logic:
     name: Sumo Logic
     url: https://www.sumologic.com/
     category: siem
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   wazuh:
     name: Wazuh
     url: https://wazuh.com/
     category: siem
     licence: GPL-2.0 and AGPL-3.0
     status: active
+    reviewed: 2027-01-01
   amazon-security-lake:
     name: Amazon Security Lake
     url: https://aws.amazon.com/security-lake/
     category: security-data-lakes
     licence: proprietary service
     status: active
+    reviewed: 2026-11-24
   cribl-lake:
     name: Cribl Lake
     url: https://cribl.io/lake/
     category: security-data-lakes
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   databricks:
     name: Databricks
     url: https://www.databricks.com/
     category: security-data-lakes
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   snowflake:
     name: Snowflake
     url: https://www.snowflake.com/
     category: security-data-lakes
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   clickhouse:
     name: ClickHouse
     url: https://clickhouse.com/
     category: security-data-lakes
     licence: Apache-2.0; hosted service commercial
     status: active
+    reviewed: 2027-01-01
   microsoft-defender-xdr:
     name: Microsoft Defender XDR
-    url: https://www.microsoft.com/en-us/security/business/siem-and-xdr/microsoft-defender-xdr
+    url: https://learn.microsoft.com/defender-xdr
     category: xdr
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   crowdstrike-falcon:
     name: CrowdStrike Falcon
     url: https://www.crowdstrike.com/platform/
     category: xdr
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   cortex-xdr:
     name: Palo Alto Networks Cortex XDR
     url: https://www.paloaltonetworks.com/cortex/cortex-xdr
     category: xdr
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   sentinelone-singularity:
     name: SentinelOne Singularity
     url: https://www.sentinelone.com/platform/
     category: xdr
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   trend-vision-one:
-    name: Trend Vision One
-    url: https://www.trendmicro.com/en_us/business/products/one-platform.html
+    name: TrendAI Vision One
+    aliases:
+    - Trend Vision One
+    url: https://www.trendaisecurity.com/en-us/platform
     category: xdr
     licence: proprietary service
     status: active
+    reviewed: 2026-12-31
+    notes: Trend Micro's platform now sold under the TrendAI brand.
   microsoft-sentinel-playbooks:
     name: Microsoft Sentinel playbooks
     url: https://learn.microsoft.com/en-us/azure/sentinel/automation/automate-responses-with-playbooks
     category: soar
     licence: proprietary service
     status: active
+    reviewed: 2026-11-30
   cortex-xsoar:
     name: Palo Alto Networks Cortex XSOAR
     url: https://www.paloaltonetworks.com/cortex/cortex-xsoar
     category: soar
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   splunk-soar:
     name: Splunk SOAR
     url: https://www.splunk.com/en_us/products/splunk-security-orchestration-and-automation.html
     category: soar
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
+    notes: Also delivered natively within Splunk Enterprise Security.
   tines:
     name: Tines
     url: https://www.tines.com/
     category: soar
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   torq:
     name: Torq
     url: https://torq.io/
     category: soar
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   shuffle:
     name: Shuffle
     url: https://shuffler.io/
     category: soar
     licence: AGPL-3.0; hosted service commercial
     status: active
+    reviewed: 2027-01-01
   cribl-stream:
     name: Cribl Stream
     url: https://cribl.io/stream/
     category: telemetry
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   aws-cloudtrail:
     name: AWS CloudTrail
     url: https://aws.amazon.com/cloudtrail/
@@ -4142,12 +4242,14 @@ products:
     status: active
     aliases:
     - CloudTrail
+    reviewed: 2026-10-18
   google-cloud-audit-logs:
     name: Cloud Audit Logs
-    url: https://cloud.google.com/logging/docs/audit
+    url: https://docs.cloud.google.com/logging/docs/audit
     category: cloud-audit-logs
     licence: proprietary service
     status: active
+    reviewed: 2026-12-31
   azure-activity-log:
     name: Azure Activity log
     url: https://learn.microsoft.com/en-us/azure/azure-monitor/platform/activity-log
@@ -4156,6 +4258,7 @@ products:
     status: active
     aliases:
     - Activity log
+    reviewed: 2026-12-22
   amazon-guardduty:
     name: Amazon GuardDuty
     url: https://aws.amazon.com/guardduty/
@@ -4164,6 +4267,7 @@ products:
     status: active
     aliases:
     - GuardDuty
+    reviewed: 2026-12-23
   aws-security-hub:
     name: AWS Security Hub
     url: https://aws.amazon.com/security-hub/
@@ -4172,6 +4276,7 @@ products:
     status: active
     aliases:
     - Security Hub
+    reviewed: 2026-12-06
   google-security-command-center:
     name: Security Command Center
     url: https://cloud.google.com/security/products/security-command-center
@@ -4185,6 +4290,7 @@ products:
     category: cloud-threat-detection
     licence: proprietary service
     status: active
+    reviewed: 2026-10-26
   grr:
     name: GRR Rapid Response
     url: https://github.com/google/grr
@@ -4193,60 +4299,75 @@ products:
     status: active
     aliases:
     - GRR
+    reviewed: 2027-01-01
   velociraptor:
     name: Velociraptor
     url: https://docs.velociraptor.app/
     category: forensic-tools
     licence: AGPL-3.0
     status: active
+    reviewed: 2027-01-01
   kape:
     name: KAPE
     url: https://www.kroll.com/en/services/cyber/incident-response-recovery/kroll-artifact-parser-and-extractor-kape
     category: forensic-tools
-    licence: proprietary; free for some uses
+    licence: proprietary; free for internal, government, education and research use, not for paid work on third-party networks
     status: active
+    reviewed: 2027-01-01
   memprocfs:
     name: MemProcFS
     url: https://github.com/ufrisk/MemProcFS
     category: forensic-tools
     licence: AGPL-3.0
     status: active
+    reviewed: 2027-01-01
   volatility-3:
     name: Volatility 3
     url: https://volatilityfoundation.org/
     category: forensic-tools
     licence: Volatility Software License 1.0
     status: active
+    reviewed: 2027-01-01
   magnet-axiom:
-    name: Magnet AXIOM
+    name: Magnet Axiom
+    aliases:
+    - Magnet AXIOM
     url: https://www.magnetforensics.com/products/magnet-axiom/
     category: forensic-tools
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   autopsy:
     name: Autopsy
     url: https://www.autopsy.com/
     category: forensic-tools
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   the-sleuth-kit:
     name: The Sleuth Kit
     url: https://www.sleuthkit.org/sleuthkit/
     category: forensic-tools
     licence: IPL-1.0, CPL-1.0 and GPL-2.0 (mixed)
     status: active
+    reviewed: 2027-01-01
   encase-forensic:
-    name: EnCase Forensic
+    name: OpenText Forensic
+    aliases:
+    - EnCase Forensic
     url: https://www.opentext.com/products/encase-forensic
     category: forensic-tools
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
+    notes: EnCase Forensic renamed OpenText Forensic (same product).
   x-ways-forensics:
     name: X-Ways Forensics
     url: https://www.x-ways.net/forensics/
     category: forensic-tools
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   plaso:
     name: Plaso
     url: https://github.com/log2timeline/plaso
@@ -4255,60 +4376,73 @@ products:
     status: active
     aliases:
     - log2timeline
+    reviewed: 2027-01-01
   timesketch:
     name: Timesketch
     url: https://timesketch.org/
     category: forensic-tools
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   cellebrite:
     name: Cellebrite
     url: https://cellebrite.com/
     category: forensic-tools
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   magnet-graykey:
-    name: Magnet GrayKey
+    name: Magnet Graykey
+    aliases:
+    - Magnet GrayKey
     url: https://www.magnetforensics.com/products/magnet-graykey/
     category: forensic-tools
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   msab-xry:
     name: MSAB XRY
     url: https://www.msab.com/product/xry-extract/
     category: forensic-tools
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   yara:
     name: YARA
     url: https://virustotal.github.io/yara/
     category: detection-rule-engines
     licence: BSD-3-Clause
     status: active
+    reviewed: 2027-01-01
+    notes: In maintenance mode; VirusTotal develops YARA-X as its successor.
   yara-x:
     name: YARA-X
     url: https://virustotal.github.io/yara-x/
     category: detection-rule-engines
     licence: BSD-3-Clause
     status: active
+    reviewed: 2027-01-01
   snort:
     name: Snort
     url: https://www.snort.org/
     category: detection-rule-engines
     licence: GPL-2.0
     status: active
+    reviewed: 2027-01-01
   suricata:
     name: Suricata
     url: https://suricata.io/
     category: detection-rule-engines
     licence: GPL-2.0
     status: active
+    reviewed: 2027-01-01
   zeek:
     name: Zeek
     url: https://zeek.org/
     category: detection-rule-engines
     licence: BSD-3-Clause
     status: active
+    reviewed: 2027-01-01
   aws-app-runner:
     name: AWS App Runner
     url: https://aws.amazon.com/apprunner/
