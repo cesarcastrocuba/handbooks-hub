@@ -1347,6 +1347,8 @@ sources:
     year: 2013
     title: The Diamond Model of Intrusion Analysis
     label: Diamond Model
+    reviewed: 2027-01-01
+    url: https://apps.dtic.mil/sti/pdfs/ADA586960.pdf
   campbell-2018-cognitive-complexity-new:
     kind: article
     citation: 'Campbell, G. A. *Cognitive Complexity: A New Way of Measuring Understandability*. SonarSource
@@ -1683,6 +1685,8 @@ sources:
     label: SSVC
     aliases:
     - Stakeholder-Specific Vulnerability Categorization
+    reviewed: 2027-01-01
+    url: https://www.cisa.gov/ssvc
   cisa-tabletop-exercise-packages:
     kind: web
     citation: Cybersecurity and Infrastructure Security Agency. *CISA Tabletop Exercise Packages*. Online.
@@ -2056,6 +2060,8 @@ sources:
     citation: CVE Program. *CVE Numbering Authority (CNA) Operational Rules*. Current version.
     title: CVE Numbering Authority (CNA) Operational Rules
     label: CNA Operational Rules
+    reviewed: 2027-01-01
+    url: https://www.cve.org/ResourcesSupport/AllResources/CNARules
   cvss-4-0:
     kind: specification
     citation: FIRST. *Common Vulnerability Scoring System Version 4.0 Specification*. FIRST, 2023.
@@ -4098,6 +4104,7 @@ sources:
     year: 2011
     title: Intelligence-Driven Computer Network Defense Informed by Analysis of Adversary Campaigns and
       Intrusion Kill Chains
+    reviewed: 2027-01-01
   huyen-2022-designing-machine-learning:
     kind: book
     citation: Huyen, C. *Designing Machine Learning Systems*. O'Reilly Media, 2022.
@@ -5613,6 +5620,8 @@ sources:
       KU Leuven, current version.'
     title: 'LINDDUN: Privacy Threat Modeling Framework'
     label: LINDDUN
+    reviewed: 2027-01-01
+    url: https://www.nist.gov/privacy-framework/linddun-privacy-threat-modeling-framework
   linstedt-2015-building-scalable-data:
     kind: book
     citation: Linstedt, D. and Olschimke, M. *Building a Scalable Data Warehouse with Data Vault 2.0*.
@@ -7971,6 +7980,8 @@ sources:
     year: 2023
     title: The PEAK Threat Hunting Framework
     label: PEAK
+    reviewed: 2027-01-01
+    url: https://www.splunk.com/en_us/blog/security/peak-threat-hunting-framework.html
   pearce-2022-asleep-keyboard-assessing:
     kind: article
     citation: Pearce, H. et al. "Asleep at the Keyboard? Assessing the Security of GitHub Copilot's Code
@@ -9034,6 +9045,8 @@ sources:
     year: 2023
     title: Cybersecurity Risk Management, Strategy, Governance, and Incident Disclosure
     label: SEC cybersecurity disclosure rule
+    reviewed: 2027-01-01
+    url: https://www.sec.gov/news/press-release/2023-139
   sedona-2018-principles-3:
     kind: article
     citation: 'The Sedona Conference. "The Sedona Principles, Third Edition: Best Practices, Recommendations
@@ -9066,6 +9079,8 @@ sources:
       Standard for Java*. Carnegie Mellon University, current editions.
     title: SEI CERT C Coding Standard
     label: SEI CERT coding standards
+    reviewed: 2027-01-01
+    url: https://sei.cmu.edu/library/sei-cert-coding-standards-wiki
   seiner-2014-non-invasive-data:
     kind: book
     citation: 'Seiner, R. S. *Non-Invasive Data Governance: The Path of Least Resistance and Greatest
@@ -9192,6 +9207,8 @@ sources:
     citation: 'Open CSIRT Foundation. *SIM3: Security Incident Management Maturity Model*. Online documentation.'
     title: 'SIM3: Security Incident Management Maturity Model'
     label: SIM3
+    reviewed: 2027-01-01
+    url: https://www.trusted-introducer.org/SIM3-Reference-Model.pdf
   singer-2019-shape-up-stop:
     kind: documentation
     citation: 'Singer, R. *Shape Up: Stop Running in Circles and Ship Work that Matters*. Basecamp, 2019.'
@@ -9524,6 +9541,8 @@ sources:
     year: 2018
     title: 'TaHiTI: Targeted Hunting integrating Threat Intelligence'
     label: TaHiTI
+    reviewed: 2027-01-01
+    url: https://www.betaalvereniging.nl/wp-content/uploads/2026/03/TaHiTI-Threat-Hunting-Methodology-whitepaper.pdf
   tam-2024-let-me-speak:
     kind: article
     citation: Tam, Z. R. et al. "Let Me Speak Freely? A Study on the Impact of Format Restrictions on
@@ -9694,6 +9713,8 @@ sources:
     citation: Threat Modeling Manifesto working group. *Threat Modeling Manifesto*. 2020.
     year: 2020
     title: Threat Modeling Manifesto
+    reviewed: 2027-01-01
+    url: https://threatmodelingmanifesto.org/
   togaf-10-fundamental-content:
     kind: framework
     citation: 'The Open Group. *The TOGAF Standard, 10th Edition: Fundamental Content*. The Open Group,
