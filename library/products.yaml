@@ -246,6 +246,7 @@ products:
     category: sovereign-offerings-with-hyperscaler-technology
     licence: proprietary service (GA Jan 2026)
     status: active
+    reviewed: 2027-01-01
   aws-outposts:
     name: AWS Outposts
     url: https://aws.amazon.com/outposts/
@@ -1590,6 +1591,7 @@ products:
     category: cost-management
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-01
   microsoft-cost-management:
     name: 'Microsoft Cost Management'
     url: https://learn.microsoft.com/azure/cost-management-billing/
@@ -1628,12 +1630,14 @@ products:
     status: active
     aliases:
     - AWS KMS
+    reviewed: 2027-01-01
   azure-key-vault:
     name: 'Azure Key Vault'
     url: https://learn.microsoft.com/azure/key-vault/
     category: key-management
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-01
   google-cloud-kms:
     name: Cloud KMS
     url: https://cloud.google.com/kms/docs
@@ -1699,6 +1703,7 @@ products:
     category: table-format
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-01
   delta-lake:
     name: 'Delta Lake'
     url: https://delta.io/
@@ -2534,9 +2539,13 @@ products:
   azure-ai-search:
     name: Azure AI Search
     url: https://learn.microsoft.com/azure/search/
+    aliases:
+    - Foundry IQ
     category: vector-search
     licence: commercial service
     status: active
+    notes: Documentation titled "Foundry IQ (Azure AI Search)" in 2026.
+    reviewed: 2027-01-01
   docker-model-runner:
     name: Docker Model Runner
     url: https://docs.docker.com/ai/model-runner/
@@ -4380,6 +4389,7 @@ products:
     category: data-processing
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   amazon-kinesis:
     name: Amazon Kinesis
     url: https://aws.amazon.com/kinesis/
@@ -4448,6 +4458,7 @@ products:
     category: table-format
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   apache-kafka:
     name: Apache Kafka
     url: https://kafka.apache.org/
@@ -5282,48 +5293,58 @@ products:
     status: active
     aliases:
     - Versant Object Database
+    reviewed: 2027-01-01
   alation:
     name: Alation
     url: https://www.alation.com/
     category: data-catalogs
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   amazon-aurora-dsql:
     name: Amazon Aurora DSQL
     url: https://aws.amazon.com/rds/aurora/dsql/
     category: databases
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-01
   amazon-bedrock-knowledge-bases:
     name: Amazon Bedrock Knowledge Bases
     url: https://aws.amazon.com/bedrock/knowledge-bases/
     category: retrieval-services
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-01
   amazon-dynamodb:
     name: Amazon DynamoDB
     url: https://aws.amazon.com/dynamodb/
     category: databases
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-01
   amazon-kendra:
     name: Amazon Kendra
     url: https://aws.amazon.com/kendra/
     category: retrieval-services
     licence: proprietary cloud service
     status: active
+    notes: End-of-support notice on the product page; no longer open to new customers. AWS points to Amazon
+      Bedrock Knowledge Bases.
+    reviewed: 2027-01-01
   amazon-macie:
     name: Amazon Macie
     url: https://aws.amazon.com/macie/
     category: data-discovery
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-01
   amazon-neptune:
     name: Amazon Neptune
     url: https://aws.amazon.com/neptune/
     category: databases
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-01
   amazon-sagemaker-catalog:
     name: Amazon SageMaker Catalog
     url: https://aws.amazon.com/sagemaker/catalog/
@@ -5332,90 +5353,107 @@ products:
     status: active
     aliases:
     - Amazon DataZone
+    reviewed: 2027-01-01
   apache-cassandra:
     name: Apache Cassandra
     url: https://cassandra.apache.org/
     category: databases
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   apache-ranger:
     name: Apache Ranger
     url: https://ranger.apache.org/
     category: data-access-governance
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   apache-superset:
     name: Apache Superset
     url: https://superset.apache.org/
     category: bi-analytics
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   apptio-cloudability:
-    name: Apptio Cloudability
-    url: https://www.apptio.com/products/cloudability/
+    name: IBM Cloudability
+    url: https://www.ibm.com/products/cloudability
+    aliases:
+    - Apptio Cloudability
     category: cost-management
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   archer:
     name: Archer
     url: https://www.archerirm.com/
     category: grc-platforms
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   archive360:
     name: Archive360
     url: https://www.archive360.com/
     category: archiving-and-records
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   arx:
     name: ARX
     url: https://arx.deidentifier.org/
     category: de-identification
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   ataccama-one:
     name: Ataccama ONE
     url: https://www.ataccama.com/
     category: data-quality
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   atlan:
     name: Atlan
     url: https://atlan.com/
     category: data-catalogs
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   aws-backup:
     name: AWS Backup
     url: https://aws.amazon.com/backup/
     category: backup-and-recovery
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-01
   aws-cloudhsm:
     name: AWS CloudHSM
     url: https://aws.amazon.com/cloudhsm/
     category: key-management
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-01
   azure-backup:
     name: Azure Backup
     url: https://azure.microsoft.com/products/backup/
     category: backup-and-recovery
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-01
   azure-cosmos-db:
     name: Azure Cosmos DB
     url: https://azure.microsoft.com/products/cosmos-db/
     category: databases
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-01
   azure-managed-hsm:
     name: Azure Managed HSM
     url: https://learn.microsoft.com/azure/key-vault/managed-hsm/
     category: key-management
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-01
   bacula:
     name: Bacula
     url: https://www.bacula.org/
@@ -5434,6 +5472,7 @@ products:
     category: media-sanitization
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   ciso-assistant:
     name: CISO Assistant
     url: https://intuitem.com/
