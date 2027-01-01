@@ -985,6 +985,7 @@ sources:
       2017.
     year: 2017
     title: Agile Application Security
+    reviewed: 2027-01-01
   bellemare-2020-building-event-driven:
     kind: web
     citation: Bellemare, A. *Building Event-Driven Microservices*. O’Reilly, 2020.
@@ -1133,6 +1134,7 @@ sources:
     citation: Bollinger, J., Enright, B. and Valites, M. *Crafting the InfoSec Playbook*. O'Reilly, 2015.
     year: 2015
     title: Crafting the InfoSec Playbook
+    reviewed: 2027-01-01
   boncz-2005-monetdb-x100-hyper:
     kind: article
     citation: 'Boncz, P., Zukowski, M. and Nes, N. "MonetDB/X100: Hyper-Pipelining Query Execution". *CIDR*,
@@ -5802,11 +5804,14 @@ sources:
     citation: Majors, C., Fong-Jones, L. and Miranda, G. *Observability Engineering*. O'Reilly, 2022.
     year: 2022
     title: Observability Engineering
+    reviewed: 2027-01-01
   majors-2026-observability-engineering:
     kind: book
     citation: Majors, C. et al. *Observability Engineering*, 2nd ed. O'Reilly, 2026.
     year: 2026
     title: Observability Engineering
+    reviewed: 2027-01-01
+    url: https://www.oreilly.com/library/view/observability-engineering-2nd/9781098179915/
   makridakis-2022-m5-accuracy-competition:
     kind: article
     citation: 'Makridakis, S., Spiliotis, E. and Assimakopoulos, V. "M5 Accuracy Competition: Results,
@@ -8825,6 +8830,7 @@ sources:
       2nd ed. O''Reilly, 2023.'
     year: 2023
     title: 'Intelligence-Driven Incident Response: Outwitting the Adversary'
+    reviewed: 2027-01-01
   robertson-2009-probabilistic-relevance-framework:
     kind: article
     citation: 'Robertson, S. and Zaragoza, H. "The Probabilistic Relevance Framework: BM25 and Beyond".
