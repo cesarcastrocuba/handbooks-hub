@@ -1580,12 +1580,14 @@ products:
     category: observability
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-01
   dynatrace:
     name: 'Dynatrace'
     url: https://www.dynatrace.com/
     category: observability
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-01
   google-cloud-observability:
     name: 'Google Cloud Observability'
     url: https://cloud.google.com/products/observability
@@ -4752,6 +4754,7 @@ products:
     category: observability
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   hyper-v:
     name: Hyper-V
     url: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/overview
@@ -4871,6 +4874,7 @@ products:
     category: observability
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   perforce-helix-core:
     name: Perforce P4
     url: https://www.perforce.com/products/helix-core
