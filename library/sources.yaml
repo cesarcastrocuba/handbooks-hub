@@ -792,6 +792,8 @@ sources:
     citation: Apache Software Foundation. *Apache Avro Specification*. avro.apache.org.
     title: Apache Avro Specification
     label: Apache Avro specification
+    aliases:
+    - Apache Avro
     reviewed: 2027-01-01
   aws-cloud-adoption-framework:
     kind: framework
@@ -802,6 +804,7 @@ sources:
     aliases:
     - 'AWS Cloud Adoption Framework'
     - 'AWS CAF'
+    reviewed: 2026-12-19
   aws-european-sovereign-cloud:
     kind: documentation
     citation: Amazon Web Services. *AWS European Sovereign Cloud* documentation.
@@ -816,6 +819,7 @@ sources:
     year: 2026
     title: 'AWS Well-Architected Framework'
     url: https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html
+    reviewed: 2026-12-26
   awsl-deequ:
     kind: web
     citation: Amazon Web Services Labs. *Deequ*. github.com/awslabs/deequ.
@@ -842,6 +846,7 @@ sources:
     year: 2026
     title: 'Azure Well-Architected Framework'
     url: https://learn.microsoft.com/azure/well-architected/
+    reviewed: 2027-01-01
   baai-bge-reranker-models:
     kind: web
     citation: BAAI. *BGE Reranker Models*. huggingface.co/BAAI.
@@ -2421,6 +2426,8 @@ sources:
     year: 2026
     title: 'DORA Research Program and Software Delivery Performance Metrics'
     url: https://dora.dev/
+    aliases:
+    - 'DORA research programme'
   driessen-2010-git-branching-model:
     kind: web
     citation: Driessen, V. “A successful Git branching model.” nvie.com, 2010 (with a note of reflection
@@ -2750,6 +2757,7 @@ sources:
     label: Directive 2002/58/EC
     aliases:
     - ePrivacy Directive
+    reviewed: 2026-10-18
   eu-directive-2016-943:
     kind: law
     citation: Directive (EU) 2016/943 on the protection of undisclosed know-how and business information
@@ -2776,6 +2784,7 @@ sources:
     url: https://eur-lex.europa.eu/eli/dir/2019/882/oj
     aliases:
     - European Accessibility Act
+    reviewed: 2026-10-13
   eu-directive-2022-2464:
     kind: law
     citation: Directive (EU) 2022/2464 of the European Parliament and of the Council of 14 December 2022 as regards corporate sustainability reporting (CSRD).
@@ -2949,6 +2958,7 @@ sources:
     aliases:
     - Regulation (EU) 2024/1781
     - ESPR
+    reviewed: 2026-10-19
   eu-regulation-2025-327:
     kind: law
     citation: European Parliament and Council. *Regulation (EU) 2025/327 on the European Health Data Space*.
@@ -3216,6 +3226,7 @@ sources:
     year: 2026
     title: 'FinOps Framework'
     url: https://www.finops.org/framework/
+    reviewed: 2027-01-01
   fips-140-3:
     kind: standard
     citation: National Institute of Standards and Technology. *Security Requirements for Cryptographic
@@ -3310,6 +3321,7 @@ sources:
     year: 2026
     title: 'FinOps Open Cost and Usage Specification (FOCUS)'
     url: https://focus.finops.org/
+    reviewed: 2027-01-01
   ford-2021-software-architecture-hard:
     kind: book
     citation: 'Ford, N., Richards, M., Sadalage, P. and Dehghani, Z. *Software Architecture: The Hard
@@ -3516,6 +3528,7 @@ sources:
     aliases:
     - 'GHG Protocol Corporate Standard'
     - 'GHG Protocol'
+    reviewed: 2027-01-01
   ghg-protocol-scope-2-guidance:
     kind: standard
     citation: 'Sotos, M. *GHG Protocol Scope 2 Guidance*. World Resources Institute, 2015.'
@@ -3585,6 +3598,7 @@ sources:
     url: https://cloud.google.com/adoption-framework
     aliases:
     - 'Google Cloud Adoption Framework'
+    reviewed: 2026-10-25
   google-cloud-agent-search-gemini:
     kind: documentation
     citation: Google Cloud. "Agent Search on Gemini Enterprise Agent Platform". cloud.google.com.
@@ -4209,6 +4223,7 @@ sources:
     label: RFC 6749
     aliases:
     - OAuth 2.0
+    reviewed: 2026-12-30
   ietf-2020-rfc-8693-oauth:
     kind: standard
     citation: 'IETF. *RFC 8693: OAuth 2.0 Token Exchange*. 2020.'
@@ -4378,6 +4393,9 @@ sources:
     year: 2018
     title: Risk Management — Guidelines
     url: https://www.iso.org/standard/31000
+    aliases:
+    - 'ISO 31000'
+    reviewed: 2027-01-01
   iso-3166-1:
     kind: standard
     citation: 'ISO 3166-1:2020. *Codes for the representation of names of countries and their subdivisions
@@ -4404,6 +4422,7 @@ sources:
     citation: ISO. ISO 4217, *Codes for the representation of currencies*.
     title: Codes for the representation of currencies
     label: ISO 4217
+    reviewed: 2026-12-31
   iso-8000:
     kind: standard
     citation: ISO 8000. *Data quality*, several parts.
@@ -4476,6 +4495,9 @@ sources:
     year: 2018
     title: 'Information Technology — Service Management — Part 1: Service Management System Requirements'
     url: https://www.iso.org/standard/70636.html
+    aliases:
+    - 'ISO/IEC 20000-1'
+    reviewed: 2027-01-01
   iso-iec-20889:
     kind: standard
     citation: ISO/IEC 20889:2018. *Privacy enhancing data de-identification terminology and classification
@@ -4494,6 +4516,7 @@ sources:
     url: https://www.iso.org/standard/86612.html
     aliases:
     - ISO/IEC 21031
+    reviewed: 2027-01-01
   iso-iec-22123-1:
     kind: standard
     citation: 'ISO/IEC 22123-1:2023. *Information Technology — Cloud Computing — Part 1: Vocabulary*.'
@@ -4532,6 +4555,7 @@ sources:
     title: Information Technology — Artificial Intelligence — Guidance on Risk Management
     aliases:
     - ISO/IEC 23894
+    reviewed: 2027-01-01
   iso-iec-24970:
     kind: standard
     citation: ISO/IEC 24970. *Artificial Intelligence — AI System Logging*. Approved, under publication
@@ -4551,6 +4575,7 @@ sources:
     url: https://www.iso.org/standard/78176.html
     aliases:
     - ISO/IEC 25010
+    reviewed: 2027-01-01
   iso-iec-25012:
     kind: standard
     citation: ISO/IEC 25012:2008. *Software engineering — Software product Quality Requirements and Evaluation
@@ -4765,6 +4790,7 @@ sources:
     title: Information Technology — Governance of IT for the Organization
     aliases:
     - ISO/IEC 38500
+    reviewed: 2026-12-31
   iso-iec-38505-1:
     kind: standard
     citation: 'ISO/IEC 38505-1:2026. *Information technology — Governance of data — Part 1: Application
@@ -4902,6 +4928,7 @@ sources:
     year: 2022
     title: 'Software and systems engineering — Software testing — Part 1: General concepts'
     label: ISO/IEC/IEEE 29119-1
+    reviewed: 2026-12-31
   iso-iec-ieee-29119-software-systems-engineering:
     kind: standard
     citation: ISO/IEC/IEEE 29119. *Software and systems engineering — Software testing*, several parts.
@@ -4918,6 +4945,7 @@ sources:
     label: ISO/IEC/IEEE 29148:2018
     aliases:
     - ISO/IEC/IEEE 29148
+    reviewed: 2026-12-31
   iso-iec-ieee-42010:
     kind: standard
     citation: ISO/IEC/IEEE 42010:2022. *Software, Systems and Enterprise — Architecture Description*.
@@ -4927,6 +4955,7 @@ sources:
     url: https://www.iso.org/standard/74393.html
     aliases:
     - ISO/IEC/IEEE 42010:2022
+    reviewed: 2027-01-01
   iso-iec-ieee-42020:
     kind: standard
     citation: ISO/IEC/IEEE 42020:2019, *Software, systems and enterprise — Architecture processes*.
@@ -4935,6 +4964,7 @@ sources:
     label: ISO/IEC/IEEE 42020:2019
     aliases:
     - ISO/IEC/IEEE 42020
+    reviewed: 2026-12-30
   iso-iec-ieee-42030:
     kind: standard
     citation: ISO/IEC/IEEE 42030:2019, *Software, systems and enterprise — Architecture evaluation framework*.
@@ -4943,6 +4973,7 @@ sources:
     label: ISO/IEC/IEEE 42030:2019
     aliases:
     - ISO/IEC/IEEE 42030
+    reviewed: 2026-12-30
   iso-iec-tr-20226:
     kind: standard
     citation: ISO/IEC TR 20226:2025. *Information technology — Artificial intelligence — Environmental sustainability
@@ -5879,7 +5910,7 @@ sources:
   market-ea-vendors:
     kind: documentation
     citation: 'Vendors and projects, from their documentation: Archi, Ardoq, Avolution ABACUS, Bizzdesign
-      Horizzon, Delos Cloud, IONOS, MEGA HOPEX, Orbus iServer, OVHcloud, S3NS, SAP LeanIX, Scaleway, Sparx
+      Hopex, Bizzdesign Horizzon, Delos Cloud, IONOS, OrbusInfinity, OVHcloud, S3NS, SAP LeanIX, Scaleway, Sparx
       Systems Enterprise Architect, STACKIT, Structurizr, Visual Paradigm.'
   market-front-end-frameworks-sw:
     kind: documentation
@@ -5892,7 +5923,7 @@ sources:
   market-infrastructure-code-sa:
     kind: documentation
     citation: 'Infrastructure diagrams and infrastructure as code, from their documentation: AWS CDK,
-      AWS CloudFormation, AWS Infrastructure Composer, Bicep and its Visualizer and MCP server (Microsoft),
+      AWS CloudFormation, Bicep and its Visualizer and MCP server (Microsoft),
       Cloudcraft (Datadog), Lucid Cloud Accelerator and diagram to code, OpenTofu, Pulumi and Pulumi Neo,
       Terraform and the Terraform MCP server (HashiCorp), TerraVision.'
   market-local-first-sw:
@@ -5901,7 +5932,7 @@ sources:
       Yjs.'
   market-messaging-sw:
     kind: documentation
-    citation: 'Messaging, from the projects'' and providers'' documentation: ActiveMQ Artemis, Amazon
+    citation: 'Messaging, from the projects'' and providers'' documentation: Apache Artemis, Amazon
       Kinesis Data Streams, Amazon MSK, Amazon SQS and SNS, Apache Kafka, Apache Pulsar, Azure Event Hubs,
       Azure Service Bus, Confluent Cloud, Google Cloud Managed Service for Apache Kafka, Google Cloud
       Pub/Sub, NATS and JetStream, RabbitMQ, Redpanda.'
@@ -5923,7 +5954,7 @@ sources:
     kind: documentation
     citation: 'Open-source projects, from their repositories: C4-PlantUML, Ceph, Cloud Hypervisor, D2,
       Docker, Firecracker, Forgejo, Git, Gitea, Graphviz, Grafana Loki, Mimir and Tempo, k3s, Kata Containers,
-      Kratix, LikeC4, Mercurial, Mermaid, MinIO, MkDocs, n8n, OpenBao, OpenSearch, PlantUML, Podman, Proxmox
+      Kratix, LikeC4, Mercurial, Mermaid, MkDocs, n8n, OpenBao, OpenSearch, PlantUML, Podman, Proxmox
       VE, Quarto, RabbitMQ, Structurizr, Varnish.'
   market-security-agents:
     kind: documentation
@@ -6259,6 +6290,7 @@ sources:
     url: https://learn.microsoft.com/azure/cloud-adoption-framework/
     aliases:
     - 'Microsoft Cloud Adoption Framework'
+    reviewed: 2027-01-01
   microsoft-durable-functions-overview:
     kind: web
     citation: Microsoft. *Durable Functions Overview*. Microsoft Learn.
@@ -7488,6 +7520,7 @@ sources:
     year: 2021
     title: 'GitOps Principles'
     url: https://opengitops.dev/
+    reviewed: 2027-01-01
   openid-connect-core:
     kind: standard
     citation: Sakimura, N., Bradley, J., Jones, M., de Medeiros, B. and Mortimore, C. *OpenID Connect Core 1.0
@@ -7582,6 +7615,7 @@ sources:
     url: https://opentelemetry.io/docs/specs/otel/
     aliases:
     - 'OpenTelemetry'
+    reviewed: 2027-01-01
   oracle-ai-vector-search:
     kind: documentation
     citation: Oracle. *AI Vector Search User's Guide*. docs.oracle.com.
@@ -8362,6 +8396,7 @@ sources:
     label: RFC 4130
     aliases:
     - AS2
+    reviewed: 2026-12-29
   rfc-4180:
     kind: standard
     citation: Shafranovich, Y. *Common Format and MIME Type for Comma-Separated Values (CSV) Files*. RFC
@@ -8414,6 +8449,7 @@ sources:
     label: RFC 5646
     aliases:
     - BCP 47
+    reviewed: 2026-12-29
   rfc-6241:
     kind: standard
     citation: 'Enns, R. (ed.), Bjorklund, M. (ed.), Schoenwaelder, J. (ed.) and Bierman, A. (ed.). *Network Configuration Protocol (NETCONF)*. RFC 6241. IETF, 2011.'
@@ -8427,6 +8463,7 @@ sources:
     year: 2011
     title: The WebSocket Protocol
     label: RFC 6455
+    reviewed: 2026-12-28
   rfc-6598:
     kind: standard
     citation: 'Weil, J. et al. *IANA-Reserved IPv4 Prefix for Shared Address Space*. RFC 6598. IETF, 2012.'
@@ -8447,6 +8484,7 @@ sources:
     year: 2014
     title: Forwarded HTTP Extension
     label: RFC 7239
+    reviewed: 2026-12-19
   rfc-7296:
     kind: standard
     citation: 'Kaufman, C., Hoffman, P., Nir, Y., Eronen, P. and Kivinen, T. *Internet Key Exchange Protocol Version 2 (IKEv2)*. RFC 7296. IETF, 2014.'
@@ -8488,6 +8526,7 @@ sources:
     label: RFC 7636
     aliases:
     - PKCE
+    reviewed: 2027-01-01
   rfc-7643:
     kind: standard
     citation: 'Hunt, P., Grizzle, K., Wahlstroem, E. and Mortimore, C. *System for Cross-domain Identity
@@ -8539,6 +8578,7 @@ sources:
     year: 2017
     title: OAuth 2.0 for Native Apps
     label: RFC 8252
+    reviewed: 2026-12-29
   rfc-8259:
     kind: standard
     citation: Bray, T., ed. *The JavaScript Object Notation (JSON) Data Interchange Format*. RFC 8259,
@@ -8585,12 +8625,14 @@ sources:
     year: 2019
     title: The Sunset HTTP Header Field
     label: RFC 8594
+    reviewed: 2026-12-28
   rfc-8628:
     kind: standard
     citation: IETF. RFC 8628, *OAuth 2.0 Device Authorization Grant*, 2019.
     year: 2019
     title: OAuth 2.0 Device Authorization Grant
     label: RFC 8628
+    reviewed: 2026-12-29
   rfc-8705:
     kind: standard
     citation: Campbell, B., Bradley, J., Sakimura, N. and Lodderstedt, T. *OAuth 2.0 Mutual-TLS Client
@@ -8636,6 +8678,7 @@ sources:
     year: 2022
     title: 'RFC 9110: HTTP Semantics'
     url: https://www.rfc-editor.org/rfc/rfc9110
+    reviewed: 2026-12-31
   rfc-9111:
     kind: standard
     citation: 'Fielding, R., Nottingham, M. and Reschke, J. (eds.). *RFC 9111: HTTP Caching*. IETF, June 2022.'
@@ -8643,6 +8686,7 @@ sources:
     year: 2022
     title: 'RFC 9111: HTTP Caching'
     url: https://www.rfc-editor.org/rfc/rfc9111
+    reviewed: 2027-01-01
   rfc-9116:
     kind: standard
     citation: Foudil, E. and Shafranovich, Y. *A File Format to Aid in Security Vulnerability Disclosure*.
@@ -8652,6 +8696,7 @@ sources:
     label: RFC 9116
     aliases:
     - security.txt
+    reviewed: 2027-01-01
   rfc-9293:
     kind: standard
     citation: 'Eddy, W. (ed.). *Transmission Control Protocol (TCP)*. RFC 9293. IETF, 2022.'
@@ -8682,6 +8727,7 @@ sources:
     year: 2023
     title: Problem Details for HTTP APIs
     label: RFC 9457
+    reviewed: 2027-01-01
   rfc-9562:
     kind: standard
     citation: Davis, K. et al. RFC 9562, "Universally Unique IDentifiers (UUIDs)". IETF, 2024.
@@ -8703,6 +8749,7 @@ sources:
     year: 2025
     title: The Deprecation HTTP Response Header Field
     label: RFC 9745
+    reviewed: 2026-12-28
   rfc-9989:
     kind: standard
     citation: Herr, T. and Levine, J. (eds.). *Domain-Based Message Authentication, Reporting, and Conformance
@@ -9193,6 +9240,7 @@ sources:
     year: 2025
     title: 'Supply-chain Levels for Software Artifacts (SLSA) Specification'
     url: https://slsa.dev/spec/v1.2/
+    reviewed: 2027-01-01
   smart-2015-bdd-action:
     kind: book
     citation: Smart, J. F. *BDD in Action*. Manning, 2015.
@@ -9900,6 +9948,7 @@ sources:
     aliases:
     - WCAG
     - Web Content Accessibility Guidelines
+    reviewed: 2027-01-01
   w3c-dcat-3:
     kind: standard
     citation: W3C. *Data Catalog Vocabulary (DCAT) — Version 3*. W3C Recommendation, 2024.

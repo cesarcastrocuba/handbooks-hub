@@ -516,6 +516,7 @@ terms:
         consequences and revisit trigger.'
       SA: 'Architecture decision record: a short record of one significant decision with its context, alternatives,
         consequences and review trigger.'
+    reviewed: 2027-01-01
   adr-lifecycle:
     term: ADR lifecycle
     definition: The set of explicit states a record moves through, each with a named owner and a visible
@@ -1417,6 +1418,7 @@ terms:
       SW: 'Application programming interface: the contract through which a component offers operations to other
         software.'
       SA: 'Application programming interface: the contract through which one component calls another.'
+    reviewed: 2027-01-01
   api-composition:
     term: API composition
     definition: Assembling one response from several services in a composing component.
@@ -2250,6 +2252,7 @@ terms:
         web applications and APIs.'
       SSD: 'OWASP Application Security Verification Standard: verification requirements for web applications
         and APIs.'
+    reviewed: 2027-01-01
   asyncapi:
     term: AsyncAPI
     definition: A machine-readable specification format for asynchronous interfaces and event-driven APIs.
@@ -2972,6 +2975,7 @@ terms:
     book_definitions:
       EA: 'Business Architecture Body of Knowledge: the Business Architecture Guild''s guide to business architecture
         practice.'
+    reviewed: 2027-01-01
   blameless-review:
     term: Blameless review
     definition: A review that examines how the system made an action reasonable at the time, rather than
@@ -4448,6 +4452,7 @@ terms:
     book_definitions:
       EA: 'Configuration management database: the store of configuration items and their relationships used
         by service management.'
+    reviewed: 2027-01-01
   cnapp:
     term: CNAPP
     definition: 'Cloud-native application protection platform: a combination of posture management, workload
@@ -4470,6 +4475,7 @@ terms:
     book_definitions:
       EA: A framework of governance and management objectives for enterprise information and technology, published
         by ISACA.
+    reviewed: 2027-01-01
   code-owners:
     term: Code owners
     definition: A file that names the people or teams whose review is required for changes to given paths.
@@ -5555,6 +5561,7 @@ terms:
     book_definitions:
       SA: The services that manage tenants, such as onboarding, configuration, tier changes and offboarding,
         as distinct from those serving tenant workloads.
+    reviewed: 2027-01-01
   control-profile:
     term: Control profile
     definition: The set of controls that applies automatically to a risk tier.
@@ -6109,6 +6116,7 @@ terms:
       SW: 'Common Vulnerability Scoring System: an open standard for rating the severity of a software vulnerability
         on a scale from 0 to 10.'
       SA: 'Common Vulnerability Scoring System: a 0.0–10.0 rating of the technical severity of a vulnerability.'
+    reviewed: 2027-01-01
   cwe:
     term: CWE
     definition: 'Common Weakness Enumeration: the MITRE taxonomy of software and hardware weakness types.'
@@ -6986,7 +6994,7 @@ terms:
     - architecture
     - data
     note: Compares counts or totals between source and target after each load.
-    reviewed: 2026-12-29
+    reviewed: 2027-01-01
     example:
       source: book:DE:11.4
       text: After a replay doubled loyalty points, the pipeline compared total points issued with the loyalty
@@ -7453,6 +7461,7 @@ terms:
     book_definitions:
       SA: The allocation of who may decide a class of architecture question, who must be consulted and who is
         accountable for the outcome.
+    reviewed: 2027-01-01
   decision-rights-matrix:
     term: Decision rights matrix
     definition: A table that states which body or role decides, is consulted on or is informed of each type
@@ -7860,6 +7869,7 @@ terms:
     book_definitions:
       EA: A standing forum that takes architecture decisions on initiatives and cross-domain questions within
         delegated limits.
+    reviewed: 2027-01-01
   design-system:
     term: Design system
     definition: A shared set of interface components, patterns and guidelines that gives clients a consistent
@@ -7994,6 +8004,7 @@ terms:
     - architecture
     book_definitions:
       SA: Generating diagrams from text or from a model instead of drawing them by hand.
+    reviewed: 2027-01-01
   diamond-model:
     term: Diamond model
     definition: An intrusion analysis model relating adversary, capability, infrastructure and victim.
@@ -8423,6 +8434,7 @@ terms:
     not_confused_with:
     - freshness
     - context-degradation
+    reviewed: 2027-01-01
   drift-between-text-and-code:
     term: Drift between text and code
     definition: A specification or instruction that no longer describes what the code does.
@@ -8938,6 +8950,7 @@ terms:
       SW: A short-lived, complete environment created on demand, for example per pull request, and destroyed
         after use.
       SSD: A short-lived, automated environment created for a change or test run and destroyed afterwards.
+    reviewed: 2027-01-01
   ephemeral-runner:
     term: Ephemeral runner
     definition: A build runner created for a single job and destroyed afterwards, so no state survives between
@@ -8967,6 +8980,7 @@ terms:
     book_definitions:
       SA: 'Exploit Prediction Scoring System: the estimated probability that a vulnerability is exploited in
         the next 30 days.'
+    reviewed: 2027-01-01
   eradication:
     term: Eradication
     definition: Removing the adversary's access, persistence and tools from the environment.
@@ -9579,6 +9593,7 @@ terms:
     - governance-compliance
     book_definitions:
       EA: A tested plan for moving a service away from a provider within an acceptable time and cost.
+    reviewed: 2027-01-01
   exit-strategy:
     term: Exit strategy
     definition: The conditions under which the enterprise would leave a provider, and the general approach for doing so.
@@ -10010,6 +10025,7 @@ terms:
       SW: A runtime switch that enables or disables a code path without a deployment.
       SA: A runtime switch that decouples deployment from exposure, letting a change reach a chosen set of users,
         accounts or requests before it reaches everyone.
+    reviewed: 2027-01-01
   feature-store:
     term: Feature store
     definition: A service that supplies features for training with historical values and for operation with
@@ -10560,6 +10576,7 @@ terms:
         by software agents.
       SSD: A deployment model in which an in-cluster agent applies the desired state from a version-controlled
         repository.
+    reviewed: 2027-01-01
   glossary-workflow:
     term: Glossary Workflow
     definition: The glossary workflow is the process by which terms are proposed, reviewed, approved, changed
@@ -10600,6 +10617,7 @@ terms:
       SA: A supported, opinionated route for a common task that produces a result conforming to the organization’s
         standards by default.
       SSD: See paved road.
+    reviewed: 2027-01-01
   golden-record:
     term: Golden Record
     definition: A golden record is the best available version of a master data entity, assembled from all
@@ -11196,6 +11214,7 @@ terms:
     book_definitions:
       SA: 'The allocation of decision authority: which decisions may be automated, which need review, who is
         accountable and how a person can contest an outcome.'
+    reviewed: 2027-01-01
   hunt-hypothesis:
     term: Hunt hypothesis
     definition: A testable statement that a specific adversary behaviour may be present, which a threat
@@ -12454,6 +12473,7 @@ terms:
     - ai
     book_definitions:
       SA: 'JavaScript Object Notation: a text format for structured data used by APIs and schemas.'
+    reviewed: 2027-01-01
   judge-calibration:
     term: Judge calibration
     definition: The measurement of how well an automated judge agrees with careful people and where it errs.
@@ -12530,6 +12550,7 @@ terms:
     - epss
     book_definitions:
       SA: 'Known Exploited Vulnerabilities: the CISA catalog of vulnerabilities exploited in the wild.'
+    reviewed: 2027-01-01
   key-custody-models:
     term: Key Custody Models
     definition: 'A key custody model defines who generates, stores and controls the keys: the service provider,
@@ -12848,6 +12869,7 @@ terms:
       AIS: The permitted total time, distributed among the steps with an owner for each share.
     not_confused_with:
     - tail-latency
+    reviewed: 2027-01-01
   lateral-movement:
     term: Lateral movement
     definition: Moving from one compromised system or account to others.
@@ -13275,6 +13297,7 @@ terms:
     - cloud-infrastructure
     book_definitions:
       SA: A component that distributes traffic among healthy instances, at the connection or the request level.
+    reviewed: 2027-01-01
   load-shedding:
     term: Load shedding
     definition: Rejecting lower-priority work early when demand exceeds capacity, so essential work still
@@ -13900,6 +13923,7 @@ terms:
     book_definitions:
       EA: A model of the types of elements and relationships that architecture models may contain, with their
         attributes.
+    reviewed: 2027-01-01
   metr-acronym:
     term: METR
     definition: An independent organization that evaluates AI systems
@@ -14111,6 +14135,7 @@ terms:
     - ai
     book_definitions:
       SA: 'Machine learning: systems that learn patterns from data rather than following explicit rules.'
+    reviewed: 2027-01-01
   ml-bom:
     term: ML-BOM
     definition: 'Machine learning bill of materials: an inventory of models, datasets and their provenance.'
@@ -14143,6 +14168,7 @@ terms:
     - ai
     book_definitions:
       SA: The practices that automate evaluation, release, registry and monitoring for model-based systems.
+    reviewed: 2027-01-01
   mock:
     term: Mock
     definition: A test double that verifies the interactions made with it.
@@ -14238,6 +14264,7 @@ terms:
     book_definitions:
       SA: 'Model Context Protocol: an open protocol connecting AI host applications to servers that expose tools,
         resources and prompts.'
+    reviewed: 2027-01-01
   model-extraction:
     term: Model extraction
     definition: Reconstructing the abilities or decision rules of a model from its answers, often by training
@@ -15325,6 +15352,7 @@ terms:
         and guides.'
       SA: 'Open Worldwide Application Security Project: the community that publishes the Top 10, ASVS, WSTG
         and related guidance.'
+    reviewed: 2027-01-01
   owner-self-assessment:
     term: Owner Self-Assessment
     definition: Owner self-assessment is a periodic review by data owners of the controls over their data
@@ -15967,6 +15995,7 @@ terms:
     - cloud-infrastructure
     book_definitions:
       EA: A team that provides internal services that reduce the cognitive load of stream-aligned teams.
+    reviewed: 2027-01-01
   plausible-error:
     term: Plausible error
     definition: An incorrect output that in form and tone cannot be distinguished from a correct one.
@@ -16141,6 +16170,7 @@ terms:
     - cloud-infrastructure
     book_definitions:
       SA: The degree to which a solution can move between providers or platforms without redesign.
+    reviewed: 2027-01-01
   portfolio-review:
     term: Portfolio Review
     definition: A storage portfolio review is a periodic assessment of platforms, tiers, costs, copies and
@@ -16656,6 +16686,7 @@ terms:
       SA: The practice of exposing a release to a controlled and growing share of traffic while comparing its
         behavior with the version it replaces.
       SSD: Releasing a change gradually to increasing shares of users or traffic.
+    reviewed: 2027-01-01
   prohibited-practice:
     term: Prohibited practice
     definition: A use of AI that Article 5 of the AI Act forbids.
@@ -17246,6 +17277,7 @@ terms:
     - architecture
     book_definitions:
       SW: Restricting the number of requests a caller may make in a period.
+    reviewed: 2027-01-01
   rbac:
     term: RBAC
     definition: 'Role-based access control: authorization decided from the roles assigned to a principal.'
@@ -18645,6 +18677,7 @@ terms:
     book_definitions:
       SW: A documented procedure for diagnosing and responding to a specific alert or operational situation.
       DIR: Step-by-step technical instructions for one task, such as isolating a host, used within playbooks.
+    reviewed: 2027-01-01
   runtime-of-an-agent:
     term: Runtime of an agent
     definition: The code that runs the loop, stores the state and enforces limits.
@@ -20094,6 +20127,7 @@ terms:
     book_definitions:
       EA: A Green Software Foundation specification that expresses software emissions as a rate per functional
         unit.
+    reviewed: 2027-01-01
   software-composition-analysis:
     term: Composition analysis
     definition: 'Software composition analysis (SCA): identifying components in software and matching them
@@ -20570,6 +20604,7 @@ terms:
     - architecture
     book_definitions:
       EA: The published list of technology and practice standards with their lifecycle status.
+    reviewed: 2027-01-01
   state-machine:
     term: State machine
     definition: The permitted states of a case and the transitions between them, defined independently of
@@ -21577,6 +21612,7 @@ terms:
     - governance-compliance
     book_definitions:
       SA: A model that separates control owners in delivery, oversight functions and independent internal audit.
+    reviewed: 2027-01-01
   threshold:
     term: Threshold
     definition: The value from which a result is used, shown to a person, rejected or assigned to a class.
@@ -21711,6 +21747,7 @@ terms:
       EA: The Open Group's enterprise architecture framework, comprising the ADM, content and capability guidance.
       SA: 'The Open Group Architecture Framework: an enterprise architecture standard with concepts, governance
         guidance and the ADM.'
+    reviewed: 2027-01-01
   toil:
     term: 'Toil'
     definition: 'Manual, repetitive, automatable work that grows with the size of the estate and adds no lasting value.'
@@ -22008,6 +22045,7 @@ terms:
     - architecture
     book_definitions:
       EA: A stable, valuable intermediate state between baseline and target architectures.
+    reviewed: 2027-01-01
   transparency:
     term: Transparency
     definition: Transparency is the provision of clear, accessible information about how data is collected,
@@ -22844,6 +22882,7 @@ terms:
     book_definitions:
       SW: 'Web Content Accessibility Guidelines: the W3C standard for accessible web content.'
       SA: 'Web Content Accessibility Guidelines: the W3C criteria for accessible web content and interfaces.'
+    reviewed: 2027-01-01
   web-application-firewall:
     term: 'Web application firewall'
     definition: 'A component that inspects HTTP requests and blocks those that match attack patterns or violate rules (WAF).'
@@ -22887,6 +22926,7 @@ terms:
     book_definitions:
       SA: Cloud providers publish well-architected frameworks that structure workload reviews around pillars
         such as security, reliability, performance, cost, operations and sustainability.
+    reviewed: 2027-01-01
   well-architected-pillar:
     term: Well-architected pillar
     definition: One of the concern areas — security, reliability, performance, cost, operations, sustainability
