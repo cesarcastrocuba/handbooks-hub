@@ -17130,7 +17130,7 @@ terms:
   rag-acronym:
     term: RAG
     definition: 'Retrieval-augmented generation: a model answers with passages that a search has supplied'
-    source: book:AIG:15.1.2
+    source: book:SEC:20.2.4
     areas:
     - architecture
     - ai
@@ -18785,7 +18785,7 @@ terms:
   sbom:
     term: SBOM
     definition: 'Software bill of materials: an inventory of the components in a software product.'
-    source: book:SEC:19.1.5
+    source: book:SEC:18.4.1
     areas:
     - security
     note: Requested from suppliers so that a new vulnerability can be traced to the products that contain

@@ -1308,6 +1308,7 @@ sources:
       TLS Server Certificates*. Current version.
     title: Baseline Requirements for the Issuance and Management of Publicly-Trusted TLS Server Certificates
     label: CA/Browser Forum Baseline Requirements
+    reviewed: 2027-01-01
   cabforum-sc081:
     kind: guideline
     citation: 'CA/Browser Forum. *Ballot SC-081v3: Introduce Schedule of Reducing Validity and Data Reuse Periods*. April 2025.'
@@ -1554,6 +1555,7 @@ sources:
     year: 2026
     title: 'CIS Benchmarks'
     url: https://www.cisecurity.org/cis-benchmarks
+    reviewed: 2026-12-31
   cis-controls-8-1:
     kind: framework
     citation: Center for Internet Security. *CIS Critical Security Controls Version 8.1*. CIS, 2024.
@@ -1782,6 +1784,7 @@ sources:
     aliases:
     - 'Cloud Controls Matrix'
     - 'CCM'
+    reviewed: 2026-12-31
   cloudera-cloudera-data-platform:
     kind: documentation
     citation: Cloudera. *Cloudera Data Platform Documentation*. docs.cloudera.com.
@@ -2467,6 +2470,7 @@ sources:
       2020.
     year: 2020
     title: Guidelines 05/2020 on Consent under Regulation 2016/679
+    reviewed: 2026-12-03
   edpb-2024-opinion-28-2024:
     kind: guideline
     citation: European Data Protection Board. *Opinion 28/2024 on Certain Data Protection Aspects Related
@@ -2623,6 +2627,8 @@ sources:
     label: European Cybersecurity Skills Framework
     aliases:
     - ECSF
+    reviewed: 2026-10-27
+    review_every: 6
   enisa-euvd:
     kind: web
     citation: ENISA. *European Vulnerability Database (EUVD)*. euvd.enisa.europa.eu, since 2025.
@@ -6062,6 +6068,7 @@ sources:
       draft-ietf-webbotauth-httpsig-protocol-01, October 2026.
     year: 2026
     title: HTTP Message Signatures for Automated Traffic
+    reviewed: 2027-01-01
   meyer-1992-applying-design-contract:
     kind: article
     citation: Meyer, B. "Applying Design by Contract". *IEEE Computer*, 1992.
@@ -6617,6 +6624,7 @@ sources:
     title: 'Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile'
     aliases:
     - Generative AI Profile
+    reviewed: 2027-01-01
   nist-2024-measurement-information-security:
     kind: report
     citation: 'National Institute of Standards and Technology. *Measurement Guide for Information Security,
@@ -6722,6 +6730,7 @@ sources:
       (OSCAL)*. NIST, current version.
     title: Open Security Controls Assessment Language (OSCAL)
     label: OSCAL
+    reviewed: 2026-12-24
   nist-sp-1800-11:
     kind: standard
     citation: 'NIST. *Data Integrity: Recovering from Ransomware and Other Destructive Events*. SP 1800-11,
@@ -7545,6 +7554,7 @@ sources:
     citation: OWASP Foundation. *OWASP Automated Threats to Web Applications*. OWASP, current version.
     title: OWASP Automated Threats to Web Applications
     label: OWASP Automated Threats to Web Applications
+    reviewed: 2027-01-01
   owasp-cheat-sheet-series:
     kind: guideline
     citation: OWASP Foundation. *OWASP Cheat Sheet Series*. OWASP, current edition.
@@ -7561,6 +7571,7 @@ sources:
     label: OWASP Core Rule Set
     aliases:
     - Core Rule Set
+    reviewed: 2027-01-01
   owasp-dependency-track:
     kind: documentation
     citation: OWASP Foundation. *OWASP Dependency-Track*. OWASP, current version.
@@ -7771,6 +7782,7 @@ sources:
     aliases:
     - PCI DSS 4.0.1
     - Payment Card Industry Data Security Standard
+    reviewed: 2027-01-01
   pci-dss-tokenization-guidelines:
     kind: guideline
     citation: 'PCI Security Standards Council. *Information Supplement: PCI DSS Tokenization Guidelines*.
@@ -9158,6 +9170,7 @@ sources:
     citation: SPIFFE Project. *SPIFFE Specification*. Cloud Native Computing Foundation, current version.
     title: SPIFFE Specification
     label: SPIFFE
+    reviewed: 2027-01-01
   splunk-splunk-observability-cloud:
     kind: documentation
     citation: Splunk. *Splunk Observability Cloud*. help.splunk.com.
