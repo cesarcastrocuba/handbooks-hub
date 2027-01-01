@@ -2077,6 +2077,7 @@ sources:
       2nd edition, 2017.'
     year: 2017
     title: 'DAMA-DMBOK: Data Management Body of Knowledge'
+    reviewed: 2027-01-01
   damji-2020-learning-spark:
     kind: book
     citation: Damji, J. S. et al. *Learning Spark*, 2nd ed. O'Reilly Media, 2020.
@@ -4493,6 +4494,8 @@ sources:
     year: 2016
     title: Information technology — Security techniques — Information security management — Monitoring,
       measurement, analysis and evaluation
+    reviewed: 2026-12-31
+    notes: A third edition (ISO/IEC DIS 27004) is in development and will replace the 2016 edition.
   iso-iec-27005:
     kind: standard
     citation: ISO/IEC 27005:2022. *Guidance on Managing Information Security Risks*.
@@ -4954,6 +4957,7 @@ sources:
       IETF RFC 8693, 2020.
     year: 2020
     title: OAuth 2.0 Token Exchange
+    reviewed: 2026-12-31
   jones-2023-driving-data-quality:
     kind: web
     citation: Jones, A. *Driving Data Quality with Data Contracts*. Packt, 2023.
@@ -7185,6 +7189,7 @@ sources:
     label: OWASP Top 10 for LLM Applications
     aliases:
     - Top 10 for LLM Applications
+    reviewed: 2027-01-01
   olesen-bagneux-2023-enterprise-data-catalog:
     kind: book
     citation: 'Olesen-Bagneux, O. *The Enterprise Data Catalog: Improve Data Discovery, Ensure Data Governance,
@@ -7553,6 +7558,7 @@ sources:
     label: OWASP Top 10:2025
     aliases:
     - OWASP Top 10
+    reviewed: 2027-01-01
   owasp-top-10-ci-cd-2022:
     kind: guideline
     citation: OWASP Foundation. *OWASP Top 10 CI/CD Security Risks*. OWASP, 2022.
@@ -7727,6 +7733,8 @@ sources:
     label: PCI PTS POI
     aliases:
     - PTS POI
+    reviewed: 2027-01-01
+    notes: Version 7.0 (May 2025) current in January 2027.
   peak-threat-hunting:
     kind: framework
     citation: Bianco, D. J. and others. *The PEAK Threat Hunting Framework*. Splunk, 2023.
@@ -8267,7 +8275,9 @@ sources:
     title: Domain-based Message Authentication, Reporting, and Conformance (DMARC)
     label: RFC 7489
     aliases:
-    - DMARC
+    - DMARC (2015)
+    notes: Obsoleted by RFC 9989 (May 2026); cite rfc-9989 for DMARC.
+    reviewed: 2027-01-01
   rfc-7636:
     kind: standard
     citation: IETF. RFC 7636, *Proof Key for Code Exchange by OAuth Public Clients (PKCE)*, 2015.
@@ -8285,6 +8295,8 @@ sources:
     label: RFC 7643
     aliases:
     - SCIM
+    reviewed: 2027-01-01
+    notes: Updated by RFC 9865 and RFC 9967.
   rfc-791:
     kind: standard
     citation: 'Postel, J. *Internet Protocol*. RFC 791. IETF, 1981.'
@@ -8356,6 +8368,7 @@ sources:
     label: RFC 8461
     aliases:
     - MTA-STS
+    reviewed: 2027-01-01
   rfc-8555:
     kind: standard
     citation: 'Barnes, R., Hoffman-Andrews, J., McCarney, D. and Kasten, J. *Automatic Certificate Management Environment (ACME)*. RFC 8555. IETF, 2019.'
@@ -8363,6 +8376,7 @@ sources:
     year: 2019
     title: 'Automatic Certificate Management Environment (ACME)'
     url: https://www.rfc-editor.org/rfc/rfc8555
+    reviewed: 2026-12-30
   rfc-8594:
     kind: standard
     citation: IETF. RFC 8594, *The Sunset HTTP Header Field*, 2019.
@@ -8382,6 +8396,7 @@ sources:
     year: 2020
     title: OAuth 2.0 Mutual-TLS Client Authentication and Certificate-Bound Access Tokens
     label: RFC 8705
+    reviewed: 2027-01-01
   rfc-8725:
     kind: standard
     citation: Sheffer, Y., Hardt, D. and Jones, M. *JSON Web Token Best Current Practices*. RFC 8725,
@@ -8410,6 +8425,7 @@ sources:
     year: 2021
     title: JSON Web Token (JWT) Profile for OAuth 2.0 Access Tokens
     label: RFC 9068
+    reviewed: 2027-01-01
   rfc-9110:
     kind: standard
     citation: 'Fielding, R., Nottingham, M. and Reschke, J. (eds.). *RFC 9110: HTTP Semantics*. IETF, June 2022.'
@@ -8456,6 +8472,7 @@ sources:
     label: RFC 9449
     aliases:
     - DPoP
+    reviewed: 2026-12-30
   rfc-9457:
     kind: standard
     citation: IETF. RFC 9457, *Problem Details for HTTP APIs*, 2023.
@@ -8475,12 +8492,24 @@ sources:
     year: 2025
     title: Best Current Practice for OAuth 2.0 Security
     label: RFC 9700
+    reviewed: 2027-01-01
   rfc-9745:
     kind: standard
     citation: IETF. RFC 9745, *The Deprecation HTTP Response Header Field*, 2025.
     year: 2025
     title: The Deprecation HTTP Response Header Field
     label: RFC 9745
+  rfc-9989:
+    kind: standard
+    citation: Herr, T. and Levine, J. (eds.). *Domain-Based Message Authentication, Reporting, and Conformance
+      (DMARC)*. IETF RFC 9989, May 2026 (obsoletes RFC 7489; reporting in RFC 9990 and RFC 9991).
+    year: 2026
+    title: Domain-Based Message Authentication, Reporting, and Conformance (DMARC)
+    label: RFC 9989
+    aliases:
+    - DMARC
+    url: https://datatracker.ietf.org/doc/rfc9989/
+    reviewed: 2027-01-01
   ribeiro-2020-beyond-accuracy-behavioral:
     kind: article
     citation: 'Ribeiro, M. T. et al. "Beyond Accuracy: Behavioral Testing of NLP Models with CheckList".
@@ -9691,9 +9720,20 @@ sources:
       2021.'
     year: 2021
     title: 'Web Authentication: An API for accessing Public Key Credentials, Level 2'
+    label: WebAuthn Level 2
+    notes: Superseded by Level 3 (W3C Recommendation, August 2026); cite w3c-webauthn-level-3.
+    reviewed: 2027-01-01
+  w3c-webauthn-level-3:
+    kind: standard
+    citation: 'W3C. *Web Authentication: An API for accessing Public Key Credentials, Level 3*. W3C Recommendation,
+      August 2026.'
+    year: 2026
+    title: 'Web Authentication: An API for accessing Public Key Credentials, Level 3'
     label: WebAuthn
     aliases:
     - Web Authentication
+    url: https://www.w3.org/TR/webauthn-3/
+    reviewed: 2027-01-01
   wang-1996-beyond-accuracy-what:
     kind: article
     citation: 'Wang, R. Y. and Strong, D. M. "Beyond Accuracy: What Data Quality Means to Data Consumers".
