@@ -2722,11 +2722,15 @@ products:
     licence: Apache-2.0
     status: active
   mongodb-atlas-vector-search:
-    name: MongoDB Atlas Vector Search
+    name: MongoDB Vector Search
     url: https://www.mongodb.com/products/platform/atlas-vector-search
+    aliases:
+    - MongoDB Atlas Vector Search
     category: vector-search
     licence: commercial service
     status: active
+    notes: Generally available in Atlas, Enterprise Advanced and Community Edition by 2026.
+    reviewed: 2027-01-01
   oracle-ai-vector-search:
     name: Oracle AI Vector Search
     url: https://www.oracle.com/database/ai-vector-search/
@@ -2828,11 +2832,15 @@ products:
     status: active
     reviewed: 2027-01-01
   notebooklm-enterprise:
-    name: NotebookLM Enterprise
-    url: https://cloud.google.com/agentspace/notebooklm-enterprise/docs/overview
+    name: Gemini Notebook for business
+    url: https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/overview
+    aliases:
+    - NotebookLM Enterprise
     category: document-assistants
     licence: commercial service
     status: active
+    notes: NotebookLM Enterprise was renamed Gemini Notebook Enterprise, then Gemini Notebook for business (Google docs, December 2026); sold alone or within Gemini Enterprise.
+    reviewed: 2027-01-01
   make:
     name: Make
     url: https://www.make.com/
@@ -5316,6 +5324,7 @@ products:
     category: sovereign-offerings-with-hyperscaler-technology
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   actian-nosql:
     name: Actian NoSQL
     url: https://www.actian.com/
@@ -5847,6 +5856,7 @@ products:
     status: active
     aliases:
     - Power BI
+    reviewed: 2027-01-01
   microsoft-presidio:
     name: Microsoft Presidio
     url: https://microsoft.github.io/presidio/
@@ -5866,30 +5876,38 @@ products:
     - Purview
     - Microsoft Purview Data Lifecycle Management
     - Microsoft Purview eDiscovery
+    reviewed: 2027-01-01
   mimecast:
     name: Mimecast
     url: https://www.mimecast.com/
     category: archiving-and-records
     licence: proprietary
     status: active
+    notes: Communications archiving is sold as the Data Governance product (capture, retain, search, investigate) in 2026.
+    reviewed: 2027-01-01
   mongodb:
     name: MongoDB
     url: https://www.mongodb.com/
     category: databases
     licence: SSPL community server and commercial
     status: active
+    reviewed: 2027-01-01
   monte-carlo:
     name: Monte Carlo
-    url: https://www.montecarlodata.com/
+    url: https://montecarlo.ai/
     category: data-quality
     licence: proprietary
     status: active
+    notes: Site moved to montecarlo.ai in 2026; positioned as data and AI agent observability.
+    reviewed: 2027-01-01
   mostly-ai:
     name: MOSTLY AI
     url: https://mostly.ai/
     category: de-identification
     licence: open-source SDK and commercial platform
     status: active
+    notes: Site says "powered by Syntho"; open-source Synthetic Data SDK (Apache-2.0, pypi mostlyai 6.3.2, December 2026).
+    reviewed: 2027-01-01
   neo4j:
     name: Neo4j
     url: https://neo4j.com/
@@ -5903,6 +5921,7 @@ products:
     category: data-discovery
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   nwipe:
     name: nwipe
     url: https://github.com/martijnvanbrummelen/nwipe
@@ -5915,12 +5934,14 @@ products:
     category: databases
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   onetrust:
     name: OneTrust
     url: https://www.onetrust.com/
     category: privacy-management
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   openmetadata:
     name: OpenMetadata
     url: https://open-metadata.org/
