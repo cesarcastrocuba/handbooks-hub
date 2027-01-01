@@ -2754,13 +2754,14 @@ sources:
     - European Accessibility Act
   eu-directive-2022-2464:
     kind: law
-    citation: Directive (EU) 2022/2464 of the European Parliament and of the Council of 14 December 2022 as regards corporate sustainability reporting (CSRD).
+    citation: Directive (EU) 2022/2464 of the European Parliament and of the Council of 14 December 2022 as regards corporate sustainability reporting (CSRD), as amended by the Omnibus I Directive published on 26 February 2026.
     label: 'Directive (EU) 2022/2464'
     year: 2022
     url: https://eur-lex.europa.eu/eli/dir/2022/2464/oj
     aliases:
     - 'Corporate Sustainability Reporting Directive'
     - 'CSRD'
+    reviewed: 2027-01-01
   eu-directive-2022-2555:
     kind: law
     citation: Directive (EU) 2022/2555 on measures for a high common level of cybersecurity across the
@@ -2899,6 +2900,7 @@ sources:
     label: 'Delegated Regulation (EU) 2024/1364'
     year: 2024
     url: https://eur-lex.europa.eu/eli/reg_del/2024/1364/oj
+    reviewed: 2027-01-01
   eu-regulation-2024-1689:
     kind: law
     citation: Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial
@@ -3495,6 +3497,7 @@ sources:
     url: https://ghgprotocol.org/scope-2-guidance
     aliases:
     - 'Scope 2 Guidance'
+    reviewed: 2027-01-01
   ghimire-2026-does-agent-s:
     kind: article
     citation: Ghimire, B. and Damian, D. "Does the Agent's Map Match the Territory? Architectural Claims
@@ -4390,27 +4393,42 @@ sources:
     title: 'Information technology — Metadata registries (MDR) — Part 1: Framework'
   iso-iec-19086-1:
     kind: standard
-    citation: 'ISO/IEC 19086-1:2016. *Information Technology — Cloud Computing — Service Level Agreement (SLA) Framework — Part 1: Overview and Concepts*.'
+    citation: 'ISO/IEC 19086-1:2016. *Information Technology — Cloud Computing — Service Level Agreement (SLA) Framework — Part 1: Overview and Concepts*, with Amendment 1:2025.'
     label: 'ISO/IEC 19086-1:2016'
     year: 2016
     title: 'Information Technology — Cloud Computing — Service Level Agreement (SLA) Framework — Part 1: Overview and Concepts'
     url: https://www.iso.org/standard/67545.html
     aliases:
     - 'ISO/IEC 19086-1'
+    reviewed: 2027-01-01
   iso-iec-19770-1:
     kind: standard
-    citation: 'ISO/IEC 19770-1:2017. *Information Technology — IT Asset Management — Part 1: IT Asset Management Systems — Requirements*.'
+    citation: 'ISO/IEC 19770-1:2017. *Information Technology — IT Asset Management — Part 1: IT Asset Management Systems — Requirements*, with Amendment 1:2024 (climate action changes).'
     label: 'ISO/IEC 19770-1:2017'
     year: 2017
     title: 'Information Technology — IT Asset Management — Part 1: IT Asset Management Systems — Requirements'
     url: https://www.iso.org/standard/68531.html
+    reviewed: 2027-01-01
   iso-iec-19941:
     kind: standard
     citation: 'ISO/IEC 19941:2017. *Information Technology — Cloud Computing — Interoperability and Portability*.'
     label: 'ISO/IEC 19941'
-    year: 1994
+    year: 2017
     title: 'Information Technology — Cloud Computing — Interoperability and Portability'
     url: https://www.iso.org/standard/66639.html
+    status: superseded
+    superseded_by: iso-iec-19941-1
+    reviewed: 2027-01-01
+  iso-iec-19941-1:
+    kind: standard
+    citation: 'ISO/IEC 19941-1:2026. *Cloud Computing — Interoperability and Portability — Part 1: Overview, Terminology and Concepts*.'
+    label: 'ISO/IEC 19941-1:2026'
+    year: 2026
+    title: 'Cloud Computing — Interoperability and Portability — Part 1: Overview, Terminology and Concepts'
+    url: https://www.iso.org/standard/87817.html
+    aliases:
+    - 'ISO/IEC 19941-1'
+    reviewed: 2027-01-01
   iso-iec-20000-1:
     kind: standard
     citation: 'ISO/IEC 20000-1:2018. *Information Technology — Service Management — Part 1: Service Management System Requirements*.'
@@ -4441,7 +4459,8 @@ sources:
     label: 'ISO/IEC 22123-1:2023'
     year: 2023
     title: 'Information Technology — Cloud Computing — Part 1: Vocabulary'
-    url: https://www.iso.org/standard/80351.html
+    url: https://www.iso.org/standard/82758.html
+    reviewed: 2027-01-01
   iso-iec-22989:
     kind: standard
     citation: ISO/IEC 22989:2022. *Information technology — Artificial intelligence — Artificial intelligence
@@ -4682,8 +4701,19 @@ sources:
     year: 2016
     title: 'Information Technology — Data Centres — Key Performance Indicators — Part 2: Power Usage Effectiveness (PUE)'
     url: https://www.iso.org/standard/63451.html
+    status: superseded
+    superseded_by: iso-iec-30134-2-2026
+    reviewed: 2027-01-01
+  iso-iec-30134-2-2026:
+    kind: standard
+    citation: 'ISO/IEC 30134-2:2026. *Information Technology — Data Centres Key Performance Indicators — Part 2: Power Usage Effectiveness (PUE)*.'
+    label: 'ISO/IEC 30134-2:2026'
+    year: 2026
+    title: 'Information Technology — Data Centres Key Performance Indicators — Part 2: Power Usage Effectiveness (PUE)'
+    url: https://www.iso.org/standard/30134-2
     aliases:
     - 'ISO/IEC 30134-2'
+    reviewed: 2027-01-01
   iso-iec-31700-1:
     kind: standard
     citation: 'ISO 31700-1:2023, *Consumer protection — Privacy by design for consumer goods and services —
@@ -6790,6 +6820,7 @@ sources:
     year: 2008
     title: 'Guide to General Server Security'
     url: https://csrc.nist.gov/pubs/sp/800/123/final
+    reviewed: 2027-01-01
   nist-sp-800-131ar2:
     kind: guideline
     citation: Barker, E. and Roginsky, A. *Transitioning the Use of Cryptographic Algorithms and Key Lengths*.
@@ -6807,6 +6838,7 @@ sources:
     year: 2011
     title: The NIST Definition of Cloud Computing
     url: https://csrc.nist.gov/pubs/sp/800/145/final
+    reviewed: 2027-01-01
   nist-sp-800-160v1r1:
     kind: guideline
     citation: Ross, R., Winstead, M. and McEvilley, M. *Engineering Trustworthy Secure Systems*. NIST
@@ -6897,6 +6929,7 @@ sources:
     year: 2020
     title: 'NIST SP 800-204A: Building Secure Microservices-based Applications Using Service-Mesh Architecture'
     url: https://csrc.nist.gov/pubs/sp/800/204/a/final
+    reviewed: 2027-01-01
   nist-sp-800-207:
     kind: standard
     citation: 'Rose, S., Borchert, O., Mitchell, S. and Connelly, S. *Zero Trust Architecture*. NIST Special Publication 800-207. National Institute of Standards and Technology, 2020.'
@@ -6913,11 +6946,12 @@ sources:
     label: NIST SP 800-209
   nist-sp-800-215:
     kind: standard
-    citation: 'Chandramouli, R. and Butcher, Z. *Guide to a Secure Enterprise Network Landscape*. NIST Special Publication 800-215. National Institute of Standards and Technology, 2022.'
+    citation: 'Chandramouli, R. *Guide to a Secure Enterprise Network Landscape*. NIST Special Publication 800-215. National Institute of Standards and Technology, 2022.'
     label: NIST SP 800-215
     year: 2022
     title: Guide to a Secure Enterprise Network Landscape
     url: https://doi.org/10.6028/NIST.SP.800-215
+    reviewed: 2027-01-01
   nist-sp-800-218r1-ipd:
     kind: framework
     citation: National Institute of Standards and Technology. *Secure Software Development Framework (SSDF)
@@ -6944,6 +6978,7 @@ sources:
     year: 2010
     title: 'NIST SP 800-34 Rev. 1: Contingency Planning Guide for Federal Information Systems'
     url: https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final
+    reviewed: 2027-01-01
   nist-sp-800-38d:
     kind: standard
     citation: 'Dworkin, M. *Recommendation for Block Cipher Modes of Operation: Galois/Counter Mode (GCM)
@@ -8209,6 +8244,7 @@ sources:
     year: 1987
     title: 'Domain Names - Concepts and Facilities'
     url: https://www.rfc-editor.org/rfc/rfc1034
+    reviewed: 2027-01-01
   rfc-1191:
     kind: standard
     citation: 'Mogul, J. and Deering, S. *Path MTU Discovery*. RFC 1191. IETF, 1990.'
@@ -8216,6 +8252,7 @@ sources:
     year: 1990
     title: 'Path MTU Discovery'
     url: https://www.rfc-editor.org/rfc/rfc1191
+    reviewed: 2027-01-01
   rfc-1918:
     kind: standard
     citation: 'Rekhter, Y. et al. *Address Allocation for Private Internets*. RFC 1918. IETF, 1996.'
@@ -8223,6 +8260,7 @@ sources:
     year: 1918
     title: Address Allocation for Private Internets
     url: https://www.rfc-editor.org/rfc/rfc1918
+    reviewed: 2027-01-01
   rfc-2104:
     kind: standard
     citation: 'Krawczyk, H., Bellare, M. and Canetti, R. *HMAC: Keyed-Hashing for Message Authentication*.
@@ -8244,6 +8282,7 @@ sources:
     year: 2002
     title: 'An Architecture for Describing Simple Network Management Protocol (SNMP) Management Frameworks'
     url: https://www.rfc-editor.org/rfc/rfc3411
+    reviewed: 2027-01-01
   rfc-4130:
     kind: standard
     citation: IETF. RFC 4130, *MIME-Based Secure Peer-to-Peer Business Data Interchange Using HTTP, Applicability
@@ -8268,6 +8307,7 @@ sources:
     year: 2006
     title: 'A Border Gateway Protocol 4 (BGP-4)'
     url: https://www.rfc-editor.org/rfc/rfc4271
+    reviewed: 2027-01-01
   rfc-4301:
     kind: standard
     citation: 'Kent, S. and Seo, K. *Security Architecture for the Internet Protocol*. RFC 4301. IETF, 2005.'
@@ -8275,6 +8315,7 @@ sources:
     year: 2005
     title: 'Security Architecture for the Internet Protocol'
     url: https://www.rfc-editor.org/rfc/rfc4301
+    reviewed: 2027-01-01
   rfc-4786:
     kind: standard
     citation: 'Abley, J. and Lindqvist, K. *RFC 4786: Operation of Anycast Services*. IETF, December 2006.'
@@ -8282,6 +8323,7 @@ sources:
     year: 2006
     title: 'RFC 4786: Operation of Anycast Services'
     url: https://www.rfc-editor.org/rfc/rfc4786
+    reviewed: 2027-01-01
   rfc-4821:
     kind: standard
     citation: 'Mathis, M. and Heffner, J. *Packetization Layer Path MTU Discovery*. RFC 4821. IETF, 2007.'
@@ -8289,6 +8331,7 @@ sources:
     year: 2007
     title: 'Packetization Layer Path MTU Discovery'
     url: https://www.rfc-editor.org/rfc/rfc4821
+    reviewed: 2027-01-01
   rfc-5297:
     kind: standard
     citation: Harkins, D. *Synthetic Initialization Vector (SIV) Authenticated Encryption Using AES*.
@@ -8311,6 +8354,7 @@ sources:
     year: 2011
     title: 'Network Configuration Protocol (NETCONF)'
     url: https://www.rfc-editor.org/rfc/rfc6241
+    reviewed: 2027-01-01
   rfc-6455:
     kind: standard
     citation: IETF. RFC 6455, *The WebSocket Protocol*, 2011.
@@ -8324,6 +8368,7 @@ sources:
     year: 2012
     title: IANA-Reserved IPv4 Prefix for Shared Address Space
     url: https://www.rfc-editor.org/rfc/rfc6598
+    reviewed: 2027-01-01
   rfc-7011:
     kind: standard
     citation: 'Claise, B. (ed.), Trammell, B. (ed.) and Aitken, P. *Specification of the IP Flow Information Export (IPFIX) Protocol for the Exchange of Flow Information*. RFC 7011. IETF, 2013.'
@@ -8331,6 +8376,7 @@ sources:
     year: 2013
     title: 'Specification of the IP Flow Information Export (IPFIX) Protocol for the Exchange of Flow Information'
     url: https://www.rfc-editor.org/rfc/rfc7011
+    reviewed: 2027-01-01
   rfc-7239:
     kind: standard
     citation: IETF. RFC 7239, *Forwarded HTTP Extension*, 2014.
@@ -8344,6 +8390,7 @@ sources:
     year: 2014
     title: 'Internet Key Exchange Protocol Version 2 (IKEv2)'
     url: https://www.rfc-editor.org/rfc/rfc7296
+    reviewed: 2027-01-01
   rfc-7348:
     kind: standard
     citation: 'Mahalingam, M. et al. *Virtual eXtensible Local Area Network (VXLAN): A Framework for Overlaying Virtualized Layer 2 Networks over Layer 3 Networks*. RFC 7348, IETF, August 2014.'
@@ -8351,6 +8398,7 @@ sources:
     year: 2014
     title: 'Virtual eXtensible Local Area Network (VXLAN): A Framework for Overlaying Virtualized Layer 2 Networks over Layer 3 Networks'
     url: https://www.rfc-editor.org/rfc/rfc7348
+    reviewed: 2027-01-01
   rfc-7432:
     kind: standard
     citation: 'Sajassi, A. et al. *BGP MPLS-Based Ethernet VPN*. RFC 7432, IETF, February 2015.'
@@ -8358,6 +8406,7 @@ sources:
     year: 2015
     title: 'BGP MPLS-Based Ethernet VPN'
     url: https://www.rfc-editor.org/rfc/rfc7432
+    reviewed: 2027-01-01
   rfc-7489:
     kind: standard
     citation: Kucherawy, M. and Zwicky, E. (eds.). *Domain-based Message Authentication, Reporting, and
@@ -8395,6 +8444,7 @@ sources:
     year: 1981
     title: 'Internet Protocol'
     url: https://www.rfc-editor.org/rfc/rfc791
+    reviewed: 2027-01-01
   rfc-7950:
     kind: standard
     citation: 'Bjorklund, M. (ed.). *The YANG 1.1 Data Modeling Language*. RFC 7950. IETF, 2016.'
@@ -8402,6 +8452,7 @@ sources:
     year: 2016
     title: 'The YANG 1.1 Data Modeling Language'
     url: https://www.rfc-editor.org/rfc/rfc7950
+    reviewed: 2027-01-01
   rfc-8040:
     kind: standard
     citation: 'Bierman, A., Bjorklund, M. and Watsen, K. *RESTCONF Protocol*. RFC 8040. IETF, 2017.'
@@ -8409,6 +8460,7 @@ sources:
     year: 2017
     title: 'RESTCONF Protocol'
     url: https://www.rfc-editor.org/rfc/rfc8040
+    reviewed: 2027-01-01
   rfc-8200:
     kind: standard
     citation: 'Deering, S. and Hinden, R. *Internet Protocol, Version 6 (IPv6) Specification*. RFC 8200. IETF, 2017.'
@@ -8416,6 +8468,7 @@ sources:
     year: 2017
     title: Internet Protocol, Version 6 (IPv6) Specification
     url: https://www.rfc-editor.org/rfc/rfc8200
+    reviewed: 2027-01-01
   rfc-8201:
     kind: standard
     citation: 'McCann, J., Deering, S., Mogul, J. and Hinden, R. (eds.). *Path MTU Discovery for IP version 6*. RFC 8201. IETF, 2017.'
@@ -8423,6 +8476,7 @@ sources:
     year: 2017
     title: 'Path MTU Discovery for IP version 6'
     url: https://www.rfc-editor.org/rfc/rfc8201
+    reviewed: 2027-01-01
   rfc-8252:
     kind: standard
     citation: IETF. RFC 8252, *OAuth 2.0 for Native Apps*, 2017.
@@ -8443,6 +8497,7 @@ sources:
     year: 2018
     title: 'A Network Virtualization Overlay Solution Using Ethernet VPN (EVPN)'
     url: https://www.rfc-editor.org/rfc/rfc8365
+    reviewed: 2027-01-01
   rfc-8446:
     kind: standard
     citation: 'Rescorla, E. *The Transport Layer Security (TLS) Protocol Version 1.3*. RFC 8446. IETF, 2018.'
@@ -8450,6 +8505,17 @@ sources:
     year: 2018
     title: 'The Transport Layer Security (TLS) Protocol Version 1.3'
     url: https://www.rfc-editor.org/rfc/rfc8446
+    status: superseded
+    superseded_by: rfc-9846
+    reviewed: 2027-01-01
+  rfc-9846:
+    kind: standard
+    citation: 'Rescorla, E. *The Transport Layer Security (TLS) Protocol Version 1.3*. RFC 9846. IETF, 2026.'
+    label: 'RFC 9846'
+    year: 2026
+    title: 'The Transport Layer Security (TLS) Protocol Version 1.3'
+    url: https://www.rfc-editor.org/rfc/rfc9846
+    reviewed: 2027-01-01
   rfc-8461:
     kind: standard
     citation: Margolis, D., Risher, M., Ramakrishnan, B., Brotman, A. and Jones, J. *SMTP MTA Strict Transport
@@ -8509,6 +8575,7 @@ sources:
     year: 2021
     title: 'QUIC: A UDP-Based Multiplexed and Secure Transport'
     url: https://www.rfc-editor.org/rfc/rfc9000
+    reviewed: 2027-01-01
   rfc-9068:
     kind: standard
     citation: Bertocci, V. *JSON Web Token (JWT) Profile for OAuth 2.0 Access Tokens*. IETF RFC 9068,
@@ -8547,6 +8614,7 @@ sources:
     year: 2022
     title: 'Transmission Control Protocol (TCP)'
     url: https://www.rfc-editor.org/rfc/rfc9293
+    reviewed: 2027-01-01
   rfc-9364:
     kind: standard
     citation: 'Hoffman, P. *DNS Security Extensions (DNSSEC)*. RFC 9364 (BCP 237). IETF, 2023.'
@@ -8554,6 +8622,7 @@ sources:
     year: 2023
     title: 'DNS Security Extensions (DNSSEC)'
     url: https://www.rfc-editor.org/rfc/rfc9364
+    reviewed: 2027-01-01
   rfc-9449:
     kind: standard
     citation: Fett, D., Campbell, B., Bradley, J., Lodderstedt, T., Jones, M. and Waite, D. *OAuth 2.0
