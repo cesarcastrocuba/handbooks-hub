@@ -1314,6 +1314,7 @@ sources:
       2509.22908, 2025.'
     year: 2025
     title: 'A benchmark for vericoding: formally verified program synthesis'
+    reviewed: 2027-01-01
   buschmann-1996-pattern-oriented-software:
     kind: book
     citation: 'Buschmann, F., Meunier, R., Rohnert, H., Sommerlad, P. and Stal, M. *Pattern-Oriented Software
@@ -1534,12 +1535,14 @@ sources:
       Cost and Improving Performance". arXiv 2305.05176, 2023.'
     year: 2023
     title: 'FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance'
+    reviewed: 2027-01-01
   chen-2023-how-is-chatgpt:
     kind: article
     citation: Chen, L., Zaharia, M. and Zou, J. "How Is ChatGPT's Behavior Changing over Time?". arXiv
       2307.09009, 2023.
     year: 2023
     title: How Is ChatGPT's Behavior Changing over Time?
+    reviewed: 2027-01-01
   chen-2024-automatic-root-cause:
     kind: article
     citation: Chen, Y. et al. "Automatic Root Cause Analysis via Large Language Models for Cloud Incidents".
@@ -2293,6 +2296,7 @@ sources:
     citation: Debenedetti, E. et al. "Defeating Prompt Injections by Design". arXiv 2503.18813, 2025.
     year: 2025
     title: Defeating Prompt Injections by Design
+    reviewed: 2027-01-01
   debrie-2020-dynamodb-book:
     kind: book
     citation: DeBrie, A. *The DynamoDB Book*. Self-published, 2020.
@@ -2444,6 +2448,7 @@ sources:
       2503.03704, 2025.
     year: 2025
     title: Memory Injection Attacks on LLM Agents via Query-Only Interaction
+    reviewed: 2027-01-01
   dora-2024-accelerate-state-devops:
     kind: report
     citation: DORA. *Accelerate State of DevOps Report*. Google Cloud, 2024.
@@ -2523,6 +2528,7 @@ sources:
       arXiv 2404.16130, 2024.'
     year: 2024
     title: 'From Local to Global: A Graph RAG Approach to Query-Focused Summarization'
+    reviewed: 2027-01-01
   editors:
     kind: documentation
     citation: 'Editors, agents and cloud agents, from their documentation: Aider, Amp, Anthropic Claude
@@ -3881,6 +3887,7 @@ sources:
     citation: Gu, C. et al. "Auditing Prompt Caching in Language Model APIs". arXiv 2502.07776, 2025.
     year: 2025
     title: Auditing Prompt Caching in Language Model APIs
+    reviewed: 2027-01-01
   guo-2020-accelerating-large-scale:
     kind: article
     citation: Guo, R. et al. "Accelerating Large-Scale Inference with Anisotropic Vector Quantization".
@@ -4004,6 +4011,7 @@ sources:
       1503.02531, 2015.
     year: 2015
     title: Distilling the Knowledge in a Neural Network
+    reviewed: 2027-01-01
   hl7-fhir:
     kind: standard
     citation: HL7 International. *FHIR (Fast Healthcare Interoperability Resources)*. hl7.org/fhir.
@@ -5240,6 +5248,7 @@ sources:
     citation: Kapoor, S. et al. "AI Agents That Matter". arXiv 2407.01502, 2024.
     year: 2024
     title: AI Agents That Matter
+    reviewed: 2027-01-01
   kapoor-2026-holistic-agent-leaderboard:
     kind: article
     citation: 'Kapoor, S. et al. "Holistic Agent Leaderboard: The Missing Infrastructure for AI Agent
@@ -5524,6 +5533,7 @@ sources:
       2506.14866, 2025.'
     year: 2025
     title: 'OS-Harm: A Benchmark for Measuring Safety of Computer Use Agents'
+    reviewed: 2027-01-01
   kwa-2025-measuring-ai-ability:
     kind: article
     citation: Kwa, T. et al. "Measuring AI Ability to Complete Long Tasks". METR, 2025.
@@ -5760,6 +5770,7 @@ sources:
       arXiv 2409.02977, 2024, revised 2025.'
     year: 2025
     title: 'Large Language Model-Based Agents for Software Engineering: A Survey'
+    reviewed: 2027-01-01
   liu-2026-agent-skills-wild:
     kind: article
     citation: 'Liu, Y. et al. "Agent Skills in the Wild: An Empirical Study of Security Vulnerabilities
@@ -5868,6 +5879,7 @@ sources:
       arXiv 2509.23735, 2026.
     year: 2026
     title: Demystifying the Lifecycle of Failures in Platform-Orchestrated Agentic Workflows
+    reviewed: 2027-01-01
   machado-2022-data-mesh-concepts:
     kind: article
     citation: 'Machado, I. A., Costa, C. and Santos, M. Y. "Data Mesh: Concepts and Principles of a Paradigm
@@ -6489,6 +6501,7 @@ sources:
       arXiv 2411.00640, 2024.'
     year: 2024
     title: 'Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations'
+    reviewed: 2027-01-01
   millett-2015-patterns-principles-practices:
     kind: book
     citation: Millett, S. and Tune, N. *Patterns, Principles, and Practices of Domain-Driven Design*.
@@ -6715,6 +6728,7 @@ sources:
     year: 2025
     title: 'The Attacker Moves Second: Stronger Adaptive Attacks Bypass Defenses Against LLM Jailbreaks
       and Prompt Injections'
+    reviewed: 2027-01-01
   nato-architecture-framework-4:
     kind: framework
     citation: NATO. *NATO Architecture Framework*, version 4.
@@ -7532,6 +7546,7 @@ sources:
       2024.'
     year: 2024
     title: 'RouteLLM: Learning to Route LLMs with Preference Data'
+    reviewed: 2027-01-01
   ongaro-2014-raft:
     kind: web
     citation: Ongaro, D. and Ousterhout, J. “In Search of an Understandable Consensus Algorithm.” USENIX
@@ -8078,6 +8093,7 @@ sources:
       arXiv 2302.06590, 2023.'
     year: 2023
     title: 'The Impact of AI on Developer Productivity: Evidence from GitHub Copilot'
+    reviewed: 2027-01-01
   peoplecert-2023-prince2-7:
     kind: book
     citation: PeopleCert. *Managing Successful Projects with PRINCE2*, 7th ed. PeopleCert, 2023.
@@ -8176,6 +8192,7 @@ sources:
       Assistants". arXiv 2602.00180, 2026.'
     year: 2026
     title: 'Spec-Driven Development: From Code to Contract in the Age of AI Coding Assistants'
+    reviewed: 2027-01-01
   planetscale-branching:
     kind: documentation
     citation: PlanetScale. *Branching*. planetscale.com/docs.
@@ -8376,6 +8393,7 @@ sources:
       Exploit in a Production LLM System". arXiv 2509.10540, 2025.'
     year: 2025
     title: 'EchoLeak: The First Real-World Zero-Click Prompt Injection Exploit in a Production LLM System'
+    reviewed: 2027-01-01
   redgate-flyway-documentation:
     kind: documentation
     citation: Redgate. *Flyway Documentation*. documentation.red-gate.com.
@@ -9089,6 +9107,7 @@ sources:
     citation: 'Schroeder, L. G. et al. "vCache: Verified Semantic Prompt Caching". arXiv 2502.03771, 2025.'
     year: 2025
     title: 'vCache: Verified Semantic Prompt Caching'
+    reviewed: 2027-01-01
   schwaber-2020-scrum-guide:
     kind: guideline
     citation: Schwaber, K. and Sutherland, J. *The Scrum Guide*. 2020.
@@ -9396,6 +9415,7 @@ sources:
     year: 2026
     title: 'Co-Modifying Application Code and Deployment Infrastructure: A Causal Study of AI Agent Pull
       Requests'
+    reviewed: 2027-01-01
   spdx-2024-spdx-specification-3:
     kind: specification
     citation: SPDX. *SPDX Specification 3.0*, AI and Dataset profiles. 2024.
@@ -10242,6 +10262,7 @@ sources:
       arXiv 2302.11382, 2023.
     year: 2023
     title: A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT
+    reviewed: 2027-01-01
   whitehouse-2026-preparing-vulnerability-patch:
     kind: article
     citation: Whitehouse, O. "Preparing for a 'Vulnerability Patch Wave'". National Cyber Security Centre
@@ -10334,6 +10355,7 @@ sources:
       arXiv 2308.08155, 2023.'
     year: 2023
     title: 'AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation'
+    reviewed: 2027-01-01
   wu-2025-longmemeval-benchmarking-chat:
     kind: article
     citation: 'Wu, D. et al. "LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory".
@@ -10402,6 +10424,7 @@ sources:
       arXiv 2406.12045, 2024.'
     year: 2024
     title: 'τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains'
+    reviewed: 2027-01-01
   young-2010-cqrs-documents:
     kind: web
     citation: Young, G. *CQRS Documents*. 2010.
