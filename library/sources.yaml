@@ -405,12 +405,14 @@ sources:
       in Computing Systems*, 2019.
     year: 2019
     title: Guidelines for Human-AI Interaction
+    reviewed: 2027-01-01
   amershi-2019-software-engineering-machine:
     kind: article
     citation: 'Amershi, S. et al. "Software Engineering for Machine Learning: A Case Study". *ICSE-SEIP*,
       2019.'
     year: 2019
     title: 'Software Engineering for Machine Learning: A Case Study'
+    reviewed: 2027-01-01
   anderson-2010-kanban-successful-evolutionary:
     kind: book
     citation: 'Anderson, D. J. *Kanban: Successful Evolutionary Change for Your Technology Business*.
@@ -439,6 +441,7 @@ sources:
       Machine Learning Research*, 2024.'
     year: 2024
     title: 'Chronos: Learning the Language of Time Series'
+    reviewed: 2027-01-01
   ansi-tia-942:
     kind: standard
     citation: 'Telecommunications Industry Association. ANSI/TIA-942-C, *Telecommunications Infrastructure Standard for Data Centers*. 2024.'
@@ -456,11 +459,13 @@ sources:
     citation: Anthropic. "Building Effective Agents". Anthropic Engineering, December 2024.
     year: 2024
     title: Building Effective Agents
+    reviewed: 2027-01-01
   anthropic-2024-introducing-contextual-retrieval:
     kind: article
     citation: Anthropic. "Introducing Contextual Retrieval". 2024.
     year: 2024
     title: Introducing Contextual Retrieval
+    reviewed: 2027-01-01
   anthropic-2025-disrupting-ai-orchestrated:
     kind: article
     citation: Anthropic. "Disrupting an AI-Orchestrated Cyber Espionage Campaign". 13 November 2025.
@@ -884,6 +889,7 @@ sources:
       *ICSE*, 2013.
     year: 2013
     title: Expectations, Outcomes, and Challenges of Modern Code Review
+    reviewed: 2027-01-01
   bailis-2013-highly-available-transactions:
     kind: article
     citation: 'Bailis, P. et al. "Highly Available Transactions: Virtues and Limitations". *PVLDB*, 2013.'
@@ -920,6 +926,7 @@ sources:
       with Code-Generating Models". *Proceedings of the ACM on Programming Languages (OOPSLA)*, 2023.'
     year: 2023
     title: 'Grounded Copilot: How Programmers Interact with Code-Generating Models'
+    reviewed: 2027-01-01
   barman-barman-documentation:
     kind: documentation
     citation: Barman. *Barman Documentation*. pgbarman.org.
@@ -943,6 +950,7 @@ sources:
       of Software Engineering*. Wiley, 1994.
     year: 1994
     title: The Goal Question Metric Approach
+    reviewed: 2027-01-01
   bass-2021-software-architecture-practice:
     kind: book
     citation: Bass, L., Clements, P. and Kazman, R. *Software Architecture in Practice*, 4th ed. Addison-Wesley,
@@ -1206,6 +1214,7 @@ sources:
       Debt Reduction". *IEEE International Conference on Big Data*, 2017.'
     year: 2017
     title: 'The ML Test Score: A Rubric for ML Production Readiness and Technical Debt Reduction'
+    reviewed: 2027-01-01
   breck-2019-data-validation-machine:
     kind: article
     citation: Breck, E. et al. "Data Validation for Machine Learning". *Proceedings of SysML*, 2019.
@@ -1241,6 +1250,7 @@ sources:
     kind: article
     citation: Brooker, M. "Timeouts, Retries, and Backoff with Jitter". Amazon Builders' Library.
     title: Timeouts, Retries, and Backoff with Jitter
+    reviewed: 2027-01-01
   brooks-1975-mythical-man-month:
     kind: book
     citation: 'Brooks, F. P., Jr. *The Mythical Man-Month: Essays on Software Engineering*. Addison-Wesley,
@@ -1314,6 +1324,7 @@ sources:
     year: 2021
     title: 'To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI in AI-assisted
       Decision-making'
+    reviewed: 2027-01-01
   budzyn-2025-endoscopist-deskilling-risk:
     kind: article
     citation: 'Budzyń, K. et al. "Endoscopist Deskilling Risk after Exposure to Artificial Intelligence
@@ -1530,6 +1541,7 @@ sources:
       AI". Google Security Blog, 20 November 2024.'
     year: 2024
     title: 'Leveling Up Fuzzing: Finding more vulnerabilities with AI'
+    reviewed: 2027-01-01
   chappell-2004-enterprise-service-bus:
     kind: web
     citation: Chappell, D. A. *Enterprise Service Bus*. O’Reilly, 2004.
@@ -1553,11 +1565,13 @@ sources:
       Computing Surveys*, 2018.'
     year: 2018
     title: 'Metamorphic Testing: A Review of Challenges and Opportunities'
+    reviewed: 2027-01-01
   chen-2021-evaluating-large-language:
     kind: article
     citation: Chen, M. et al. "Evaluating Large Language Models Trained on Code". 2021.
     year: 2021
     title: Evaluating Large Language Models Trained on Code
+    reviewed: 2027-01-01
   chen-2023-frugalgpt-how-use:
     kind: article
     citation: 'Chen, L., Zaharia, M. and Zou, J. "FrugalGPT: How to Use Large Language Models While Reducing
@@ -1578,6 +1592,7 @@ sources:
       *EuroSys*, 2024.
     year: 2024
     title: Automatic Root Cause Analysis via Large Language Models for Cloud Incidents
+    reviewed: 2027-01-01
   chidamber-1994-ieee-transactions-software:
     kind: article
     citation: Chidamber, S. R. and Kemerer, C. F. “A Metrics Suite for Object Oriented Design.” *IEEE
@@ -1792,6 +1807,7 @@ sources:
       Programs". *ICFP*, 2000.'
     year: 2000
     title: 'QuickCheck: A Lightweight Tool for Random Testing of Haskell Programs'
+    reviewed: 2027-01-01
   clark-2026-jadepuffer-agentic-ransomware:
     kind: article
     citation: 'Clark, M. "JADEPUFFER: Agentic Ransomware for Automated Database Extortion". Sysdig, 1
@@ -1880,6 +1896,7 @@ sources:
     citation: Cockburn, A. "Hexagonal Architecture". 2005.
     year: 2005
     title: Hexagonal Architecture
+    reviewed: 2027-01-01
   cockburn-2025-hexagonal-architecture-explained:
     kind: book
     citation: Cockburn, A. and Garrido de Paz, J. M. *Hexagonal Architecture Explained*. Self-published,
@@ -1963,6 +1980,7 @@ sources:
     citation: Conway, M. "How Do Committees Invent?". *Datamation*, 14(4), 1968.
     year: 1968
     title: How Do Committees Invent?
+    reviewed: 2027-01-01
   cooper-2017-winning-new-products:
     kind: book
     citation: 'Cooper, R. G. *Winning at New Products: Creating Value Through Innovation*. Basic Books,
@@ -1981,6 +1999,7 @@ sources:
       Individual Rank Learning Methods". *ACM SIGIR Conference*, 2009.
     year: 2009
     title: Reciprocal Rank Fusion Outperforms Condorcet and Individual Rank Learning Methods
+    reviewed: 2027-01-01
   coso-2013-internal-control:
     kind: framework
     citation: COSO. *Internal Control — Integrated Framework*. Committee of Sponsoring Organizations of
@@ -2017,6 +2036,7 @@ sources:
       *ACM Conference on Recommender Systems*, 2016.
     year: 2016
     title: Deep Neural Networks for YouTube Recommendations
+    reviewed: 2027-01-01
   cox-2026-under-hood-security:
     kind: article
     citation: 'Cox, L. and Zhou, J. "Under the hood: Security architecture of GitHub Agentic Workflows".
@@ -2328,6 +2348,7 @@ sources:
     citation: Dean, J. and Barroso, L. A. "The Tail at Scale". *Communications of the ACM*, 56(2), 2013.
     year: 2013
     title: The Tail at Scale
+    reviewed: 2027-01-01
   debenedetti-2025-defeating-prompt-injections:
     kind: article
     citation: Debenedetti, E. et al. "Defeating Prompt Injections by Design". arXiv 2503.18813, 2025.
@@ -2372,10 +2393,11 @@ sources:
     reviewed: 2027-01-01
   dell-acqua-2023-navigating-jagged-technological-2:
     kind: article
-    citation: Dell'Acqua, F. et al. "Navigating the Jagged Technological Frontier". Harvard Business School
-      working paper 24-013, 2023.
+    citation: 'Dell''Acqua, F. et al. "Navigating the Jagged Technological Frontier". Harvard Business School
+      working paper 24-013, 2023; published in *Organization Science*, 37(2), 2026.'
     year: 2023
     title: Navigating the Jagged Technological Frontier
+    reviewed: 2027-01-01
   delta-lake-project-delta-lake-documentation:
     kind: documentation
     citation: Delta Lake project. *Delta Lake documentation*.
@@ -2412,6 +2434,7 @@ sources:
       Information Processing Systems 36*, 2023.'
     year: 2023
     title: 'QLoRA: Efficient Finetuning of Quantized LLMs'
+    reviewed: 2027-01-01
   df-debezium-documentation:
     kind: documentation
     citation: Debezium project (Commonhaus Foundation). *Debezium Documentation*. debezium.io.
@@ -2666,6 +2689,7 @@ sources:
       Science, Technology, and Society*, 5, 2019.'
     year: 2019
     title: 'Moral Crumple Zones: Cautionary Tales in Human-Robot Interaction'
+    reviewed: 2027-01-01
   eloundou-2023-gpts-are-gpts:
     kind: article
     citation: 'Eloundou, T., Manning, S., Mishkin, P. and Rock, D. "GPTs are GPTs: An Early Look at the
@@ -2766,12 +2790,14 @@ sources:
       Acquisition of Expert Performance". *Psychological Review*, 1993.
     year: 1993
     title: The Role of Deliberate Practice in the Acquisition of Expert Performance
+    reviewed: 2027-01-01
   es-2024-ragas-automated-evaluation:
     kind: article
     citation: 'Es, S. et al. "RAGAs: Automated Evaluation of Retrieval Augmented Generation". *EACL System
       Demonstrations*, 2024.'
     year: 2024
     title: 'RAGAs: Automated Evaluation of Retrieval Augmented Generation'
+    reviewed: 2027-01-01
   etcd-documentation:
     kind: web
     citation: 'etcd project (CNCF). *etcd documentation*. Consulted December 2026.'
@@ -3197,6 +3223,7 @@ sources:
       *ICSE, Future of Software Engineering*, 2023.'
     year: 2023
     title: 'Large Language Models for Software Engineering: Survey and Open Problems'
+    reviewed: 2027-01-01
   fapi-2-0-security-profile:
     kind: specification
     citation: Fett, D., Tonge, D. and Heenan, J. *FAPI 2.0 Security Profile*. OpenID Foundation, Final, 22 February
@@ -3517,6 +3544,7 @@ sources:
     citation: Fowler, M. "Strangler Fig Application". martinfowler.com, 2004, revised 2024.
     year: 2024
     title: Strangler Fig Application
+    reviewed: 2027-01-01
   franks-2025-records-information-management:
     kind: book
     citation: Franks, P. C. *Records and Information Management*, 3rd ed. ALA Neal-Schuman, 2025.
@@ -3566,6 +3594,7 @@ sources:
       2014.
     year: 2014
     title: A Survey on Concept Drift Adaptation
+    reviewed: 2027-01-01
   gamma-1994-design-patterns-elements:
     kind: book
     citation: 'Gamma, E., Helm, R., Johnson, R. and Vlissides, J. *Design Patterns: Elements of Reusable
@@ -3588,6 +3617,7 @@ sources:
     citation: Garcia-Molina, H. and Salem, K. "Sagas". *ACM SIGMOD*, 1987.
     year: 1987
     title: Sagas
+    reviewed: 2027-01-01
   gawande-2009-checklist-manifesto:
     kind: book
     citation: Gawande, A. *The Checklist Manifesto*. Metropolitan Books, 2009.
@@ -3910,6 +3940,7 @@ sources:
     year: 2023
     title: 'Not What You''ve Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect
       Prompt Injection'
+    reviewed: 2027-01-01
   grigorik-2013-high-performance-browser:
     kind: book
     citation: Grigorik, I. *High Performance Browser Networking*. O’Reilly, 2013.
@@ -4115,6 +4146,7 @@ sources:
       *ICLR*, 2024.'
     year: 2024
     title: 'MetaGPT: Meta Programming for a Multi-Agent Collaborative Framework'
+    reviewed: 2027-01-01
   hong-2025-context-rot-how:
     kind: article
     citation: 'Hong, K., Troynikov, A. and Huber, J. "Context Rot: How Increasing Input Tokens Impacts
@@ -4132,18 +4164,21 @@ sources:
       Review". *ACM Transactions on Software Engineering and Methodology*, 2024.'
     year: 2024
     title: 'Large Language Models for Software Engineering: A Systematic Literature Review'
+    reviewed: 2027-01-01
   hsieh-2024-ruler-what-s:
     kind: article
     citation: 'Hsieh, C.-P. et al. "RULER: What''s the Real Context Size of Your Long-Context Language
       Models?". *Conference on Language Modeling*, 2024.'
     year: 2024
     title: 'RULER: What''s the Real Context Size of Your Long-Context Language Models?'
+    reviewed: 2027-01-01
   hu-2022-lora-low-rank:
     kind: article
     citation: 'Hu, E. et al. "LoRA: Low-Rank Adaptation of Large Language Models". *International Conference
       on Learning Representations (ICLR)*, 2022.'
     year: 2022
     title: 'LoRA: Low-Rank Adaptation of Large Language Models'
+    reviewed: 2027-01-01
   huang-2020-tidb-raft-based:
     kind: article
     citation: 'Huang, D. et al. "TiDB: A Raft-based HTAP Database". *PVLDB*, 2020.'
@@ -4154,6 +4189,7 @@ sources:
     citation: Huang, J. et al. "Large Language Models Cannot Self-Correct Reasoning Yet". *ICLR*, 2024.
     year: 2024
     title: Large Language Models Cannot Self-Correct Reasoning Yet
+    reviewed: 2027-01-01
   hubbard-2014-how-measure-anything:
     kind: book
     citation: 'Hubbard, D. W. *How to Measure Anything: Finding the Value of Intangibles in Business*,
@@ -5212,12 +5248,14 @@ sources:
       *IEEE Transactions on Software Engineering*, 2011.
     year: 2011
     title: An Analysis and Survey of the Development of Mutation Testing
+    reviewed: 2027-01-01
   jimenez-2024-swe-bench-can:
     kind: article
     citation: 'Jimenez, C. E. et al. "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?".
       *ICLR*, 2024.'
     year: 2024
     title: 'SWE-bench: Can Language Models Resolve Real-World GitHub Issues?'
+    reviewed: 2027-01-01
   johnson-2021-billion-scale-similarity:
     kind: article
     citation: Johnson, J., Douze, M. and Jégou, H. "Billion-Scale Similarity Search with GPUs". *IEEE
@@ -5322,12 +5360,14 @@ sources:
     citation: Karpathy, A. "Software 2.0". 2017.
     year: 2017
     title: Software 2.0
+    reviewed: 2027-01-01
   karpukhin-2020-dense-passage-retrieval:
     kind: article
     citation: Karpukhin, V. et al. "Dense Passage Retrieval for Open-Domain Question Answering". *Conference
       on Empirical Methods in Natural Language Processing*, 2020.
     year: 2020
     title: Dense Passage Retrieval for Open-Domain Question Answering
+    reviewed: 2027-01-01
   karwin-2022-sql-antipatterns-volume:
     kind: book
     citation: Karwin, B. *SQL Antipatterns, Volume 1*. Pragmatic Bookshelf, 2022.
@@ -5386,6 +5426,7 @@ sources:
       Pipelines". *ICLR*, 2024.'
     year: 2024
     title: 'DSPy: Compiling Declarative Language Model Calls into State-of-the-Art Pipelines'
+    reviewed: 2027-01-01
   khononov-2022-learning-domain-driven:
     kind: book
     citation: Khononov, V. *Learning Domain-Driven Design*. O’Reilly, 2022.
@@ -5543,6 +5584,7 @@ sources:
       Definition, and Architecture". *IEEE Access*, 2023.'
     year: 2023
     title: 'Machine Learning Operations (MLOps): Overview, Definition, and Architecture'
+    reviewed: 2027-01-01
   kruchten-1995-4-1-view-model:
     kind: web
     citation: Kruchten, P. “The 4+1 View Model of Architecture.” *IEEE Software* 12(6), 1995, pp. 42–50.
@@ -5603,6 +5645,7 @@ sources:
       *SOSP*, 2023.
     year: 2023
     title: Efficient Memory Management for Large Language Model Serving with PagedAttention
+    reviewed: 2027-01-01
   labelbox-documentation:
     kind: documentation
     citation: Labelbox. *Documentation*. docs.labelbox.com.
@@ -5613,6 +5656,7 @@ sources:
       Symposium on Security and Privacy*, 2023.'
     year: 2023
     title: 'SoK: Taxonomy of Attacks on Open-Source Software Supply Chains'
+    reviewed: 2027-01-01
   ladley-2019-data-governance-how:
     kind: book
     citation: 'Ladley, J. *Data Governance: How to Design, Deploy, and Sustain an Effective Data Governance
@@ -5705,6 +5749,7 @@ sources:
       Factors*, 46(1), 2004.'
     year: 2004
     title: 'Trust in Automation: Designing for Appropriate Reliance'
+    reviewed: 2027-01-01
   lee-2016-who-what-where:
     kind: web
     citation: Lee, R. M. and Lee, R. *The Who, What, Where, When, Why and How of Effective Threat Hunting*.
@@ -5723,6 +5768,7 @@ sources:
       IEEE*, 1980.
     year: 1980
     title: Programs, Life Cycles, and Laws of Software Evolution
+    reviewed: 2027-01-01
   lemaire-2021-refactoring-scale:
     kind: book
     citation: Lemaire, M. *Refactoring at Scale*. O’Reilly, 2021.
@@ -5745,6 +5791,7 @@ sources:
       Decoding". *ICML*, 2023.
     year: 2023
     title: Fast Inference from Transformers via Speculative Decoding
+    reviewed: 2027-01-01
   lewis-2014-microservices:
     kind: web
     citation: Lewis, J. and Fowler, M. “Microservices.” martinfowler.com, 2014.
@@ -5768,12 +5815,14 @@ sources:
       Research*, 2023.
     year: 2023
     title: Holistic Evaluation of Language Models
+    reviewed: 2027-01-01
   liang-2024-large-scale-survey:
     kind: article
     citation: 'Liang, J. T., Yang, C. and Myers, B. A. "A Large-Scale Survey on the Usability of AI Programming
       Assistants: Successes and Challenges". *ICSE*, 2024.'
     year: 2024
     title: 'A Large-Scale Survey on the Usability of AI Programming Assistants: Successes and Challenges'
+    reviewed: 2027-01-01
   libsodium-libsodium-documentation:
     kind: documentation
     citation: libsodium. *libsodium Documentation*. doc.libsodium.org.
@@ -5819,12 +5868,14 @@ sources:
     year: 2023
     title: Is Your Code Generated by ChatGPT Really Correct? Rigorous Evaluation of Large Language Models
       for Code Generation
+    reviewed: 2027-01-01
   liu-2024-lost-middle-how:
     kind: article
     citation: 'Liu, N. F. et al. "Lost in the Middle: How Language Models Use Long Contexts". *Transactions
       of the Association for Computational Linguistics*, 12, 2024.'
     year: 2024
     title: 'Lost in the Middle: How Language Models Use Long Contexts'
+    reviewed: 2027-01-01
   liu-2025-large-language-model:
     kind: article
     citation: 'Liu, J. et al. "Large Language Model-Based Agents for Software Engineering: A Survey".
@@ -5905,17 +5956,20 @@ sources:
       in Neural Information Processing Systems 30*, 2017.
     year: 2017
     title: A Unified Approach to Interpreting Model Predictions
+    reviewed: 2027-01-01
   luo-2014-empirical-analysis-flaky:
     kind: article
     citation: Luo, Q. et al. "An Empirical Analysis of Flaky Tests". *FSE*, 2014.
     year: 2014
     title: An Empirical Analysis of Flaky Tests
+    reviewed: 2027-01-01
   luo-2021-characteristics-challenges-low:
     kind: article
     citation: 'Luo, Y. et al. "Characteristics and Challenges of Low-Code Development: The Practitioners''
       Perspective". *ESEM*, 2021.'
     year: 2021
     title: 'Characteristics and Challenges of Low-Code Development: The Practitioners'' Perspective'
+    reviewed: 2027-01-01
   luttgens-2014-incident-response-computer:
     kind: web
     citation: Luttgens, J. T., Pepe, M. and Mandia, K. *Incident Response and Computer Forensics*. 3rd
@@ -5954,6 +6008,7 @@ sources:
       of Open Source Software*, 2019.'
     year: 2019
     title: 'Hypothesis: A New Approach to Property-Based Testing'
+    reviewed: 2027-01-01
   madden-2020-api-security-action:
     kind: book
     citation: Madden, N. *API Security in Action*. Manning, 2020.
@@ -5988,6 +6043,7 @@ sources:
       Findings, and Conclusions". *International Journal of Forecasting*, 38(4), 2022.'
     year: 2022
     title: 'M5 Accuracy Competition: Results, Findings, and Conclusions'
+    reviewed: 2027-01-01
   malkov-2020-efficient-robust-approximate:
     kind: article
     citation: Malkov, Y. and Yashunin, D. "Efficient and Robust Approximate Nearest Neighbor Search Using
@@ -5996,6 +6052,7 @@ sources:
     year: 2020
     title: Efficient and Robust Approximate Nearest Neighbor Search Using Hierarchical Navigable Small
       World Graphs
+    reviewed: 2027-01-01
   mandiant-2025-defending-vsphere-unc3944:
     kind: article
     citation: Mandiant, Google Threat Intelligence Group. "Defending vSphere from UNC3944". 23 July 2025.
@@ -6251,6 +6308,7 @@ sources:
       Engineering Conference*, 2009.
     year: 2009
     title: Easy Approach to Requirements Syntax (EARS)
+    reviewed: 2027-01-01
   mccabe-1976-ieee-transactions-software:
     kind: article
     citation: McCabe, T. J. “A Complexity Measure.” *IEEE Transactions on Software Engineering* SE-2(4),
@@ -6274,6 +6332,7 @@ sources:
       Software Quality". *MSR*, 2014.
     year: 2014
     title: The Impact of Code Review Coverage and Code Review Participation on Software Quality
+    reviewed: 2027-01-01
   mehrabi-2021-survey-bias-fairness:
     kind: article
     citation: Mehrabi, N. et al. "A Survey on Bias and Fairness in Machine Learning". *ACM Computing Surveys*
@@ -6348,6 +6407,7 @@ sources:
     citation: Meyer, B. "Applying Design by Contract". *IEEE Computer*, 1992.
     year: 1992
     title: Applying Design by Contract
+    reviewed: 2027-01-01
   meyer-2026-when-malware-borrows:
     kind: article
     citation: Meyer, D. "When Malware Borrows Your AI Coding Agent to Find Your Secrets". Checkmarx Zero,
@@ -6695,6 +6755,7 @@ sources:
     citation: Morris, J. X. et al. "Text Embeddings Reveal (Almost) As Much As Text". *EMNLP*, 2023.
     year: 2023
     title: Text Embeddings Reveal (Almost) As Much As Text
+    reviewed: 2027-01-01
   morris-2025-infrastructure-as-code:
     kind: book
     citation: Morris, K. *Infrastructure as Code*, 3rd ed. O'Reilly Media, 2025.
@@ -6767,6 +6828,7 @@ sources:
     year: 2022
     title: 'Collaboration Challenges in Building ML-Enabled Systems: Communication, Documentation, Engineering,
       and Process'
+    reviewed: 2027-01-01
   nannyml-nannyml-documentation:
     kind: documentation
     citation: NannyML. *NannyML Documentation*. nannyml.readthedocs.io.
@@ -6814,6 +6876,7 @@ sources:
     citation: Naur, P. "Programming as Theory Building". *Microprocessing and Microprogramming*, 1985.
     year: 1985
     title: Programming as Theory Building
+    reviewed: 2027-01-01
   ncsc-2023-principles-ransomware-resistant:
     kind: article
     citation: National Cyber Security Centre (UK). "Principles for Ransomware-Resistant Cloud Backups".
@@ -7408,6 +7471,7 @@ sources:
     citation: 'Noda, A. et al. "DevEx: What Actually Drives Productivity". *ACM Queue*, 2023.'
     year: 2023
     title: 'DevEx: What Actually Drives Productivity'
+    reviewed: 2027-01-01
   nord-2003-integrating-atam-cbam:
     kind: article
     citation: Nord, R. L., Barbacci, M. R., Clements, P., Kazman, R., Klein, M., O’Brien, L. and Tomayko,
@@ -7987,6 +8051,7 @@ sources:
       2020.
     year: 2020
     title: What Is Really Different in Engineering AI-Enabled Systems?
+    reviewed: 2027-01-01
   packer-2023-memgpt-towards-llms:
     kind: article
     citation: 'Packer, C. et al. "MemGPT: Towards LLMs as Operating Systems". arXiv 2310.08560, 2023.'
@@ -8040,6 +8105,7 @@ sources:
       Factors*, 39(2), 1997.'
     year: 1997
     title: 'Humans and Automation: Use, Misuse, Disuse, Abuse'
+    reviewed: 2027-01-01
   parasuraman-2000-model-types-levels:
     kind: article
     citation: Parasuraman, R., Sheridan, T. B. and Wickens, C. D. "A Model for Types and Levels of Human
@@ -8054,12 +8120,14 @@ sources:
       Attentional Integration". *Human Factors*, 2010.'
     year: 2010
     title: 'Complacency and Bias in Human Use of Automation: An Attentional Integration'
+    reviewed: 2027-01-01
   park-2023-generative-agents-interactive:
     kind: article
     citation: 'Park, J. S. et al. "Generative Agents: Interactive Simulacra of Human Behavior". *ACM Symposium
       on User Interface Software and Technology*, 2023.'
     year: 2023
     title: 'Generative Agents: Interactive Simulacra of Human Behavior'
+    reviewed: 2027-01-01
   parker-2025-architecting-security-agentic:
     kind: article
     citation: Parker, N. "Architecting Security for Agentic Capabilities in Chrome". Google Security Blog,
@@ -8073,12 +8141,14 @@ sources:
       of the ACM*, 1972.
     year: 1972
     title: On the Criteria To Be Used in Decomposing Systems into Modules
+    reviewed: 2027-01-01
   parnas-1986-rational-design-process:
     kind: article
     citation: 'Parnas, D. L. and Clements, P. C. "A Rational Design Process: How and Why to Fake It".
       *IEEE Transactions on Software Engineering*, 1986.'
     year: 1986
     title: 'A Rational Design Process: How and Why to Fake It'
+    reviewed: 2027-01-01
   parnin-2025-building-your-own:
     kind: article
     citation: 'Parnin, C. et al. "Building Your Own Product Copilot: Challenges, Opportunities, and Needs".
@@ -8165,6 +8235,7 @@ sources:
       Contributions". *IEEE Symposium on Security and Privacy*, 2022.
     year: 2022
     title: Asleep at the Keyboard? Assessing the Security of GitHub Copilot's Code Contributions
+    reviewed: 2027-01-01
   pelkonen-2015-gorilla-fast-scalable:
     kind: article
     citation: 'Pelkonen, T. et al. "Gorilla: A Fast, Scalable, In-Memory Time Series Database". *PVLDB*,
@@ -8212,11 +8283,13 @@ sources:
       SIGSOFT Software Engineering Notes*, 1992.
     year: 1992
     title: Foundations for the Study of Software Architecture
+    reviewed: 2027-01-01
   perry-2023-do-users-write:
     kind: article
     citation: Perry, N. et al. "Do Users Write More Insecure Code with AI Assistants?". *ACM CCS*, 2023.
     year: 2023
     title: Do Users Write More Insecure Code with AI Assistants?
+    reviewed: 2027-01-01
   petrov-2019-database-internals:
     kind: web
     citation: Petrov, A. *Database Internals*. O’Reilly, 2019.
@@ -8228,11 +8301,13 @@ sources:
       in Neural Information Processing Systems 36*, 2023.
     year: 2023
     title: Language Model Tokenizers Introduce Unfairness Between Languages
+    reviewed: 2027-01-01
   petrovi-2018-state-mutation-testing:
     kind: article
     citation: Petrović, G. and Ivanković, M. "State of Mutation Testing at Google". *ICSE-SEIP*, 2018.
     year: 2018
     title: State of Mutation Testing at Google
+    reviewed: 2027-01-01
   pgbackrest-user:
     kind: documentation
     citation: pgBackRest. *User Guide*. pgbackrest.org.
@@ -8344,6 +8419,7 @@ sources:
       Programmers". *ICER*, ACM, 2024.'
     year: 2024
     title: 'The Widening Gap: The Benefits and Harms of Generative AI for Novice Programmers'
+    reviewed: 2027-01-01
   prefect-prefect-documentation:
     kind: documentation
     citation: Prefect. *Prefect Documentation*. docs.prefect.io.
@@ -8398,6 +8474,7 @@ sources:
     citation: 'Qian, C. et al. "ChatDev: Communicative Agents for Software Development". *ACL*, 2024.'
     year: 2024
     title: 'ChatDev: Communicative Agents for Software Development'
+    reviewed: 2027-01-01
   qlik-qlik-replicate-documentation:
     kind: documentation
     citation: Qlik. *Qlik Replicate Documentation*. help.qlik.com.
@@ -8470,12 +8547,14 @@ sources:
     citation: 'Reason, J. "Human Error: Models and Management". *BMJ*, 320, 2000.'
     year: 2000
     title: 'Human Error: Models and Management'
+    reviewed: 2027-01-01
   rebedea-2023-nemo-guardrails-toolkit:
     kind: article
     citation: 'Rebedea, T. et al. "NeMo Guardrails: A Toolkit for Controllable and Safe LLM Applications
       with Programmable Rails". *EMNLP: System Demonstrations*, 2023.'
     year: 2023
     title: 'NeMo Guardrails: A Toolkit for Controllable and Safe LLM Applications with Programmable Rails'
+    reviewed: 2027-01-01
   reddy-2025-echoleak-first-real:
     kind: article
     citation: 'Reddy, P. and Gujral, A. S. "EchoLeak: The First Real-World Zero-Click Prompt Injection
@@ -8954,6 +9033,7 @@ sources:
       *ACL*, 2020.'
     year: 2020
     title: 'Beyond Accuracy: Behavioral Testing of NLP Models with CheckList'
+    reviewed: 2027-01-01
   rice-2020-container-security-fundamental:
     kind: book
     citation: 'Rice, L. *Container Security: Fundamental Technology Concepts that Protect Containerized
@@ -9058,6 +9138,7 @@ sources:
       in Large Language Models". *NAACL*, 2024.'
     year: 2024
     title: 'XSTest: A Test Suite for Identifying Exaggerated Safety Behaviours in Large Language Models'
+    reviewed: 2027-01-01
   rozanski-2011-software-systems-architecture:
     kind: book
     citation: Rozanski, N. and Woods, E. *Software Systems Architecture*, 2nd ed. Addison-Wesley, 2011.
@@ -9090,6 +9171,7 @@ sources:
     citation: 'Sadowski, C. et al. "Modern Code Review: A Case Study at Google". *ICSE-SEIP*, 2018.'
     year: 2018
     title: 'Modern Code Review: A Case Study at Google'
+    reviewed: 2027-01-01
   sadowski-2019-rethinking-productivity-software:
     kind: book
     citation: Sadowski, C. and Zimmermann, T. (eds.) *Rethinking Productivity in Software Engineering*.
@@ -9126,12 +9208,14 @@ sources:
       *Proceedings of the IEEE*, 1975.
     year: 1975
     title: The Protection of Information in Computer Systems
+    reviewed: 2027-01-01
   sambasivan-2021-everyone-wants-do:
     kind: article
     citation: 'Sambasivan, N. et al. "''Everyone Wants to Do the Model Work, Not the Data Work'': Data
       Cascades in High-Stakes AI". *CHI Conference on Human Factors in Computing Systems*, 2021.'
     year: 2021
     title: '''Everyone Wants to Do the Model Work, Not the Data Work'': Data Cascades in High-Stakes AI'
+    reviewed: 2027-01-01
   saml-2-0:
     kind: standard
     citation: OASIS. *Security Assertion Markup Language (SAML) 2.0*. 2005.
@@ -9182,6 +9266,7 @@ sources:
       in Neural Information Processing Systems 36*, 2023.'
     year: 2023
     title: 'Toolformer: Language Models Can Teach Themselves to Use Tools'
+    reviewed: 2027-01-01
   schmidt-2000-pattern-oriented-software:
     kind: book
     citation: 'Schmidt, D. C., Stal, M., Rohnert, H. and Buschmann, F. *Pattern-Oriented Software Architecture,
@@ -9296,12 +9381,14 @@ sources:
     citation: 'Shankar, S. et al. "Operationalizing Machine Learning: An Interview Study". 2022.'
     year: 2022
     title: 'Operationalizing Machine Learning: An Interview Study'
+    reviewed: 2027-01-01
   shankar-2024-who-validates-validators:
     kind: article
     citation: Shankar, S. et al. "Who Validates the Validators? Aligning LLM-Assisted Evaluation of LLM
       Outputs with Human Preferences". *UIST*, 2024.
     year: 2024
     title: Who Validates the Validators? Aligning LLM-Assisted Evaluation of LLM Outputs with Human Preferences
+    reviewed: 2027-01-01
   shapira-2021-kafka-definitive:
     kind: book
     citation: 'Shapira, G. et al. *Kafka: The Definitive Guide*, 2nd ed. O''Reilly Media, 2021.'
@@ -9616,6 +9703,7 @@ sources:
       106(26), 2009.
     year: 2009
     title: Universals and Cultural Variation in Turn-Taking in Conversation
+    reviewed: 2027-01-01
   stix-2-1:
     kind: standard
     citation: OASIS. *STIX Version 2.1*. OASIS Standard, 2021.
@@ -9737,6 +9825,7 @@ sources:
     year: 2024
     title: Let Me Speak Freely? A Study on the Impact of Format Restrictions on Performance of Large Language
       Models
+    reviewed: 2027-01-01
   tang-2026-characterizing-large-language:
     kind: article
     citation: 'Tang, Y., Zhou, Y. and Chen, H. "Characterizing Large Language Model Agentic Workflows:
@@ -9789,6 +9878,7 @@ sources:
       Retrieval Models". *NeurIPS Datasets and Benchmarks Track*, 2021.'
     year: 2021
     title: 'BEIR: A Heterogeneous Benchmark for Zero-shot Evaluation of Information Retrieval Models'
+    reviewed: 2027-01-01
   the-mitre-corporation-2023-mitre-ai-maturity:
     kind: framework
     citation: The MITRE Corporation. *The MITRE AI Maturity Model and Organizational Assessment Tool Guide*.
@@ -9996,6 +10086,7 @@ sources:
       2005.'
     year: 2005
     title: 'Architecture Decisions: Demystifying Architecture'
+    reviewed: 2027-01-01
   uds-2025-code-practice-cyber:
     kind: guideline
     citation: UK Department for Science, Innovation and Technology. *Code of Practice for the Cyber Security
@@ -10280,6 +10371,7 @@ sources:
       *IEEE Computer*, 2022.
     year: 2022
     title: Software-Engineering Design Patterns for Machine Learning Applications
+    reviewed: 2027-01-01
   walker-2026-php2shell-disclosure-unravels:
     kind: article
     citation: 'Walker, James. "PHP2Shell disclosure unravels after leaks forced early patch drop". TechTarget,
@@ -10514,18 +10606,21 @@ sources:
     citation: Yan, E. et al. *What We Learned from a Year of Building with LLMs*. O'Reilly Radar, 2024.
     year: 2024
     title: What We Learned from a Year of Building with LLMs
+    reviewed: 2027-01-01
   yang-2024-swe-agent-agent:
     kind: article
     citation: 'Yang, J. et al. "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering".
       *NeurIPS*, 2024.'
     year: 2024
     title: 'SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering'
+    reviewed: 2027-01-01
   yao-2023-react-synergizing-reasoning:
     kind: article
     citation: 'Yao, S. et al. "ReAct: Synergizing Reasoning and Acting in Language Models". *International
       Conference on Learning Representations*, 2023.'
     year: 2023
     title: 'ReAct: Synergizing Reasoning and Acting in Language Models'
+    reviewed: 2027-01-01
   yao-2024-bench-benchmark-tool:
     kind: article
     citation: 'Yao, S. et al. "τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains".
@@ -10577,6 +10672,7 @@ sources:
       How Non-AI Experts Try (and Fail) to Design LLM Prompts". *CHI*, 2023.'
     year: 2023
     title: 'Why Johnny Can''t Prompt: How Non-AI Experts Try (and Fail) to Design LLM Prompts'
+    reviewed: 2027-01-01
   zeek-documentation:
     kind: documentation
     citation: Zeek Project. *Zeek documentation*. Current version (labelled example).
@@ -10601,6 +10697,7 @@ sources:
     citation: Zheng, L. et al. "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena". *NeurIPS*, 2023.
     year: 2023
     title: Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena
+    reviewed: 2027-01-01
   zhu-2026-ai-generated-smells:
     kind: article
     citation: 'Zhu, Y. C., Tsantalis, N. and Rigby, P. C. "AI-Generated Smells: An Analysis of Code and
@@ -10613,6 +10710,7 @@ sources:
     citation: Ziegler, A. et al. "Productivity Assessment of Neural Code Completion". *MAPS*, 2022.
     year: 2022
     title: Productivity Assessment of Neural Code Completion
+    reviewed: 2027-01-01
   ziftci-2025-migrating-code-scale:
     kind: article
     citation: Ziftci, C. et al. "Migrating Code At Scale With LLMs At Google". *Companion Proceedings
