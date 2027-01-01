@@ -758,6 +758,7 @@ sources:
     kind: web
     citation: Red Canary. *Atomic Red Team*. Open-source project, current version.
     title: Atomic Red Team
+    reviewed: 2027-01-01
   atscale-documentation:
     kind: documentation
     citation: AtScale. *Documentation*. documentation.atscale.com.
@@ -1418,6 +1419,7 @@ sources:
     label: CEL
     aliases:
     - Common Expression Language
+    reviewed: 2027-01-01
   cemri-2025-why-do-multi:
     kind: article
     citation: Cemri, M. et al. "Why Do Multi-Agent LLM Systems Fail?". *Advances in Neural Information
@@ -2007,6 +2009,7 @@ sources:
     citation: Center for Threat-Informed Defense. *Adversary Emulation Library*. MITRE Engenuity, current
       version.
     title: Adversary Emulation Library
+    reviewed: 2027-01-01
   cube-cube-documentation:
     kind: documentation
     citation: Cube. *Cube Documentation*. cube.dev/docs.
@@ -2320,6 +2323,7 @@ sources:
     citation: 'Bakker, M. and Bouman, R. *DeTT&CT: Detect Tactics, Techniques and Combat Threats*. Open-source
       project, current version.'
     title: 'DeTT&CT: Detect Tactics, Techniques and Combat Threats'
+    reviewed: 2027-01-01
   dettmers-2023-qlora-efficient-finetuning:
     kind: article
     citation: 'Dettmers, T. et al. "QLoRA: Efficient Finetuning of Quantized LLMs". *Advances in Neural
@@ -4233,6 +4237,7 @@ sources:
     label: in-toto
     aliases:
     - in-toto attestation
+    reviewed: 2027-01-01
   info-tech-research-group-2026-overlapping-ai-outages:
     kind: article
     citation: Info-Tech Research Group. "Overlapping AI Outages Expose an Enterprise Resilience Gap".
@@ -6790,6 +6795,7 @@ sources:
     label: NIST SP 800-101r1
     aliases:
     - SP 800-101
+    reviewed: 2026-12-30
   nist-sp-800-111:
     kind: guideline
     citation: Scarfone, K., Souppaya, M. and Sexton, M. *Guide to Storage Encryption Technologies for
@@ -6809,6 +6815,7 @@ sources:
     label: NIST SP 800-115
     aliases:
     - SP 800-115
+    reviewed: 2027-01-01
   nist-sp-800-122:
     kind: standard
     citation: NIST SP 800-122. *Guide to Protecting the Confidentiality of Personally Identifiable Information
@@ -7106,6 +7113,7 @@ sources:
     label: NIST SP 800-86
     aliases:
     - SP 800-86
+    reviewed: 2026-12-30
   nist-sp-800-88r2:
     kind: guideline
     citation: National Institute of Standards and Technology. *Guidelines for Media Sanitization*. NIST
@@ -7252,6 +7260,7 @@ sources:
     label: OCSF
     aliases:
     - Open Cybersecurity Schema Framework
+    reviewed: 2027-01-01
   odi-2021-data-ethics-canvas:
     kind: framework
     citation: Open Data Institute. *Data Ethics Canvas*. ODI, 2021.
@@ -9057,12 +9066,13 @@ sources:
     title: Documentation
   sigma-specification-2:
     kind: standard
-    citation: SigmaHQ. *Sigma Specification*. Version 2.0, 2024.
-    year: 2024
+    citation: SigmaHQ. *Sigma Specification*. Version 2.1.0, August 2025.
+    year: 2025
     title: Sigma Specification
     label: Sigma
     aliases:
     - Sigma rules
+    reviewed: 2027-01-01
   sigstore:
     kind: web
     citation: 'Sigstore project (OpenSSF). *Sigstore documentation*. Consulted December 2026.'
@@ -9133,6 +9143,7 @@ sources:
     year: 2025
     title: 'Supply-chain Levels for Software Artifacts (SLSA) Specification'
     url: https://slsa.dev/spec/v1.2/
+    reviewed: 2027-01-01
   smart-2015-bdd-action:
     kind: book
     citation: Smart, J. F. *BDD in Action*. Manning, 2015.
@@ -9529,6 +9540,7 @@ sources:
     citation: Rodriguez, R. and Open Threat Research Forge. *ThreatHunter Playbook*. Open-source project,
       current version (labelled example).
     title: ThreatHunter Playbook
+    reviewed: 2027-01-01
   thusoo-2009-hive-warehousing-solution:
     kind: article
     citation: 'Thusoo, A. et al. "Hive: A Warehousing Solution over a Map-Reduce Framework". *PVLDB*,
