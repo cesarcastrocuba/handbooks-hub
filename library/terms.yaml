@@ -172,6 +172,7 @@ terms:
     source: book:ECS:16.2.2
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   account-takeover:
     term: Account takeover (ATO)
     definition: The use of a customer's or employee's account by an attacker, usually after credential stuffing,
@@ -191,6 +192,7 @@ terms:
     source: book:ECS:16.5.1
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   accountability:
     term: Accountability
     definition: A named person or role answerable for a principle, decision or control.
@@ -436,6 +438,7 @@ terms:
     source: book:ECS:13.1.2
     areas:
     - networking
+    reviewed: 2027-01-01
   adm:
     term: ADM
     definition: 'Architecture Development Method: the TOGAF Standard’s iterative cycle from architecture
@@ -770,6 +773,7 @@ terms:
     - ai
     - security
     - cloud-infrastructure
+    reviewed: 2027-01-01
   agentic-browser:
     term: Agentic browser
     definition: A browser in which an AI agent reads pages and acts for the user.
@@ -1395,6 +1399,7 @@ terms:
     source: book:CNA:13.2.1
     areas:
     - networking
+    reviewed: 2027-01-01
   aoc:
     term: AoC
     definition: 'Attestation of Compliance: the PCI DSS document in which a provider attests to its cardholder-data
@@ -1844,6 +1849,7 @@ terms:
     source: book:CNA:22.3.1
     areas:
     - architecture
+    reviewed: 2027-01-01
   architecture-description:
     term: Architecture description
     definition: The organized set of views, decisions, scenarios and correspondences that explains a system’s
@@ -2556,6 +2562,7 @@ terms:
     source: book:ECS:5.1.2
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   autonomy-level:
     term: Autonomy level
     definition: A statement, for one action, of what the system does itself and what remains with people.
@@ -2579,6 +2586,7 @@ terms:
     source: book:CNA:17.2.1
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   availability:
     term: Availability
     definition: The proportion of a defined observation window during which a service can fulfill its promised
@@ -2598,12 +2606,14 @@ terms:
     source: book:ECS:6.2.2
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   availability-zone:
     term: Zone
     definition: A separate data centre or group of data centres within a cloud region, with independent power, cooling and network.
     source: book:ECS:19.2.1
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   avoided-loss:
     term: Avoided Loss
     definition: Avoided loss is the value of harm that governance prevents or reduces, such as fines, breach
@@ -2765,6 +2775,7 @@ terms:
     areas:
     - cloud-infrastructure
     - security
+    reviewed: 2027-01-01
   batch-integration:
     term: Batch integration
     definition: Integration that exchanges data as scheduled, bounded files or extracts rather than as individual
@@ -3225,6 +3236,7 @@ terms:
     areas:
     - cloud-infrastructure
     - governance-compliance
+    reviewed: 2027-01-01
   broadcast-join:
     term: Broadcast join
     definition: A join that copies a small table to every worker instead of shuffling both sides.
@@ -3570,6 +3582,7 @@ terms:
     areas:
     - cloud-infrastructure
     full_name: Bring your own licence
+    reviewed: 2027-01-01
   c4:
     term: C4
     definition: 'Context, Containers, Components and Code: a hierarchical model for describing software
@@ -4083,6 +4096,7 @@ terms:
     book_definitions:
       DE: Reading the changes of a source database as a stream of inserts, updates and deletes.
       DA: Reading changes from a database's log and publishing them as events.
+    reviewed: 2027-01-01
   change-feed:
     term: Change feed
     definition: A stream of changes from a source system that downstream stores and indexers consume.
@@ -4289,6 +4303,7 @@ terms:
     source: book:ECS:21.4.2
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   cis:
     term: CIS
     definition: 'Center for Internet Security: the body that publishes the consensus hardening benchmarks
@@ -4398,30 +4413,35 @@ terms:
     areas:
     - cloud-infrastructure
     - governance-compliance
+    reviewed: 2027-01-01
   cloud-commitment:
     term: Cloud commitment
     definition: An agreement to spend an amount or use a capacity with a cloud provider in exchange for lower prices.
     source: book:ECS:2.2.3
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   cloud-exchange:
     term: Cloud exchange
     definition: A service in colocation facilities that provides virtual connections to many clouds and partners through one physical port.
     source: book:ECS:12.2.2
     areas:
     - networking
+    reviewed: 2027-01-01
   cloud-marketplace:
     term: Cloud marketplace
     definition: A catalogue of third-party software and services billed through the cloud provider.
     source: book:ECS:4.2.3
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   cloud-region:
     term: Region
     definition: A geographic area where a cloud provider runs a set of zones, with its own services and control systems.
     source: book:ECS:19.2.2
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   cloudevents:
     term: CloudEvents
     definition: An interoperable envelope specification for describing event data across services and platforms.
@@ -4585,12 +4605,14 @@ terms:
     source: book:ECS:3.2.2
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   colocation-hub:
     term: Colocation hub
     definition: 'Network equipment in a colocation facility where the enterprise''s wide-area network, cloud interconnects, internet and partner links meet.'
     source: book:ECS:12.2.1
     areas:
     - networking
+    reviewed: 2027-01-01
   column-level-security:
     term: Column-level security
     definition: A rule that hides or masks columns for some users.
@@ -4992,12 +5014,14 @@ terms:
     source: book:ECS:15.4.3
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   configuration-management:
     term: 'Configuration management'
     definition: 'The practice of declaring the desired configuration of servers and applying it repeatedly with a tool, so that servers stay consistent and drift is corrected.'
     source: book:INE:7.1.1
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   configuration-record:
     term: Configuration record
     definition: A description of a component of a service and its relationships, often kept in a configuration management database.
@@ -5005,6 +5029,7 @@ terms:
     areas:
     - cloud-infrastructure
     - governance-compliance
+    reviewed: 2027-01-01
   conformed-dimension:
     term: Conformed dimension
     definition: A dimension with the same keys and meaning in several fact tables.
@@ -5178,6 +5203,7 @@ terms:
     areas:
     - cloud-infrastructure
     - data
+    reviewed: 2027-01-01
   containment:
     term: Containment
     definition: Actions that stop an incident from spreading or causing further harm while keeping evidence
@@ -5227,6 +5253,7 @@ terms:
     areas:
     - networking
     - cloud-infrastructure
+    reviewed: 2027-01-01
   content-provenance:
     term: Provenance
     definition: The record of where a piece of content came from, who owns it, which version it is and what
@@ -5472,6 +5499,7 @@ terms:
     source: book:ECS:2.2.1
     areas:
     - governance-compliance
+    reviewed: 2027-01-01
   contract-test:
     term: Contract test
     definition: A test that checks whether both sides of an interface have the same understanding.
@@ -5572,6 +5600,7 @@ terms:
     source: book:ECS:7.3.2
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   conway-s-law:
     term: Conway’s law
     definition: The observation that a system’s structure tends to mirror the communication structure of
@@ -6064,6 +6093,7 @@ terms:
     source: book:ECS:9.2.4
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   cve:
     term: CVE
     definition: 'Common Vulnerabilities and Exposures: the list of identifiers for publicly disclosed vulnerabilities.'
@@ -6339,6 +6369,7 @@ terms:
     areas:
     - cloud-infrastructure
     - governance-compliance
+    reviewed: 2027-01-01
   data-catalog:
     term: Data Catalog
     definition: A data catalog is a tool that holds metadata about the enterprise's data assets and lets
@@ -6359,6 +6390,7 @@ terms:
     source: book:ECS:6.1.4
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   data-classification:
     term: Data Classification
     definition: Data classification is the assignment of data to classes according to the harm its disclosure,
@@ -6596,6 +6628,7 @@ terms:
     areas:
     - data
     - cloud-infrastructure
+    reviewed: 2027-01-01
   data-interval:
     term: Data interval
     definition: The period of data that one run of a pipeline processes.
@@ -7095,6 +7128,7 @@ terms:
     book_definitions:
       DG: Data sovereignty is the principle that data is subject to the laws and control of the jurisdictions
         that can reach it.
+    reviewed: 2027-01-01
   data-space:
     term: Data space
     definition: An arrangement in which independent organizations share data under common rules, identities
@@ -7207,6 +7241,7 @@ terms:
     areas:
     - cloud-infrastructure
     - networking
+    reviewed: 2027-01-01
   data-transfer-object-dto:
     term: Data transfer object (DTO)
     definition: An object that carries data across a process boundary, with no behaviour.
@@ -7286,6 +7321,7 @@ terms:
     areas:
     - cloud-infrastructure
     - data
+    reviewed: 2027-01-01
   dataops:
     term: DataOps
     definition: Practices that bring version control, testing, delivery and observability to data work.
@@ -7476,12 +7512,14 @@ terms:
     source: book:INE:5.1.1
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   decommissioning:
     term: 'Decommissioning'
     definition: 'The planned removal of infrastructure, including its data, addresses, rules, records and contracts.'
     source: book:CNA:23.2.1
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   deconfliction:
     term: Deconfliction
     definition: Checking whether observed activity is an authorized test before treating it as an attack.
@@ -7510,6 +7548,7 @@ terms:
     areas:
     - networking
     - cloud-infrastructure
+    reviewed: 2027-01-01
   deep-learning:
     term: Deep learning
     definition: Machine learning that uses multi-layer neural networks.
@@ -7746,6 +7785,7 @@ terms:
     areas:
     - cloud-infrastructure
     - architecture
+    reviewed: 2027-01-01
   dependency-injection:
     term: Dependency injection
     definition: Supplying a component's dependencies from outside rather than having it create them.
@@ -7914,6 +7954,7 @@ terms:
     areas:
     - cloud-infrastructure
     - security
+    reviewed: 2027-01-01
   deterministic-part:
     term: Deterministic part
     definition: A component that gives the same result for the same input by following a rule.
@@ -7973,6 +8014,7 @@ terms:
     source: book:INE:1.3.3
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   diagrams-as-code:
     term: 'Diagrams as code'
     definition: 'Diagrams described in text files that tools render, kept in version control.'
@@ -8101,6 +8143,7 @@ terms:
     areas:
     - cloud-infrastructure
     - architecture
+    reviewed: 2027-01-01
   distillation:
     term: Distillation
     definition: Solving a task with a strong model first and training a small one with its verified results.
@@ -8448,6 +8491,7 @@ terms:
     source: book:ECS:13.2.2
     areas:
     - networking
+    reviewed: 2027-01-01
   dual-write:
     term: Dual write
     definition: Writing to two systems, such as a database and a broker, without a shared transaction; a
@@ -8466,6 +8510,7 @@ terms:
     source: book:ECS:3.4.5
     areas:
     - governance-compliance
+    reviewed: 2027-01-01
   durable-execution:
     term: Durable execution
     definition: Processing that stores the state of a task after each step, so that it can continue elsewhere.
@@ -8570,6 +8615,7 @@ terms:
     source: book:CNA:14.1.1
     areas:
     - networking
+    reviewed: 2027-01-01
   ebpf:
     term: 'eBPF'
     definition: 'A technology that runs sandboxed programs inside the operating system kernel, triggered by events such as network packets.'
@@ -8577,6 +8623,7 @@ terms:
     areas:
     - networking
     - cloud-infrastructure
+    reviewed: 2027-01-01
   ecab:
     term: ECAB
     definition: 'Emergency change authority: the smaller authority that approves emergency changes.'
@@ -8600,6 +8647,7 @@ terms:
     source: book:ECS:8.1.1
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   edge-computing:
     term: Edge computing
     definition: Processing placed near the source of data or the user instead of only in a central region.
@@ -8616,6 +8664,7 @@ terms:
     source: book:ECS:8.1.2
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   edi:
     term: EDI
     definition: 'Electronic data interchange: structured exchange of business documents between organizations,
@@ -8822,6 +8871,7 @@ terms:
     areas:
     - cloud-infrastructure
     - security
+    reviewed: 2027-01-01
   enrichment:
     term: Enrichment
     definition: Adding context, such as asset owner, user role or threat intelligence, to an alert or event.
@@ -9563,6 +9613,7 @@ terms:
     areas:
     - governance-compliance
     - cloud-infrastructure
+    reviewed: 2027-01-01
   expand-and-contract:
     term: Expand and contract
     definition: Changing a schema in steps so old and new readers work throughout.
@@ -9630,6 +9681,7 @@ terms:
     source: book:ECS:20.5.3
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   extension-catalogue:
     term: Extension catalogue
     definition: The list of examined skills, plugins, connectors and tool servers that may be installed.
@@ -9780,6 +9832,7 @@ terms:
     areas:
     - cloud-infrastructure
     - architecture
+    reviewed: 2027-01-01
   failure-testing:
     term: Failure testing
     definition: Testing that measures how a system behaves when a dependency or component fails.
@@ -10223,6 +10276,7 @@ terms:
     source: book:CNA:6.2.2
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   flow-logs:
     term: Flow logs
     definition: Records of network connections, without content, used to reconstruct communication in investigation.
@@ -10429,6 +10483,7 @@ terms:
     areas:
     - networking
     - cloud-infrastructure
+    reviewed: 2027-01-01
   gateway-pattern:
     term: Gateway
     definition: An object that encapsulates access to an external system or resource.
@@ -10561,6 +10616,7 @@ terms:
     source: book:INE:7.2.1
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   golden-path:
     term: Golden path
     definition: A supported, complete route from idea to operation in which the standards are already
@@ -10937,6 +10993,7 @@ terms:
     source: book:CNA:2.2.4
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   health-data-rules:
     term: Health Data Rules
     definition: Health data rules govern data concerning a person's physical or mental health, including
@@ -11090,6 +11147,7 @@ terms:
     source: book:INE:11.4.1
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   hot-warm-and-cold-storage:
     term: Hot, warm and cold storage
     definition: Tiers of telemetry storage trading query speed against cost and retention.
@@ -11145,6 +11203,7 @@ terms:
     areas:
     - networking
     - cloud-infrastructure
+    reviewed: 2027-01-01
   hub-and-spoke-integration:
     term: Hub and spoke
     definition: A mediation topology in which systems connect to a central hub that holds routing and mappings.
@@ -11235,18 +11294,21 @@ terms:
     source: book:ECS:5.2.3
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   hyperconverged-infrastructure:
     term: Hyperconverged infrastructure
     definition: Infrastructure that combines compute and storage in each node, with software that pools storage across nodes.
     source: book:ECS:7.3.3
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   hyperscaler:
     term: Hyperscaler
     definition: A cloud provider with a very broad catalogue of services, many regions worldwide and capacity at very large scale.
     source: book:ECS:3.1.1
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   hypervisor:
     term: Hypervisor
     definition: Software that runs virtual machines on physical servers and shares the hardware among them.
@@ -11310,6 +11372,7 @@ terms:
     areas:
     - cloud-infrastructure
     - architecture
+    reviewed: 2027-01-01
   idempotency:
     term: Idempotency
     definition: The property that carrying out an operation several times has the same effect as carrying
@@ -11505,6 +11568,7 @@ terms:
     source: book:INE:3.2.1
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   imda-acronym:
     term: IMDA
     definition: Infocomm Media Development Authority, Singapore
@@ -11558,12 +11622,14 @@ terms:
     areas:
     - security
     - data
+    reviewed: 2027-01-01
   immutable-infrastructure:
     term: 'Immutable infrastructure'
     definition: 'The practice of replacing servers and containers with new ones built from updated images instead of changing them in place.'
     source: book:INE:1.4.5
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   immutable-storage:
     term: Immutable storage
     definition: Storage in which objects cannot be changed or deleted until a retention period ends.
@@ -11892,6 +11958,7 @@ terms:
     areas:
     - ai
     - cloud-infrastructure
+    reviewed: 2027-01-01
   inferred-sensitive-data:
     term: Inferred Sensitive Data
     definition: Inferred sensitive data is special category information derived from other data, such as
@@ -11943,18 +12010,21 @@ terms:
     source: book:INE:1.1.1
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   infrastructure-inventory:
     term: Infrastructure inventory
     definition: The record of sites, hosts, platforms, services, contracts and dependencies of the estate, each with an owner.
     source: book:ECS:2.1.6
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   infrastructure-module:
     term: 'Infrastructure module'
     definition: 'A reusable package of infrastructure resources with defined inputs and outputs.'
     source: book:INE:5.4.2
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   infrastructure-scorecard:
     term: Infrastructure scorecard
     definition: A small set of outcome indicators across cost, resilience, security, agility, sustainability and modernization, reviewed quarterly.
@@ -11962,12 +12032,14 @@ terms:
     areas:
     - cloud-infrastructure
     - governance-compliance
+    reviewed: 2027-01-01
   infrastructure-state:
     term: 'Infrastructure state'
     definition: 'The record a declarative infrastructure tool keeps of the resources it manages and their last known properties.'
     source: book:INE:5.2.1
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   infrastructure-strategy:
     term: Infrastructure strategy
     definition: 'The enterprise''s decisions on the places, providers, networks and services on which its applications run, with principles and a roadmap.'
@@ -11975,6 +12047,7 @@ terms:
     areas:
     - cloud-infrastructure
     - architecture
+    reviewed: 2027-01-01
   ingestion:
     term: Ingestion
     definition: The process that inventories sources, establishes their rights and quality, and produces
@@ -12204,6 +12277,7 @@ terms:
     source: book:ECS:11.1.2
     areas:
     - networking
+    reviewed: 2027-01-01
   invariant:
     term: Invariant
     definition: A business rule that must always hold for a consistency boundary.
@@ -12298,6 +12372,7 @@ terms:
     source: book:ECS:13.1.3
     areas:
     - networking
+    reviewed: 2027-01-01
   ipaas:
     term: iPaaS
     definition: 'Integration platform as a service: a provider-managed platform for building, running and
@@ -12314,6 +12389,7 @@ terms:
     areas:
     - networking
     full_name: IP address management
+    reviewed: 2027-01-01
   iso:
     term: ISO
     definition: 'International Organization for Standardization: the body that publishes the ISO and ISO/IEC
@@ -12366,6 +12442,7 @@ terms:
     areas:
     - security
     - cloud-infrastructure
+    reviewed: 2027-01-01
   isolation-host:
     term: Isolation (host)
     definition: Cutting a host's network connections, except to the response tooling, to stop an intrusion
@@ -12689,6 +12766,7 @@ terms:
     source: book:INE:13.1.2
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   labelling-structured-data:
     term: Labelling Structured Data
     definition: Labelling structured data means attaching classes and tags to databases, tables and columns.
@@ -12767,6 +12845,7 @@ terms:
     areas:
     - cloud-infrastructure
     - architecture
+    reviewed: 2027-01-01
   late-binding-permissions:
     term: Late binding (permissions)
     definition: Checking access rights at query time against the source system.
@@ -13005,6 +13084,7 @@ terms:
     source: book:ECS:4.4.1
     areas:
     - governance-compliance
+    reviewed: 2027-01-01
   lifecycle-automation:
     term: Lifecycle Automation
     definition: Lifecycle automation is the use of storage rules that move or delete data automatically
@@ -13056,6 +13136,7 @@ terms:
     source: book:ECS:20.1.2
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   lifecycle-transitions:
     term: Lifecycle Transitions
     definition: A lifecycle transition moves data from one stage to the next, triggered by an event or a
@@ -13284,6 +13365,7 @@ terms:
     source: book:ECS:11.3.1
     areas:
     - networking
+    reviewed: 2027-01-01
   localization:
     term: Localization
     definition: Supplying the content and conventions for one specific locale.
@@ -13351,6 +13433,7 @@ terms:
     areas:
     - cloud-infrastructure
     - data
+    reviewed: 2027-01-01
   long-running-operation:
     term: Long-running operation
     definition: A request whose work outlasts one connection; the API returns a reference to the work and
@@ -13490,6 +13573,7 @@ terms:
     source: book:ECS:14.2.1
     areas:
     - networking
+    reviewed: 2027-01-01
   managed-session:
     term: 'Managed session'
     definition: 'An administrative shell opened on a server through an outbound agent and a service, authorized by identity instead of keys.'
@@ -13497,6 +13581,7 @@ terms:
     areas:
     - cloud-infrastructure
     - security
+    reviewed: 2027-01-01
   mandate-of-an-agent:
     term: Mandate (of an agent)
     definition: A one-page decision on what an agent may do, for whom, within which limits and until when.
@@ -14009,12 +14094,14 @@ terms:
     areas:
     - cloud-infrastructure
     - security
+    reviewed: 2027-01-01
   migration-factory:
     term: Migration factory
     definition: An organization that moves applications through standard steps, each run by specialized teams.
     source: book:ECS:9.4.1
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   migration-schema:
     term: Migration (schema)
     definition: A versioned script that changes a database schema.
@@ -14029,6 +14116,7 @@ terms:
     source: book:ECS:9.2.2
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   minimum-release-age:
     term: Minimum release age
     definition: A delay before newly published package versions may be installed, giving time to detect
@@ -14371,6 +14459,7 @@ terms:
     areas:
     - networking
     full_name: Multiprotocol label switching
+    reviewed: 2027-01-01
   mpp-acronym:
     term: MPP
     definition: Massively parallel processing
@@ -14445,6 +14534,7 @@ terms:
     source: book:ECS:3.3.4
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   multi-level-cache:
     term: Multi-level cache
     definition: Cache tiers checked in order, typically a local tier (L1), then a shared or larger tier
@@ -14492,6 +14582,7 @@ terms:
     source: book:ECS:12.4.3
     areas:
     - networking
+    reviewed: 2027-01-01
   multiple-jurisdictions:
     term: Multiple Jurisdictions
     definition: Multi-jurisdiction retention is the handling of records that fall under the retention laws
@@ -14611,6 +14702,7 @@ terms:
     source: book:INE:14.3.4
     areas:
     - networking
+    reviewed: 2027-01-01
   network-architecture:
     term: Network architecture
     definition: The design of address planning, segmentation, routing, DNS, ingress, egress, private connectivity
@@ -14627,12 +14719,14 @@ terms:
     source: book:ECS:14.2.2
     areas:
     - networking
+    reviewed: 2027-01-01
   network-domain:
     term: Network domain
-    definition: 'A part of the enterprise network with its own design and owner: branch and store, campus, data centre, cloud, wide area and internet.'
+    definition: 'A part of the enterprise network with its own design and owner: branch and store, campus and office, data centre and colocation hubs, cloud, and internet and security edge.'
     source: book:ECS:10.2.1
     areas:
     - networking
+    reviewed: 2027-01-01
   network-landing-zone:
     term: Network landing zone
     definition: 'The standard network foundation of a cloud landing zone: transit hub, inspection, DNS, address plan and rules for workload networks.'
@@ -14640,6 +14734,7 @@ terms:
     areas:
     - networking
     - cloud-infrastructure
+    reviewed: 2027-01-01
   network-policy:
     term: 'Network policy'
     definition: 'A rule that allows or denies traffic between workloads based on labels, namespaces, identities or addresses.'
@@ -14655,12 +14750,14 @@ terms:
     source: book:ECS:10.1.1
     areas:
     - networking
+    reviewed: 2027-01-01
   network-source-of-truth:
     term: Network source of truth
     definition: 'The authoritative record of the intended network: sites, devices, interfaces, addresses, circuits and their relationships.'
     source: book:ECS:13.5.1
     areas:
     - networking
+    reviewed: 2027-01-01
   nis2:
     term: NIS2
     definition: EU Directive 2022/2555 on a high common level of cybersecurity, including incident notification
@@ -14945,6 +15042,7 @@ terms:
     areas:
     - networking
     - cloud-infrastructure
+    reviewed: 2027-01-01
   offset:
     term: Offset
     definition: The position of a record in a partition of a topic.
@@ -15130,6 +15228,7 @@ terms:
     areas:
     - governance-compliance
     - cloud-infrastructure
+    reviewed: 2027-01-01
   operational-technology:
     term: OT
     definition: 'Operational technology: systems that monitor and control physical processes, such as warehouse
@@ -15252,6 +15351,7 @@ terms:
     source: book:ECS:23.1.1
     areas:
     - governance-compliance
+    reviewed: 2027-01-01
   oversight-point:
     term: Oversight point
     definition: A place in the sequence at which a person can influence the result with information, time
@@ -15496,12 +15596,14 @@ terms:
     source: book:ECS:11.1.4
     areas:
     - networking
+    reviewed: 2027-01-01
   path-mtu-discovery:
     term: 'Path MTU discovery'
     definition: 'Technique that finds the largest packet a network path can carry by using error messages from routers.'
     source: book:INE:14.3.2
     areas:
     - networking
+    reviewed: 2027-01-01
   pattern:
     term: Pattern
     definition: A combination of building blocks for a recurring kind of use.
@@ -15841,6 +15943,7 @@ terms:
     book_definitions:
       DG: A placement policy is a set of rules that assigns data sets to tiers by their access pattern, recovery
         objectives, retention and classification.
+    reviewed: 2027-01-01
   plan-based-check:
     term: Plan-based check
     definition: A policy check run against the planned changes of an infrastructure tool before they are
@@ -16162,6 +16265,7 @@ terms:
     source: book:ECS:6.2.3
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   practice-attestation:
     term: Attestation (practice)
     definition: A formal statement by a producer that its development practices meet defined requirements.
@@ -16240,12 +16344,14 @@ terms:
     areas:
     - cloud-infrastructure
     - security
+    reviewed: 2027-01-01
   primary-provider:
     term: Primary provider
     definition: 'The cloud provider that runs most of an enterprise''s workloads, chosen with documented exit plans for important services.'
     source: book:ECS:3.3.2
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   principal:
     term: Principal
     definition: The person or unit on whose behalf an agent acts.
@@ -16401,24 +16507,28 @@ terms:
     source: book:ECS:14.4.1
     areas:
     - networking
+    reviewed: 2027-01-01
   private-circuit:
     term: Private circuit
     definition: A wide-area link supplied by a carrier over its own network, with guaranteed performance.
     source: book:ECS:11.1.1
     areas:
     - networking
+    reviewed: 2027-01-01
   private-cloud:
     term: Private cloud
     definition: Cloud-like self-service, automation and metering on infrastructure dedicated to one enterprise.
     source: book:ECS:3.2.4
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   private-dns:
     term: Private DNS
     definition: 'Name resolution for workloads, devices and services inside the enterprise''s networks.'
     source: book:ECS:13.3.2
     areas:
     - networking
+    reviewed: 2027-01-01
   private-endpoint:
     term: Private endpoint
     definition: 'A private address through which workloads reach a provider''s platform service, such as a database, storage or AI model.'
@@ -16426,6 +16536,7 @@ terms:
     areas:
     - networking
     - cloud-infrastructure
+    reviewed: 2027-01-01
   privilege-tiering:
     term: Tiering (privilege)
     definition: Separating administrative identities and devices by the control planes they manage, so that
@@ -16795,6 +16906,7 @@ terms:
     areas:
     - networking
     - security
+    reviewed: 2027-01-01
   provenance:
     term: Provenance
     definition: 'A record of how an artefact was built: source, builder, inputs and process.'
@@ -16842,6 +16954,7 @@ terms:
     source: book:ECS:18.2.1
     areas:
     - governance-compliance
+    reviewed: 2027-01-01
   provisioned-throughput:
     term: Provisioned throughput
     definition: A purchased, guaranteed rate of requests or tokens for a model service, beyond the default quota.
@@ -16849,6 +16962,7 @@ terms:
     areas:
     - cloud-infrastructure
     - ai
+    reviewed: 2027-01-01
   proxy:
     term: Proxy
     definition: A pattern that provides a placeholder controlling access to another object.
@@ -16907,6 +17021,7 @@ terms:
     areas:
     - cloud-infrastructure
     full_name: Power usage effectiveness
+    reviewed: 2027-01-01
   purchase-mandate:
     term: Purchase mandate
     definition: A signed record of the limits within which an agent may buy for a person.
@@ -17162,6 +17277,7 @@ terms:
     source: book:ECS:6.4.3
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   rag-acronym:
     term: RAG
     definition: 'Retrieval-augmented generation: a model answers with passages that a search has supplied'
@@ -17370,6 +17486,7 @@ terms:
     source: book:ECS:18.5.3
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   recall:
     term: Recall
     definition: The share of truly relevant results that a search returns.
@@ -17418,12 +17535,14 @@ terms:
     source: book:ECS:2.5.2
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   reconciliation-loop:
     term: 'Reconciliation loop'
     definition: 'The repeated comparison of desired and actual state, followed by actions that remove the differences.'
     source: book:INE:9.1.2
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   record:
     term: Record
     definition: An unalterable entry about an event, kept for proof, with a fixed period and a fixed purpose.
@@ -17496,6 +17615,7 @@ terms:
       DA: The largest acceptable loss of data, measured in time.
       DG: A recovery point objective is the maximum amount of data, measured in time, that may be lost when
         a data set is recovered.
+    reviewed: 2027-01-01
   recovery-priorities:
     term: Recovery Priorities
     definition: Recovery priorities are the agreed order in which data sets and services are restored after
@@ -17532,6 +17652,7 @@ terms:
       DA: The longest acceptable time to restore service.
       DG: A recovery time objective is the maximum time within which a data set must be restored to a usable
         state after an incident.
+    reviewed: 2027-01-01
   recovery-vault:
     term: Recovery vault
     definition: An isolated environment, with its own identity, that holds immutable copies of the data
@@ -17642,6 +17763,7 @@ terms:
     areas:
     - networking
     - architecture
+    reviewed: 2027-01-01
   reference-model:
     term: Reference model
     definition: A generic, reusable model of a domain, such as processes, data or technology, adapted by
@@ -17672,12 +17794,14 @@ terms:
     source: book:ECS:20.3.2
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   register-of-arrangements:
     term: Register of arrangements
     definition: The list of every provider contract with its tier, services, business services supported and key terms.
     source: book:ECS:18.2.5
     areas:
     - governance-compliance
+    reviewed: 2027-01-01
   regression-set:
     term: Regression set
     definition: Evaluation cases that the system must never lose again.
@@ -17767,6 +17891,7 @@ terms:
     source: book:ECS:9.1.3
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   reinforcement-tuning:
     term: Reinforcement tuning
     definition: Training in which a grader gives points to the answers of a model, and high-scoring behaviour
@@ -17914,6 +18039,7 @@ terms:
     source: book:ECS:5.4.1
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   replacement-for-a-model:
     term: Replacement for a model
     definition: A simple object in tests that returns prepared answers and failures.
@@ -17932,6 +18058,7 @@ terms:
     source: book:ECS:9.1.4
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   replay:
     term: Replay
     definition: Re-delivery of past events from a retained log, used to rebuild state or feed a new consumer.
@@ -17963,6 +18090,7 @@ terms:
     areas:
     - data
     - cloud-infrastructure
+    reviewed: 2027-01-01
   reporting-recovery-readiness:
     term: Reporting Recovery Readiness
     definition: Recovery readiness reporting summarizes, for owners and leadership, whether critical data
@@ -18036,6 +18164,7 @@ terms:
     source: book:ECS:4.2.1
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   reserved-capacity:
     term: Reserved capacity
     definition: Accelerator or compute capacity committed for a period, from weeks to years, to secure supply and a lower price.
@@ -18043,6 +18172,7 @@ terms:
     areas:
     - cloud-infrastructure
     - ai
+    reviewed: 2027-01-01
   residual-risk:
     term: Residual risk
     definition: The risk that remains after all measures.
@@ -18070,6 +18200,7 @@ terms:
     source: book:ECS:19.1.2
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   rest:
     term: REST
     definition: 'Representational State Transfer: an architectural style for APIs built on resources, HTTP
@@ -18326,6 +18457,7 @@ terms:
     source: book:CNA:18.4.1
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   risk-acceptance:
     term: Risk acceptance
     definition: A documented decision by an accountable person to leave a known risk untreated for a defined
@@ -18957,6 +19089,7 @@ terms:
     source: book:ECS:11.2.1
     areas:
     - networking
+    reviewed: 2027-01-01
   sdk:
     term: SDK
     definition: 'Software development kit: the vendor-supplied library and tools that a client uses to call
@@ -19534,6 +19667,7 @@ terms:
     source: book:CNA:3.4.2
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   service-tier:
     term: Tier (service)
     definition: A classification of services by business criticality that sets the depth of controls.
@@ -20091,6 +20225,7 @@ terms:
     areas:
     - cloud-infrastructure
     - architecture
+    reviewed: 2027-01-01
   source:
     term: Source
     definition: A system or document that supplies knowledge or data, with an owner and permitted uses.
@@ -20111,6 +20246,7 @@ terms:
     areas:
     - cloud-infrastructure
     - governance-compliance
+    reviewed: 2027-01-01
   sovereignty-requirements:
     term: Sovereignty Requirements
     definition: A sovereignty requirement is a stated level of control that the enterprise demands over
@@ -20231,6 +20367,7 @@ terms:
     areas:
     - cloud-infrastructure
     - ai
+    reviewed: 2027-01-01
   specification:
     term: Specification
     definition: A description of intended behaviour that can be violated by an implementation.
@@ -20270,6 +20407,7 @@ terms:
     source: book:ECS:4.2.2
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   spiffe:
     term: SPIFFE
     definition: 'Secure Production Identity Framework for Everyone: a standard for workload identities across
@@ -20315,6 +20453,7 @@ terms:
     source: book:CNA:10.4.1
     areas:
     - networking
+    reviewed: 2027-01-01
   split-brain:
     term: Split brain
     definition: A state in which two parts of a cluster both act as leader and accept conflicting writes.
@@ -20329,6 +20468,7 @@ terms:
     source: book:ECS:22.2.2
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   sql-acronym:
     term: SQL
     definition: Structured Query Language
@@ -20458,6 +20598,7 @@ terms:
     source: book:ECS:8.3.3
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   staircase:
     term: Staircase
     definition: An ordered sequence of patterns of increasing complexity, from which the lowest sufficient
@@ -20500,6 +20641,7 @@ terms:
     source: book:ECS:8.3.1
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   standardization:
     term: Standardization
     definition: The adoption of one approved way to satisfy a recurring concern.
@@ -20750,6 +20892,7 @@ terms:
     areas:
     - governance-compliance
     - cloud-infrastructure
+    reviewed: 2027-01-01
   stride:
     term: STRIDE
     definition: 'Threat categories: spoofing, tampering, repudiation, information disclosure, denial of
@@ -20961,6 +21104,7 @@ terms:
     areas:
     - cloud-infrastructure
     - governance-compliance
+    reviewed: 2027-01-01
   synchronous-call:
     term: Synchronous call
     definition: An integration in which the caller blocks until the callee responds, so the caller's availability
@@ -21228,12 +21372,14 @@ terms:
     areas:
     - governance-compliance
     - cloud-infrastructure
+    reviewed: 2027-01-01
   technology-footprint:
     term: Technology footprint
     definition: The total emissions of the devices, facilities, networks and cloud services the enterprise uses.
     source: book:ECS:21.1.2
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   technology-radar:
     term: Technology radar
     definition: A visual catalogue of technologies classified in rings such as adopt, trial, assess and
@@ -21272,6 +21418,7 @@ terms:
     areas:
     - networking
     - governance-compliance
+    reviewed: 2027-01-01
   telemetry:
     term: Telemetry
     definition: Logs, events and other signals that systems produce and that detection and investigation
@@ -21303,6 +21450,7 @@ terms:
     areas:
     - cloud-infrastructure
     - architecture
+    reviewed: 2027-01-01
   temporary-line:
     term: Temporary line
     definition: An instruction with a date and a condition for its removal.
@@ -21663,6 +21811,7 @@ terms:
     source: book:INE:1.1.4
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   token:
     term: Token
     definition: The unit in which language models process and bill text.
@@ -21946,6 +22095,7 @@ terms:
     areas:
     - networking
     - cloud-infrastructure
+    reviewed: 2027-01-01
   transition-architecture:
     term: Transition architecture
     definition: A stable state on the way to a target that brings benefit by itself.
@@ -22177,6 +22327,7 @@ terms:
     areas:
     - cloud-infrastructure
     - governance-compliance
+    reviewed: 2027-01-01
   unit-economics:
     term: Unit economics
     definition: Cost expressed per unit of business output rather than per invoice line.
@@ -22423,6 +22574,7 @@ terms:
     areas:
     - cloud-infrastructure
     full_name: Virtual desktop infrastructure
+    reviewed: 2027-01-01
   vector-databases:
     term: Vector Databases
     definition: A vector database stores embeddings, numeric representations of content, and finds the nearest
@@ -22562,6 +22714,7 @@ terms:
     source: book:ECS:8.4.3
     areas:
     - cloud-infrastructure
+    reviewed: 2027-01-01
   virtual-patch:
     term: Virtual patch
     definition: A runtime rule that blocks exploitation of a vulnerability until the code is fixed.
@@ -22731,6 +22884,7 @@ terms:
     - architecture
     book_definitions:
       DA: A disaster recovery pattern with a scaled-down but running copy of the system in another site.
+    reviewed: 2027-01-01
   warn-then-enforce:
     term: Warn, Then Enforce
     definition: Warn-then-enforce is a rollout pattern in which a new rule first reports violations without
@@ -22793,6 +22947,7 @@ terms:
     areas:
     - networking
     - security
+    reviewed: 2027-01-01
   web-shell:
     term: Web shell
     definition: A script planted on a web server that gives an attacker remote command execution.
@@ -22984,6 +23139,7 @@ terms:
     areas:
     - cloud-infrastructure
     - architecture
+    reviewed: 2027-01-01
   workplace-monitoring:
     term: Workplace Monitoring
     definition: Workplace monitoring is the systematic observation of employees' activities, communications,
@@ -23128,6 +23284,7 @@ terms:
     areas:
     - cloud-infrastructure
     - networking
+    reviewed: 2027-01-01
   zero-trust:
     term: Zero Trust
     definition: An access model that verifies every request explicitly and grants the least privilege needed,
@@ -23162,6 +23319,7 @@ terms:
     areas:
     - networking
     - security
+    reviewed: 2027-01-01
   zone-for-building-without-code:
     term: Zone (for building without code)
     definition: A part of a platform with its own circle of builders, connectors, data and entry conditions.
