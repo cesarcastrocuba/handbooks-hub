@@ -4638,6 +4638,7 @@ products:
     category: diagrams-as-code
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   cortex-idp:
     name: Cortex
     url: https://www.cortex.io/
@@ -4731,6 +4732,7 @@ products:
     category: application-platforms
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   honeycomb:
     name: Honeycomb
     url: https://www.honeycomb.io/
@@ -4751,6 +4753,7 @@ products:
     status: active
     aliases:
     - Informatica
+    reviewed: 2027-01-01
   kvm:
     name: KVM
     url: https://linux-kvm.org/
@@ -4785,6 +4788,7 @@ products:
     status: active
     aliases:
     - Lucid diagram to code
+    reviewed: 2026-12-31
   google-managed-kafka:
     name: Managed Service for Apache Kafka
     url: https://cloud.google.com/products/managed-service-for-apache-kafka
@@ -4854,11 +4858,15 @@ products:
     licence: proprietary service
     status: active
   perforce-helix-core:
-    name: Perforce Helix Core
+    name: Perforce P4
     url: https://www.perforce.com/products/helix-core
     category: version-control
     licence: proprietary
     status: active
+    aliases:
+    - Perforce Helix Core
+    - Helix Core
+    reviewed: 2027-01-01
   port-idp:
     name: Port
     url: https://www.port.io/
