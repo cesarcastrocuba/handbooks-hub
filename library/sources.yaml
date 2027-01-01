@@ -426,6 +426,7 @@ sources:
     year: 2024
     title: Telecommunications Infrastructure Standard for Data Centers
     url: https://tiaonline.org/products-and-services/tia942certification/
+    reviewed: 2027-01-01
   anssi-secnumcloud:
     kind: framework
     citation: ANSSI. *SecNumCloud* qualification scheme.
@@ -1317,6 +1318,7 @@ sources:
     year: 2025
     title: 'Ballot SC-081v3: Introduce Schedule of Reducing Validity and Data Reuse Periods'
     url: https://cabforum.org/2025/04/11/ballot-sc081v3-introduce-schedule-of-reducing-validity-and-data-reuse-periods/
+    reviewed: 2027-01-01
   cacao-2-0:
     kind: standard
     citation: OASIS. *CACAO Security Playbooks Version 2.0*. OASIS Committee Specification, 2023.
@@ -3025,6 +3027,7 @@ sources:
     aliases:
     - 'EU Cloud Sovereignty Framework'
     - 'Cloud Sovereignty Framework'
+    reviewed: 2027-01-01
   european-union-2002-directive-2002-14:
     kind: framework
     citation: European Union. *Directive 2002/14/EC Establishing a General Framework for Informing and
