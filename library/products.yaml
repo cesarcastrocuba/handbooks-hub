@@ -1156,6 +1156,7 @@ products:
     status: active
     aliases:
     - Amazon Bedrock AgentCore
+    reviewed: 2027-01-01
   azure-container-apps-dynamic-sessions:
     name: 'Azure Container Apps dynamic sessions'
     url: https://learn.microsoft.com/azure/container-apps/sessions
@@ -1164,12 +1165,13 @@ products:
     status: active
   microsoft-foundry-agent-service:
     name: Microsoft Foundry Agent Service
-    url: https://learn.microsoft.com/azure/ai-foundry/agents/overview
+    url: https://learn.microsoft.com/azure/foundry/agents/overview
     category: agent-runtime
     licence: proprietary service
     status: active
     aliases:
     - Foundry Agent Service
+    reviewed: 2027-01-01
   daytona:
     name: 'Daytona'
     url: https://www.daytona.io/
@@ -2421,14 +2423,19 @@ products:
     status: active
     aliases:
     - Model Garden in Gemini Enterprise Agent Platform
+    reviewed: 2027-01-01
   google-agent-engine:
-    name: Agent Engine
-    url: https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/overview
+    name: Agent Runtime
+    url: https://docs.cloud.google.com/gemini-enterprise-agent-platform/build/runtime
+    aliases:
+    - Agent Engine
+    - Vertex AI Agent Engine
     category: agent-runtime
     licence: commercial service
     status: active
     aliases:
     - Agent Engine in Gemini Enterprise Agent Platform
+    reviewed: 2027-01-01
   google-agent-development-kit:
     name: Agent Development Kit
     url: https://google.github.io/adk-docs/
@@ -2458,18 +2465,21 @@ products:
     category: guardrails
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   google-model-armor:
     name: Model Armor
     url: https://cloud.google.com/security/products/model-armor
     category: guardrails
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   azure-ai-content-safety:
     name: Azure AI Content Safety
     url: https://learn.microsoft.com/azure/ai-services/content-safety/
     category: guardrails
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   llama-guard:
     name: Llama Guard
     url: https://github.com/meta-llama/PurpleLlama
@@ -2490,6 +2500,7 @@ products:
     category: evaluation
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   google-gen-ai-evaluation-service:
     name: Gen AI evaluation service
     url: https://cloud.google.com/vertex-ai/generative-ai/docs/models/evaluation-overview
@@ -2498,12 +2509,13 @@ products:
     status: active
   microsoft-foundry-evaluations:
     name: Foundry evaluations
-    url: https://learn.microsoft.com/azure/ai-foundry/concepts/observability
+    url: https://learn.microsoft.com/azure/foundry/concepts/observability
     category: evaluation
     licence: commercial service
     status: active
     aliases:
     - Microsoft Foundry evaluations
+    reviewed: 2027-01-01
   deepeval:
     name: DeepEval
     url: https://github.com/confident-ai/deepeval
@@ -2531,15 +2543,17 @@ products:
     category: vector-search
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   amazon-s3-vectors:
     name: Amazon S3 Vectors
     url: https://aws.amazon.com/s3/features/vectors/
     category: vector-search
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   google-vector-search:
     name: Vector Search (Google Cloud)
-    url: https://cloud.google.com/vertex-ai/docs/vector-search/overview
+    url: https://docs.cloud.google.com/gemini-enterprise-agent-platform/overview
     category: vector-search
     licence: commercial service
     status: active
@@ -2547,6 +2561,7 @@ products:
     - Vector Search
     - Vector Search in Google Cloud
     - Vector Search in Gemini Enterprise Agent Platform
+    reviewed: 2027-01-01
   azure-ai-search:
     name: Azure AI Search
     url: https://learn.microsoft.com/azure/search/
@@ -2663,12 +2678,14 @@ products:
     category: document-extraction
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   azure-document-intelligence:
     name: Azure Document Intelligence
     url: https://learn.microsoft.com/azure/ai-services/document-intelligence/
     category: document-extraction
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   google-document-ai:
     name: Google Document AI
     url: https://cloud.google.com/document-ai
@@ -2843,11 +2860,15 @@ products:
     licence: commercial service
     status: active
   notebooklm-enterprise:
-    name: NotebookLM Enterprise
-    url: https://cloud.google.com/agentspace/notebooklm-enterprise/docs/overview
+    name: Gemini Notebook for business
+    url: https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs
+    aliases:
+    - NotebookLM Enterprise
+    - Gemini Notebook Enterprise
     category: document-assistants
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   make:
     name: Make
     url: https://www.make.com/
@@ -2867,6 +2888,7 @@ products:
     category: visual-flow-platforms
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   zapier:
     name: Zapier
     url: https://zapier.com/
@@ -2879,6 +2901,7 @@ products:
     category: visual-flow-platforms
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   dify:
     name: Dify
     url: https://dify.ai/
@@ -3234,12 +3257,14 @@ products:
     aliases:
     - Antigravity
     - Antigravity CLI
+    reviewed: 2027-01-01
   google-code-wiki:
     name: Code Wiki
     url: https://codewiki.google/
     category: repository-context
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   google-jules:
     name: Google Jules
     url: https://jules.google/
