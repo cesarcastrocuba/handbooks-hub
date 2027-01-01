@@ -577,8 +577,9 @@ products:
     name: Juniper Mist
     url: https://www.juniper.net/us/en/products/mist-ai.html
     category: cloud-managed-network-platforms-offered-as-a-service
-    licence: proprietary service (verify brand after HPE acquisition)
+    licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   k0s:
     name: k0s
     url: https://k0sproject.io/
@@ -1257,6 +1258,7 @@ products:
     category: fabric-manager
     licence: 'proprietary'
     status: active
+    reviewed: 2027-01-01
   nokia-eda:
     name: 'Nokia Event-Driven Automation'
     url: https://www.nokia.com/data-center-networks/data-center-fabric/event-driven-automation/
@@ -1603,11 +1605,14 @@ products:
     licence: 'proprietary service'
     status: active
   kubecost:
-    name: 'Kubecost'
+    name: 'IBM Kubecost'
+    aliases:
+    - Kubecost
     url: https://www.ibm.com/products/kubecost
     category: cost-management
     licence: 'proprietary; free tier available'
     status: active
+    reviewed: 2027-01-01
   opencost:
     name: 'OpenCost'
     url: https://opencost.io/
@@ -4734,12 +4739,13 @@ products:
     status: active
   lucid-cloud-accelerator:
     name: Lucid Cloud Accelerator
-    url: https://lucid.co/
+    url: https://lucid.co/enterprise/cloud-accelerator
     category: diagrams-as-code
     licence: proprietary service
     status: active
     aliases:
     - Lucid diagram to code
+    reviewed: 2027-01-01
   google-managed-kafka:
     name: Managed Service for Apache Kafka
     url: https://cloud.google.com/products/managed-service-for-apache-kafka
