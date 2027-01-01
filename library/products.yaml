@@ -372,6 +372,7 @@ products:
     category: security-service-edge-and-sase-platforms
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   console-connect:
     name: Console Connect
     url: https://www.consoleconnect.com/
@@ -670,6 +671,7 @@ products:
     status: active
     aliases:
     - Netskope
+    reviewed: 2027-01-01
   nokia-dac:
     name: Nokia Digital Automation Cloud
     url: https://www.nokia.com/private-wireless/
@@ -908,6 +910,7 @@ products:
     status: active
     aliases:
     - Zscaler
+    reviewed: 2026-12-31
   aws-interconnect-multicloud:
     name: AWS Interconnect – multicloud
     url: https://aws.amazon.com/interconnect/multicloud/
@@ -964,24 +967,28 @@ products:
     category: microvm
     licence: 'Apache-2.0 or BSD-3-Clause'
     status: active
+    reviewed: 2027-01-01
   firecracker:
     name: 'Firecracker'
     url: https://firecracker-microvm.github.io/
     category: microvm
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-01
   gvisor:
     name: 'gVisor'
     url: https://gvisor.dev/
     category: sandboxed-runtime
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-01
   kata-containers:
     name: 'Kata Containers'
     url: https://katacontainers.io/
     category: sandboxed-runtime
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-01
   spin:
     name: 'Spin'
     url: https://spinframework.dev/
@@ -994,12 +1001,14 @@ products:
     category: webassembly
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2026-12-31
   wasmtime:
     name: 'Wasmtime'
     url: https://wasmtime.dev/
     category: webassembly
     licence: 'Apache-2.0 with LLVM exception'
     status: active
+    reviewed: 2027-01-01
   azure-kubernetes-fleet-manager:
     name: 'Azure Kubernetes Fleet Manager'
     url: https://learn.microsoft.com/azure/kubernetes-fleet/
@@ -1424,12 +1433,14 @@ products:
     category: network-plugin
     licence: 'Apache-2.0; enterprise editions are commercial'
     status: active
+    reviewed: 2027-01-01
   cilium:
     name: 'Cilium'
     url: https://cilium.io/
     category: network-plugin
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-01
   aws-fault-injection-service:
     name: 'AWS Fault Injection Service'
     url: https://aws.amazon.com/fis/
@@ -1644,12 +1655,14 @@ products:
     category: secrets
     licence: 'BUSL-1.1; enterprise editions are commercial'
     status: active
+    reviewed: 2026-12-23
   openbao:
     name: 'OpenBao'
     url: https://openbao.org/
     category: secrets
     licence: 'MPL-2.0'
     status: active
+    reviewed: 2027-01-01
   google-secret-manager:
     name: 'Secret Manager'
     url: https://cloud.google.com/secret-manager
@@ -1820,6 +1833,7 @@ products:
     category: access-platforms
     licence: 'AGPL-3.0 community edition and commercial'
     status: active
+    reviewed: 2026-12-31
   wolfi:
     name: 'Wolfi'
     url: https://github.com/wolfi-dev
@@ -2068,6 +2082,7 @@ products:
     category: container-runtimes
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-01
   cri-o:
     name: 'CRI-O'
     url: https://cri-o.io/
@@ -3080,6 +3095,7 @@ products:
     category: container-runtime
     licence: Apache-2.0 (Moby engine); Docker Desktop under its own terms
     status: active
+    reviewed: 2027-01-01
   drawio:
     name: draw.io
     url: https://github.com/jgraph/drawio
@@ -3314,6 +3330,7 @@ products:
     category: container-runtime
     licence: Apache-2.0
     status: active
+    reviewed: 2026-10-27
   pydantic-ai:
     name: Pydantic AI
     url: https://github.com/pydantic/pydantic-ai
@@ -3446,18 +3463,21 @@ products:
     category: workforce-identity-providers
     licence: proprietary service
     status: active
+    reviewed: 2026-12-15
   jumpcloud:
     name: JumpCloud
     url: https://jumpcloud.com/
     category: workforce-identity-providers
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   microsoft-entra-id:
     name: Microsoft Entra ID
     url: https://www.microsoft.com/en-us/security/business/identity-access/microsoft-entra-id
     category: workforce-identity-providers
     licence: proprietary service
     status: active
+    reviewed: 2026-10-26
   okta-workforce-identity:
     name: Okta Workforce Identity
     url: https://www.okta.com/workforce-identity/
@@ -3470,42 +3490,49 @@ products:
     category: workforce-identity-providers
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   keycloak:
     name: Keycloak
     url: https://www.keycloak.org/
     category: workforce-identity-providers
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   amazon-cognito:
     name: Amazon Cognito
     url: https://aws.amazon.com/cognito/
     category: customer-identity
     licence: proprietary service
     status: active
+    reviewed: 2026-12-14
   auth0:
     name: Auth0
     url: https://auth0.com/
     category: customer-identity
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   microsoft-entra-external-id:
     name: Microsoft Entra External ID
     url: https://www.microsoft.com/en-us/security/business/identity-access/microsoft-entra-external-id
     category: customer-identity
     licence: proprietary service
     status: active
+    reviewed: 2026-10-19
   ory:
     name: Ory
     url: https://www.ory.sh/
     category: customer-identity
     licence: Apache-2.0; hosted service commercial
     status: active
+    reviewed: 2026-12-31
   beyondtrust:
     name: BeyondTrust
     url: https://www.beyondtrust.com/
     category: privileged-access
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   cyberark:
     name: CyberArk
     url: https://www.cyberark.com/
@@ -3518,24 +3545,28 @@ products:
     category: privileged-access
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   omada:
     name: Omada
     url: https://omadaidentity.com/
     category: identity-governance
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   sailpoint:
     name: SailPoint
     url: https://www.sailpoint.com/
     category: identity-governance
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   saviynt:
     name: Saviynt
     url: https://saviynt.com/
     category: identity-governance
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   evolveum-midpoint:
     name: Evolveum midPoint
     url: https://evolveum.com/midpoint/
@@ -3543,23 +3574,29 @@ products:
     licence: EUPL-1.2
     status: active
   check-point-quantum:
-    name: Check Point Quantum
     url: https://www.checkpoint.com/quantum/
     category: network-firewalls
     licence: proprietary
     status: active
+    reviewed: 2026-12-31
+    name: Check Point Network Security
+    aliases:
+    - Check Point Quantum
+    notes: Check Point renamed the Quantum line to Network Security Services (formerly Quantum) by December 2026.
   cisco-secure-firewall:
     name: Cisco Secure Firewall
     url: https://www.cisco.com/site/us/en/products/security/firewalls/index.html
     category: network-firewalls
     licence: proprietary
     status: active
+    reviewed: 2026-10-24
   fortinet-fortigate:
     name: Fortinet FortiGate
     url: https://www.fortinet.com/products/next-generation-firewall
     category: network-firewalls
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   juniper-srx:
     name: Juniper SRX
     url: https://www.juniper.net/us/en/products/security/srx-series.html
@@ -3574,72 +3611,85 @@ products:
     status: active
     aliases:
     - Palo Alto Networks
+    reviewed: 2027-01-01
   aws-network-firewall:
     name: AWS Network Firewall
     url: https://aws.amazon.com/network-firewall/
     category: network-firewalls
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   azure-firewall:
     name: Azure Firewall
     url: https://azure.microsoft.com/en-us/products/azure-firewall
     category: network-firewalls
     licence: proprietary service
     status: active
+    reviewed: 2026-10-15
   google-cloud-ngfw:
     name: Google Cloud Next Generation Firewall
     url: https://cloud.google.com/firewall
     category: network-firewalls
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   nftables:
     name: nftables
     url: https://netfilter.org/projects/nftables/
     category: network-firewalls
     licence: GPL-2.0
     status: active
+    reviewed: 2027-01-01
   opnsense:
     name: OPNsense
     url: https://opnsense.org/
     category: network-firewalls
     licence: BSD-2-Clause
     status: active
+    reviewed: 2027-01-01
   pfsense-ce:
     name: pfSense Community Edition
     url: https://www.pfsense.org/
     category: network-firewalls
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
+    notes: Netgate announced that pfSense CE and pfSense Plus merge into one product, pfSense Software, from release 26.10.
   akamai-app-api-protector:
     name: Akamai App and API Protector
     url: https://www.akamai.com/products/app-and-api-protector
     category: web-application-firewalls
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   cloudflare-waf:
     name: Cloudflare WAF
     url: https://www.cloudflare.com/application-services/products/waf/
     category: web-application-firewalls
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   fastly-next-gen-waf:
     name: Fastly Next-Gen WAF
     url: https://www.fastly.com/products/web-application-api-protection
     category: web-application-firewalls
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   aws-waf:
     name: AWS WAF
     url: https://aws.amazon.com/waf/
     category: web-application-firewalls
     licence: proprietary service
     status: active
+    reviewed: 2026-12-03
   azure-web-application-firewall:
     name: Azure Web Application Firewall
     url: https://azure.microsoft.com/en-us/products/web-application-firewall
     category: web-application-firewalls
     licence: proprietary service
     status: active
+    reviewed: 2026-10-19
   google-cloud-armor:
     name: Google Cloud Armor
     url: https://cloud.google.com/security/products/armor
@@ -3648,36 +3698,42 @@ products:
     status: active
     aliases:
     - Cloud Armor
+    reviewed: 2026-10-17
   f5-big-ip-advanced-waf:
     name: F5 BIG-IP Advanced WAF
     url: https://www.f5.com/products/big-ip-services/advanced-waf
     category: web-application-firewalls
     licence: proprietary
     status: active
+    reviewed: 2026-12-30
   fortinet-fortiweb:
     name: Fortinet FortiWeb
     url: https://www.fortinet.com/products/web-application-firewall/fortiweb
     category: web-application-firewalls
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   imperva-waf:
     name: Imperva Web Application Firewall
     url: https://www.imperva.com/products/web-application-firewall-waf/
     category: web-application-firewalls
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   coraza:
     name: Coraza
     url: https://coraza.io/
     category: web-application-firewalls
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   modsecurity:
     name: ModSecurity
     url: https://github.com/owasp-modsecurity/ModSecurity
     category: web-application-firewalls
     licence: Apache-2.0
     status: active
+    reviewed: 2026-10-29
   cato-networks-sase:
     name: Cato SASE Cloud
     url: https://www.catonetworks.com/
@@ -3686,12 +3742,14 @@ products:
     status: active
     aliases:
     - Cato Networks
+    reviewed: 2027-01-01
   cisco-secure-access:
     name: Cisco Secure Access
     url: https://www.cisco.com/site/us/en/products/security/secure-access/index.html
     category: security-service-edge-and-sase-platforms
     licence: proprietary service
     status: active
+    reviewed: 2026-10-27
   prisma-access:
     name: Prisma Access
     url: https://www.paloaltonetworks.com/sase/access
@@ -3700,12 +3758,14 @@ products:
     status: active
     aliases:
     - Palo Alto Networks Prisma Access
+    reviewed: 2027-01-01
   squid:
     name: Squid
     url: https://www.squid-cache.org/
     category: forward-proxy
     licence: GPL-2.0-or-later
     status: active
+    reviewed: 2027-01-01
   black-duck:
     name: Black Duck
     url: https://www.blackduck.com/
@@ -4118,6 +4178,7 @@ products:
     category: cloud-threat-detection
     licence: proprietary service
     status: active
+    reviewed: 2026-10-25
   microsoft-defender-for-cloud:
     name: Microsoft Defender for Cloud
     url: https://www.microsoft.com/en-us/security/business/cloud-security/microsoft-defender-cloud

@@ -1136,6 +1136,7 @@ sources:
       Organizations*. NIST SP 800-161 Revision 1, 2022.
     year: 2022
     title: Cybersecurity Supply Chain Risk Management Practices for Systems and Organizations
+    reviewed: 2027-01-01
   bozdag-ai-governance-engineering:
     kind: book
     citation: Bozdag, E. and Bennati, S. *AI Governance Engineering*. Manning, early access.
@@ -2749,6 +2750,7 @@ sources:
     aliases:
     - 'NIS2'
     - 'NIS2 Directive'
+    reviewed: 2026-12-31
   eu-directive-2023-1791:
     kind: law
     citation: Directive (EU) 2023/1791 of the European Parliament and of the Council of 13 September 2023 on energy efficiency (Energy Efficiency Directive).
@@ -2796,6 +2798,7 @@ sources:
     aliases:
     - GDPR
     url: https://eur-lex.europa.eu/eli/reg/2016/679/oj
+    reviewed: 2026-12-31
   eu-regulation-2022-2065:
     kind: law
     citation: European Parliament and Council. *Regulation (EU) 2022/2065 (Digital Services Act)*. Official
@@ -2815,6 +2818,7 @@ sources:
     aliases:
     - 'Digital Operational Resilience Act'
     - 'DORA'
+    reviewed: 2026-10-19
   eu-regulation-2022-868:
     kind: law
     citation: European Parliament and Council. *Regulation (EU) 2022/868 (Data Governance Act)*. Official
@@ -2849,6 +2853,7 @@ sources:
     url: https://eur-lex.europa.eu/eli/reg/2023/2854/oj
     aliases:
     - 'Data Act'
+    reviewed: 2026-12-31
   eu-regulation-2023-988:
     kind: law
     citation: Regulation (EU) 2023/988 on general product safety.
@@ -2866,6 +2871,7 @@ sources:
     label: Regulation (EU) 2024/1183
     aliases:
     - eIDAS 2.0
+    reviewed: 2026-10-18
   eu-regulation-2024-1364:
     kind: law
     citation: Commission Delegated Regulation (EU) 2024/1364 of 14 March 2024 on the first phase of the establishment of a common Union rating scheme for data centres.
@@ -2884,6 +2890,7 @@ sources:
     - Regulation (EU) 2024/1689
     status: current
     url: https://eur-lex.europa.eu/eli/reg/2024/1689/oj
+    reviewed: 2027-01-01
   eu-regulation-2024-1781:
     kind: law
     citation: European Union. *Regulation (EU) 2024/1781 establishing a framework for the setting of ecodesign
@@ -2923,6 +2930,7 @@ sources:
     url: https://eur-lex.europa.eu/eli/reg/2024/2847/oj
     aliases:
     - Cyber Resilience Act
+    reviewed: 2026-10-19
   european-commission-2025-general-purpose-ai:
     kind: guideline
     citation: European Commission. *The General-Purpose AI Code of Practice*. July 2025.
@@ -3153,6 +3161,7 @@ sources:
     year: 2019
     title: Security Requirements for Cryptographic Modules
     label: FIPS 140-3
+    reviewed: 2026-12-30
   fips-197:
     kind: standard
     citation: National Institute of Standards and Technology. *Advanced Encryption Standard (AES)*, FIPS
@@ -3171,6 +3180,7 @@ sources:
     label: FIPS 203
     aliases:
     - ML-KEM
+    reviewed: 2027-01-01
   fips-204:
     kind: standard
     citation: National Institute of Standards and Technology. *Module-Lattice-Based Digital Signature
@@ -3180,6 +3190,7 @@ sources:
     label: FIPS 204
     aliases:
     - ML-DSA
+    reviewed: 2026-12-31
   fips-205:
     kind: standard
     citation: National Institute of Standards and Technology. *Stateless Hash-Based Digital Signature
@@ -3189,6 +3200,7 @@ sources:
     label: FIPS 205
     aliases:
     - SLH-DSA
+    reviewed: 2027-01-01
   first-csirt-services-framework:
     kind: framework
     citation: Forum of Incident Response and Security Teams. *Computer Security Incident Response Team
@@ -4459,6 +4471,7 @@ sources:
     aliases:
     - ISO/IEC 27001
     url: https://www.iso.org/standard/27001
+    reviewed: 2027-01-01
   iso-iec-27002:
     kind: standard
     citation: ISO/IEC 27002:2022. *Information Security, Cybersecurity and Privacy Protection — Information
@@ -4468,6 +4481,9 @@ sources:
     year: 2022
     title: Information Security, Cybersecurity and Privacy Protection — Information Security Controls
     url: https://www.iso.org/standard/75652.html
+    reviewed: 2027-01-01
+    aliases:
+    - ISO/IEC 27002
   iso-iec-27004:
     kind: standard
     citation: ISO/IEC 27004:2016, *Information technology — Security techniques — Information security
@@ -4485,6 +4501,9 @@ sources:
     year: 2022
     title: Guidance on Managing Information Security Risks
     url: https://www.iso.org/standard/80585.html
+    reviewed: 2027-01-01
+    aliases:
+    - ISO/IEC 27005
   iso-iec-27017:
     kind: standard
     citation: 'ISO/IEC 27017:2026. *Information Security, Cybersecurity and Privacy Protection — Information Security Controls Based on ISO/IEC 27002 for Cloud Services*.'
@@ -4492,6 +4511,9 @@ sources:
     year: 2026
     title: Information Security, Cybersecurity and Privacy Protection — Information Security Controls Based on ISO/IEC 27002 for Cloud Services
     url: https://www.iso.org/standard/27017
+    reviewed: 2027-01-01
+    aliases:
+    - ISO/IEC 27017
   iso-iec-27018:
     kind: standard
     citation: 'ISO/IEC 27018:2025. *Information Security, Cybersecurity and Privacy Protection — Code of Practice for Protection of PII in Public Clouds Acting as PII Processors*.'
@@ -4499,6 +4521,8 @@ sources:
     year: 2025
     title: Information Security, Cybersecurity and Privacy Protection — Code of Practice for Protection of PII in Public Clouds Acting as PII Processors
     url: https://www.iso.org/standard/27018
+    aliases:
+    - ISO/IEC 27018
   iso-iec-27031:
     kind: standard
     citation: ISO/IEC 27031:2025. *Cybersecurity — Information and communication technology readiness
@@ -4577,6 +4601,8 @@ sources:
     edition: '2025'
     year: 2025
     title: Privacy Information Management Systems — Requirements and Guidance
+    aliases:
+    - ISO/IEC 27701
   iso-iec-29147:
     kind: standard
     citation: ISO/IEC 29147:2018. *Information technology — Security techniques — Vulnerability disclosure*.
@@ -4668,6 +4694,7 @@ sources:
     aliases:
     - ISO/IEC 42005
     url: https://www.iso.org/standard/42005
+    reviewed: 2026-12-31
   iso-iec-42006:
     kind: standard
     citation: ISO/IEC 42006:2025. *Requirements for Bodies Providing Audit and Certification of Artificial
@@ -6480,11 +6507,14 @@ sources:
     title: Scaling Memcache at Facebook
   nist-2020-nist-privacy-framework:
     kind: framework
-    citation: 'National Institute of Standards and Technology. *NIST Privacy Framework: A Tool for Improving
-      Privacy through Enterprise Risk Management*, version 1.0. 2020.'
-    year: 2020
     title: 'NIST Privacy Framework: A Tool for Improving Privacy through Enterprise Risk Management'
-    label: NIST Privacy Framework 1.0
+    reviewed: 2026-12-30
+    label: NIST Privacy Framework 1.1
+    aliases:
+    - NIST Privacy Framework
+    - NIST Privacy Framework 1.0
+    citation: National Institute of Standards and Technology. *NIST Privacy Framework*, Version 1.1. NIST CSWP 40, December 2026 (Version 1.0, January 2020, archived).
+    year: 2026
   nist-2022-secure-software-development:
     kind: framework
     citation: National Institute of Standards and Technology. *Secure Software Development Framework (SSDF)
@@ -6507,6 +6537,7 @@ sources:
     - NIST's AI Risk Management Framework
     - AI RMF 1.0
     url: https://www.nist.gov/itl/ai-risk-management-framework
+    reviewed: 2026-12-31
   nist-2024-artificial-intelligence-risk:
     kind: framework
     label: NIST AI 600-1
@@ -6522,6 +6553,7 @@ sources:
       Volume 1: Identifying and Selecting Measures*. NIST SP 800-55 Volume 1, 2024.'
     year: 2024
     title: 'Measurement Guide for Information Security, Volume 1: Identifying and Selecting Measures'
+    reviewed: 2026-12-31
   nist-2024-secure-software-development:
     kind: guideline
     citation: 'National Institute of Standards and Technology. *Secure Software Development Practices
@@ -6538,6 +6570,7 @@ sources:
       Intelligence (Cyber AI Profile)*. NIST IR 8596, preliminary draft, 2025.
     year: 2025
     title: Cybersecurity Framework Profile for Artificial Intelligence (Cyber AI Profile)
+    reviewed: 2026-12-31
   nist-2025-national-vulnerability-database:
     kind: dataset
     citation: National Institute of Standards and Technology. *National Vulnerability Database*, CVE-2025-68613.
@@ -6581,6 +6614,7 @@ sources:
     - CSF 2.0
     - NIST CSF 2.0
     - NIST Cybersecurity Framework
+    reviewed: 2026-12-31
   nist-ir-8006:
     kind: guideline
     citation: NIST Cloud Computing Forensic Science Working Group. *NIST Cloud Computing Forensic Science
@@ -6611,6 +6645,7 @@ sources:
     year: 2026
     title: Transition to Post-Quantum Cryptography Standards
     label: NIST IR 8547
+    reviewed: 2027-01-01
   nist-oscal:
     kind: specification
     citation: National Institute of Standards and Technology. *Open Security Controls Assessment Language
@@ -6632,6 +6667,7 @@ sources:
     label: NIST SP 1800-35
     aliases:
     - SP 1800-35
+    reviewed: 2027-01-01
   nist-sp-800-101r1:
     kind: guideline
     citation: Ayers, R., Brothers, S. and Jansen, W. *Guidelines on Mobile Device Forensics*. NIST SP
@@ -6650,6 +6686,7 @@ sources:
     label: NIST SP 800-111
     aliases:
     - SP 800-111
+    reviewed: 2026-12-31
   nist-sp-800-115:
     kind: guideline
     citation: Scarfone, K. and others. *Technical Guide to Information Security Testing and Assessment*.
@@ -6682,6 +6719,7 @@ sources:
     label: NIST SP 800-131A
     aliases:
     - SP 800-131A
+    reviewed: 2026-12-28
   nist-sp-800-145:
     kind: standard
     citation: 'Mell, P. and Grance, T. *The NIST Definition of Cloud Computing*. NIST SP 800-145, September 2011.'
@@ -6698,6 +6736,7 @@ sources:
     label: NIST SP 800-160 Volume 1
     aliases:
     - SP 800-160
+    reviewed: 2026-12-29
   nist-sp-800-160v2r1:
     kind: guideline
     citation: 'Ross, R., Pillitteri, V., Graubart, R., Bodeau, D. and McQuaid, R. *Developing Cyber-Resilient
@@ -6708,6 +6747,7 @@ sources:
     label: NIST SP 800-160 Volume 2
     aliases:
     - SP 800-160 Volume 2
+    reviewed: 2027-01-01
   nist-sp-800-162:
     kind: guideline
     citation: Hu, V. C., Ferraiolo, D., Kuhn, R., Schnitzer, A., Sandlin, K., Miller, R. and Scarfone,
@@ -6718,6 +6758,7 @@ sources:
     label: NIST SP 800-162
     aliases:
     - SP 800-162
+    reviewed: 2026-12-28
   nist-sp-800-167:
     kind: guideline
     citation: Sedgewick, A., Souppaya, M. and Scarfone, K. *Guide to Application Whitelisting*. NIST SP
@@ -6753,6 +6794,7 @@ sources:
     label: NIST SP 800-184
     aliases:
     - SP 800-184
+    reviewed: 2026-12-27
   nist-sp-800-188:
     kind: standard
     citation: 'Garfinkel, S. et al. *De-Identifying Government Datasets: Techniques and Governance*. NIST
@@ -6767,6 +6809,7 @@ sources:
     year: 2017
     title: 'Application Container Security Guide'
     url: https://csrc.nist.gov/pubs/sp/800/190/final
+    reviewed: 2027-01-01
   nist-sp-800-204a:
     kind: standard
     citation: 'Chandramouli, R. and Butcher, Z. *NIST SP 800-204A: Building Secure Microservices-based Applications Using Service-Mesh Architecture*. NIST, May 2020.'
@@ -6781,6 +6824,7 @@ sources:
     year: 2020
     title: Zero Trust Architecture
     url: https://doi.org/10.6028/NIST.SP.800-207
+    reviewed: 2027-01-01
   nist-sp-800-209:
     kind: standard
     citation: NIST. *Security Guidelines for Storage Infrastructure*. SP 800-209, 2020.
@@ -6812,6 +6856,7 @@ sources:
     label: NIST SP 800-30
     aliases:
     - SP 800-30
+    reviewed: 2027-01-01
   nist-sp-800-34r1:
     kind: standard
     citation: 'Swanson, M. et al. *NIST SP 800-34 Rev. 1: Contingency Planning Guide for Federal Information Systems*. NIST, May 2010.'
@@ -6837,6 +6882,7 @@ sources:
     label: NIST SP 800-38G
     aliases:
     - SP 800-38G
+    reviewed: 2027-01-01
   nist-sp-800-41r1:
     kind: guideline
     citation: Scarfone, K. and Hoffman, P. *Guidelines on Firewalls and Firewall Policy*. NIST Special
@@ -6846,6 +6892,7 @@ sources:
     label: NIST SP 800-41
     aliases:
     - SP 800-41
+    reviewed: 2027-01-01
   nist-sp-800-53b:
     kind: guideline
     citation: Joint Task Force. *Control Baselines for Information Systems and Organizations*. NIST Special
@@ -6855,6 +6902,7 @@ sources:
     label: NIST SP 800-53B
     aliases:
     - SP 800-53B
+    reviewed: 2026-12-24
   nist-sp-800-53r5:
     kind: guideline
     citation: Joint Task Force. *Security and Privacy Controls for Information Systems and Organizations*.
@@ -6865,6 +6913,7 @@ sources:
     aliases:
     - SP 800-53
     - NIST SP 800-53 Revision 5
+    reviewed: 2026-12-31
   nist-sp-800-55v2:
     kind: guideline
     citation: 'National Institute of Standards and Technology. *Measurement Guide for Information Security,
@@ -6874,6 +6923,9 @@ sources:
     title: 'Measurement Guide for Information Security, Volume 2: Developing an Information Security Measurement
       Program'
     label: NIST SP 800-55 Volume 2
+    reviewed: 2026-12-21
+    aliases:
+    - NIST SP 800-55
   nist-sp-800-57p1:
     kind: standard
     citation: 'Barker, E. *NIST SP 800-57 Part 1 Rev. 5: Recommendation for Key Management: Part 1 – General*. NIST, May 2020.'
@@ -6881,6 +6933,7 @@ sources:
     year: 2020
     title: 'NIST SP 800-57 Part 1 Rev. 5: Recommendation for Key Management: Part 1 – General'
     url: https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final
+    reviewed: 2026-12-29
   nist-sp-800-57p2:
     kind: standard
     citation: 'NIST. *Recommendation for Key Management: Part 2 — Best Practices for Key Management Organizations*.
@@ -6919,6 +6972,7 @@ sources:
     - SP 800-63-4
     - SP 800-63
     - NIST SP 800-63
+    reviewed: 2026-12-31
   nist-sp-800-82r3:
     kind: guideline
     citation: Stouffer, K. et al. *Guide to Operational Technology (OT) Security*. NIST Special Publication
@@ -6928,6 +6982,7 @@ sources:
     label: NIST SP 800-82
     aliases:
     - SP 800-82
+    reviewed: 2026-12-31
   nist-sp-800-86:
     kind: guideline
     citation: Kent, K., Chevalier, S., Grance, T. and Dang, H. *Guide to Integrating Forensic Techniques
@@ -6946,6 +7001,7 @@ sources:
     label: NIST SP 800-88
     aliases:
     - SP 800-88
+    reviewed: 2026-12-31
   nist-sp-800-92:
     kind: guideline
     citation: Kent, K. and Souppaya, M. *Guide to Computer Security Log Management*. NIST SP 800-92, 2006.
@@ -9497,6 +9553,7 @@ sources:
       and Mitigations*. NIST AI 100-2 E2025, 2025.'
     year: 2025
     title: 'Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations'
+    reviewed: 2027-01-01
   vassilev-2026-adversarial-machine-learning:
     kind: report
     citation: 'Vassilev, A. et al. *Adversarial Machine Learning: A Taxonomy and Terminology of Attacks
