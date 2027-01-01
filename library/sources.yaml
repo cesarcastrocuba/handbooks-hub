@@ -757,6 +757,7 @@ sources:
     year: 2024
     title: 'Machine Learning Who to Nudge: Causal vs Predictive Targeting in a Field Experiment on Student
       Financial Aid Renewal'
+    reviewed: 2027-01-01
   atkinson-1989-object-oriented-database:
     kind: article
     citation: Atkinson, M. et al. "The Object-Oriented Database System Manifesto". *DOOD*, 1989.
@@ -772,6 +773,7 @@ sources:
       A Production System". arXiv 2612.14604, 2026.'
     year: 2026
     title: 'Automated Diagnosis and Repair of Failing Tests in Continuous Integration: A Production System'
+    reviewed: 2027-01-01
   atomic-red-team:
     kind: web
     citation: Red Canary. *Atomic Red Team*. Open-source project, current version.
@@ -1054,6 +1056,7 @@ sources:
       arXiv 2506.08837, 2025.
     year: 2025
     title: Design Patterns for Securing LLM Agents against Prompt Injections
+    reviewed: 2027-01-01
   beyer-2016-site-reliability-engineering:
     kind: book
     citation: 'Betsy Beyer, Chris Jones, Jennifer Petoff and Niall Richard Murphy (eds.). *Site Reliability Engineering: How Google Runs Production Systems*. O''Reilly Media, 2016.'
@@ -1566,6 +1569,7 @@ sources:
     year: 2026
     title: 'The Range Shrinks, the Threat Remains: Re-evaluating LLM Package Hallucinations on the 2026
       Frontier-Model Cohort'
+    reviewed: 2027-01-01
   ciceri-2022-software-architecture-metrics:
     kind: web
     citation: Ciceri, C., Farley, D., Ford, N., Harmel-Law, A., Keeling, M., Lilienthal, C., Rosa, J.,
@@ -1577,6 +1581,7 @@ sources:
     citation: Cihan, U. et al. "Automated Code Review in Practice". arXiv 2412.18531, 2024.
     year: 2024
     title: Automated Code Review in Practice
+    reviewed: 2027-01-01
   cirnar-2024:
     kind: web
     citation: Commission Implementing Regulation (EU) 2026/2487 of 10 November 2026 on AI regulatory sandboxes
@@ -2275,6 +2280,7 @@ sources:
       arXiv 2610.27381, 2026.
     year: 2026
     title: Documentation Drift in AI-Generated Pull Requests
+    reviewed: 2027-01-01
   de-ruiter-2025-data-pipelines-apache:
     kind: book
     citation: de Ruiter, J. et al. *Data Pipelines with Apache Airflow*, 2nd ed. Manning, 2025.
@@ -2385,6 +2391,7 @@ sources:
       An Exploratory Empirical Study". arXiv 2403.01709, 2024.
     year: 2024
     title: Can LLMs Generate Architectural Design Decisions? An Exploratory Empirical Study
+    reviewed: 2027-01-01
   disclose-io-vulnerability-disclosure-policy:
     kind: web
     citation: disclose.io. *Vulnerability disclosure policy templates*. Current version.
@@ -2395,6 +2402,7 @@ sources:
       arXiv 2610.27801, 2026.'
     year: 2026
     title: 'Looks Fine to Me: Understanding Oversight in Agentic Interactions'
+    reviewed: 2027-01-01
   django-software-foundation-django-documentation-migrations:
     kind: documentation
     citation: 'Django Software Foundation. *Django Documentation: Migrations*. docs.djangoproject.com.'
@@ -3612,6 +3620,7 @@ sources:
     year: 2026
     title: Does the Agent's Map Match the Territory? Architectural Claims in AI Agent Context Files and
       Their Fit with the Code
+    reviewed: 2027-01-01
   gilbert-2002-brewers-conjecture:
     kind: web
     citation: Gilbert, S. and Lynch, N. “Brewer’s Conjecture and the Feasibility of Consistent, Available,
@@ -3958,6 +3967,7 @@ sources:
       Roadmap". arXiv 2509.06216, 2025.'
     year: 2025
     title: 'Agentic Software Engineering: Foundational Pillars and a Research Roadmap'
+    reviewed: 2027-01-01
   hdfs-documentation:
     kind: documentation
     citation: Apache Software Foundation. HDFS Architecture and HDFS Erasure Coding. Apache Hadoop documentation.
@@ -4412,6 +4422,7 @@ sources:
       Pipelines". arXiv 2606.09935, 2026.'
     year: 2026
     title: 'GitInject: Real-World Prompt Injection Attacks in AI-Powered CI/CD Pipelines'
+    reviewed: 2027-01-01
   iso-14721:
     kind: standard
     citation: ISO 14721:2025. *Space data and information transfer systems — Open archival information
@@ -5359,6 +5370,7 @@ sources:
     citation: Kim, Y. et al. "Towards a Science of Scaling Agent Systems". arXiv 2512.08296, 2025.
     year: 2025
     title: Towards a Science of Scaling Agent Systems
+    reviewed: 2027-01-01
   kim-2025-vibe-coding:
     kind: book
     citation: Kim, G. and Yegge, S. *Vibe Coding*. IT Revolution, 2025.
@@ -5370,6 +5382,7 @@ sources:
       Applications". arXiv 2609.31288, 2026.'
     year: 2026
     title: 'When the Model Retires: An Empirical Study of LLM Migration in Open-Source Applications'
+    reviewed: 2027-01-01
   kimball-2004-data-warehouse-etl:
     kind: book
     citation: Kimball, R. and Caserta, J. *The Data Warehouse ETL Toolkit*. Wiley, 2004.
@@ -5701,6 +5714,7 @@ sources:
     citation: Li, C. et al. "Decomposing and Measuring Evaluation Awareness". arXiv 2605.23055, 2026.
     year: 2026
     title: Decomposing and Measuring Evaluation Awareness
+    reviewed: 2027-01-01
   liang-2023-holistic-evaluation-language:
     kind: article
     citation: Liang, P. et al. "Holistic Evaluation of Language Models". *Transactions on Machine Learning
@@ -6177,6 +6191,7 @@ sources:
       2024.
     year: 2024
     title: Test-Driven Development for Code Generation
+    reviewed: 2027-01-01
   matillion-matillion-documentation:
     kind: documentation
     citation: Matillion. *Matillion Documentation*. docs.matillion.com.
@@ -6671,9 +6686,12 @@ sources:
   murphy-hill-2026-adoption-impact-command:
     kind: article
     citation: 'Murphy-Hill, E., Butler, J. and Savelieva, A. "Adoption and Impact of Command-Line AI Coding
-      Agents: A Study of Microsoft''s Early 2026 Rollout". arXiv 2607.01418, 2026.'
+      Agents: A Study of Microsoft''s Early 2026 Rollout of Claude Code and GitHub Copilot CLI". arXiv
+      2607.01418, 2026.'
     year: 2026
-    title: 'Adoption and Impact of Command-Line AI Coding Agents: A Study of Microsoft''s Early 2026 Rollout'
+    title: 'Adoption and Impact of Command-Line AI Coding Agents: A Study of Microsoft''s Early 2026 Rollout
+      of Claude Code and GitHub Copilot CLI'
+    reviewed: 2027-01-01
   nagappan-2025-diff-risk-score:
     kind: article
     citation: 'Nagappan, N. "Diff Risk Score: AI-driven risk-aware software development". Engineering
@@ -7512,6 +7530,7 @@ sources:
     year: 2024
     title: 'Impact of LLM-based Review Comment Generation in Practice: A Mixed Open-/Closed-source User
       Study'
+    reviewed: 2027-01-01
   omb-2013-feaf-2:
     kind: framework
     citation: Office of Management and Budget. *Federal Enterprise Architecture Framework*, version 2,
@@ -7912,6 +7931,7 @@ sources:
     citation: 'Packer, C. et al. "MemGPT: Towards LLMs as Operating Systems". arXiv 2310.08560, 2023.'
     year: 2023
     title: 'MemGPT: Towards LLMs as Operating Systems'
+    reviewed: 2027-01-01
   pact-foundation-pact-documentation:
     kind: documentation
     citation: Pact Foundation. *Pact documentation*. docs.pact.io.
@@ -8242,10 +8262,13 @@ sources:
       over Time'
   popoca-moran-2026-latency-speech-recognition:
     kind: article
-    citation: Popoca Moran, J. et al. "Latency, Speech Recognition and Turn-Taking in Voice Agents for
-      Spanish Phone Negotiation". arXiv 2611.19118, 2026.
+    citation: 'Popoca Moran, J. et al. "Latency, Speech Recognition and Turn-Taking in Voice Agents for
+      Spanish Phone Negotiation: An Externally Measured Comparison of Pipecat, LiveKit and GPT-Live". arXiv
+      2611.19118, 2026.'
     year: 2026
-    title: Latency, Speech Recognition and Turn-Taking in Voice Agents for Spanish Phone Negotiation
+    title: 'Latency, Speech Recognition and Turn-Taking in Voice Agents for Spanish Phone Negotiation: An
+      Externally Measured Comparison of Pipecat, LiveKit and GPT-Live'
+    reviewed: 2027-01-01
   postgresql-documentation-continuous-archiving-point:
     kind: article
     citation: PostgreSQL documentation. "Continuous Archiving and Point-in-Time Recovery". postgresql.org.
@@ -9020,6 +9043,7 @@ sources:
       and Applications". arXiv 2402.07927, 2024.'
     year: 2024
     title: 'A Systematic Survey of Prompt Engineering in Large Language Models: Techniques and Applications'
+    reviewed: 2027-01-01
   salatino-2024-platform-engineering-kubernetes:
     kind: book
     citation: Salatino, M. *Platform Engineering on Kubernetes*. Manning, 2024.
@@ -9225,6 +9249,7 @@ sources:
     citation: Shen, J. H. and Tamkin, A. "How AI Impacts Skill Formation". arXiv 2601.20245, 2026.
     year: 2026
     title: How AI Impacts Skill Formation
+    reviewed: 2027-01-01
   sherwood-2005-enterprise-security-architecture:
     kind: book
     citation: 'Sherwood, J., Clark, A. and Lynas, D. *Enterprise Security Architecture: A Business-Driven
@@ -9331,6 +9356,7 @@ sources:
       Model Architectures". arXiv 2512.04273, 2025.
     year: 2025
     title: Quantitative Analysis of Technical Debt and Pattern Violation in Large Language Model Architectures
+    reviewed: 2027-01-01
   slattery-2024-ai-risk-repository:
     kind: web
     citation: 'Slattery, P. et al. *The AI Risk Repository: A Comprehensive Meta-Review, Database, and
@@ -9408,6 +9434,7 @@ sources:
       Study on PL/SQL to Java Transformation". arXiv 2508.19663, 2025.'
     year: 2025
     title: 'Leveraging LLMs for Automated Translation of Legacy Code: A Case Study on PL/SQL to Java Transformation'
+    reviewed: 2027-01-01
   soualhi-2026-co-modifying-application:
     kind: article
     citation: 'Soualhi, M. W. and Suleiman, B. "Co-Modifying Application Code and Deployment Infrastructure:
@@ -9646,6 +9673,7 @@ sources:
       A Study on N8n Ecosystem". arXiv 2606.29116, 2026.'
     year: 2026
     title: 'Characterizing Large Language Model Agentic Workflows: A Study on N8n Ecosystem'
+    reviewed: 2027-01-01
   tarandach-2020-threat-modeling-practical:
     kind: book
     citation: 'Tarandach, I. and Coles, M. J. *Threat Modeling: A Practical Guide for Development Teams*.
@@ -10368,6 +10396,7 @@ sources:
       Violations". arXiv 2611.29162, 2026.
     year: 2026
     title: Fixed or Deleted? External Feedback Lets Cheaper AI Coding Agents Repair Rule Violations
+    reviewed: 2027-01-01
   xata-documentation:
     kind: documentation
     citation: Xata. *Documentation*. xata.io/docs.
@@ -10378,6 +10407,7 @@ sources:
       in Parallel LLM-Agent Development". arXiv 2609.25396, 2026.'
     year: 2026
     title: 'Passes Alone, Fails Together: Benchmarking Semantic Coordination in Parallel LLM-Agent Development'
+    reviewed: 2027-01-01
   xiao-2026-measuring-llms-impact:
     kind: article
     citation: Xiao, W., Abbott, T., Carlini, N. et al. "Measuring LLMs' Impact on N-Day Exploits". Anthropic,
@@ -10497,6 +10527,7 @@ sources:
       Architecture in LLM- and Agent-Driven Development". arXiv 2605.02741, 2026.'
     year: 2026
     title: 'AI-Generated Smells: An Analysis of Code and Architecture in LLM- and Agent-Driven Development'
+    reviewed: 2027-01-01
   ziegler-2022-productivity-assessment-neural:
     kind: article
     citation: Ziegler, A. et al. "Productivity Assessment of Neural Code Completion". *MAPS*, 2022.
