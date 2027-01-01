@@ -246,6 +246,7 @@ products:
     category: sovereign-offerings-with-hyperscaler-technology
     licence: proprietary service (GA Jan 2026)
     status: active
+    reviewed: 2027-01-01
   aws-outposts:
     name: AWS Outposts
     url: https://aws.amazon.com/outposts/
@@ -561,6 +562,7 @@ products:
     status: active
     aliases:
     - IONOS
+    reviewed: 2027-01-01
   iron-mountain-data-centers:
     name: Iron Mountain Data Centers
     url: https://www.ironmountain.com/data-centers
@@ -762,6 +764,7 @@ products:
     category: regional-and-european-providers
     licence: proprietary service
     status: active
+    reviewed: 2026-12-31
   packetfabric:
     name: PacketFabric
     url: https://packetfabric.com/
@@ -824,12 +827,14 @@ products:
     category: sovereign-offerings-with-hyperscaler-technology
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   scaleway:
     name: Scaleway
     url: https://www.scaleway.com/
     category: regional-and-european-providers
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   servicenow-discovery:
     name: ServiceNow Discovery
     url: https://www.servicenow.com/products/discovery.html
@@ -850,10 +855,11 @@ products:
     status: active
   stackit:
     name: STACKIT
-    url: https://www.stackit.de/en/
+    url: https://stackit.com/
     category: regional-and-european-providers
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   suse-edge:
     name: SUSE Edge
     url: https://www.suse.com/solutions/edge/
@@ -5344,6 +5350,7 @@ products:
     category: sovereign-offerings-with-hyperscaler-technology
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   actian-nosql:
     name: Actian NoSQL
     url: https://www.actian.com/
