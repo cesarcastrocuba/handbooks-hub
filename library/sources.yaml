@@ -832,6 +832,7 @@ sources:
     title: 'ITIL 4: Foundation'
     aliases:
     - 'ITIL 4'
+    reviewed: 2027-01-01
   azure-well-architected-framework:
     kind: framework
     citation: 'Microsoft. *Azure Well-Architected Framework*. Microsoft Learn, consulted December 2026.'
@@ -1801,6 +1802,7 @@ sources:
     year: 2026
     title: 'Container Network Interface (CNI) Specification'
     url: https://www.cni.dev/docs/spec/
+    reviewed: 2027-01-01
   coalesce-coalesce-documentation:
     kind: documentation
     citation: Coalesce. *Coalesce Documentation*. docs.coalesce.io.
@@ -2427,11 +2429,12 @@ sources:
     title: Documentation
   ebpf-io:
     kind: web
-    citation: 'eBPF Foundation. *What is eBPF?* Consulted December 2026.'
+    citation: 'eBPF.io authors (eBPF community). *What is eBPF?* Consulted January 2027.'
     label: 'ebpf.io'
     year: 2026
     title: 'What is eBPF?'
     url: https://ebpf.io/what-is-ebpf/
+    reviewed: 2027-01-01
   eclipse-dataspace-protocol-1-0:
     kind: standard
     citation: Eclipse Foundation. *Eclipse Dataspace Protocol*, version 1.0. 2025.
@@ -2661,6 +2664,7 @@ sources:
     year: 2026
     title: 'etcd documentation'
     url: https://etcd.io/docs/
+    reviewed: 2027-01-01
   etsi-2026-en-301-549:
     kind: standard
     citation: 'ETSI, CEN and CENELEC. *EN 301 549 V4.1.1: Accessibility Requirements for ICT Products
@@ -5354,6 +5358,7 @@ sources:
     year: 2026
     title: 'Kubernetes Documentation'
     url: https://kubernetes.io/docs/home/
+    reviewed: 2027-01-01
   kubernetes-documentation-multi-tenancy:
     kind: web
     citation: Kubernetes Documentation. *Multi-tenancy*. kubernetes.io/docs/concepts/security/multi-tenancy.
@@ -5365,6 +5370,7 @@ sources:
     year: 2026
     title: 'Gateway API'
     url: https://gateway-api.sigs.k8s.io/
+    reviewed: 2027-01-01
   kubernetes-pod-security-standards:
     kind: specification
     citation: Kubernetes project. *Pod Security Standards* and *Pod Security Admission*. Current versions.
@@ -7902,6 +7908,14 @@ sources:
     kind: web
     citation: PeopleCert. *ITIL 4* and *ITIL (Version 5)*. peoplecert.org.
     title: ITIL 4
+  peoplecert-itil-5:
+    kind: framework
+    citation: 'PeopleCert. *ITIL Foundation (Version 5)*. PeopleCert, 2026.'
+    label: 'ITIL (Version 5)'
+    year: 2026
+    title: 'ITIL Foundation (Version 5)'
+    url: https://itil.com/Itil-News-and-Announcements/itil-version-5-foundation-whats-new-guide
+    reviewed: 2027-01-01
   percona-percona-xtrabackup-documentation:
     kind: documentation
     citation: Percona. *Percona XtraBackup Documentation*. docs.percona.com.
@@ -9086,6 +9100,7 @@ sources:
     year: 2026
     title: 'Sigstore documentation'
     url: https://docs.sigstore.dev/
+    reviewed: 2027-01-01
   sihca-2026-artificial-intelligence-index:
     kind: report
     citation: Stanford Institute for Human-Centered AI. *Artificial Intelligence Index Report 2026*. April
@@ -9237,6 +9252,7 @@ sources:
     year: 2026
     title: 'Secure Production Identity Framework for Everyone (SPIFFE)'
     url: https://spiffe.io/docs/latest/spiffe-about/overview/
+    reviewed: 2027-01-01
   spiffe-spec:
     kind: specification
     citation: SPIFFE Project. *SPIFFE Specification*. Cloud Native Computing Foundation, current version.
@@ -9349,6 +9365,7 @@ sources:
     title: Cloud FinOps
     aliases:
     - 'Cloud FinOps'
+    reviewed: 2027-01-01
   straiker-2025:
     kind: web
     citation: Straiker. Report on the Villager penetration testing framework. 11 September 2025.
