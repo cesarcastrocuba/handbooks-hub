@@ -39,6 +39,7 @@ sources:
       *Building Secure and Reliable Systems*. O'Reilly, 2020.
     year: 2020
     title: Building Secure and Reliable Systems
+    reviewed: 2027-01-01
   adobe-real-time-customer:
     kind: web
     citation: Adobe. *Real-Time Customer Data Platform*. experienceleague.adobe.com.
@@ -1126,6 +1127,7 @@ sources:
       Public Leadership under Pressure*. Second Edition. Cambridge University Press, 2016.'
     year: 2016
     title: 'The Politics of Crisis Management: Public Leadership under Pressure'
+    reviewed: 2027-01-01
   bollinger-2015-crafting-infosec-playbook:
     kind: web
     citation: Bollinger, J., Enright, B. and Valites, M. *Crafting the InfoSec Playbook*. O'Reilly, 2015.
@@ -1374,6 +1376,7 @@ sources:
     citation: Carvey, H. *Investigating Windows Systems*. Academic Press, 2018.
     year: 2018
     title: Investigating Windows Systems
+    reviewed: 2027-01-01
   cattell-2000-object-data-standard:
     kind: framework
     citation: 'Cattell, R. G. G. et al. *The Object Data Standard: ODMG 3.0*. Morgan Kaufmann, 2000.'
@@ -1613,6 +1616,8 @@ sources:
     citation: CISA. *Minimum Requirements for Vulnerability Exploitability eXchange (VEX)*. 2023.
     year: 2023
     title: Minimum Requirements for Vulnerability Exploitability eXchange (VEX)
+    reviewed: 2027-01-01
+    url: https://www.cisa.gov/sites/default/files/2023-04/minimum-requirements-for-vex-508c.pdf
   cisa-2024-framing-sbom:
     kind: guideline
     citation: 'Cybersecurity and Infrastructure Security Agency. *Framing Software Component Transparency:
@@ -2550,6 +2555,7 @@ sources:
     year: 2023
     title: Guidelines 9/2022 on personal data breach notification under GDPR
     label: EDPB Guidelines 9/2022
+    reviewed: 2027-01-01
   edpb-recommendations-01-2020:
     kind: guideline
     citation: European Data Protection Board. *Recommendations 01/2020 on measures that supplement transfer
@@ -2639,6 +2645,8 @@ sources:
     citation: ENISA. *Good Practices for Supply Chain Cybersecurity*. ENISA, 2023.
     year: 2023
     title: Good Practices for Supply Chain Cybersecurity
+    reviewed: 2027-01-01
+    url: https://www.enisa.europa.eu/publications/good-practices-for-supply-chain-cybersecurity
   enisa-2025-nis2-implementation-guidance:
     kind: web
     citation: European Union Agency for Cybersecurity (ENISA). *NIS2 Technical Implementation Guidance*.
@@ -3291,6 +3299,7 @@ sources:
     year: 2020
     title: PSIRT Services Framework
     label: PSIRT Services Framework
+    reviewed: 2027-01-01
   fivetran-census-documentation:
     kind: documentation
     citation: Fivetran. *Census Documentation*. docs.getcensus.com.
@@ -3482,6 +3491,7 @@ sources:
     citation: Gawande, A. *The Checklist Manifesto*. Metropolitan Books, 2009.
     year: 2009
     title: The Checklist Manifesto
+    reviewed: 2027-01-01
   gebru-2021-datasheets-datasets:
     kind: article
     citation: Gebru, T. et al. "Datasheets for Datasets". *Communications of the ACM*, 64(12), 2021.
@@ -4045,6 +4055,7 @@ sources:
       Software-Driven Society*. Wiley, 2023.'
     year: 2023
     title: 'Software Transparency: Supply Chain Security in an Era of a Software-Driven Society'
+    reviewed: 2027-01-01
   hughes-2024-effective-vulnerability-management:
     kind: book
     citation: 'Hughes, C. and Robinson, N. *Effective Vulnerability Management: Managing Risk in the Vulnerable
@@ -4067,6 +4078,7 @@ sources:
     citation: Humble, J. and Farley, D. *Continuous Delivery*. Addison-Wesley, 2010.
     year: 2010
     title: Continuous Delivery
+    reviewed: 2027-01-01
   humlum-2025-still-waters-rapid:
     kind: web
     citation: 'Humlum, A. and Vestergaard, E. *Still Waters, Rapid Currents: Early Labor Market Transformation
@@ -4156,6 +4168,8 @@ sources:
     year: 2024
     title: 'Software Acquisition Guide for Government Enterprise Consumers: Software Assurance in the
       Cyber-Supply Chain Risk Management (C-SCRM) Lifecycle'
+    reviewed: 2027-01-01
+    url: https://www.cisa.gov/sag
   idsa-ram-4:
     kind: framework
     citation: International Data Spaces Association. *IDS Reference Architecture Model*, version 4. IDSA.
@@ -5005,6 +5019,7 @@ sources:
     citation: Janca, T. *Alice and Bob Learn Application Security*. Wiley, 2020.
     year: 2020
     title: Alice and Bob Learn Application Security
+    reviewed: 2027-01-01
   janca-2025-alice-bob-learn:
     kind: book
     citation: Janca, T. *Alice and Bob Learn Secure Coding*. Wiley, 2025.
@@ -5223,6 +5238,7 @@ sources:
       edition, IT Revolution, 2021.
     year: 2021
     title: The DevOps Handbook
+    reviewed: 2027-01-01
   kim-2025-towards-science-scaling:
     kind: article
     citation: Kim, Y. et al. "Towards a Science of Scaling Agent Systems". arXiv 2512.08296, 2025.
@@ -5590,6 +5606,7 @@ sources:
     citation: Ligh, M. H., Case, A., Levy, J. and Walters, A. *The Art of Memory Forensics*. Wiley, 2014.
     year: 2014
     title: The Art of Memory Forensics
+    reviewed: 2027-01-01
   linddun:
     kind: framework
     citation: 'Wuyts, K., Sion, L. and Joosen, W. *LINDDUN: Privacy Threat Modeling Framework*. DistriNet,
@@ -6063,6 +6080,7 @@ sources:
     citation: 'McGraw, G. *Software Security: Building Security In*. Addison-Wesley, 2006.'
     year: 2006
     title: 'Software Security: Building Security In'
+    reviewed: 2027-01-01
   mcintosh-2014-impact-code-review:
     kind: article
     citation: McIntosh, S. et al. "The Impact of Code Review Coverage and Code Review Participation on
@@ -6769,6 +6787,7 @@ sources:
     year: 2020
     title: NIST Cloud Computing Forensic Science Challenges
     label: NIST IR 8006
+    reviewed: 2027-01-01
   nist-ir-8259r1:
     kind: guideline
     citation: NIST. IR 8259 Rev. 1, *Foundational Cybersecurity Activities for IoT Product Manufacturers*,
@@ -6936,6 +6955,7 @@ sources:
     aliases:
     - NIST SP 800-181
     - NICE Workforce Framework
+    reviewed: 2027-01-01
   nist-sp-800-184:
     kind: guideline
     citation: Bartock, M. et al. *Guide for Cybersecurity Event Recovery*. NIST Special Publication 800-184,
@@ -7113,6 +7133,7 @@ sources:
     - SP 800-61
     - NIST SP 800-61
     - SP 800-61 Revision 3
+    reviewed: 2027-01-01
   nist-sp-800-63-4:
     kind: guideline
     citation: National Institute of Standards and Technology. *Digital Identity Guidelines*. NIST Special
@@ -7181,6 +7202,7 @@ sources:
     year: 2021
     title: Guidelines on Minimum Standards for Developer Verification of Software
     label: NISTIR 8397
+    reviewed: 2027-01-01
   noda-2023-devex-what-actually:
     kind: article
     citation: 'Noda, A. et al. "DevEx: What Actually Drives Productivity". *ACM Queue*, 2023.'
@@ -7207,6 +7229,7 @@ sources:
       2023.
     year: 2023
     title: Defending Continuous Integration/Continuous Delivery (CI/CD) Environments
+    reviewed: 2027-01-01
   nsa-cisa-kubernetes-hardening-guide:
     kind: guideline
     citation: National Security Agency and Cybersecurity and Infrastructure Security Agency. *Kubernetes
@@ -7550,6 +7573,8 @@ sources:
       for Package Repository Security*. OpenSSF, 2024.
     year: 2024
     title: Principles for Package Repository Security
+    reviewed: 2027-01-01
+    url: https://repos.openssf.org/principles-for-package-repository-security
   openssf-s2c2f:
     kind: framework
     citation: Open Source Security Foundation. *Secure Supply Chain Consumption Framework (S2C2F)*. Current
@@ -8157,6 +8182,8 @@ sources:
       version.
     title: Penetration Testing Execution Standard
     label: PTES
+    reviewed: 2027-01-01
+    url: https://pentest-standard.readthedocs.io/
   public-buyers-community-2025-eu-model-contractual:
     kind: framework
     citation: Public Buyers Community. *EU Model Contractual Clauses for the Procurement of AI*, updated
@@ -9461,6 +9488,7 @@ sources:
       2007.'
     year: 2007
     title: 'Fuzzing: Brute Force Vulnerability Discovery'
+    reviewed: 2027-01-01
   sweeney-2002-k-anonymity-model:
     kind: article
     citation: 'Sweeney, L. "k-Anonymity: A Model for Protecting Privacy". *International Journal of Uncertainty,
@@ -9656,6 +9684,7 @@ sources:
     label: TLP 2.0
     aliases:
     - Traffic Light Protocol
+    reviewed: 2027-01-01
   tm-forum-open-digital-architecture:
     kind: web
     citation: TM Forum. *Open Digital Architecture (ODA)* and *Open APIs*. tmforum.org.
