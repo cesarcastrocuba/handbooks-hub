@@ -18,6 +18,7 @@ sources:
       2025.'
     year: 2025
     title: 'Moving Faster and Reducing Risk: Using LLMs in Release Deployment'
+    reviewed: 2027-01-01
   acord-acord-standards:
     kind: framework
     citation: ACORD. *ACORD Standards*. acord.org.
@@ -204,6 +205,7 @@ sources:
     citation: Albada, M. *Building Applications with AI Agents*. O'Reilly Media, 2025.
     year: 2025
     title: Building Applications with AI Agents
+    reviewed: 2027-01-01
   allen-2015-multi-domain-master:
     kind: book
     citation: 'Allen, M. and Cervo, D. *Multi-Domain Master Data Management: Advanced MDM and Data Governance
@@ -469,26 +471,31 @@ sources:
     citation: Anthropic. "Effective Context Engineering for AI Agents". 2025.
     year: 2025
     title: Effective Context Engineering for AI Agents
+    reviewed: 2027-01-01
   anthropic-2025-how-we-built:
     kind: article
     citation: Anthropic. "How We Built Our Multi-Agent Research System". 2025.
     year: 2025
     title: How We Built Our Multi-Agent Research System
+    reviewed: 2027-01-01
   anthropic-2025-introducing-advanced-tool:
     kind: article
     citation: Anthropic. "Introducing Advanced Tool Use on the Claude Developer Platform". 2025.
     year: 2025
     title: Introducing Advanced Tool Use on the Claude Developer Platform
+    reviewed: 2027-01-01
   anthropic-2025-postmortem-three-recent:
     kind: article
     citation: Anthropic. "A Postmortem of Three Recent Issues". September 2025.
     year: 2025
     title: A Postmortem of Three Recent Issues
+    reviewed: 2027-01-01
   anthropic-2025-writing-effective-tools:
     kind: article
     citation: Anthropic. "Writing Effective Tools for Agents — with Agents". 2025.
     year: 2025
     title: Writing Effective Tools for Agents — with Agents
+    reviewed: 2027-01-01
   anthropic-2026-claude-code-auto:
     kind: article
     citation: Anthropic. "Claude Code Auto Mode". March 2026.
@@ -948,6 +955,7 @@ sources:
       Essentials*. Addison-Wesley, 2025.'
     year: 2025
     title: 'Engineering AI Systems: Architecture and DevOps Essentials'
+    reviewed: 2027-01-01
   bayer-1972-organization-maintenance-large:
     kind: article
     citation: Bayer, R. and McCreight, E. "Organization and Maintenance of Large Ordered Indexes". *Acta
@@ -989,6 +997,7 @@ sources:
       Productivity". METR, 2025.
     year: 2025
     title: Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity
+    reviewed: 2027-01-01
   beckers-2015-pattern-security-requirements:
     kind: book
     citation: 'Beckers, K. *Pattern and Security Requirements: Engineering-Based Establishment of Security
@@ -1059,6 +1068,7 @@ sources:
     citation: Berryman, J. and Ziegler, A. *Prompt Engineering for LLMs*. O'Reilly Media, 2025.
     year: 2025
     title: Prompt Engineering for LLMs
+    reviewed: 2027-01-01
   beurer-kellner-2025-design-patterns-securing:
     kind: article
     citation: Beurer-Kellner, L. et al. "Design Patterns for Securing LLM Agents against Prompt Injections".
@@ -1085,6 +1095,7 @@ sources:
     citation: Beyer, B. et al. *Site Reliability Engineering*, 2nd ed. O'Reilly, 2026.
     year: 2026
     title: Site Reliability Engineering
+    reviewed: 2027-01-01
   bian-banking-industry-architecture:
     kind: web
     citation: BIAN. *Banking Industry Architecture Network Service Landscape*. bian.org.
@@ -1139,6 +1150,7 @@ sources:
       2025.'
     year: 2025
     title: 'Understanding Spec-Driven-Development: Kiro, spec-kit, and Tessl'
+    reviewed: 2027-01-01
   bockeler-2026-harness-engineering-coding:
     kind: article
     citation: Böckeler, B. "Harness Engineering for Coding Agent Users". martinfowler.com, April 2026.
@@ -1469,6 +1481,7 @@ sources:
       Processing Systems 38*, 2025.
     year: 2025
     title: Why Do Multi-Agent LLM Systems Fail?
+    reviewed: 2027-01-01
   cert-2022-insider-threat-guide:
     kind: web
     citation: Software Engineering Institute, CERT National Insider Threat Center. *Common Sense Guide
@@ -1528,6 +1541,7 @@ sources:
       Coding". 2025.'
     year: 2025
     title: 'Agent READMEs: An Empirical Study of Context Files for Agentic Coding'
+    reviewed: 2027-01-01
   check-point-2025-hexstrike-ai-when:
     kind: article
     citation: 'Check Point. "HexStrike-AI: When LLMs Meet Zero-Day Exploitation". 2 September 2025.'
@@ -1982,6 +1996,7 @@ sources:
       Epoch AI, 2025.
     year: 2025
     title: LLM Inference Prices Have Fallen Rapidly but Unequally Across Tasks
+    reviewed: 2027-01-01
   council-2026-digital-omnibus-mandate:
     kind: web
     citation: 'Council of the European Union. *Digital Omnibus: Council negotiating mandate*. Brussels,
@@ -2081,6 +2096,7 @@ sources:
     year: 2025
     title: 'The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with
       Software Developers'
+    reviewed: 2027-01-01
   cunningham-1992-wycash-portfolio-management:
     kind: article
     citation: Cunningham, W. "The WyCash Portfolio Management System". *OOPSLA '92 Experience Report*,
@@ -2178,6 +2194,7 @@ sources:
       Just Works". *FSE*, 2025.'
     year: 2025
     title: 'SmartNote: An LLM-Powered, Personalised Release Note Generator That Just Works'
+    reviewed: 2027-01-01
   das-2012-all-aboard-databus:
     kind: article
     citation: Das, S. et al. "All Aboard the Databus! LinkedIn's Scalable Consistent Change Data Capture
@@ -3654,6 +3671,7 @@ sources:
       2025.'
     year: 2025
     title: 'Spec-driven development with AI: Get started with a new open source toolkit'
+    reviewed: 2027-01-01
   github-2026-about-third-party:
     kind: article
     citation: GitHub. "About third-party coding agents". GitHub Docs, consulted December 2026.
@@ -4103,6 +4121,7 @@ sources:
       LLM Performance". Chroma Technical Report, 2025.'
     year: 2025
     title: 'Context Rot: How Increasing Input Tokens Impacts LLM Performance'
+    reviewed: 2027-01-01
   hopsworks-hopsworks-documentation:
     kind: documentation
     citation: Hopsworks. *Hopsworks Documentation*. docs.hopsworks.ai.
@@ -5234,6 +5253,7 @@ sources:
       Engineering, 4 November 2025.'
     year: 2025
     title: 'Code Execution with MCP: Building More Efficient Agents'
+    reviewed: 2027-01-01
   jones-2026-how-does-agentic:
     kind: article
     citation: Jones, A. "How Does Agentic Commerce Work?". Agentic AI Foundation, 2026.
@@ -5318,6 +5338,7 @@ sources:
     citation: 'Kästner, C. *Machine Learning in Production: From Models to Products*. MIT Press, 2025.'
     year: 2025
     title: 'Machine Learning in Production: From Models to Products'
+    reviewed: 2027-01-01
   kazman-1994-saam:
     kind: article
     citation: 'Kazman, R., Bass, L., Abowd, G. and Webb, M. “SAAM: A Method for Analyzing the Properties
@@ -5397,6 +5418,7 @@ sources:
     citation: Kim, G. and Yegge, S. *Vibe Coding*. IT Revolution, 2025.
     year: 2025
     title: Vibe Coding
+    reviewed: 2027-01-01
   kim-2026-when-model-retires:
     kind: article
     citation: 'Kim, H. L. "When the Model Retires: An Empirical Study of LLM Migration in Open-Source
@@ -5437,6 +5459,7 @@ sources:
       Media, 2026.
     year: 2026
     title: Designing Data-Intensive Applications
+    reviewed: 2027-01-01
   kmip-2-1:
     kind: standard
     citation: OASIS. *Key Management Interoperability Protocol Specification*, version 2.1, 2020.
@@ -5570,9 +5593,10 @@ sources:
     reviewed: 2027-01-01
   kwa-2025-measuring-ai-ability:
     kind: article
-    citation: Kwa, T. et al. "Measuring AI Ability to Complete Long Tasks". METR, 2025.
+    citation: Kwa, T. et al. "Measuring AI Ability to Complete Long Tasks". METR, 2025. Published as "Measuring AI Ability to Complete Long Software Tasks", *NeurIPS*, 2025.
     year: 2025
     title: Measuring AI Ability to Complete Long Tasks
+    reviewed: 2027-01-01
   kwon-2023-efficient-memory-management:
     kind: article
     citation: Kwon, W. et al. "Efficient Memory Management for Large Language Model Serving with PagedAttention".
@@ -5616,6 +5640,7 @@ sources:
     citation: Lakshmanan, V. and Hapke, H. *Generative AI Design Patterns*. O'Reilly Media, 2025.
     year: 2025
     title: Generative AI Design Patterns
+    reviewed: 2027-01-01
   lamport-1978-time-clocks:
     kind: web
     citation: Lamport, L. “Time, Clocks, and the Ordering of Events in a Distributed System.” *Communications
@@ -5956,6 +5981,7 @@ sources:
     citation: Majors, C. et al. *Observability Engineering*, 2nd ed. O'Reilly, 2026.
     year: 2026
     title: Observability Engineering
+    reviewed: 2027-01-01
   makridakis-2022-m5-accuracy-competition:
     kind: article
     citation: 'Makridakis, S., Spiliotis, E. and Assimakopoulos, V. "M5 Accuracy Competition: Results,
@@ -6289,6 +6315,7 @@ sources:
     citation: 'Meta. "Agents Rule of Two: A Practical Approach to AI Agent Security". October 2025.'
     year: 2025
     title: 'Agents Rule of Two: A Practical Approach to AI Agent Security'
+    reviewed: 2027-01-01
   metr-2025-common-elements-frontier:
     kind: article
     citation: METR. "Common Elements of Frontier AI Safety Policies (December 2025 Update)". 9 December
@@ -6725,6 +6752,7 @@ sources:
       at Meta, 6 August 2025.'
     year: 2025
     title: 'Diff Risk Score: AI-driven risk-aware software development'
+    reviewed: 2027-01-01
   nagji-2012-managing-your-innovation:
     kind: article
     citation: Nagji, B. and Tuff, G. "Managing Your Innovation Portfolio". *Harvard Business Review*,
@@ -7797,6 +7825,7 @@ sources:
     citation: Osmani, A. *Beyond Vibe Coding*. O'Reilly Media, 2025.
     year: 2025
     title: Beyond Vibe Coding
+    reviewed: 2027-01-01
   osterwalder-2010-business-model-generation:
     kind: book
     citation: Osterwalder, A. and Pigneur, Y. *Business Model Generation*. Wiley, 2010.
@@ -8056,6 +8085,7 @@ sources:
       *SANER*, 2025.'
     year: 2025
     title: 'Building Your Own Product Copilot: Challenges, Opportunities, and Needs'
+    reviewed: 2027-01-01
   parquet-format-spec:
     kind: standard
     citation: Apache Software Foundation. Apache Parquet format specification. parquet.apache.org.
@@ -8401,6 +8431,7 @@ sources:
       Blog, 31 July 2025.'
     year: 2025
     title: 'AI-Driven Development Life Cycle: Reimagining Software Engineering'
+    reviewed: 2027-01-01
   raji-2020-closing-ai-accountability:
     kind: article
     citation: 'Raji, I. D. et al. "Closing the AI Accountability Gap: Defining an End-to-End Framework
@@ -8945,6 +8976,7 @@ sources:
       2025.
     year: 2025
     title: Fundamentals of Software Architecture
+    reviewed: 2027-01-01
   richardson-2019-microservices-patterns:
     kind: book
     citation: Richardson, C. *Microservices Patterns*. Manning, 2019.
@@ -9516,6 +9548,7 @@ sources:
     year: 2025
     title: We Have a Package for You! A Comprehensive Analysis of Package Hallucinations by Code Generating
       LLMs
+    reviewed: 2027-01-01
   sqlalchemy-alembic-documentation:
     kind: documentation
     citation: SQLAlchemy. *Alembic Documentation*. alembic.sqlalchemy.org.
@@ -9684,6 +9717,7 @@ sources:
       in Software Repositories". *MSR*, 2025.'
     year: 2025
     title: 'Prompting in the Wild: An Empirical Study of Prompt Evolution in Software Repositories'
+    reviewed: 2027-01-01
   taft-2020-cockroachdb-resilient-geo:
     kind: article
     citation: 'Taft, R. et al. "CockroachDB: The Resilient Geo-Distributed SQL Database". *SIGMOD*, 2020.'
@@ -9929,6 +9963,7 @@ sources:
     citation: Trail of Bits. "Weaponizing Image Scaling Against Production AI Systems". August 2025.
     year: 2025
     title: Weaponizing Image Scaling Against Production AI Systems
+    reviewed: 2027-01-01
   tranquillin-2023-architecting-data-machine:
     kind: book
     citation: Tranquillin, M., Lakshmanan, V. and Tekiner, F. *Architecting Data and Machine Learning
@@ -10131,6 +10166,7 @@ sources:
       2025.
     year: 2025
     title: Recent Frontier Models Are Reward Hacking
+    reviewed: 2027-01-01
   voyage-ai-rerankers:
     kind: documentation
     citation: Voyage AI. *Rerankers*. docs.voyageai.com.
@@ -10346,6 +10382,7 @@ sources:
     citation: Willison, S. "The Lethal Trifecta for AI Agents". June 2025.
     year: 2025
     title: The Lethal Trifecta for AI Agents
+    reviewed: 2027-01-01
   winand-2012-sql-performance-explained:
     kind: book
     citation: Winand, M. *SQL Performance Explained*. Self-published, 2012.
@@ -10428,6 +10465,7 @@ sources:
       *International Conference on Learning Representations*, 2025.'
     year: 2025
     title: 'LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory'
+    reviewed: 2027-01-01
   wynter-2026-fixed-or-deleted:
     kind: article
     citation: Wynter, L. "Fixed or Deleted? External Feedback Lets Cheaper AI Coding Agents Repair Rule
@@ -10458,6 +10496,7 @@ sources:
       *ICLR*, 2025.'
     year: 2025
     title: 'OpenRCA: Can Large Language Models Locate the Root Cause of Software Failures?'
+    reviewed: 2027-01-01
   yahia-2023-effective-threat-investigation:
     kind: web
     citation: Yahia, M. *Effective Threat Investigation for SOC Analysts*. Packt, 2023.
@@ -10504,6 +10543,7 @@ sources:
     citation: Young, J. "Effective Harnesses for Long-Running Agents". Anthropic Engineering, 2025.
     year: 2025
     title: Effective Harnesses for Long-Running Agents
+    reviewed: 2027-01-01
   young-versioning-event-sourced-system:
     kind: web
     citation: Young, G. *Versioning in an Event Sourced System*. Leanpub.
@@ -10548,6 +10588,7 @@ sources:
     year: 2025
     title: 'Microsoft Copilot Studio Security Risk: How Simple Prompt Injection Leaked Credit Cards and
       Booked a $0 Trip'
+    reviewed: 2027-01-01
   zhang-2026-benchmarking-web-agent:
     kind: article
     citation: Zhang, H., Zhong, Z., Dai, S.-C., Sun, X. and Tao, G. "Benchmarking Web Agent Defenses Against
@@ -10578,6 +10619,7 @@ sources:
       of FSE*, ACM, 2025.
     year: 2025
     title: Migrating Code At Scale With LLMs At Google
+    reviewed: 2027-01-01
   zimmermann-2023-patterns-api-design:
     kind: book
     citation: 'Zimmermann, O., Stocker, M., Lübke, D., Zdun, U. and Pautasso, C. *Patterns for API Design:
