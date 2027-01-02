@@ -859,12 +859,14 @@ products:
     category: provider-stacks-on-premises
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   oracle-cloud-infrastructure:
     name: Oracle Cloud Infrastructure
     url: https://www.oracle.com/cloud/
     category: global-hyperscalers
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   ovhcloud:
     name: OVHcloud
     url: https://www.ovhcloud.com/
@@ -878,24 +880,28 @@ products:
     category: cloud-exchanges-and-naas-interconnection
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   phpipam:
     name: phpIPAM
     url: https://phpipam.net/
     category: open-source-source-of-truth-and-ipam
     licence: GPL-3.0
     status: active
+    reviewed: 2027-01-02
   prisma-sase:
     name: Prisma SASE
     url: https://www.paloaltonetworks.com/sase
     category: security-service-edge-and-sase-platforms
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   prisma-sd-wan:
     name: Prisma SD-WAN
     url: https://www.paloaltonetworks.com/sase/sd-wan
     category: sd-wan-platforms
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   proxmox-ve:
     name: Proxmox Virtual Environment
     url: https://www.proxmox.com/en/products/proxmox-virtual-environment/overview
@@ -904,6 +910,7 @@ products:
     status: active
     aliases:
     - Proxmox VE
+    reviewed: 2027-01-02
   rancher-fleet:
     name: Fleet
     url: https://fleet.rancher.io/
@@ -1038,6 +1045,7 @@ products:
     category: provider-cross-cloud-interconnects
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   azure-container-apps:
     name: Azure Container Apps
     url: https://learn.microsoft.com/azure/container-apps/
@@ -1183,11 +1191,14 @@ products:
     status: active
     reviewed: 2027-01-02
   oracle-kubernetes-engine:
-    name: 'Oracle Kubernetes Engine'
+    name: OCI Kubernetes Engine
     url: https://www.oracle.com/cloud/cloud-native/kubernetes-engine/
     category: managed-kubernetes
     licence: 'proprietary service'
     status: active
+    aliases:
+    - Oracle Kubernetes Engine
+    reviewed: 2027-01-02
   canonical-kubernetes:
     name: 'Canonical Kubernetes'
     url: https://ubuntu.com/kubernetes
@@ -1231,6 +1242,7 @@ products:
     category: kubernetes-storage
     licence: 'commercial'
     status: active
+    reviewed: 2027-01-02
   rook:
     name: 'Rook'
     url: https://rook.io/
@@ -1947,6 +1959,7 @@ products:
     category: diagrams-as-code
     licence: 'GPL-3.0 (other licences available)'
     status: active
+    reviewed: 2027-01-02
   structurizr:
     name: Structurizr
     url: https://structurizr.com/
@@ -1969,6 +1982,7 @@ products:
     category: configuration-management
     licence: 'Apache-2.0 and commercial'
     status: active
+    reviewed: 2027-01-02
   salt:
     name: 'Salt'
     url: https://saltproject.io/
@@ -2131,10 +2145,11 @@ products:
     reviewed: 2027-01-02
   packer:
     name: 'Packer'
-    url: https://www.packer.io/
+    url: https://developer.hashicorp.com/packer
     category: image-build-tools
     licence: 'BUSL-1.1'
     status: active
+    reviewed: 2027-01-02
   grype:
     name: 'Grype'
     url: https://github.com/anchore/grype
@@ -2505,6 +2520,7 @@ products:
     category: dns-servers
     licence: 'GPL-2.0'
     status: active
+    reviewed: 2027-01-02
   envoy:
     name: 'Envoy'
     url: https://www.envoyproxy.io/
