@@ -723,9 +723,9 @@
       "repository": "https://github.com/cesarcastrocuba/docforge-security-architecture",
       "status": "published",
       "latest_release": {
-        "version": "1.4.12",
-        "tag": "v1.4.12",
-        "url": "https://github.com/cesarcastrocuba/docforge-security-architecture/releases/tag/v1.4.12",
+        "version": "1.5.0",
+        "tag": "v1.5.0",
+        "url": "https://github.com/cesarcastrocuba/docforge-security-architecture/releases/tag/v1.5.0",
         "published_at": "2027-01-01"
       }
     },
