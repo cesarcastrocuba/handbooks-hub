@@ -6,6 +6,8 @@ sources:
       45(2), 2012.
     year: 2012
     title: IEEE Computer
+    url: https://cs.umd.edu/~abadi/papers/abadi-pacelc.pdf
+    reviewed: 2027-01-02
   abadi-2013-design-implementation-modern:
     kind: article
     citation: Abadi, D. et al. "The Design and Implementation of Modern Column-Oriented Database Systems".
@@ -45,6 +47,8 @@ sources:
     kind: web
     citation: Adobe. *Real-Time Customer Data Platform*. experienceleague.adobe.com.
     title: Real-Time Customer Data Platform
+    url: https://experienceleague.adobe.com/en/docs/real-time-customer-data-platform
+    reviewed: 2027-01-02
   adzic-2011-specification-example:
     kind: book
     citation: Adzic, G. *Specification by Example*. Manning, 2011.
@@ -146,6 +150,8 @@ sources:
     year: 2022
     title: Trust Services Criteria for Security, Availability, Processing Integrity, Confidentiality,
       and Privacy
+    url: https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022
+    reviewed: 2027-01-02
   aics-1999-software-engineering-code:
     kind: guideline
     citation: ACM and IEEE Computer Society. *Software Engineering Code of Ethics and Professional Practice*.
@@ -166,6 +172,8 @@ sources:
     kind: web
     citation: Aiven. *Karapace*. github.com/Aiven-Open/karapace.
     title: Karapace
+    url: https://github.com/Aiven-Open/karapace
+    reviewed: 2027-01-02
   akidau-2015-dataflow-model-practical:
     kind: article
     citation: 'Akidau, T. et al. "The Dataflow Model: A Practical Approach to Balancing Correctness, Latency,
@@ -181,6 +189,8 @@ sources:
     citation: Akidau, T., Chernyak, S. and Lax, R. *Streaming Systems*. O’Reilly, 2018.
     year: 2018
     title: Streaming Systems
+    url: https://www.oreilly.com/library/view/streaming-systems/9781491983867/
+    reviewed: 2027-01-02
   alammar-2024-hands-large-language:
     kind: book
     citation: 'Alammar, J. and Grootendorst, M. *Hands-On Large Language Models: Language Understanding
@@ -554,6 +564,8 @@ sources:
     kind: web
     citation: Apache Software Foundation. *Apache Atlas*. atlas.apache.org.
     title: Apache Atlas
+    url: https://atlas.apache.org/
+    reviewed: 2027-01-02
   apache-software-foundation-apache-beam-documentation:
     kind: documentation
     citation: Apache Software Foundation. *Apache Beam Documentation*. beam.apache.org.
@@ -562,6 +574,8 @@ sources:
     kind: web
     citation: Apache Software Foundation. *Apache Druid*. druid.apache.org.
     title: Apache Druid
+    url: https://druid.apache.org/
+    reviewed: 2027-01-02
   apache-software-foundation-apache-flink-documentation:
     kind: documentation
     citation: Apache Software Foundation. *Apache Flink Documentation*. flink.apache.org.
@@ -586,6 +600,8 @@ sources:
     kind: web
     citation: Apache Software Foundation. *Apache Pinot*. pinot.apache.org.
     title: Apache Pinot
+    url: https://pinot.apache.org/
+    reviewed: 2027-01-02
   apache-software-foundation-apache-polaris-documentation:
     kind: documentation
     citation: Apache Software Foundation. *Apache Polaris Documentation*. polaris.apache.org.
@@ -603,18 +619,26 @@ sources:
     kind: web
     citation: Apache Software Foundation. *Arrow Database Connectivity (ADBC)*. arrow.apache.org.
     title: Arrow Database Connectivity (ADBC)
+    url: https://arrow.apache.org/adbc/
+    reviewed: 2027-01-02
   apache-software-foundation-iceberg-branching-tagging:
     kind: web
     citation: Apache Software Foundation. *Iceberg Branching and Tagging*. iceberg.apache.org.
     title: Iceberg Branching and Tagging
+    url: https://iceberg.apache.org/docs/latest/branching/
+    reviewed: 2027-01-02
   apache-software-foundation-kafka-connect:
     kind: web
     citation: Apache Software Foundation. *Kafka Connect*. kafka.apache.org.
     title: Kafka Connect
+    url: https://kafka.apache.org/documentation/#connect
+    reviewed: 2027-01-02
   apache-software-foundation-kafka-streams:
     kind: web
     citation: Apache Software Foundation. *Kafka Streams*. kafka.apache.org.
     title: Kafka Streams
+    url: https://kafka.apache.org/documentation/streams/
+    reviewed: 2027-01-02
   apache-software-foundation-structured-streaming-programming:
     kind: documentation
     citation: Apache Software Foundation. *Structured Streaming Programming Guide*. spark.apache.org.
@@ -852,6 +876,8 @@ sources:
     kind: web
     citation: Amazon Web Services Labs. *Deequ*. github.com/awslabs/deequ.
     title: Deequ
+    url: https://github.com/awslabs/deequ
+    reviewed: 2027-01-02
   axelos-2020-msp-5:
     kind: book
     citation: AXELOS. *Managing Successful Programmes*, 5th ed. TSO, 2020.
@@ -879,6 +905,8 @@ sources:
     kind: web
     citation: BAAI. *BGE Reranker Models*. huggingface.co/BAAI.
     title: BGE Reranker Models
+    url: https://huggingface.co/BAAI
+    reviewed: 2027-01-02
   bacchelli-2013-expectations-outcomes-challenges:
     kind: article
     citation: Bacchelli, A. and Bird, C. "Expectations, Outcomes, and Challenges of Modern Code Review".
@@ -1055,6 +1083,8 @@ sources:
     citation: Berenson, H. et al. “A Critique of ANSI SQL Isolation Levels.” Proceedings of ACM SIGMOD,
       1995.
     year: 1995
+    url: https://arxiv.org/abs/cs/0701157
+    reviewed: 2027-01-02
   bergh-2019-dataops-cookbook:
     kind: book
     citation: Bergh, C., Benghiat, G. and Strod, E. *The DataOps Cookbook*, 2nd ed. DataKitchen, 2019.
@@ -1675,6 +1705,8 @@ sources:
       Analysis Center. *#StopRansomware Guide*. 2023.
     year: 2023
     title: '#StopRansomware Guide'
+    url: https://www.cisa.gov/stopransomware/ransomware-guide
+    reviewed: 2027-01-02
   cisa-2023-vex-minimum-requirements:
     kind: guideline
     citation: CISA. *Minimum Requirements for Vulnerability Exploitability eXchange (VEX)*. 2023.
@@ -1782,6 +1814,8 @@ sources:
       of 27 February 2025.
     year: 2025
     title: Case C-203/22, Dun & Bradstreet Austria
+    url: https://curia.europa.eu/jcms/upload/docs/application/pdf/2025-02/cp250022en.pdf
+    reviewed: 2027-01-02
   cjeu-2025-case-c-413:
     kind: law
     citation: Court of Justice of the European Union. Judgment of 4 September 2025, *EDPS v SRB*, C-413/23
@@ -1929,6 +1963,8 @@ sources:
     kind: web
     citation: Collibra. *Data Classification*. productresources.collibra.com.
     title: Data Classification
+    url: https://productresources.collibra.com/docs/collibra/latest/Content/Catalog/DataClassification/co_about-data-classification.htm
+    reviewed: 2027-01-02
   collins-2017-network-security-through:
     kind: web
     citation: Collins, M. *Network Security Through Data Analysis*. 2nd edition, O'Reilly, 2017.
@@ -2012,6 +2048,8 @@ sources:
       21 October 2026.'
     year: 2026
     title: 'Digital Omnibus: Council negotiating mandate'
+    url: https://data.consilium.europa.eu/doc/document/ST-14723-2026-ADD-1/en/pdf
+    reviewed: 2027-01-02
   council-of-europe-2024-framework-convention-artificial:
     kind: framework
     citation: Council of Europe. *Framework Convention on Artificial Intelligence and Human Rights, Democracy
@@ -3317,6 +3355,8 @@ sources:
       Doctoral dissertation, University of California, Irvine, 2000.
     year: 2000
     title: Architectural Styles and the Design of Network-based Software Architectures
+    url: https://ics.uci.edu/~fielding/pubs/dissertation/top.htm
+    reviewed: 2027-01-02
   finops-foundation-2026-ai-finops-overview:
     kind: web
     citation: 'FinOps Foundation. *AI FinOps Overview: Managing AI Cost and Usage*. Updated December 2026.'
@@ -3675,6 +3715,8 @@ sources:
       Partition-Tolerant Web Services.” *ACM SIGACT News* 33(2), 2002.
     year: 2002
     title: ACM SIGACT News
+    url: https://www.comp.nus.edu.sg/~gilbert/pubs/BrewersConjecture-SigAct.pdf
+    reviewed: 2027-01-02
   gitclear-2026-maintainability-gap-ai:
     kind: report
     citation: 'GitClear. *The Maintainability Gap: AI Code Quality in 2026*. 2026.'
@@ -3861,6 +3903,8 @@ sources:
     kind: web
     citation: Google. *Tink Cryptographic Library*. developers.google.com/tink.
     title: Tink Cryptographic Library
+    url: https://developers.google.com/tink
+    reviewed: 2027-01-02
   gorelik-2019-enterprise-big-data:
     kind: book
     citation: Gorelik, A. *The Enterprise Big Data Lake*. O'Reilly, 2019.
@@ -5286,6 +5330,8 @@ sources:
     citation: Jones, A. *Driving Data Quality with Data Contracts*. Packt, 2023.
     year: 2023
     title: Driving Data Quality with Data Contracts
+    url: https://www.packtpub.com/en-us/product/driving-data-quality-with-data-contracts-9781837635009
+    reviewed: 2027-01-02
   jones-2025-code-execution-mcp:
     kind: article
     citation: 'Jones, A. and Kelly, C. "Code Execution with MCP: Building More Efficient Agents". Anthropic
@@ -6010,6 +6056,9 @@ sources:
     citation: Majors, C., Fong-Jones, L. and Miranda, G. *Observability Engineering*. O'Reilly, 2022.
     year: 2022
     title: Observability Engineering
+    url: https://www.oreilly.com/library/view/observability-engineering-2nd/9781098179915/
+    notes: "A second edition is published by O'Reilly (ISBN 9781098179915)."
+    reviewed: 2027-01-02
   majors-2026-observability-engineering:
     kind: book
     citation: Majors, C. et al. *Observability Engineering*, 2nd ed. O'Reilly, 2026.
@@ -6200,6 +6249,8 @@ sources:
     kind: web
     citation: Marquez Project. *Marquez*. marquezproject.ai.
     title: Marquez
+    url: https://github.com/MarquezProject/marquez
+    reviewed: 2027-01-02
   marr-2021-data-strategy-how:
     kind: book
     citation: 'Marr, B. *Data Strategy: How to Profit from a World of Big Data, Analytics and Artificial
@@ -7665,6 +7716,8 @@ sources:
     citation: Ongaro, D. and Ousterhout, J. “In Search of an Understandable Consensus Algorithm.” USENIX
       Annual Technical Conference, 2014.
     year: 2014
+    url: https://www.usenix.org/conference/atc14/technical-sessions/presentation/ongaro
+    reviewed: 2027-01-02
   opa-documentation:
     kind: documentation
     citation: Open Policy Agent project. *Open Policy Agent documentation*, as a labelled example. Current
@@ -7981,6 +8034,8 @@ sources:
     kind: web
     citation: OWASP. *Secrets Management Cheat Sheet*. cheatsheetseries.owasp.org.
     title: Secrets Management Cheat Sheet
+    url: https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html
+    reviewed: 2027-01-02
   owasp-source-code-analysis-tools:
     kind: web
     citation: OWASP Foundation. *Source Code Analysis Tools*. OWASP, current edition.
@@ -8246,6 +8301,8 @@ sources:
     citation: Petrov, A. *Database Internals*. O’Reilly, 2019.
     year: 2019
     title: Database Internals
+    url: https://www.oreilly.com/library/view/database-internals/9781492040330/
+    reviewed: 2027-01-02
   petrov-2023-language-model-tokenizers:
     kind: article
     citation: Petrov, A. et al. "Language Model Tokenizers Introduce Unfairness Between Languages". *Advances
@@ -8278,6 +8335,8 @@ sources:
     kind: web
     citation: 'pgvector. *pgvector: Open-Source Vector Similarity Search for Postgres*. github.com/pgvector/pgvector.'
     title: 'pgvector: Open-Source Vector Similarity Search for Postgres'
+    url: https://github.com/pgvector/pgvector
+    reviewed: 2027-01-02
   php-foundation-2026-today-s-php:
     kind: article
     citation: PHP Foundation. "Today's PHP Security Release and How We're Strengthening PHP Security".
@@ -9211,6 +9270,8 @@ sources:
     kind: web
     citation: Scalefree. *datavault4dbt*. github.com/ScalefreeCOM/datavault4dbt.
     title: datavault4dbt
+    url: https://github.com/ScalefreeCOM/datavault4dbt
+    reviewed: 2027-01-02
   schelter-2018-automating-large-scale:
     kind: article
     citation: Schelter, S. et al. "Automating Large-Scale Data Quality Verification". *Proceedings of
@@ -9340,6 +9401,8 @@ sources:
     citation: Settles, B. *Active Learning*. Morgan & Claypool, 2012.
     year: 2012
     title: Active Learning
+    url: https://link.springer.com/book/10.1007/978-3-031-01560-1
+    reviewed: 2027-01-02
   shankar-2022-operationalizing-machine-learning:
     kind: article
     citation: 'Shankar, S. et al. "Operationalizing Machine Learning: An Interview Study". 2022.'
@@ -9429,6 +9492,7 @@ sources:
     year: 2026
     title: 'Sigstore documentation'
     url: https://docs.sigstore.dev/
+    reviewed: 2027-01-02
   sihca-2026-artificial-intelligence-index:
     kind: report
     citation: Stanford Institute for Human-Centered AI. *Artificial Intelligence Index Report 2026*. April
@@ -9608,6 +9672,8 @@ sources:
     kind: web
     citation: SQLMesh project. *SQLMesh*. Linux Foundation. github.com/SQLMesh/sqlmesh.
     title: SQLMesh
+    url: https://github.com/SQLMesh/sqlmesh
+    reviewed: 2027-01-02
   stack-overflow-2026-developer-survey:
     kind: report
     citation: Stack Overflow. *Developer Survey*, 2025 and 2026.
@@ -10145,6 +10211,8 @@ sources:
     kind: web
     citation: Veeam. *Help Center*. helpcenter.veeam.com.
     title: Help Center
+    url: https://helpcenter.veeam.com/
+    reviewed: 2027-01-02
   vendors-of-services:
     kind: documentation
     citation: 'Vendors of services, from their documentation: Datadog LLM Observability, LangSmith, MongoDB
@@ -10388,10 +10456,14 @@ sources:
     kind: web
     citation: Wheeler, D. E. *Sqitch*. sqitch.org.
     title: Sqitch
+    url: https://sqitch.org/
+    reviewed: 2027-01-02
   wherescape-wherescape-data-vault:
     kind: web
     citation: WhereScape. *WhereScape Data Vault Express*. wherescape.com.
     title: WhereScape Data Vault Express
+    url: https://www.wherescape.com/
+    reviewed: 2027-01-02
   white-2015-hadoop-definitive:
     kind: book
     citation: 'White, T. *Hadoop: The Definitive Guide*, 4th ed. O''Reilly, 2015.'
