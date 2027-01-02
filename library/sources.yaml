@@ -259,6 +259,7 @@ sources:
       whitepaper, 2023.
     year: 2023
     title: Reducing the Scope of Impact with Cell-Based Architecture
+    reviewed: 2026-12-17
   amazon-web-services-2025-aws-well-architected:
     kind: framework
     citation: 'Amazon Web Services. *AWS Well-Architected Framework: Generative AI Lens*. 2025.'
@@ -449,6 +450,7 @@ sources:
     citation: 'Amazon Web Services. “About the migration strategies.” *AWS Prescriptive Guidance: Guide
       for AWS Large Migrations*. docs.aws.amazon.com.'
     title: 'AWS Prescriptive Guidance: Guide for AWS Large Migrations'
+    reviewed: 2026-12-24
   amazon-web-services-aws-security-reference:
     kind: documentation
     citation: Amazon Web Services. *AWS Security Reference Architecture*; *AWS Foundational Security Best
@@ -469,10 +471,12 @@ sources:
     kind: web
     citation: 'Amazon Web Services. *Disaster Recovery of Workloads on AWS: Recovery in the Cloud* (whitepaper).'
     title: 'Disaster Recovery of Workloads on AWS: Recovery in the Cloud'
+    reviewed: 2026-12-15
   amazon-web-services-saas-lens-aws:
     kind: framework
     citation: 'Amazon Web Services. *SaaS Lens: AWS Well-Architected Framework*. docs.aws.amazon.com/wellarchitected.'
     title: 'SaaS Lens: AWS Well-Architected Framework'
+    reviewed: 2026-12-31
   amazon-web-services-saas-tenant-isolation:
     kind: web
     citation: Amazon Web Services. *SaaS Tenant Isolation Strategies* (whitepaper).
@@ -545,6 +549,7 @@ sources:
     citation: ANSSI. *SecNumCloud* qualification scheme.
     title: SecNumCloud
     label: SecNumCloud
+    reviewed: 2027-01-02
   anthropic-2024-building-effective-agents:
     kind: article
     citation: Anthropic. "Building Effective Agents". Anthropic Engineering, December 2024.
@@ -796,6 +801,7 @@ sources:
     aliases:
     - Process Classification Framework
     - APQC Process Classification Framework
+    reviewed: 2027-01-01
   arazzo-1-1:
     kind: standard
     citation: OpenAPI Initiative. *Arazzo Specification 1.1.0*. 2026.
@@ -804,6 +810,7 @@ sources:
     label: Arazzo 1.1
     aliases:
     - Arazzo
+    reviewed: 2027-01-02
   archimate-3-2:
     kind: standard
     citation: The Open Group. *ArchiMate 3.2 Specification*. 2022.
@@ -812,6 +819,9 @@ sources:
     label: ArchiMate 3.2
     aliases:
     - ArchiMate
+    reviewed: 2027-01-01
+    status: superseded
+    superseded_by: archimate-4
   archimate-4:
     kind: standard
     citation: The Open Group. *ArchiMate 4 Specification*. The Open Group, 2026.
@@ -820,6 +830,7 @@ sources:
     label: ArchiMate 4
     aliases:
     - ArchiMate 4 Specification
+    reviewed: 2027-01-01
   argo-project-argo-workflows-documentation:
     kind: documentation
     citation: Argo Project. *Argo Workflows Documentation*. argoproj.github.io.
@@ -930,6 +941,7 @@ sources:
     citation: Atchison, L. *Architecting for Scale*, 2nd ed. O’Reilly, 2020.
     year: 2020
     title: Architecting for Scale
+    reviewed: 2026-12-18
   atchison-2020-architecting-scale-how:
     kind: book
     citation: 'Atchison, L. *Architecting for Scale: How to Maintain High Availability and Manage Risk
@@ -1028,6 +1040,7 @@ sources:
     kind: documentation
     citation: Amazon Web Services. *AWS European Sovereign Cloud* documentation.
     title: AWS European Sovereign Cloud
+    reviewed: 2026-12-31
   aws-s3-user-guide:
     kind: documentation
     citation: 'Amazon Web Services. Amazon S3 User Guide: storage classes, lifecycle and Object Lock.'
@@ -1119,6 +1132,7 @@ sources:
       CMU/SEI-2003-TR-016, Software Engineering Institute, Carnegie Mellon University, 2003.
     year: 2003
     title: Quality Attribute Workshops (QAWs), Third Edition
+    reviewed: 2026-12-30
   barke-2023-grounded-copilot-how:
     kind: article
     citation: 'Barke, S., James, M. B. and Polikarpova, N. "Grounded Copilot: How Programmers Interact
@@ -1204,11 +1218,13 @@ sources:
       2004.'
     year: 2004
     title: 'Extreme Programming Explained: Embrace Change'
+    reviewed: 2026-12-26
   beck-2023-tidy-first:
     kind: book
     citation: Beck, K. *Tidy First?* O’Reilly, 2023.
     year: 2023
     title: Tidy First?
+    reviewed: 2026-12-30
   becker-2025-measuring-impact-early:
     kind: article
     citation: Becker, J. et al. "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer
@@ -1248,16 +1264,21 @@ sources:
     citation: Bellemare, A. *Building Event-Driven Microservices*. O’Reilly, 2020.
     year: 2020
     title: Building Event-Driven Microservices
+    status: superseded
+    superseded_by: bellemare-2025-building-event-driven
+    reviewed: 2026-12-30
   bellemare-2023-building-event-driven:
     kind: book
     citation: Bellemare, A. *Building an Event-Driven Data Mesh*. O’Reilly, 2023.
     year: 2023
     title: Building an Event-Driven Data Mesh
+    reviewed: 2026-12-22
   bellemare-2025-building-event-driven:
     kind: book
     citation: Bellemare, A. *Building Event-Driven Microservices*, 2nd ed. O’Reilly, 2025.
     year: 2025
     title: Building Event-Driven Microservices
+    reviewed: 2026-12-30
   bellotti-2021-kill-it-fire:
     kind: book
     citation: 'Bellotti, M. *Kill It with Fire: Manage Aging Computer Systems*. No Starch Press, 2021.'
@@ -1329,6 +1350,7 @@ sources:
     kind: web
     citation: BIAN. *Banking Industry Architecture Network Service Landscape*. bian.org.
     title: Banking Industry Architecture Network Service Landscape
+    reviewed: 2027-01-01
   bianco-2013-pyramid-pain:
     kind: article
     citation: Bianco, D. J. "The Pyramid of Pain". Blog post, 2013.
@@ -1376,6 +1398,7 @@ sources:
     citation: Blank-Edelman, D. N. *Becoming SRE*. O’Reilly, 2024.
     year: 2024
     title: Becoming SRE
+    reviewed: 2026-12-19
   bloom-1970-space-time-trade:
     kind: article
     citation: Bloom, B. H. "Space/Time Trade-offs in Hash Coding with Allowable Errors". *Communications
@@ -1407,6 +1430,7 @@ sources:
   bogard-vertical-slice-architecture:
     kind: article
     citation: Bogard, J. “Vertical Slice Architecture.” Blog article, jimmybogard.com.
+    reviewed: 2027-01-02
   boin-2016-politics-crisis-management:
     kind: book
     citation: 'Boin, A., ''t Hart, P., Stern, E. and Sundelius, B. *The Politics of Crisis Management:
@@ -1444,6 +1468,7 @@ sources:
     kind: web
     citation: Brandolini, A. *Introducing EventStorming*. Leanpub.
     title: Introducing EventStorming
+    reviewed: 2027-01-01
   breck-2017-ml-test-score:
     kind: article
     citation: 'Breck, E. et al. "The ML Test Score: A Rubric for ML Production Readiness and Technical
@@ -1463,6 +1488,7 @@ sources:
     citation: Breshears, C. *The Art of Concurrency*. O’Reilly, 2009.
     year: 2009
     title: The Art of Concurrency
+    reviewed: 2027-01-02
   bresnahan-1995-general-purpose-technologies:
     kind: article
     citation: 'Bresnahan, T. F. and Trajtenberg, M. "General purpose technologies: ''Engines of growth''?"
@@ -1499,6 +1525,9 @@ sources:
       1975.'
     year: 1975
     title: 'The Mythical Man-Month: Essays on Software Engineering'
+    status: superseded
+    superseded_by: brooks-1995-mythical-man-month
+    reviewed: 2026-12-30
   brooks-1995-mythical-man-month:
     kind: book
     citation: Brooks, F. P. *The Mythical Man-Month*, anniversary ed. Addison-Wesley, 1995.
@@ -1585,6 +1614,9 @@ sources:
     citation: Burns, B. *Designing Distributed Systems*. O’Reilly, 2018.
     year: 2018
     title: Designing Distributed Systems
+    status: superseded
+    superseded_by: burns-2024-designing-distributed-systems
+    reviewed: 2026-12-29
   burns-2018-managing-kubernetes-operating:
     kind: book
     citation: 'Burns, B. and Tracey, C. *Managing Kubernetes: Operating Kubernetes Clusters in the Real
@@ -1592,6 +1624,13 @@ sources:
     year: 2018
     title: 'Managing Kubernetes: Operating Kubernetes Clusters in the Real World'
     reviewed: 2027-01-01
+  burns-2024-designing-distributed-systems:
+    kind: book
+    citation: Burns, B. *Designing Distributed Systems*, 2nd ed. O'Reilly Media, 2024.
+    year: 2024
+    title: Designing Distributed Systems
+    url: https://www.oreilly.com/library/view/designing-distributed-systems/9781098156343/
+    reviewed: 2026-12-29
   bursuc-2025-benchmark-vericoding-formally:
     kind: article
     citation: 'Bursuc, S. et al. "A benchmark for vericoding: formally verified program synthesis". arXiv
@@ -1611,6 +1650,7 @@ sources:
       4: A Pattern Language for Distributed Computing*. Wiley, 2007.'
     year: 2007
     title: 'Pattern-Oriented Software Architecture, Volume 4: A Pattern Language for Distributed Computing'
+    reviewed: 2026-12-05
   business-architecture-guild-business-architecture-body:
     kind: web
     citation: Business Architecture Guild. *A Guide to the Business Architecture Body of Knowledge (BIZBOK
@@ -1776,6 +1816,17 @@ sources:
       Addison-Wesley, 2016.'
     year: 2016
     title: 'Designing Software Architectures: A Practical Approach'
+    status: superseded
+    superseded_by: cervantes-2024-designing-software-architectures
+    reviewed: 2026-12-18
+  cervantes-2024-designing-software-architectures:
+    kind: book
+    citation: 'Cervantes, H. and Kazman, R. *Designing Software Architectures: A Practical Approach*, 2nd ed.
+      Addison-Wesley, 2024.'
+    year: 2024
+    title: 'Designing Software Architectures: A Practical Approach'
+    url: https://www.oreilly.com/library/view/designing-software-architectures/9780138108069/
+    reviewed: 2026-12-18
   ch-fadp:
     kind: law
     citation: Swiss Confederation. Federal Act on Data Protection (FADP). 2020, in force 2023.
@@ -1827,6 +1878,7 @@ sources:
     citation: Chappell, D. A. *Enterprise Service Bus*. O’Reilly, 2004.
     year: 2004
     title: Enterprise Service Bus
+    reviewed: 2026-12-22
   chatlatanagulchai-2025-agent-readmes-empirical:
     kind: article
     citation: 'Chatlatanagulchai, W. et al. "Agent READMEs: An Empirical Study of Context Files for Agentic
@@ -1881,6 +1933,7 @@ sources:
       Transactions on Software Engineering* 20(6), 1994, pp. 476–493.
     year: 1994
     title: IEEE Transactions on Software Engineering
+    reviewed: 2027-01-02
   chroma-chroma-documentation:
     kind: documentation
     citation: Chroma. *Chroma Documentation*. docs.trychroma.com.
@@ -1901,6 +1954,7 @@ sources:
       von Zitzewitz, A., Weiss, R. and Woods, E. *Software Architecture Metrics*. O’Reilly, 2022.
     year: 2022
     title: Software Architecture Metrics
+    reviewed: 2026-12-23
   cihan-2024-automated-code-review:
     kind: article
     citation: Cihan, U. et al. "Automated Code Review in Practice". arXiv 2412.18531, 2024.
@@ -2140,12 +2194,16 @@ sources:
       Software Engineering Institute, Carnegie Mellon University, 2000.
     year: 2000
     title: Active Reviews for Intermediate Designs
+    reviewed: 2026-12-12
   clements-2002-documenting-software-architectures:
     kind: book
     citation: 'Clements, P. et al. *Documenting Software Architectures: Views and Beyond*. Addison-Wesley,
       2002.'
     year: 2002
     title: 'Documenting Software Architectures: Views and Beyond'
+    status: superseded
+    superseded_by: clements-2010-documenting-software-architectures
+    reviewed: 2027-01-02
   clements-2002-evaluating-software-architectures:
     kind: book
     citation: 'Clements, P., Kazman, R. and Klein, M. *Evaluating Software Architectures: Methods and
@@ -2158,6 +2216,7 @@ sources:
       2010.'
     year: 2010
     title: 'Documenting Software Architectures: Views and Beyond'
+    reviewed: 2027-01-02
   clickhouse-clickhouse-documentation:
     kind: documentation
     citation: ClickHouse. *ClickHouse Documentation*. clickhouse.com.
@@ -2404,6 +2463,7 @@ sources:
     citation: Crispin, L. and Gregory, J. *Agile Testing*. Addison-Wesley, 2008.
     year: 2008
     title: Agile Testing
+    reviewed: 2027-01-02
   cronk-2022-strategic-privacy-design:
     kind: book
     citation: Cronk, R. J. *Strategic Privacy by Design*, 2nd ed. IAPP, 2022.
@@ -2429,6 +2489,7 @@ sources:
       sre.google.
     year: 2016
     title: Site Reliability Engineering
+    reviewed: 2027-01-01
   csa-security-guidance-5:
     kind: guideline
     citation: Cloud Security Alliance. *Security Guidance for Critical Areas of Focus in Cloud Computing,
@@ -2490,6 +2551,7 @@ sources:
     citation: Currie, A., Hsu, S. and Bergman, S. *Building Green Software*. O’Reilly, 2024.
     year: 2024
     title: Building Green Software
+    reviewed: 2026-11-17
   cvat-ai-cvat-documentation:
     kind: documentation
     citation: CVAT.ai. *CVAT Documentation*. docs.cvat.ai.
@@ -2556,6 +2618,7 @@ sources:
     citation: Dahlquist, J. and Knight, R. *Principles of Finance*. OpenStax, 2022.
     year: 2022
     title: Principles of Finance
+    reviewed: 2027-01-01
     status: superseded
     superseded_by: dahlquist-2026-principles-finance-2e
   dahlquist-2026-principles-finance-2e:
@@ -2721,6 +2784,7 @@ sources:
     citation: Davis, C. *Cloud Native Patterns*. Manning, 2019.
     year: 2019
     title: Cloud Native Patterns
+    reviewed: 2027-01-02
   dbt-labs-about-metricflow:
     kind: documentation
     citation: dbt Labs. "About MetricFlow". docs.getdbt.com.
@@ -2841,6 +2905,7 @@ sources:
     kind: documentation
     citation: Delta Lake project. *Delta Lake documentation*.
     title: Delta Lake documentation
+    reviewed: 2027-01-02
   delta-sharing-protocol:
     kind: standard
     citation: Delta Sharing protocol specification. delta.io.
@@ -3001,6 +3066,7 @@ sources:
     citation: Driessen, V. “A successful Git branching model.” nvie.com, 2010 (with a note of reflection
       added in 2020).
     year: 2020
+    reviewed: 2027-01-01
   dssc-data-spaces-blueprint:
     kind: guideline
     citation: Data Spaces Support Centre. *Data Spaces Blueprint*. Current version.
@@ -3365,6 +3431,7 @@ sources:
     year: 2026
     title: Digital Product Passport
     label: Digital Product Passport
+    reviewed: 2026-12-25
   eu-directive-2002-58:
     kind: law
     citation: European Union. *Directive 2002/58/EC — Privacy and electronic communications (ePrivacy
@@ -3832,6 +3899,7 @@ sources:
     citation: Fernando, C. *Solution Architecture Patterns for Enterprise*. Apress, 2023.
     year: 2023
     title: Solution Architecture Patterns for Enterprise
+    reviewed: 2026-12-19
   ferraiolo-2007-role-based-access:
     kind: book
     citation: Ferraiolo, D. F., Kuhn, D. R. and Chandramouli, R. *Role-Based Access Control*, 2nd ed.
@@ -4068,6 +4136,9 @@ sources:
     citation: 'Fowler, M. *Refactoring: Improving the Design of Existing Code*. Addison-Wesley, 1999.'
     year: 1999
     title: 'Refactoring: Improving the Design of Existing Code'
+    status: superseded
+    superseded_by: fowler-2018-refactoring
+    reviewed: 2027-01-01
   fowler-2002-patterns-enterprise-application:
     kind: book
     citation: Fowler, M. *Patterns of Enterprise Application Architecture*. Addison-Wesley, 2002.
@@ -4079,14 +4150,17 @@ sources:
     kind: web
     citation: Fowler, M. “Event Sourcing.” martinfowler.com, 2005.
     year: 2005
+    reviewed: 2027-01-01
   fowler-2009-technical-debt-quadrant:
     kind: web
     citation: Fowler, M. “Technical Debt Quadrant.” martinfowler.com, 2009.
     year: 2009
+    reviewed: 2027-01-01
   fowler-2011-cqrs:
     kind: web
     citation: Fowler, M. “CQRS.” martinfowler.com, 2011.
     year: 2011
+    reviewed: 2027-01-01
   fowler-2016-evolutionary-database-design:
     kind: article
     citation: Fowler, M. and Sadalage, P. "Evolutionary Database Design". martinfowler.com, 2016.
@@ -4098,6 +4172,7 @@ sources:
     kind: web
     citation: Fowler, M. “What do you mean by ‘Event-Driven’?” martinfowler.com, 2017.
     year: 2017
+    reviewed: 2027-01-02
   fowler-2018-refactoring:
     kind: book
     citation: Fowler, M. *Refactoring*, 2nd ed. Addison-Wesley, 2018.
@@ -4171,11 +4246,13 @@ sources:
       Object-Oriented Software*. Addison-Wesley, 1994.'
     year: 1994
     title: 'Design Patterns: Elements of Reusable Object-Oriented Software'
+    reviewed: 2027-01-02
   gandhi-2023-head-first-software:
     kind: book
     citation: Gandhi, R., Richards, M. and Ford, N. *Head First Software Architecture*. O’Reilly, 2024.
     year: 2024
     title: Head First Software Architecture
+    reviewed: 2027-01-01
   gao-2023-retrieval-augmented-generation:
     kind: article
     citation: 'Gao, Y. et al. "Retrieval-Augmented Generation for Large Language Models: A Survey". arXiv:2312.10997,
@@ -4306,6 +4383,7 @@ sources:
     kind: web
     citation: Google. *API Improvement Proposals (AIP)*. aip.dev.
     title: API Improvement Proposals (AIP)
+    reviewed: 2027-01-01
   google-cloud-2026-unit-economics-agentic:
     kind: report
     citation: Google Cloud. *The Unit Economics of Agentic AI*. 2026.
@@ -4485,6 +4563,7 @@ sources:
     year: 2026
     title: 'Google Cloud Well-Architected Framework'
     url: https://cloud.google.com/architecture/framework
+    reviewed: 2026-12-31
   google-cloud-well-architected-framework:
     kind: framework
     citation: 'Google Cloud. *Well-Architected Framework: AI and ML Perspective*. Google Cloud documentation.'
@@ -4516,6 +4595,7 @@ sources:
   google-sovereign-cloud-documentation:
     kind: documentation
     citation: Google Cloud. Documentation of sovereign cloud offerings.
+    reviewed: 2026-10-26
   google-tink-cryptographic-library:
     kind: web
     citation: Google. *Tink Cryptographic Library*. developers.google.com/tink.
@@ -4573,6 +4653,7 @@ sources:
   green-software-foundation-guidance:
     kind: documentation
     citation: Green Software Foundation. Guidance and patterns on software carbon intensity.
+    reviewed: 2027-01-02
   gregg-2020-systems-performance-enterprise:
     kind: book
     citation: 'Gregg, B. *Systems Performance: Enterprise and the Cloud*, 2nd ed. Addison-Wesley, 2020.'
@@ -4602,6 +4683,7 @@ sources:
     citation: Grigorik, I. *High Performance Browser Networking*. O’Reilly, 2013.
     year: 2013
     title: High Performance Browser Networking
+    reviewed: 2026-12-23
   gs1-general-specifications:
     kind: standard
     citation: GS1. *GS1 General Specifications*. GS1.
@@ -4671,6 +4753,7 @@ sources:
     kind: web
     citation: Hammant, P. *Trunk Based Development*. trunkbaseddevelopment.com.
     title: Trunk Based Development
+    reviewed: 2027-01-01
   hammer-1990-reengineering-work-don:
     kind: article
     citation: 'Hammer, M. "Reengineering Work: Don''t Automate, Obliterate". *Harvard Business Review*,
@@ -4690,6 +4773,7 @@ sources:
     citation: Harmel-Law, A. *Facilitating Software Architecture*. O’Reilly, 2024.
     year: 2024
     title: Facilitating Software Architecture
+    reviewed: 2027-01-02
   hashicorp-vault-documentation:
     kind: documentation
     citation: HashiCorp. *Vault Documentation*. developer.hashicorp.com.
@@ -4719,6 +4803,7 @@ sources:
     citation: 'Helland, P. “Life beyond Distributed Transactions: an Apostate’s Opinion.” Conference on
       Innovative Data Systems Research (CIDR), 2007.'
     year: 2007
+    reviewed: 2026-12-27
   hellerstein-2007-architecture-database-system:
     kind: article
     citation: Hellerstein, J. M., Stonebraker, M. and Hamilton, J. "Architecture of a Database System".
@@ -4792,6 +4877,7 @@ sources:
     kind: web
     citation: Hodgson, P. “Feature Toggles (aka Feature Flags).” martinfowler.com, 2017.
     year: 2017
+    reviewed: 2027-01-02
   hogan-2021-knowledge-graphs:
     kind: article
     citation: Hogan, A. et al. "Knowledge Graphs". *ACM Computing Surveys*, 2021.
@@ -4987,6 +5073,7 @@ sources:
     kind: web
     citation: IANA. *Time Zone Database*. iana.org/time-zones.
     title: Time Zone Database
+    reviewed: 2027-01-02
   iansiti-2020-competing-age-ai:
     kind: book
     citation: Iansiti, M. and Lakhani, K. R. *Competing in the Age of AI*. Harvard Business Review Press,
@@ -5007,6 +5094,16 @@ sources:
     citation: Ibryam, B. and Huß, R. *Kubernetes Patterns*. O’Reilly, 2019.
     year: 2019
     title: Kubernetes Patterns
+    status: superseded
+    superseded_by: ibryam-2023-kubernetes-patterns
+    reviewed: 2026-12-26
+  ibryam-2023-kubernetes-patterns:
+    kind: book
+    citation: Ibryam, B. and Huß, R. *Kubernetes Patterns*, 2nd ed. O'Reilly Media, 2023.
+    year: 2023
+    title: Kubernetes Patterns
+    url: https://www.oreilly.com/library/view/kubernetes-patterns-2nd/9781098131678/
+    reviewed: 2026-12-26
   iceberg-rest-catalog-spec:
     kind: standard
     citation: Apache Software Foundation. *Apache Iceberg REST Catalog API Specification*. iceberg.apache.org.
@@ -5081,6 +5178,7 @@ sources:
     label: IEC 62264
     aliases:
     - ISA-95
+    reviewed: 2026-12-27
   iec-62443:
     kind: standard
     citation: International Electrotechnical Commission. *IEC 62443, Security for industrial automation
@@ -5128,6 +5226,7 @@ sources:
       of Defense*. 2020.'
     year: 2020
     title: 'The IIA''s Three Lines Model: An Update of the Three Lines of Defense'
+    reviewed: 2027-01-02
     status: superseded
     superseded_by: iia-2026-three-lines-model
   iia-2026-three-lines-model:
@@ -5205,6 +5304,7 @@ sources:
     citation: 'ISACA. *COBIT 2019 Framework: Governance and Management Objectives*. 2018.'
     year: 2018
     title: 'COBIT 2019 Framework: Governance and Management Objectives'
+    reviewed: 2027-01-02
     status: superseded
     superseded_by: isaca-2026-cobit-7-framework
   isaca-2018-cobit-2019-introduction:
@@ -5213,6 +5313,9 @@ sources:
     year: 2018
     title: 'COBIT 2019 Framework: Introduction and Methodology'
     label: 'COBIT 2019: Introduction and Methodology'
+    reviewed: 2027-01-02
+    status: superseded
+    superseded_by: isaca-2026-cobit-7-framework
   isaca-2024-artificial-intelligence-audit:
     kind: web
     citation: ISACA. *Artificial Intelligence Audit Toolkit*. 2024.
@@ -6012,6 +6115,7 @@ sources:
     kind: web
     citation: Jackson, C. “Micro Frontends.” martinfowler.com, 2019.
     year: 2019
+    reviewed: 2027-01-01
   jacobson-2012-apis-strategy:
     kind: book
     citation: 'Jacobson, D., Brail, G. and Woods, D. *APIs: A Strategy Guide*. O’Reilly, 2012.'
@@ -6125,6 +6229,7 @@ sources:
     citation: Joshi, U. *Patterns of Distributed Systems*. Addison-Wesley, 2023.
     year: 2023
     title: Patterns of Distributed Systems
+    reviewed: 2027-01-01
   json-schema-2020-json-schema-media:
     kind: book
     citation: 'JSON Schema. *JSON Schema: A Media Type for Describing JSON Documents*, Draft 2020-12.'
@@ -6151,6 +6256,7 @@ sources:
     year: 2025
     title: 'Architecture for Flow: Adaptive Systems with Domain-Driven Design, Wardley Mapping, and Team
       Topologies'
+    reviewed: 2026-12-24
   kaplan-1996-balanced-scorecard-translating:
     kind: book
     citation: 'Kaplan, R. S. and Norton, D. P. *The Balanced Scorecard: Translating Strategy into Action*.
@@ -6219,6 +6325,7 @@ sources:
     year: 1994
     title: Proceedings of the 16th International Conference on Software Engineering (ICSE)
     label: SAAM
+    reviewed: 2027-01-02
   kazman-2000-atam:
     kind: report
     citation: 'Kazman, R., Klein, M. and Clements, P. *ATAM: Method for Architecture Evaluation*. Technical
@@ -6228,6 +6335,7 @@ sources:
     label: ATAM
     aliases:
     - Architecture Tradeoff Analysis Method
+    reviewed: 2027-01-01
   kazman-2002-making-architecture-design:
     kind: web
     citation: 'Kazman, R., Asundi, J. and Klein, M. *Making Architecture Design Decisions: An Economic
@@ -6235,6 +6343,7 @@ sources:
       University, 2002.'
     year: 2002
     title: 'Making Architecture Design Decisions: An Economic Approach'
+    reviewed: 2026-12-20
   keeling-2017-design-it-programmer:
     kind: book
     citation: Keeling, M. *Design It! From Programmer to Software Architect*. Pragmatic Bookshelf, 2017.
@@ -6323,17 +6432,22 @@ sources:
       Resource Management*. Wiley, 2004.'
     year: 2004
     title: 'Pattern-Oriented Software Architecture, Volume 3: Patterns for Resource Management'
+    reviewed: 2026-12-18
   kleppmann-2017-designing-data-intensive:
     kind: book
     citation: Kleppmann, M. *Designing Data-Intensive Applications*. O’Reilly, 2017.
     year: 2017
     title: Designing Data-Intensive Applications
+    status: superseded
+    superseded_by: kleppmann-2026-designing-data-intensive
+    reviewed: 2027-01-01
   kleppmann-2019-local-first-software:
     kind: article
     citation: 'Kleppmann, M., Wiggins, A., van Hardenberg, P. and McGranaghan, M. "Local-First Software:
       You Own Your Data, in Spite of the Cloud". Onward! 2019.'
     year: 2019
     title: 'Local-First Software: You Own Your Data, in Spite of the Cloud'
+    reviewed: 2027-01-02
   kleppmann-2026-designing-data-intensive:
     kind: book
     citation: Kleppmann, M. and Riccomini, C. *Designing Data-Intensive Applications*, 2nd ed. O'Reilly
@@ -6465,6 +6579,7 @@ sources:
     kind: web
     citation: Kubernetes Documentation. *Multi-tenancy*. kubernetes.io/docs/concepts/security/multi-tenancy.
     title: Multi-tenancy
+    reviewed: 2027-01-02
   kubernetes-gateway-api:
     kind: web
     citation: 'Kubernetes SIG Network. *Gateway API*. Consulted December 2026.'
@@ -6559,6 +6674,7 @@ sources:
       of the ACM* 21(7), 1978.
     year: 1978
     title: Communications of the ACM
+    reviewed: 2027-01-01
   lamport-2001-paxos-made-simple:
     kind: article
     citation: Lamport, L. "Paxos Made Simple". *ACM SIGACT News*, 2001.
@@ -6623,6 +6739,7 @@ sources:
     citation: Lauret, A. *The Design of Web APIs*, 2nd ed. Manning, 2025.
     year: 2025
     title: The Design of Web APIs
+    reviewed: 2027-01-02
   lee-2004-trust-automation-designing:
     kind: article
     citation: 'Lee, J. D. and See, K. A. "Trust in Automation: Designing for Appropriate Reliance". *Human
@@ -6680,6 +6797,7 @@ sources:
     kind: web
     citation: Lewis, J. and Fowler, M. “Microservices.” martinfowler.com, 2014.
     year: 2014
+    reviewed: 2027-01-01
   lewis-2020-retrieval-augmented-generation:
     kind: article
     citation: Lewis, P. et al. "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks". *Advances
@@ -7044,10 +7162,12 @@ sources:
     citation: 'Vendors and projects, from their documentation: Archi, Ardoq, Avolution ABACUS, Bizzdesign
       Hopex, Bizzdesign Horizzon, Delos Cloud, IONOS, OrbusInfinity, OVHcloud, S3NS, SAP LeanIX, Scaleway, Sparx
       Systems Enterprise Architect, STACKIT, Structurizr, Visual Paradigm.'
+    reviewed: 2026-12-31
   market-front-end-frameworks-sw:
     kind: documentation
     citation: 'Front-end frameworks: Angular, Astro, Next.js, Nuxt, React, React Router, Solid and SolidStart,
       Svelte and SvelteKit, Vue.'
+    reviewed: 2027-01-01
   market-iac-state-documentation:
     kind: documentation
     citation: HashiCorp and OpenTofu project documentation on sensitive values and state, as labelled
@@ -7068,6 +7188,7 @@ sources:
       Kinesis Data Streams, Amazon MSK, Amazon SQS and SNS, Apache Kafka, Apache Pulsar, Azure Event Hubs,
       Azure Service Bus, Confluent Cloud, Google Cloud Managed Service for Apache Kafka, Google Cloud
       Pub/Sub, NATS and JetStream, RabbitMQ, Redpanda.'
+    reviewed: 2026-10-16
   market-model-application-libraries:
     kind: documentation
     citation: 'Libraries for applications with models, from their documentation: Haystack (deepset), LangChain
@@ -7118,6 +7239,7 @@ sources:
   market-specification-languages-sw:
     kind: documentation
     citation: 'Specification languages: Smithy, TypeSpec.'
+    reviewed: 2027-01-01
   market-ssd-vendors:
     kind: documentation
     citation: 'Vendors, from their product documentation: Anthropic (Claude Code), Black Duck, Checkmarx,
@@ -7128,6 +7250,7 @@ sources:
     kind: documentation
     citation: 'Tracking tools: Azure Boards, GitHub Issues and Projects, GitLab, Jira, Linear, OpenProject,
       Plane, Redmine, Taiga, YouTrack.'
+    reviewed: 2026-10-26
   market-vendors-sa:
     kind: documentation
     citation: 'Vendors, from their product documentation: Atlassian Bitbucket, Boomi, Cortex, Databricks,
@@ -7153,6 +7276,7 @@ sources:
     kind: documentation
     citation: 'Workflow engines: AWS Step Functions, Azure Durable Functions and the Durable Task framework,
       Cadence, Camunda, DBOS, Flowable, Google Cloud Workflows, Inngest, Restate, Temporal.'
+    reviewed: 2026-11-30
   marquez-project-marquez:
     kind: web
     citation: Marquez Project. *Marquez*. marquezproject.ai.
@@ -7174,18 +7298,23 @@ sources:
       first published 2002.'
     year: 2002
     title: 'Agile Software Development: Principles, Patterns, and Practices'
+    reviewed: 2027-01-01
   martin-2008-clean-code-handbook:
     kind: book
     citation: 'Martin, R. C. *Clean Code: A Handbook of Agile Software Craftsmanship*. Prentice Hall,
       2008.'
     year: 2008
     title: 'Clean Code: A Handbook of Agile Software Craftsmanship'
+    status: superseded
+    superseded_by: martin-2025-clean-code-handbook
+    reviewed: 2026-12-23
   martin-2011-clean-coder-code:
     kind: book
     citation: 'Martin, R. C. *The Clean Coder: A Code of Conduct for Professional Programmers*. Prentice
       Hall, 2011.'
     year: 2011
     title: 'The Clean Coder: A Code of Conduct for Professional Programmers'
+    reviewed: 2027-01-02
   martin-2013-value-stream-mapping:
     kind: book
     citation: Martin, K. and Osterling, M. *Value Stream Mapping*. McGraw-Hill, 2013.
@@ -7198,6 +7327,14 @@ sources:
     year: 2017
     title: Clean Architecture
     reviewed: 2027-01-01
+  martin-2025-clean-code-handbook:
+    kind: book
+    citation: 'Martin, R. C. *Clean Code: A Handbook of Agile Software Craftsmanship*, 2nd ed. Addison-Wesley,
+      2025.'
+    year: 2025
+    title: 'Clean Code: A Handbook of Agile Software Craftsmanship'
+    url: https://www.pearson.com/en-us/subject-catalog/p/clean-code-a-handbook-of-agile-software-craftsmanship-2nd-edition/P200000013239
+    reviewed: 2026-12-23
   martin-2026-crap-metric-coding-agents:
     kind: web
     citation: Martin, R. C. Short talk on the CRAP metric and coding agents. X, 24 April 2026. Transcript
@@ -7372,6 +7509,16 @@ sources:
     citation: Mezzalira, L. *Building Micro-Frontends*. O’Reilly, 2021.
     year: 2021
     title: Building Micro-Frontends
+    status: superseded
+    superseded_by: mezzalira-2025-building-micro-frontends
+    reviewed: 2026-12-29
+  mezzalira-2025-building-micro-frontends:
+    kind: book
+    citation: Mezzalira, L. *Building Micro-Frontends*, 2nd ed. O'Reilly Media, 2025.
+    year: 2025
+    title: Building Micro-Frontends
+    url: https://www.oreilly.com/library/view/building-micro-frontends-2nd/9781098170776/
+    reviewed: 2026-12-29
   microsoft-2026-agentic-retrieval-azure:
     kind: article
     citation: Microsoft. "Agentic retrieval in Azure AI Search". Microsoft Learn, 2026.
@@ -7423,6 +7570,7 @@ sources:
     kind: web
     citation: Microsoft. *Architect multitenant solutions on Azure*. learn.microsoft.com/azure/architecture/guide/multitenant/overview.
     title: Architect multitenant solutions on Azure
+    reviewed: 2026-12-02
   microsoft-azure-backup-documentation:
     kind: documentation
     citation: Microsoft. *Azure Backup Documentation*. learn.microsoft.com.
@@ -7502,6 +7650,7 @@ sources:
     kind: web
     citation: Microsoft. *Durable Functions Overview*. Microsoft Learn.
     title: Durable Functions Overview
+    reviewed: 2026-12-20
   microsoft-entity-framework-core:
     kind: documentation
     citation: 'Microsoft. *Entity Framework Core: Migrations Overview*. learn.microsoft.com.'
@@ -7573,10 +7722,12 @@ sources:
     kind: guideline
     citation: Microsoft. *Microsoft REST API Guidelines*. github.com/microsoft/api-guidelines.
     title: Microsoft REST API Guidelines
+    reviewed: 2026-11-04
   microsoft-noisy-neighbor-antipattern:
     kind: web
     citation: Microsoft. *Noisy Neighbor antipattern*. learn.microsoft.com/azure/architecture/antipatterns/noisy-neighbor/noisy-neighbor.
     title: Noisy Neighbor antipattern
+    reviewed: 2026-12-11
   microsoft-pgbouncer-azure-database:
     kind: documentation
     citation: Microsoft. *PgBouncer in Azure Database for PostgreSQL Flexible Server*. learn.microsoft.com.
@@ -7604,6 +7755,7 @@ sources:
   microsoft-sovereign-cloud:
     kind: documentation
     citation: Microsoft. Documentation of Microsoft Sovereign Cloud.
+    reviewed: 2026-12-26
   microsoft-threat-intelligence-2025-think-before-you:
     kind: article
     citation: 'Microsoft Threat Intelligence. "Think Before You Click(Fix): Analyzing the ClickFix Social
@@ -7656,6 +7808,7 @@ sources:
       Wiley, 2015.
     year: 2015
     title: Patterns, Principles, and Practices of Domain-Driven Design
+    reviewed: 2027-01-02
   milvus-milvus-documentation:
     kind: documentation
     citation: Milvus. *Milvus Documentation*. milvus.io/docs.
@@ -7756,6 +7909,16 @@ sources:
     citation: Molyneaux, I. *The Art of Application Performance Testing*. O’Reilly, 2009.
     year: 2009
     title: The Art of Application Performance Testing
+    status: superseded
+    superseded_by: molyneaux-2014-art-application-performance
+    reviewed: 2026-12-17
+  molyneaux-2014-art-application-performance:
+    kind: book
+    citation: Molyneaux, I. *The Art of Application Performance Testing*, 2nd ed. O'Reilly Media, 2014.
+    year: 2014
+    title: The Art of Application Performance Testing
+    url: https://www.oreilly.com/library/view/the-art-of/9781491900536/
+    reviewed: 2026-12-17
   mongodb-atlas-vector-search:
     kind: documentation
     citation: MongoDB. *Atlas Vector Search*. mongodb.com/docs.
@@ -7838,6 +8001,7 @@ sources:
     label: MQTT 5.0
     aliases:
     - MQTT
+    reviewed: 2027-01-01
   muniz-2015-security-operations-center:
     kind: book
     citation: 'Muniz, J., McIntyre, G. and AlFardan, N. *Security Operations Center: Building, Operating,
@@ -7910,6 +8074,9 @@ sources:
     citation: 'Narkhede, N., Shapira, G. and Palino, T. *Kafka: The Definitive Guide*. O’Reilly, 2017.'
     year: 2017
     title: 'Kafka: The Definitive Guide'
+    status: superseded
+    superseded_by: shapira-2021-kafka-definitive
+    reviewed: 2026-12-30
   nasr-2025-attacker-moves-second:
     kind: article
     citation: 'Nasr, M. et al. "The Attacker Moves Second: Stronger Adaptive Attacks Bypass Defenses Against
@@ -7925,6 +8092,17 @@ sources:
     label: NAF
     aliases:
     - NATO Architecture Framework
+    reviewed: 2026-12-31
+    status: superseded
+    superseded_by: nato-architecture-framework-4-1
+  nato-architecture-framework-4-1:
+    kind: framework
+    citation: NATO. *NATO Architecture Framework*, version 4.1 (document version 2026.03). NATO, 2026.
+    year: 2026
+    title: NATO Architecture Framework
+    label: NAF 4.1
+    url: https://www.nato.int/content/dam/nato/webready/documents/publications-and-reports/NATO-Architecture-Framework-v4-1-en.pdf
+    reviewed: 2026-12-31
   naur-1985-programming-as-theory:
     kind: article
     citation: Naur, P. "Programming as Theory Building". *Microprocessing and Microprogramming*, 1985.
@@ -7955,6 +8133,7 @@ sources:
     kind: web
     citation: 'Newman, S. “Pattern: Backends For Frontends.” samnewman.io, 2015.'
     year: 2015
+    reviewed: 2027-01-01
   newman-2019-monolith-microservices:
     kind: book
     citation: Newman, S. *Monolith to Microservices*. O'Reilly Media, 2019.
@@ -7993,6 +8172,16 @@ sources:
     citation: Nickoloff, J. *Docker in Action*. Manning, 2016.
     year: 2016
     title: Docker in Action
+    status: superseded
+    superseded_by: nickoloff-2019-docker-action
+    reviewed: 2027-01-01
+  nickoloff-2019-docker-action:
+    kind: book
+    citation: Nickoloff, J. and Kuenzli, S. *Docker in Action*, 2nd ed. Manning, 2019.
+    year: 2019
+    title: Docker in Action
+    url: https://www.manning.com/books/docker-in-action-second-edition
+    reviewed: 2027-01-01
   nielsen-1993-usability-engineering:
     kind: book
     citation: Nielsen, J. *Usability Engineering*. Morgan Kaufmann, 1993.
@@ -8141,6 +8330,7 @@ sources:
     label: NIST IR 8259 Rev. 1
     aliases:
     - NIST IR 8259
+    reviewed: 2026-12-15
   nist-ir-8374:
     kind: guideline
     citation: 'Barker, W. et al. *Ransomware Risk Management: A Cybersecurity Framework Profile*. NIST
@@ -8587,6 +8777,7 @@ sources:
     year: 2003
     title: Integrating the Architecture Tradeoff Analysis Method (ATAM) with the Cost Benefit Analysis
       Method (CBAM)
+    reviewed: 2027-01-02
   nowok-2016-synthpop-bespoke-creation:
     kind: article
     citation: 'Nowok, B., Raab, G. M. and Dibben, C. "synthpop: Bespoke Creation of Synthetic Data in
@@ -8821,6 +9012,7 @@ sources:
     citation: Object Management Group. *ARTS* retail standards.
     title: ARTS
     label: ARTS
+    reviewed: 2027-01-02
   omg-uaf:
     kind: framework
     citation: Object Management Group. *Unified Architecture Framework (UAF)*.
@@ -8828,6 +9020,7 @@ sources:
     label: UAF
     aliases:
     - Unified Architecture Framework
+    reviewed: 2027-01-02
   ong-2024-routellm-learning-route:
     kind: article
     citation: 'Ong, I. et al. "RouteLLM: Learning to Route LLMs with Preference Data". arXiv 2406.18665,
@@ -9018,6 +9211,7 @@ sources:
   opentelemetry-project:
     kind: web
     citation: OpenTelemetry project. opentelemetry.io.
+    reviewed: 2027-01-01
   opentelemetry-semantic-conventions-generative:
     kind: specification
     citation: OpenTelemetry. *Semantic Conventions for Generative AI Systems*. Cloud Native Computing Foundation,
@@ -9056,6 +9250,7 @@ sources:
     kind: framework
     citation: Oracle. *Well-Architected Framework for Oracle Cloud Infrastructure*. docs.oracle.com/en/solutions/oci-best-practices.
     title: Well-Architected Framework for Oracle Cloud Infrastructure
+    reviewed: 2026-12-31
   orc-spec:
     kind: standard
     citation: Apache Software Foundation. *Apache ORC Specification*. orc.apache.org.
@@ -9258,6 +9453,7 @@ sources:
     kind: documentation
     citation: Pact Foundation. *Pact documentation*. docs.pact.io.
     title: Pact documentation
+    reviewed: 2027-01-02
   page-1999-pagerank-citation-ranking:
     kind: article
     citation: 'Page, L. et al. "The PageRank Citation Ranking: Bringing Order to the Web". Stanford InfoLab,
@@ -9473,6 +9669,7 @@ sources:
     label: ITIL (Version 5)
     aliases:
     - ITIL 5
+    reviewed: 2027-01-02
   peoplecert-itil-4:
     kind: web
     citation: PeopleCert. *ITIL 4* and *ITIL (Version 5)*. peoplecert.org.
@@ -9613,6 +9810,9 @@ sources:
     title: The Standard for Project Management and A Guide to the Project Management Body of Knowledge
       (PMBOK Guide)
     label: PMBOK Guide, 7th edition
+    reviewed: 2027-01-02
+    status: superseded
+    superseded_by: pmi-2025-pmbok-guide-8
   pmi-2025-pmbok-guide-8:
     kind: guideline
     citation: Project Management Institute. *A Guide to the Project Management Body of Knowledge (PMBOK
@@ -9623,12 +9823,14 @@ sources:
     aliases:
     - PMBOK Guide, 8th edition
     - PMBOK
+    reviewed: 2027-01-02
   poltorak-2025-architectural-metapatterns-pattern:
     kind: book
     citation: 'Poltorak, D. *Architectural Metapatterns: The Pattern Language of Software Architecture*.
       Self-published, 2025.'
     year: 2025
     title: 'Architectural Metapatterns: The Pattern Language of Software Architecture'
+    reviewed: 2027-01-02
   polyzotis-2018-data-lifecycle-challenges:
     kind: article
     citation: 'Polyzotis, N., Roy, S., Whang, S. E. and Zinkevich, M. "Data Lifecycle Challenges in Production
@@ -9800,6 +10002,7 @@ sources:
     citation: Rajput, D. *Hands-On Microservices — Monitoring and Testing*. Packt, 2018.
     year: 2018
     title: Hands-On Microservices — Monitoring and Testing
+    reviewed: 2027-01-02
   ray-2024-policy-as-code:
     kind: book
     citation: 'Ray, J. *Policy as Code: Improving Cloud Native Security*. O''Reilly, 2024.'
@@ -10404,11 +10607,15 @@ sources:
     citation: Richards, M. *Microservices Antipatterns and Pitfalls*. O’Reilly, 2016.
     year: 2016
     title: Microservices Antipatterns and Pitfalls
+    reviewed: 2026-12-27
   richards-2020-fundamentals-software-architecture:
     kind: book
     citation: Richards, M. and Ford, N. *Fundamentals of Software Architecture*. O’Reilly, 2020.
     year: 2020
     title: Fundamentals of Software Architecture
+    status: superseded
+    superseded_by: richards-2025-fundamentals-software-architecture
+    reviewed: 2027-01-01
   richards-2025-fundamentals-software-architecture:
     kind: book
     citation: Richards, M. and Ford, N. *Fundamentals of Software Architecture*, 2nd ed. O'Reilly Media,
@@ -10435,6 +10642,7 @@ sources:
     citation: Riedesel, J. *Software Telemetry*. Manning, 2021.
     year: 2021
     title: Software Telemetry
+    reviewed: 2026-12-07
   risingwave-labs-risingwave-documentation:
     kind: documentation
     citation: RisingWave Labs. *RisingWave Documentation*. docs.risingwave.com.
@@ -10517,6 +10725,7 @@ sources:
     citation: Rozanski, N. and Woods, E. *Software Systems Architecture*, 2nd ed. Addison-Wesley, 2011.
     year: 2011
     title: Software Systems Architecture
+    reviewed: 2027-01-02
   rubrik-documentation:
     kind: documentation
     citation: Rubrik. *Documentation*. docs.rubrik.com.
@@ -10564,6 +10773,7 @@ sources:
     label: AI-Native SAFe
     aliases:
     - SAFe
+    reviewed: 2027-01-02
   sahoo-2024-systematic-survey-prompt:
     kind: article
     citation: 'Sahoo, P. et al. "A Systematic Survey of Prompt Engineering in Large Language Models: Techniques
@@ -10604,6 +10814,7 @@ sources:
     label: SAML 2.0
     aliases:
     - SAML
+    reviewed: 2027-01-01
   sarif-2-1-0:
     kind: standard
     citation: OASIS. *Static Analysis Results Interchange Format (SARIF) Version 2.1.0*. OASIS Standard,
@@ -10635,6 +10846,7 @@ sources:
     kind: framework
     citation: Scaled Agile, Inc. *SAFe — Scaled Agile Framework*. scaledagileframework.com.
     title: SAFe — Scaled Agile Framework
+    reviewed: 2027-01-01
   scalefree-datavault4dbt:
     kind: web
     citation: Scalefree. *datavault4dbt*. github.com/ScalefreeCOM/datavault4dbt.
@@ -10662,6 +10874,7 @@ sources:
       Volume 2: Patterns for Concurrent and Networked Objects*. Wiley, 2000.'
     year: 2000
     title: 'Pattern-Oriented Software Architecture, Volume 2: Patterns for Concurrent and Networked Objects'
+    reviewed: 2026-10-05
   schnepp-2017-incident-management-operations:
     kind: web
     citation: Schnepp, R., Vidal, R. and Hawley, C. *Incident Management for Operations*. O'Reilly, 2017.
@@ -10682,6 +10895,7 @@ sources:
     label: Scrum Guide
     aliases:
     - The Scrum Guide
+    reviewed: 2027-01-01
   scim-2-0:
     kind: standard
     citation: IETF. RFC 7643 and RFC 7644, *System for Cross-domain Identity Management (SCIM) 2.0*, 2015.
@@ -10691,6 +10905,7 @@ sources:
     aliases:
     - SCIM
     - RFC 7644
+    reviewed: 2027-01-02
   sculley-2015-hidden-technical-debt:
     kind: article
     citation: Sculley, D. et al. "Hidden Technical Debt in Machine Learning Systems". *Advances in Neural
@@ -10957,6 +11172,16 @@ sources:
     citation: Smart, J. F. *BDD in Action*. Manning, 2015.
     year: 2015
     title: BDD in Action
+    status: superseded
+    superseded_by: smart-2023-bdd-action
+    reviewed: 2026-12-29
+  smart-2023-bdd-action:
+    kind: book
+    citation: Smart, J. F. and Molak, J. *BDD in Action*, 2nd ed. Manning, 2023.
+    year: 2023
+    title: BDD in Action
+    url: https://www.manning.com/books/bdd-in-action-second-edition
+    reviewed: 2026-12-29
   snia-dictionary:
     kind: documentation
     citation: SNIA. *SNIA Dictionary*. Storage Networking Industry Association.
@@ -11119,10 +11344,12 @@ sources:
       2023.
     year: 2023
     title: arc42 by Example
+    reviewed: 2026-12-20
   starke-arc42-architecture-documentation:
     kind: web
     citation: Starke, G. and Hruschka, P. *arc42 Architecture Documentation Template*. arc42.org.
     title: arc42 Architecture Documentation Template
+    reviewed: 2027-01-02
   starrocks-starrocks-documentation:
     kind: documentation
     citation: StarRocks. *StarRocks Documentation*. docs.starrocks.io.
@@ -11363,6 +11590,7 @@ sources:
     kind: web
     citation: 'Temporal Technologies. *Temporal Documentation: Workflows and Activities*. docs.temporal.io.'
     title: 'Temporal Documentation: Workflows and Activities'
+    reviewed: 2027-01-02
   thakur-2021-beir-heterogeneous-benchmark:
     kind: article
     citation: 'Thakur, N. et al. "BEIR: A Heterogeneous Benchmark for Zero-shot Evaluation of Information
@@ -11518,12 +11746,14 @@ sources:
     aliases:
     - TOGAF
     - TOGAF Standard, 10th Edition
+    reviewed: 2027-01-01
   togaf-10-series-guides:
     kind: framework
     citation: 'The Open Group. *The TOGAF Standard, 10th Edition: Series Guides*. The Open Group, 2025.'
     year: 2025
     title: 'The TOGAF Standard, 10th Edition: Series Guides'
     label: TOGAF Series Guides
+    reviewed: 2027-01-01
   togaf-guide-risk-security:
     kind: guideline
     citation: 'The Open Group. *TOGAF Series Guide: Integrating Risk and Security within a TOGAF Enterprise
@@ -11580,6 +11810,7 @@ sources:
       Strategy, and Structure*. Manning, 2024.'
     year: 2024
     title: 'Architecture Modernization: Socio-Technical Alignment of Software, Strategy, and Structure'
+    reviewed: 2027-01-02
   turnbull-2016-relevant-search:
     kind: book
     citation: Turnbull, D. and Berryman, J. *Relevant Search*. Manning, 2016.
@@ -11624,6 +11855,7 @@ sources:
     kind: web
     citation: Unicode Consortium. *Unicode Common Locale Data Repository (CLDR)*. cldr.unicode.org.
     title: Unicode Common Locale Data Repository (CLDR)
+    reviewed: 2027-01-01
   union-ai-pandera-documentation:
     kind: documentation
     citation: Union.ai. *Pandera Documentation*. pandera.readthedocs.io.
@@ -11687,12 +11919,14 @@ sources:
       Manning, 2019.'
     year: 2019
     title: 'Dependency Injection: Principles, Practices, and Patterns'
+    reviewed: 2026-12-30
   van-kelle-2024-collaborative-software-design:
     kind: book
     citation: 'van Kelle, E., Verschatse, G. and Baas-Schwegler, K. *Collaborative Software Design: How
       to Facilitate Domain Modeling Decisions*. Manning, 2024.'
     year: 2024
     title: 'Collaborative Software Design: How to Facilitate Domain Modeling Decisions'
+    reviewed: 2027-01-02
   vassilev-2025-adversarial-machine-learning:
     kind: report
     label: NIST AI 100-2
@@ -11763,6 +11997,7 @@ sources:
     citation: Vernon, V. *Domain-Driven Design Distilled*. Addison-Wesley, 2016.
     year: 2016
     title: Domain-Driven Design Distilled
+    reviewed: 2027-01-02
   vespa-vespa-documentation:
     kind: documentation
     citation: Vespa. *Vespa Documentation*. docs.vespa.ai.
@@ -11788,6 +12023,7 @@ sources:
     kind: web
     citation: Vocke, H. “The Practical Test Pyramid.” martinfowler.com, 2018.
     year: 2018
+    reviewed: 2027-01-02
   von-arx-2025-recent-frontier-models:
     kind: article
     citation: Von Arx, S., Chan, L. and Barnes, B. "Recent Frontier Models Are Reward Hacking". METR,
@@ -11947,6 +12183,7 @@ sources:
     citation: WebAssembly Community Group. "Wasm 3.0 Completed". webassembly.org, 17 September 2025.
     year: 2025
     title: Wasm 3.0 Completed
+    reviewed: 2027-01-01
   webauthn-ctap:
     kind: standard
     citation: FIDO Alliance and W3C. *Web Authentication (WebAuthn)* and *Client to Authenticator Protocol
@@ -11987,10 +12224,12 @@ sources:
       13(Suppl II), 2004, pp. ii22–ii27.
     year: 2004
     title: Quality and Safety in Health Care
+    reviewed: 2027-01-02
   whatwg-html-living-standard:
     kind: framework
     citation: WHATWG. *HTML Living Standard*, “Server-sent events.” html.spec.whatwg.org.
     title: HTML Living Standard
+    reviewed: 2027-01-01
   wheeler-sqitch:
     kind: web
     citation: Wheeler, D. E. *Sqitch*. sqitch.org.
@@ -12063,6 +12302,7 @@ sources:
     citation: Wlaschin, S. *Domain Modeling Made Functional*. Pragmatic Bookshelf, 2018.
     year: 2018
     title: Domain Modeling Made Functional
+    reviewed: 2026-12-18
   wmlcg-2026-webmcp:
     kind: specification
     citation: Web Machine Learning Community Group. *WebMCP*. Draft Community Group Report, December 2026.
@@ -12221,16 +12461,19 @@ sources:
     kind: web
     citation: Young, G. *Versioning in an Event Sourced System*. Leanpub.
     title: Versioning in an Event Sourced System
+    reviewed: 2027-01-02
   zachman-1987-framework-information-systems:
     kind: article
     citation: Zachman, J. A. “A Framework for Information Systems Architecture.” *IBM Systems Journal*
       26(3), 1987, pp. 276–292.
     year: 1987
     title: IBM Systems Journal
+    reviewed: 2027-01-02
   zachman-zachman-framework-enterprise:
     kind: framework
     citation: Zachman, J. A. *The Zachman Framework for Enterprise Architecture*. Zachman International.
     title: The Zachman Framework for Enterprise Architecture
+    reviewed: 2027-01-02
   zaharia-2012-resilient-distributed-datasets:
     kind: article
     citation: 'Zaharia, M. et al. "Resilient Distributed Datasets: A Fault-Tolerant Abstraction for In-Memory
