@@ -98,6 +98,7 @@ sources:
     label: Model Context Protocol
     aliases:
     - MCP specification
+    reviewed: 2027-01-02
   agentic-ai-foundation-agents-md:
     kind: specification
     citation: Agentic AI Foundation. *AGENTS.md*, open format. agents.md.
@@ -664,6 +665,7 @@ sources:
     label: Generally Accepted Recordkeeping Principles
     aliases:
     - GARP
+    reviewed: 2027-01-02
   armbrust-2015-spark-sql-relational:
     kind: article
     citation: 'Armbrust, M. et al. "Spark SQL: Relational Data Processing in Spark". *Proceedings of ACM
@@ -1385,6 +1387,7 @@ sources:
     citation: 'Cattell, R. G. G. et al. *The Object Data Standard: ODMG 3.0*. Morgan Kaufmann, 2000.'
     year: 2000
     title: 'The Object Data Standard: ODMG 3.0'
+    reviewed: 2027-01-02
   cavoukian-2009-privacy-by-design:
     kind: framework
     citation: 'Cavoukian, A. *Privacy by Design: The 7 Foundational Principles*. Information and Privacy
@@ -1394,6 +1397,7 @@ sources:
     label: Privacy by Design
     aliases:
     - 7 Foundational Principles
+    reviewed: 2027-01-02
   ccc-2022-technical-analysis-confidential-computing:
     kind: article
     citation: Confidential Computing Consortium. *A Technical Analysis of Confidential Computing*. Linux
@@ -2467,6 +2471,9 @@ sources:
     aliases:
     - Eclipse Dataspace Protocol
     - Dataspace Protocol
+    url: https://projects.eclipse.org/projects/technology.dataspace-protocol-base
+    notes: "The Eclipse Dataspace Working Group is taking the protocol toward ISO/IEC standardisation."
+    reviewed: 2027-01-02
   ecma-424:
     kind: standard
     citation: 'Ecma International. *ECMA-424: CycloneDX Bill of Materials Specification*. 1st edition,
@@ -2508,12 +2515,14 @@ sources:
     label: EDPB Opinion 28/2024
     aliases:
     - Opinion 28/2024
+    reviewed: 2027-01-02
   edpb-guidelines-01-2022:
     kind: guideline
     citation: European Data Protection Board. *Guidelines 01/2022 on data subject rights — Right of access*.
       EDPB, 2023.
     year: 2023
     title: Guidelines 01/2022 on data subject rights — Right of access
+    reviewed: 2027-01-02
   edpb-guidelines-01-2024:
     kind: guideline
     citation: European Data Protection Board. *Guidelines 1/2024 on processing of personal data based
@@ -2534,12 +2543,14 @@ sources:
       media platform interfaces*, version 2.0. 2023.
     year: 2023
     title: Guidelines 03/2022 on deceptive design patterns in social media platform interfaces
+    reviewed: 2027-01-02
   edpb-guidelines-05-2021:
     kind: guideline
     citation: European Data Protection Board. *Guidelines 05/2021 on the interplay between Article 3 and
       Chapter V of the GDPR*, version 2.0. 2023.
     year: 2023
     title: Guidelines 05/2021 on the interplay between Article 3 and Chapter V of the GDPR
+    reviewed: 2027-01-02
   edpb-guidelines-9-2022:
     kind: guideline
     citation: European Data Protection Board. *Guidelines 9/2022 on personal data breach notification
@@ -2547,12 +2558,14 @@ sources:
     year: 2023
     title: Guidelines 9/2022 on personal data breach notification under GDPR
     label: EDPB Guidelines 9/2022
+    reviewed: 2027-01-02
   edpb-recommendations-01-2020:
     kind: guideline
     citation: European Data Protection Board. *Recommendations 01/2020 on measures that supplement transfer
       tools*, version 2.0. 2021.
     year: 2021
     title: Recommendations 01/2020 on measures that supplement transfer tools
+    reviewed: 2027-01-02
   edrm:
     kind: framework
     citation: EDRM. *Electronic Discovery Reference Model (EDRM 2.0)*. EDRM, September 2026.
@@ -3822,6 +3835,9 @@ sources:
     citation: GS1. *GS1 General Specifications*. GS1.
     title: GS1 General Specifications
     label: GS1 General Specifications
+    url: https://ref.gs1.org/standards/genspecs/
+    notes: "Released yearly; Release 26 is the 2026 edition."
+    reviewed: 2027-01-02
   gtig-2026-gtig-ai-threat:
     kind: article
     citation: 'Google Threat Intelligence Group. "GTIG AI Threat Tracker: Agentic Threat Activity Crosses
@@ -4169,6 +4185,7 @@ sources:
     label: Age Appropriate Design Code
     aliases:
     - Children's Code
+    reviewed: 2027-01-02
   ico-anonymisation-guidance:
     kind: guideline
     citation: Information Commissioner's Office. *Anonymisation, pseudonymisation and privacy enhancing
@@ -4891,6 +4908,7 @@ sources:
     label: ISO/IEC 5259 series
     year: 2025
     title: Artificial intelligence — Data quality for analytics and machine learning (ML)
+    reviewed: 2027-01-02
   iso-iec-5338:
     kind: standard
     citation: ISO/IEC 5338:2023. *Information technology — Artificial intelligence — AI system life cycle
@@ -6535,6 +6553,7 @@ sources:
     year: 2011
     title: 'MoReq2010: Modular Requirements for Records Systems'
     label: MoReq2010
+    reviewed: 2027-01-02
   morris-2023-text-embeddings-reveal:
     kind: article
     citation: Morris, J. X. et al. "Text Embeddings Reveal (Almost) As Much As Text". *EMNLP*, 2023.
@@ -7091,6 +7110,7 @@ sources:
     year: 2010
     title: 'NIST SP 800-34 Rev. 1: Contingency Planning Guide for Federal Information Systems'
     url: https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final
+    reviewed: 2027-01-02
   nist-sp-800-38d:
     kind: standard
     citation: 'Dworkin, M. *Recommendation for Block Cipher Modes of Operation: Galois/Counter Mode (GCM)
@@ -7383,6 +7403,7 @@ sources:
     title: Recommendation of the Council concerning Guidelines Governing the Protection of Privacy and
       Transborder Flows of Personal Data
     label: OECD Privacy Guidelines
+    reviewed: 2027-01-02
   ofac-2021-ransomware-advisory:
     kind: web
     citation: U.S. Department of the Treasury, Office of Foreign Assets Control. *Updated Advisory on
@@ -9176,6 +9197,7 @@ sources:
       format specification. Also standardized as eCH-0165.'
     title: 'SIARD: Software Independent Archiving of Relational Databases'
     label: SIARD
+    reviewed: 2027-01-02
   sifflet-documentation:
     kind: documentation
     citation: Sifflet. *Documentation*. docs.siffletdata.com.
@@ -10211,6 +10233,8 @@ sources:
     year: 2014
     title: Opinion 05/2014 on Anonymisation Techniques
     label: WP216
+    notes: "EDPB Guidelines 02/2026 on anonymisation (draft v1, public consultation from July 2026) will update this opinion."
+    reviewed: 2027-01-02
   wp29-wp248:
     kind: guideline
     citation: Article 29 Working Party. *Guidelines on Data Protection Impact Assessment*. WP248 rev.01,
@@ -10218,6 +10242,8 @@ sources:
     year: 2017
     title: Guidelines on Data Protection Impact Assessment
     label: WP248
+    notes: "EDPB adopted a common DPIA template in 2026 (April 2026 template and explainer); WP248 stays the criteria reference."
+    reviewed: 2027-01-02
   wp29-wp249:
     kind: guideline
     citation: Article 29 Data Protection Working Party. *Opinion 2/2017 on data processing at work* (WP
@@ -10225,6 +10251,7 @@ sources:
     year: 2017
     title: Opinion 2/2017 on data processing at work
     label: WP 249
+    reviewed: 2027-01-02
   wu-2023-autogen-enabling-next:
     kind: article
     citation: 'Wu, Q. et al. "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation".
