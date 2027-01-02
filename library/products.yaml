@@ -472,6 +472,7 @@ products:
     category: dns-dhcp-and-ip-address-management-suites
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   equinix:
     name: Equinix
     url: https://www.equinix.com/
@@ -781,42 +782,49 @@ products:
     category: global-colocation-and-interconnection
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   nutanix-ahv:
     name: Nutanix AHV
     url: https://www.nutanix.com/products/ahv
     category: commercial-virtualization-platforms
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   nvidia-data-center-gpus:
     name: NVIDIA data centre GPUs
     url: https://www.nvidia.com/en-us/data-center/
     category: accelerators-in-hyperscaler-clouds
     licence: proprietary hardware
     status: active
+    reviewed: 2027-01-02
   oci-fastconnect:
     name: Oracle Cloud Infrastructure FastConnect
     url: https://www.oracle.com/cloud/networking/fastconnect/
     category: provider-dedicated-interconnects
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   oci-landing-zones:
     name: OCI Landing Zones
     url: https://github.com/oci-landing-zones
     category: provider-landing-zone-services-and-accelerators
     licence: UPL-1.0
     status: active
+    reviewed: 2027-01-02
   omnissa-horizon:
     name: Omnissa Horizon
     url: https://www.omnissa.com/products/horizon-8/
     category: virtual-desktop-platforms
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   omnissa-workspace-one:
     name: Omnissa Workspace ONE
     url: https://www.omnissa.com/products/workspace-one-uem/
     category: endpoint-management
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   open-policy-agent:
     name: Open Policy Agent
     url: https://www.openpolicyagent.org/
@@ -830,18 +838,21 @@ products:
     category: open-source-cellular-cores
     licence: AGPL-3.0
     status: active
+    reviewed: 2027-01-02
   openshift-virtualization:
     name: Red Hat OpenShift Virtualization
     url: https://www.redhat.com/en/technologies/cloud-computing/openshift/virtualization
     category: virtual-machines-on-kubernetes
     licence: proprietary subscription
     status: active
+    reviewed: 2027-01-02
   openstack:
     name: OpenStack
     url: https://www.openstack.org/
     category: open-source-virtualization
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-02
   oracle-cloud-at-customer:
     name: 'Oracle Cloud@Customer'
     url: https://www.oracle.com/cloud/cloud-at-customer/
@@ -1342,6 +1353,7 @@ products:
     category: edge-inference
     licence: 'proprietary SDK; open-source parts Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   onnx-runtime:
     name: 'ONNX Runtime'
     url: https://onnxruntime.ai/
@@ -1602,6 +1614,7 @@ products:
     category: service-mesh
     licence: 'Apache-2.0; stable releases from Buoyant are commercial'
     status: active
+    reviewed: 2027-01-02
   calico:
     name: 'Calico'
     url: https://docs.tigera.io/calico/latest/about/
@@ -2032,6 +2045,7 @@ products:
     category: cloud-command-lines
     licence: 'UPL-1.0 or Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   aws-systems-manager-session-manager:
     name: 'AWS Systems Manager Session Manager'
     url: https://docs.aws.amazon.com/systems-manager/latest/userguide/session-manager.html
@@ -2647,6 +2661,7 @@ products:
     - Codex CLI
     - Codex cloud
     - Codex
+    reviewed: 2027-01-02
   gemini-cli:
     name: 'Gemini CLI'
     url: https://github.com/google-gemini/gemini-cli
@@ -2681,6 +2696,7 @@ products:
     category: accelerator-operators
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   kueue:
     name: 'Kueue'
     url: https://kueue.sigs.k8s.io/
