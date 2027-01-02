@@ -581,6 +581,7 @@ products:
     category: accelerators-in-hyperscaler-clouds
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   google-cross-cloud-interconnect:
     name: Google Cross-Cloud Interconnect
     url: https://cloud.google.com/network-connectivity/docs/interconnect/concepts/cci-overview
@@ -593,6 +594,7 @@ products:
     category: provider-stacks-on-premises
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   hpe-aruba-central:
     name: HPE Aruba Networking Central
     url: https://www.hpe.com/us/en/aruba-central.html
@@ -1004,6 +1006,7 @@ products:
     category: serverless-containers
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   knative:
     name: 'Knative'
     url: https://knative.dev/
@@ -1128,6 +1131,7 @@ products:
     category: managed-kubernetes
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   oracle-kubernetes-engine:
     name: 'Oracle Kubernetes Engine'
     url: https://www.oracle.com/cloud/cloud-native/kubernetes-engine/
@@ -1705,6 +1709,7 @@ products:
     category: observability
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   grafana-cloud:
     name: 'Grafana Cloud'
     url: https://grafana.com/products/cloud/
@@ -1807,6 +1812,7 @@ products:
     category: secrets
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   crossplane:
     name: 'Crossplane'
     url: https://www.crossplane.io/
