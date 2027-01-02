@@ -3672,8 +3672,10 @@ sources:
     title: Dataform Documentation
   google-cloud-dataproc-documentation:
     kind: documentation
-    citation: Google Cloud. *Dataproc Documentation*. cloud.google.com.
-    title: Dataproc Documentation
+    citation: 'Google Cloud. *Managed Service for Apache Spark Documentation* (formerly Dataproc). docs.cloud.google.com.'
+    title: Managed Service for Apache Spark Documentation
+    url: https://docs.cloud.google.com/managed-spark/docs
+    reviewed: 2027-01-02
   google-cloud-datastream-documentation:
     kind: documentation
     citation: Google Cloud. *Datastream Documentation*. cloud.google.com.
@@ -6351,6 +6353,7 @@ sources:
     kind: documentation
     citation: Microsoft. "Indexers in Azure AI Search". learn.microsoft.com.
     title: Indexers in Azure AI Search
+    notes: "Azure AI Search documentation is titled Foundry IQ (Azure AI Search) in 2026."
   microsoft-microsoft-cybersecurity-reference:
     kind: documentation
     citation: Microsoft. *Microsoft Cybersecurity Reference Architectures*; *Microsoft cloud security
@@ -6431,6 +6434,7 @@ sources:
     kind: documentation
     citation: Microsoft. *Vector Search in Azure AI Search*. learn.microsoft.com.
     title: Vector Search in Azure AI Search
+    notes: "Azure AI Search documentation is titled Foundry IQ (Azure AI Search) in 2026."
   miller-2024-adding-error-bars:
     kind: article
     citation: 'Miller, E. "Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations".
@@ -6546,6 +6550,7 @@ sources:
     kind: documentation
     citation: Monte Carlo. *Documentation*. docs.getmontecarlo.com.
     title: Documentation
+    notes: "Vendor site moved to montecarlo.ai in 2026; documentation domain not confirmed."
   moreq2010:
     kind: standard
     citation: 'DLM Forum. *MoReq2010: Modular Requirements for Records Systems*. DLM Forum Foundation,
@@ -9596,6 +9601,8 @@ sources:
     kind: documentation
     citation: Tecton. *Documentation*. docs.tecton.ai.
     title: Documentation
+    notes: "Databricks acquired Tecton (2025); check the documentation site at the next edition."
+    reviewed: 2027-01-02
   tempo-2026-machine-payments-protocol:
     kind: specification
     citation: Tempo and Stripe. *Machine Payments Protocol*. 2026.
@@ -9968,8 +9975,11 @@ sources:
     title: Recent Frontier Models Are Reward Hacking
   voyage-ai-rerankers:
     kind: documentation
-    citation: Voyage AI. *Rerankers*. docs.voyageai.com.
+    citation: 'MongoDB. *Voyage AI Rerankers*. mongodb.com/docs/voyageai.'
     title: Rerankers
+    url: https://www.mongodb.com/docs/voyageai/models/rerankers/
+    notes: "Voyage AI documentation moved to the MongoDB documentation after the acquisition."
+    reviewed: 2027-01-02
   w3c-2021-trace-context:
     kind: standard
     citation: W3C. *Trace Context*. W3C Recommendation, 2021.
