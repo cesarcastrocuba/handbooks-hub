@@ -924,18 +924,21 @@ products:
     category: edge-platforms-from-vendors-and-providers
     licence: proprietary subscription
     status: active
+    reviewed: 2027-01-02
   red-hat-hardened-images:
     name: Red Hat Hardened Images
     url: https://www.redhat.com/en/blog/red-hat-hardened-images
     category: hardened-and-minimal-container-images
     licence: proprietary (Project Hummingbird)
     status: active
+    reviewed: 2027-01-02
   rhel:
     name: Red Hat Enterprise Linux
     url: https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux
     category: enterprise-linux-distributions
     licence: proprietary subscription
     status: active
+    reviewed: 2027-01-02
   s3ns:
     name: S3NS
     url: https://www.s3ns.io/
@@ -956,18 +959,21 @@ products:
     category: it-asset-and-discovery-suites
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   sles:
     name: SUSE Linux Enterprise Server
     url: https://www.suse.com/products/server/
     category: enterprise-linux-distributions
     licence: proprietary subscription
     status: active
+    reviewed: 2027-01-02
   sonic:
     name: SONiC
     url: https://sonicfoundation.dev/
     category: open-source-network-operating-systems
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-02
   stackit:
     name: STACKIT
     url: https://stackit.com/
@@ -981,42 +987,49 @@ products:
     category: edge-platforms-from-vendors-and-providers
     licence: proprietary subscription (open-source components)
     status: active
+    reviewed: 2027-01-02
   t-cloud-public:
     name: T Cloud Public
-    url: https://www.t-cloud.com/
+    url: https://geschaeftskunden.telekom.de/business/loesungen/digitalisierung/t-cloud
     category: regional-and-european-providers
     licence: 'proprietary service (verify name: formerly Open Telekom Cloud)'
     status: active
+    reviewed: 2027-01-02
   telehouse:
     name: Telehouse
     url: https://www.telehouse.net/
     category: european-colocation-operators
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   ubuntu:
     name: Ubuntu
     url: https://ubuntu.com/
     category: enterprise-linux-distributions
     licence: open source (support by subscription)
     status: active
+    reviewed: 2027-01-02
   velocloud-sd-wan:
     name: VeloCloud SD-WAN
     url: https://www.arista.com/en/products/velocloud-sd-wan
     category: sd-wan-platforms
     licence: proprietary (verify owner)
     status: active
+    reviewed: 2027-01-02
   vmware-vsphere:
     name: VMware vSphere
     url: https://www.vmware.com/products/cloud-infrastructure/vsphere
     category: commercial-virtualization-platforms
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   windows-365:
     name: Windows 365
     url: https://www.microsoft.com/windows-365
     category: desktop-as-a-service-from-cloud-providers
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   xcp-ng:
     name: XCP-ng
     url: https://xcp-ng.org/
@@ -1708,6 +1721,7 @@ products:
     status: active
     aliases:
     - Kasten
+    reviewed: 2027-01-02
   kubernetes-cluster-autoscaler:
     name: 'Cluster Autoscaler'
     url: https://github.com/kubernetes/autoscaler
@@ -2375,6 +2389,7 @@ products:
     category: infrastructure-code-run-controllers
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   containerd:
     name: 'containerd'
     url: https://containerd.io/
@@ -2514,6 +2529,7 @@ products:
     category: dns-servers
     licence: 'BSD-3-Clause'
     status: active
+    reviewed: 2027-01-02
   powerdns:
     name: 'PowerDNS'
     url: https://www.powerdns.com/
@@ -2548,12 +2564,14 @@ products:
     category: vpn
     licence: 'GPL-2.0'
     status: active
+    reviewed: 2027-01-02
   wireguard:
     name: 'WireGuard'
     url: https://www.wireguard.com/
     category: vpn
     licence: 'GPL-2.0'
     status: active
+    reviewed: 2027-01-02
   certbot:
     name: 'Certbot'
     url: https://certbot.eff.org/
@@ -2574,12 +2592,14 @@ products:
     category: packet-tools
     licence: 'BSD-3-Clause'
     status: active
+    reviewed: 2027-01-02
   wireshark:
     name: 'Wireshark'
     url: https://www.wireshark.org/
     category: packet-tools
     licence: 'GPL-2.0'
     status: active
+    reviewed: 2027-01-02
   mtr:
     name: 'mtr'
     url: https://github.com/traviscross/mtr
@@ -2620,6 +2640,7 @@ products:
     category: telemetry
     licence: 'MPL-2.0'
     status: active
+    reviewed: 2027-01-02
   grafana-loki:
     name: 'Grafana Loki'
     url: https://grafana.com/oss/loki/
