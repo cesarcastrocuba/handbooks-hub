@@ -2731,6 +2731,7 @@ terms:
     - security
     book_definitions:
       SSD: The image from which application images are built, providing operating system libraries and runtimes.
+    reviewed: 2027-01-02
   base-rate:
     term: Base rate
     definition: The share of dangerous cases among all cases, which determines how many alarms are justified.
@@ -11361,12 +11362,13 @@ terms:
     reviewed: 2027-01-01
   hypervisor:
     term: Hypervisor
-    definition: Software that runs virtual machines on physical servers and shares the hardware among them.
-    source: book:ECS:7.1.4
+    definition: Software that creates and runs virtual machines by sharing physical CPU, memory and devices among them.
+    source: book:INE:4.1.1
     areas:
     - cloud-infrastructure
     book_definitions:
       DIR: The software layer that runs virtual machines; its compromise exposes every machine on the host.
+    reviewed: 2027-01-02
   iac:
     term: IaC
     definition: 'Infrastructure as code: provisioning and configuration defined in reviewed, versioned files
@@ -12054,6 +12056,7 @@ terms:
     book_definitions:
       SSD: 'Defining infrastructure in declarative, version-controlled files applied
         by tools.'
+    reviewed: 2027-01-02
   infrastructure-engineering:
     term: 'Infrastructure engineering'
     definition: 'The discipline of building, running and changing compute, storage, networks and platforms through repeatable, tested methods.'
@@ -14809,6 +14812,7 @@ terms:
     - security
     book_definitions:
       SSD: A declaration of which pods may connect to which destinations in a cluster.
+    reviewed: 2027-01-02
   network-service:
     term: Network service
     definition: A function the network offers its users, such as site connectivity, cloud connectivity, internet access or remote access.
