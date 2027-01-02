@@ -598,23 +598,30 @@ products:
     status: active
     reviewed: 2027-01-02
   hpe-aruba-central:
-    name: HPE Aruba Networking Central
+    name: HPE Aruba Central
     url: https://www.hpe.com/us/en/aruba-central.html
     category: cloud-managed-network-platforms-offered-as-a-service
     licence: proprietary service
     status: active
+    aliases:
+    - HPE Aruba Networking Central
+    reviewed: 2027-01-02
   hpe-aruba-edgeconnect:
-    name: HPE Aruba Networking EdgeConnect
+    name: HPE Networking EdgeConnect
     url: https://www.hpe.com/us/en/aruba-edgeconnect-sd-wan.html
     category: sd-wan-platforms
     licence: proprietary
     status: active
+    aliases:
+    - HPE Aruba Networking EdgeConnect
+    reviewed: 2027-01-02
   infoblox:
     name: Infoblox
     url: https://www.infoblox.com/
     category: dns-dhcp-and-ip-address-management-suites
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   ionos-cloud:
     name: IONOS Cloud
     url: https://cloud.ionos.com/
@@ -630,6 +637,7 @@ products:
     category: european-colocation-operators
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   jamf-pro:
     name: Jamf Pro
     url: https://www.jamf.com/products/jamf-pro/
@@ -637,12 +645,14 @@ products:
     licence: proprietary service
     status: active
   juniper-mist:
-    name: Juniper Mist
+    name: HPE Mist
     url: https://www.juniper.net/us/en/products/mist-ai.html
     category: cloud-managed-network-platforms-offered-as-a-service
     licence: proprietary service
     status: active
-    reviewed: 2027-01-01
+    aliases:
+    - Juniper Mist
+    reviewed: 2027-01-02
   k0s:
     name: k0s
     url: https://k0sproject.io/
@@ -1415,6 +1425,7 @@ products:
     category: service-mesh
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   nginx-gateway-fabric:
     name: 'NGINX Gateway Fabric'
     url: https://docs.nginx.com/nginx-gateway-fabric/
@@ -1763,6 +1774,7 @@ products:
     category: cost-management
     licence: 'Apache-2.0 CLI; cloud service is commercial'
     status: active
+    reviewed: 2027-01-02
   aws-kms:
     name: AWS Key Management Service
     url: https://aws.amazon.com/kms/
@@ -2477,6 +2489,7 @@ products:
     category: network-diagnostics
     licence: 'BSD-3-Clause'
     status: active
+    reviewed: 2027-01-02
   zabbix:
     name: 'Zabbix'
     url: https://www.zabbix.com/
@@ -2515,6 +2528,7 @@ products:
     category: trace-stores
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   k8sgpt:
     name: 'K8sGPT'
     url: https://k8sgpt.ai/
