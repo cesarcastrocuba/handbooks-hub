@@ -115,7 +115,7 @@ or this table drift.
 | Quarto | 1.11.9 |
 | Runner | ubuntu-24.04 |
 | CoreForge | v0.27.0 |
-| HandbookForge | v0.54.0 |
+| HandbookForge | v0.54.2 |
 <!-- coreforge:stack:end -->
 
 ## Versions, links and tests
@@ -129,7 +129,7 @@ the Documentation check fails when they drift (`PLAT-DEC-008`).
 | Product | Version |
 | --- | --- |
 | CoreForge | v0.27.0 |
-| HandbookForge | v0.54.0 |
+| HandbookForge | v0.54.2 |
 <!-- coreforge:versions:end -->
 
 <!-- coreforge:links:begin -->
