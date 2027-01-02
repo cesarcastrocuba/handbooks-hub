@@ -994,9 +994,11 @@ sources:
     citation: Australian Signals Directorate, Cybersecurity and Infrastructure Security Agency, National
       Security Agency, Canadian Centre for Cyber Security, National Cyber Security Centre New Zealand
       and National Cyber Security Centre UK. *Careful Adoption of Agentic AI Services*. May 2026, updated
-      December 2026.
+      since.
     year: 2026
     title: Careful Adoption of Agentic AI Services
+    reviewed: 2027-01-02
+    url: https://www.cyber.gov.au/sites/default/files/2026-11/Careful%20adoption%20of%20agentic%20AI%20services.pdf
   automatedv-automatedv-documentation:
     kind: documentation
     citation: AutomateDV. *AutomateDV Documentation*. automate-dv.readthedocs.io.
@@ -2034,6 +2036,8 @@ sources:
       Form*. CISA, 2024.
     year: 2024
     title: Secure Software Development Attestation Form
+    reviewed: 2027-01-02
+    url: https://www.cisa.gov/secure-software-attestation-form
   cisa-ssvc:
     kind: guideline
     citation: Cybersecurity and Infrastructure Security Agency. *Stakeholder-Specific Vulnerability Categorization
@@ -2049,10 +2053,14 @@ sources:
     kind: web
     citation: Cybersecurity and Infrastructure Security Agency. *CISA Tabletop Exercise Packages*. Online.
     title: CISA Tabletop Exercise Packages
+    reviewed: 2027-01-02
+    url: https://www.cisa.gov/cisa-tabletop-exercises-packages
   cisa-vulnerability-disclosure-policy:
     kind: web
     citation: CISA. *Vulnerability Disclosure Policy Template*. CISA, current version.
     title: Vulnerability Disclosure Policy Template
+    reviewed: 2027-01-02
+    url: https://www.cisa.gov/vulnerability-disclosure-policy-template
   cisa-zero-trust-maturity-model-2:
     kind: framework
     citation: Cybersecurity and Infrastructure Security Agency. *Zero Trust Maturity Model*, Version 2.0,
@@ -2882,6 +2890,8 @@ sources:
     kind: web
     citation: disclose.io. *Vulnerability disclosure policy templates*. Current version.
     title: Vulnerability disclosure policy templates
+    reviewed: 2027-01-02
+    url: https://github.com/disclose/dioterms
   dissanayake-2026-looks-fine-me:
     kind: article
     citation: 'Dissanayake, D. et al. "Looks Fine to Me: Understanding Oversight in Agentic Interactions".
@@ -3254,10 +3264,14 @@ sources:
     label: EUVD
     aliases:
     - European Vulnerability Database
+    reviewed: 2027-01-02
+    url: https://www.enisa.europa.eu/topics/vulnerability-services
   enisa-threat-landscape:
     kind: report
     citation: European Union Agency for Cybersecurity (ENISA). *ENISA Threat Landscape*. Annual report.
     title: ENISA Threat Landscape
+    reviewed: 2027-01-02
+    url: https://www.enisa.europa.eu/sites/default/files/2026-09/ENISA%20Threat%20Landscape%202026_Final.pdf
   ericsson-1993-role-deliberate-practice:
     kind: article
     citation: Ericsson, K. A., Krampe, R. T. and Tesch-Römer, C. "The Role of Deliberate Practice in the
@@ -3758,6 +3772,8 @@ sources:
     citation: Federal Bureau of Investigation, Internet Crime Complaint Center. *Business Email Compromise*
       public service announcements and guidance. Online.
     title: Business Email Compromise
+    reviewed: 2027-01-02
+    url: https://www.ic3.gov/PSA/2024/PSA240911
   fbi-internet-crime-report:
     kind: web
     citation: Federal Bureau of Investigation. *Internet Crime Report*. Internet Crime Complaint Center,
@@ -6351,9 +6367,11 @@ sources:
     reviewed: 2027-01-01
   koi-security-2025:
     kind: web
-    citation: Koi Security. Report on the postmark-mcp package, September 2025, as published by Palo Alto
-      Networks, 25 September 2025.
+    citation: 'Dardikman, I. (Koi Security). "First Malicious MCP in the Wild: The Postmark Backdoor That''s
+      Stealing Your Emails". Palo Alto Networks blog, 25 September 2025.'
     year: 2025
+    reviewed: 2027-01-02
+    url: https://www.paloaltonetworks.com/blog/security-operations/postmark-mcp-npm-malicious-backdoor/
   kotter-1996-leading-change:
     kind: book
     citation: Kotter, J. P. *Leading Change*. Harvard Business School Press, 1996.
@@ -6607,6 +6625,8 @@ sources:
       SANS Institute, 2016.
     year: 2016
     title: The Who, What, Where, When, Why and How of Effective Threat Hunting
+    reviewed: 2027-01-02
+    url: https://www.sans.org/white-papers/who-what-where-when-why-how-effective-threat-hunting/
   lee-2024-delta-lake-definitive:
     kind: book
     citation: 'Lee, D., Wentling, T., Haines, S. and Babu, P. *Delta Lake: The Definitive Guide*. O''Reilly,
@@ -6710,6 +6730,8 @@ sources:
       14 July 2026.
     year: 2026
     title: AI Uncovers a 15-Year-Old Linux Kernel Root Vulnerability Hidden Since 2011
+    reviewed: 2027-01-02
+    url: https://linuxjournal.com/content/ai-uncovers-15-year-old-linux-kernel-root-vulnerability-hidden-2011
   linux-kvm:
     kind: web
     citation: 'KVM project. *Kernel Virtual Machine*, documentation. Consulted December 2026.'
@@ -6937,9 +6959,12 @@ sources:
     reviewed: 2027-01-02
   mandiant-2025-defending-vsphere-unc3944:
     kind: article
-    citation: Mandiant, Google Threat Intelligence Group. "Defending vSphere from UNC3944". 23 July 2025.
+    citation: 'Mandiant. "From Help Desk to Hypervisor: Defending Your VMware vSphere Estate from UNC3944".
+      Google Cloud blog, 23 July 2025.'
     year: 2025
-    title: Defending vSphere from UNC3944
+    title: 'From Help Desk to Hypervisor: Defending Your VMware vSphere Estate from UNC3944'
+    reviewed: 2027-01-02
+    url: https://cloud.google.com/blog/topics/threat-intelligence/defending-vsphere-from-unc3944/
   mandiant-2026-m-trends-2026:
     kind: web
     citation: Mandiant. *M-Trends 2026*. Google Cloud, 2026.
@@ -7374,6 +7399,8 @@ sources:
     citation: Microsoft. *Active Directory Forest Recovery Guide*. Online documentation (labelled example
       of vendor directory recovery guidance).
     title: Active Directory Forest Recovery Guide
+    reviewed: 2027-01-02
+    url: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/forest-recovery-guide/ad-forest-recovery-guide
   microsoft-apache-spark-microsoft:
     kind: documentation
     citation: Microsoft. *Apache Spark in Microsoft Fabric*. learn.microsoft.com.
@@ -7579,6 +7606,8 @@ sources:
       Attack Affecting Hundreds". 14 December 2026.
     year: 2026
     title: Agentic Offensive Framework Used in Software Supply Chain Attack Affecting Hundreds
+    reviewed: 2027-01-02
+    url: https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/
   microsoft-threat-intelligence-2026-behind-prompts-what:
     kind: article
     citation: 'Microsoft Threat Intelligence. "Behind the Prompts: What Agentic Attackers'' Own Conversations
@@ -7649,6 +7678,8 @@ sources:
     citation: MITRE. *ATT&CK Evaluations* methodology. Online.
     title: ATT&CK Evaluations
     label: MITRE ATT&CK Evaluations
+    reviewed: 2027-01-02
+    url: https://attackevals.mitre.org
   mitre-d3fend:
     kind: framework
     citation: 'MITRE. *D3FEND: A Knowledge Graph of Cybersecurity Countermeasures*. Current version.'
@@ -9169,6 +9200,8 @@ sources:
     kind: web
     citation: OWASP Foundation. *Source Code Analysis Tools*. OWASP, current edition.
     title: Source Code Analysis Tools
+    reviewed: 2027-01-02
+    url: https://owasp.org/www-community/Source_Code_Analysis_Tools
   owasp-top-10-2025:
     kind: guideline
     citation: OWASP Foundation. *OWASP Top 10:2025*. OWASP, 2025.
@@ -9369,6 +9402,8 @@ sources:
     kind: web
     citation: PCI Security Standards Council. *PCI Forensic Investigator (PFI) Program Guide*.
     title: PCI Forensic Investigator (PFI) Program Guide
+    reviewed: 2027-01-02
+    url: https://listings.pcisecuritystandards.org/documents/PFI_Program_Guide_v3.2r1.pdf
   pci-pts-poi:
     kind: standard
     citation: PCI Security Standards Council. *PIN Transaction Security (PTS) Point of Interaction (POI)
@@ -9519,12 +9554,16 @@ sources:
       21 October 2026.
     year: 2026
     title: Today's PHP Security Release and How We're Strengthening PHP Security
+    reviewed: 2027-01-02
+    url: https://thephp.foundation/blog/2026/10/21/todays-php-security-release-and-how-were-strengthening-php-security/
   php-group-2026-security-advisory-critical:
     kind: article
     citation: 'PHP Group. "Security Advisory: Critical Remote Code Execution Vulnerabilities, Update Now".
       php.net, 21 October 2026.'
     year: 2026
     title: 'Security Advisory: Critical Remote Code Execution Vulnerabilities, Update Now'
+    reviewed: 2027-01-02
+    url: https://www.php.net/archive/2026.php#2026-10-21-5
   pinecone-documentation:
     kind: documentation
     citation: Pinecone. *Documentation*. docs.pinecone.io.
@@ -9849,6 +9888,8 @@ sources:
     kind: documentation
     citation: Reproducible Builds project. *Reproducible Builds documentation*. Current version.
     title: Reproducible Builds documentation
+    reviewed: 2027-01-02
+    url: https://reproducible-builds.org/docs/
   republic-of-korea-2026-framework-act-development:
     kind: law
     citation: Republic of Korea. *Framework Act on the Development of Artificial Intelligence and the Creation
@@ -11150,6 +11191,8 @@ sources:
     kind: web
     citation: Straiker. Report on the Villager penetration testing framework. 11 September 2025.
     year: 2025
+    reviewed: 2027-01-02
+    url: https://www.straiker.ai/blog/cyberspike-villager-cobalt-strike-ai-native-successor
   strathern-1997-improving-ratings-audit:
     kind: article
     citation: 'Strathern, M. "''Improving Ratings'': Audit in the British University System". *European
@@ -11356,6 +11399,8 @@ sources:
       potential lapse". April 2025.
     year: 2025
     title: CISA extends CVE program contract with MITRE for 11 months amid alarm over potential lapse
+    reviewed: 2027-01-02
+    url: https://therecord.media/cisa-extends-cve-program-contract-with-mitre
   thomas-2019-pragmatic-programmer:
     kind: book
     citation: Thomas, D. and Hunt, A. *The Pragmatic Programmer*, 20th anniversary ed. Addison-Wesley,
@@ -11576,6 +11621,8 @@ sources:
       Threat". 23 June 2026.
     year: 2026
     title: OpenClaw's Skill Marketplace and the Emerging AI Supply Chain Threat
+    reviewed: 2027-01-02
+    url: https://unit42.paloaltonetworks.com/openclaw-ai-supply-chain-risk/
   unity-catalog-unity-catalog-documentation:
     kind: documentation
     citation: Unity Catalog. *Unity Catalog Documentation*. LF AI & Data Foundation.
@@ -11602,6 +11649,8 @@ sources:
     year: 2025
     title: Justice Department Announces Coordinated, Nationwide Actions to Combat North Korean Remote
       Information Technology Workers' Illicit Revenue Generation Schemes
+    reviewed: 2027-01-02
+    url: https://www.justice.gov/opa/pr/justice-department-announces-coordinated-nationwide-actions-combat-north-korean-remote
   usec-2024-sec-charges-two:
     kind: web
     url: https://www.sec.gov/newsroom/press-releases/2024-36
@@ -11711,6 +11760,8 @@ sources:
       8 April 2026.
     year: 2026
     title: AI-Led Remediation Crisis Prompts HackerOne to Pause Bug Bounties
+    reviewed: 2027-01-02
+    url: https://www.darkreading.com/application-security/ai-led-remediation-crisis-prompts-hackerone-pause-bug-bounties
   visa-2025-trusted-agent-protocol:
     kind: specification
     citation: Visa. *Trusted Agent Protocol*. 2025.
@@ -12091,6 +12142,8 @@ sources:
       8 June 2026.
     year: 2026
     title: Measuring LLMs' Impact on N-Day Exploits
+    reviewed: 2027-01-02
+    url: https://www.anthropic.com/research/n-days
   xu-2025-openrca-can-large:
     kind: article
     citation: 'Xu, J. et al. "OpenRCA: Can Large Language Models Locate the Root Cause of Software Failures?"
