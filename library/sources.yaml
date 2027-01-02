@@ -1756,6 +1756,8 @@ sources:
     kind: documentation
     citation: Chroma. *Chroma Documentation*. docs.trychroma.com.
     title: Chroma Documentation
+    url: https://docs.trychroma.com/
+    reviewed: 2027-01-02
   churilov-2026-range-shrinks-threat:
     kind: article
     citation: 'Churilov, A. "The Range Shrinks, the Threat Remains: Re-evaluating LLM Package Hallucinations
@@ -1994,6 +1996,8 @@ sources:
     kind: documentation
     citation: ClickHouse. *ClickHouse Documentation*. clickhouse.com.
     title: ClickHouse Documentation
+    url: https://clickhouse.com/docs
+    reviewed: 2027-01-02
   cline-2026-post-mortem-unauthorized:
     kind: article
     citation: 'Cline. "Post-Mortem: Unauthorized Cline CLI npm Publish". February 2026.'
@@ -2026,6 +2030,8 @@ sources:
     kind: documentation
     citation: Cloudera. *Cloudera Data Platform Documentation*. docs.cloudera.com.
     title: Cloudera Data Platform Documentation
+    url: https://docs.cloudera.com/
+    reviewed: 2027-01-02
   cloudevents-cloudevents-specification:
     kind: specification
     citation: CloudEvents. *CloudEvents Specification*, version 1.0. Cloud Native Computing Foundation.
@@ -2043,6 +2049,8 @@ sources:
     kind: documentation
     citation: Coalesce. *Coalesce Documentation*. docs.coalesce.io.
     title: Coalesce Documentation
+    url: https://docs.coalesce.io/docs
+    reviewed: 2027-01-02
   cockburn-2005-hexagonal-architecture:
     kind: article
     citation: Cockburn, A. "Hexagonal Architecture". 2005.
@@ -2065,10 +2073,14 @@ sources:
     kind: documentation
     citation: Cohere. *Rerank*. docs.cohere.com.
     title: Rerank
+    url: https://docs.cohere.com/docs/rerank-overview
+    reviewed: 2027-01-02
   cohesity-documentation:
     kind: documentation
     citation: Cohesity. *Documentation*. docs.cohesity.com.
     title: Documentation
+    url: https://docs.cohesity.com/
+    reviewed: 2027-01-02
   cohn-2009-succeeding-agile:
     kind: book
     citation: Cohn, M. *Succeeding with Agile*. Addison-Wesley, 2009.
@@ -2084,6 +2096,8 @@ sources:
     kind: documentation
     citation: Collibra. *Collibra Platform Documentation*. productresources.collibra.com.
     title: Collibra Platform Documentation
+    url: https://productresources.collibra.com/docs/collibra/latest/Content/Home.htm
+    reviewed: 2027-01-02
   collibra-data-classification:
     kind: web
     citation: Collibra. *Data Classification*. productresources.collibra.com.
@@ -2099,6 +2113,8 @@ sources:
     kind: documentation
     citation: Commvault. *Documentation*. documentation.commvault.com.
     title: Documentation
+    url: https://documentation.commvault.com/
+    reviewed: 2027-01-02
   composio-2026-best-ai-software:
     kind: article
     citation: Composio. "Best AI Software Factories in 2026". 20 November 2026.
@@ -2118,10 +2134,14 @@ sources:
     kind: documentation
     citation: Confluent. *Confluent Cloud Documentation*. docs.confluent.io.
     title: Confluent Cloud Documentation
+    url: https://docs.confluent.io/cloud/current/overview.html
+    reviewed: 2027-01-02
   confluent-schema-registry-documentation:
     kind: documentation
     citation: Confluent. *Schema Registry Documentation*. docs.confluent.io.
     title: Schema Registry Documentation
+    url: https://docs.confluent.io/platform/current/schema-registry/index.html
+    reviewed: 2027-01-02
   conventional-commits-conventional-commits-specification:
     kind: specification
     citation: Conventional Commits. *Conventional Commits Specification*, version 1.0.0.
@@ -2259,6 +2279,8 @@ sources:
     kind: documentation
     citation: Cube. *Cube Documentation*. cube.dev/docs.
     title: Cube Documentation
+    url: https://docs.cube.dev/
+    reviewed: 2027-01-02
   cui-2025-effects-generative-ai:
     kind: article
     citation: 'Cui, Z. K. et al. "The Effects of Generative AI on High-Skilled Work: Evidence from Three
@@ -2282,6 +2304,8 @@ sources:
     kind: documentation
     citation: CVAT.ai. *CVAT Documentation*. docs.cvat.ai.
     title: CVAT Documentation
+    url: https://docs.cvat.ai/docs
+    reviewed: 2027-01-02
   cve-cna-rules:
     kind: guideline
     citation: CVE Program. *CVE Numbering Authority (CNA) Operational Rules*. Current version.
@@ -2379,46 +2403,69 @@ sources:
     kind: documentation
     citation: Databricks. *Clone a Table*. docs.databricks.com.
     title: Clone a Table
+    url: https://docs.databricks.com/aws/en/tables/operations/clone
+    reviewed: 2027-01-02
   databricks-databricks-documentation:
     kind: documentation
     citation: Databricks. *Databricks Documentation*. docs.databricks.com.
     title: Databricks Documentation
+    url: https://docs.databricks.com/
+    reviewed: 2027-01-02
   databricks-databricks-sql:
     kind: documentation
     citation: Databricks. *Databricks SQL*. docs.databricks.com.
     title: Databricks SQL
+    url: https://docs.databricks.com/aws/en/sql
+    reviewed: 2027-01-02
   databricks-feature-engineering-serving:
     kind: documentation
     citation: Databricks. *Feature Engineering and Serving*. docs.databricks.com.
     title: Feature Engineering and Serving
+    url: https://docs.databricks.com/aws/en/machine-learning/feature-store/
+    reviewed: 2027-01-02
   databricks-lakeflow-spark-declarative:
     kind: documentation
     citation: Databricks. *Lakeflow Spark Declarative Pipelines*. docs.databricks.com.
     title: Lakeflow Spark Declarative Pipelines
+    url: https://docs.databricks.com/aws/en/ldp/
+    reviewed: 2027-01-02
   databricks-unity-catalog:
     kind: documentation
     citation: Databricks. *Unity Catalog*. docs.databricks.com.
     title: Unity Catalog
+    url: https://docs.databricks.com/aws/en/data-governance/unity-catalog/
+    reviewed: 2027-01-02
   databricks-unity-catalog-metric:
     kind: documentation
     citation: Databricks. *Unity Catalog Metric Views*. docs.databricks.com.
     title: Unity Catalog Metric Views
+    url: https://docs.databricks.com/aws/en/metric-views/
+    reviewed: 2027-01-02
   databricks-what-is-delta:
     kind: documentation
     citation: Databricks. *What is Delta Sharing?*. docs.databricks.com.
     title: What is Delta Sharing?
+    url: https://docs.databricks.com/aws/en/delta-sharing/
+    notes: "Delta Sharing is now OpenSharing (Databricks and the Linux Foundation, announced 10 June 2026); Databricks docs move to opensharing pages."
+    reviewed: 2027-01-02
   databricks-what-is-genie:
     kind: documentation
     citation: Databricks. *What is a Genie Space?*. docs.databricks.com.
     title: What is a Genie Space?
+    url: https://docs.databricks.com/aws/en/genie/
+    reviewed: 2027-01-02
   datacebo-synthetic-data-vault:
     kind: documentation
     citation: DataCebo. *Synthetic Data Vault Documentation*. docs.sdv.dev.
     title: Synthetic Data Vault Documentation
+    url: https://docs.sdv.dev/sdv
+    reviewed: 2027-01-02
   datadog-documentation:
     kind: documentation
     citation: Datadog. *Documentation*. docs.datadoghq.com.
     title: Documentation
+    url: https://docs.datadoghq.com/
+    reviewed: 2027-01-02
   datahub-project-datahub-documentation:
     kind: documentation
     citation: DataHub Project. *DataHub Documentation*. LF AI & Data Foundation.
@@ -2460,18 +2507,26 @@ sources:
     kind: documentation
     citation: dbt Labs. "About MetricFlow". docs.getdbt.com.
     title: About MetricFlow
+    url: https://docs.getdbt.com/docs/build/about-metricflow
+    reviewed: 2027-01-02
   dbt-labs-data-tests:
     kind: documentation
     citation: dbt Labs. *Data Tests*. docs.getdbt.com.
     title: Data Tests
+    url: https://docs.getdbt.com/docs/build/data-tests
+    reviewed: 2027-01-02
   dbt-labs-dbt-documentation:
     kind: documentation
     citation: dbt Labs. *dbt Documentation*. docs.getdbt.com.
     title: dbt Documentation
+    url: https://docs.getdbt.com/docs/introduction
+    reviewed: 2027-01-02
   dbt-labs-model-contracts:
     kind: documentation
     citation: dbt Labs. *Model Contracts*. docs.getdbt.com.
     title: Model Contracts
+    url: https://docs.getdbt.com/docs/mesh/govern/model-contracts
+    reviewed: 2027-01-02
   dcam-3:
     kind: framework
     citation: EDM Council. *Data Management Capability Assessment Model (DCAM)*, version 3. EDM Council.
@@ -2527,6 +2582,8 @@ sources:
     kind: documentation
     citation: deepset. *Haystack Documentation*. docs.haystack.deepset.ai.
     title: Haystack Documentation
+    url: https://docs.haystack.deepset.ai/docs/intro
+    reviewed: 2027-01-02
   dehghani-2019-how-move-beyond:
     kind: article
     citation: Dehghani, Z. "How to Move Beyond a Monolithic Data Lake to a Distributed Data Mesh". martinfowler.com,
@@ -2600,6 +2657,8 @@ sources:
     kind: documentation
     citation: Debezium project (Commonhaus Foundation). *Debezium Documentation*. debezium.io.
     title: Debezium Documentation
+    url: https://debezium.io/releases/3.4
+    reviewed: 2027-01-02
   dhar-2024-can-llms-generate:
     kind: article
     citation: Dhar, R., Vaidhyanathan, K. and Varma, V. "Can LLMs Generate Architectural Design Decisions?
@@ -2626,9 +2685,13 @@ sources:
     kind: documentation
     citation: dltHub. *dlt Documentation*. dlthub.com/docs.
     title: dlt Documentation
+    url: https://dlthub.com/docs
+    reviewed: 2027-01-02
   docling-project-documentation:
     kind: documentation
     citation: Docling project documentation. docling-project.github.io.
+    url: https://docling-project.github.io/docling/
+    reviewed: 2027-01-02
   documentation-aws-ai-services:
     kind: documentation
     citation: Amazon Web Services. Documentation of Amazon Bedrock, Amazon Bedrock AgentCore, Amazon Bedrock
@@ -2714,6 +2777,8 @@ sources:
     kind: documentation
     citation: Dynatrace. *Documentation*. docs.dynatrace.com.
     title: Documentation
+    url: https://docs.dynatrace.com/latest
+    reviewed: 2027-01-02
   ebpf-io:
     kind: web
     citation: 'eBPF Foundation. *What is eBPF?* Consulted December 2026.'
@@ -2846,10 +2911,14 @@ sources:
     kind: documentation
     citation: Elastic. *Ingest Pipelines and Connectors*. elastic.co/docs.
     title: Ingest Pipelines and Connectors
+    url: https://www.elastic.co/docs/manage-data/ingest/transform-enrich/ingest-pipelines
+    reviewed: 2027-01-02
   elastic-vector-search:
     kind: documentation
     citation: Elastic. *Vector Search*. elastic.co/docs.
     title: Vector Search
+    url: https://www.elastic.co/docs/solutions/search/vector
+    reviewed: 2027-01-02
   elish-2019-moral-crumple-zones:
     kind: article
     citation: 'Elish, M. C. "Moral Crumple Zones: Cautionary Tales in Human-Robot Interaction". *Engaging
@@ -3373,6 +3442,8 @@ sources:
     kind: documentation
     citation: Evidently AI. *Evidently Documentation*. docs.evidentlyai.com.
     title: Evidently Documentation
+    url: https://docs.evidentlyai.com/
+    reviewed: 2027-01-02
   explosion-spacy-documentation:
     kind: documentation
     citation: Explosion. *spaCy Documentation*. spacy.io.
@@ -3427,6 +3498,8 @@ sources:
   feast-documentation:
     kind: documentation
     citation: Feast documentation. docs.feast.dev.
+    url: https://docs.feast.dev/
+    reviewed: 2027-01-02
   feathers-2004-working-effectively-legacy:
     kind: book
     citation: Feathers, M. *Working Effectively with Legacy Code*. Prentice Hall, 2004.
@@ -3483,6 +3556,8 @@ sources:
     kind: documentation
     citation: Fiddler AI. *Documentation*. docs.fiddler.ai.
     title: Documentation
+    url: https://docs.fiddler.ai/
+    reviewed: 2027-01-02
   fido-alliance-2026-fido-alliance-develop:
     kind: article
     citation: FIDO Alliance. "FIDO Alliance to Develop Standards for Trusted AI Agent Interactions". 28
@@ -3599,10 +3674,15 @@ sources:
     kind: documentation
     citation: Fivetran. *Census Documentation*. docs.getcensus.com.
     title: Census Documentation
+    url: https://fivetran.com/docs/activations
+    notes: "Census documentation now lives under Fivetran Activations (fivetran.com/docs/activations)."
+    reviewed: 2027-01-02
   fivetran-fivetran-documentation:
     kind: documentation
     citation: Fivetran. *Fivetran Documentation*. fivetran.com/docs.
     title: Fivetran Documentation
+    url: https://fivetran.com/docs/getting-started
+    reviewed: 2027-01-02
   flanders-2025-mastering-opentelemetry-observability:
     kind: book
     citation: Flanders, S. *Mastering OpenTelemetry and Observability*. Wiley, 2025.
@@ -3892,6 +3972,8 @@ sources:
     kind: documentation
     citation: GitHub. *GitHub Copilot Documentation*. docs.github.com.
     title: GitHub Copilot Documentation
+    url: https://docs.github.com/en/copilot
+    reviewed: 2027-01-02
   gloaguen-2026-evaluating-agents-md:
     kind: article
     citation: 'Gloaguen, T. et al. "Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for
@@ -3911,6 +3993,8 @@ sources:
     kind: documentation
     citation: Google Cloud. *About Feature Store on Gemini Enterprise Agent Platform*. docs.cloud.google.com.
     title: About Feature Store on Gemini Enterprise Agent Platform
+    url: https://docs.cloud.google.com/vertex-ai/docs/featurestore/latest/overview
+    reviewed: 2027-01-02
   google-cloud-adoption-framework:
     kind: framework
     citation: 'Google Cloud. *Google Cloud Adoption Framework*. Consulted December 2026.'
@@ -3924,42 +4008,63 @@ sources:
     kind: documentation
     citation: Google Cloud. "Agent Search on Gemini Enterprise Agent Platform". cloud.google.com.
     title: Agent Search on Gemini Enterprise Agent Platform
+    url: https://cloud.google.com/products/gemini-enterprise-agent-platform/agent-search
+    reviewed: 2027-01-02
   google-cloud-backup-dr-service:
     kind: documentation
     citation: Google Cloud. *Backup and DR Service*. docs.cloud.google.com.
     title: Backup and DR Service
+    url: https://docs.cloud.google.com/backup-disaster-recovery/docs/concepts/backup-dr
+    reviewed: 2027-01-02
   google-cloud-biglake-metastore:
     kind: documentation
-    citation: Google Cloud. *BigLake Metastore*. cloud.google.com.
-    title: BigLake Metastore
+    citation: Google Cloud. *Lakehouse Runtime Catalog* (formerly BigLake Metastore). docs.cloud.google.com.
+    title: Lakehouse Runtime Catalog (formerly BigLake Metastore)
+    url: https://docs.cloud.google.com/biglake/docs/about-blms
+    notes: "Renamed by Google on 20 April 2026: BigLake is now Lakehouse and BigLake metastore the Lakehouse runtime catalog (APIs and IAM names unchanged)."
+    reviewed: 2027-01-02
   google-cloud-bigquery-documentation:
     kind: documentation
     citation: Google Cloud. *BigQuery Documentation*. docs.cloud.google.com.
     title: BigQuery Documentation
+    url: https://docs.cloud.google.com/bigquery/docs
+    reviewed: 2027-01-02
   google-cloud-cloud-composer-documentation:
     kind: documentation
     citation: Google Cloud. *Cloud Composer Documentation*. cloud.google.com.
     title: Cloud Composer Documentation
+    url: https://docs.cloud.google.com/composer/docs
+    reviewed: 2027-01-02
   google-cloud-cloud-data-fusion:
     kind: documentation
     citation: Google Cloud. *Cloud Data Fusion Documentation*. cloud.google.com.
     title: Cloud Data Fusion Documentation
+    url: https://docs.cloud.google.com/data-fusion/docs
+    reviewed: 2027-01-02
   google-cloud-cloud-key-management:
     kind: documentation
     citation: Google Cloud. *Cloud Key Management Service*. docs.cloud.google.com.
     title: Cloud Key Management Service
+    url: https://docs.cloud.google.com/kms/docs
+    reviewed: 2027-01-02
   google-cloud-conversational-analytics-bigquery:
     kind: documentation
     citation: Google Cloud. *Conversational Analytics in BigQuery*. docs.cloud.google.com.
     title: Conversational Analytics in BigQuery
+    url: https://docs.cloud.google.com/bigquery/docs/conversational-analytics
+    reviewed: 2027-01-02
   google-cloud-dataflow-documentation:
     kind: documentation
     citation: Google Cloud. *Dataflow Documentation*. cloud.google.com.
     title: Dataflow Documentation
+    url: https://docs.cloud.google.com/dataflow/docs
+    reviewed: 2027-01-02
   google-cloud-dataform-documentation:
     kind: documentation
     citation: Google Cloud. *Dataform Documentation*. cloud.google.com.
     title: Dataform Documentation
+    url: https://docs.cloud.google.com/dataform/docs
+    reviewed: 2027-01-02
   google-cloud-dataproc-documentation:
     kind: documentation
     citation: 'Google Cloud. *Managed Service for Apache Spark Documentation* (formerly Dataproc). docs.cloud.google.com.'
@@ -3970,10 +4075,14 @@ sources:
     kind: documentation
     citation: Google Cloud. *Datastream Documentation*. cloud.google.com.
     title: Datastream Documentation
+    url: https://docs.cloud.google.com/datastream/docs
+    reviewed: 2027-01-02
   google-cloud-document-ai:
     kind: documentation
     citation: Google Cloud. *Document AI*. docs.cloud.google.com.
     title: Document AI
+    url: https://docs.cloud.google.com/document-ai/docs
+    reviewed: 2027-01-02
   google-cloud-enterprise-foundations-blueprint:
     kind: documentation
     citation: Google Cloud. *Enterprise foundations blueprint*; documentation of Google Cloud Armor, Cloud
@@ -3983,46 +4092,69 @@ sources:
     kind: documentation
     citation: Google Cloud. *Gen AI Evaluation Service Overview*. docs.cloud.google.com.
     title: Gen AI Evaluation Service Overview
+    url: https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/evaluation-overview
+    notes: "The Gen AI evaluation service pages now sit in the Gemini Enterprise Agent Platform docs (Agent Platform evaluations)."
+    reviewed: 2027-01-02
   google-cloud-introduction-bigquery-sharing:
     kind: documentation
     citation: Google Cloud. *Introduction to BigQuery Sharing*. docs.cloud.google.com.
     title: Introduction to BigQuery Sharing
+    url: https://docs.cloud.google.com/bigquery/docs/analytics-hub-introduction
+    reviewed: 2027-01-02
   google-cloud-introduction-table-clones:
     kind: documentation
     citation: Google Cloud. *Introduction to Table Clones*. docs.cloud.google.com.
     title: Introduction to Table Clones
+    url: https://docs.cloud.google.com/bigquery/docs/table-clones-intro
+    reviewed: 2027-01-02
   google-cloud-knowledge-catalog-documentation:
     kind: documentation
     citation: Google Cloud. *Knowledge Catalog Documentation* (formerly Dataplex Universal Catalog).
     title: Knowledge Catalog Documentation
+    url: https://docs.cloud.google.com/dataplex
+    reviewed: 2027-01-02
   google-cloud-knowledge-catalog-overview:
     kind: documentation
     citation: Google Cloud. *Knowledge Catalog Overview*. docs.cloud.google.com.
     title: Knowledge Catalog Overview
+    url: https://docs.cloud.google.com/dataplex/docs/overview
+    reviewed: 2027-01-02
   google-cloud-looker-documentation-lookml:
     kind: documentation
     citation: 'Google Cloud. *Looker Documentation: LookML*. cloud.google.com.'
     title: 'Looker Documentation: LookML'
+    url: https://docs.cloud.google.com/looker/docs/what-is-lookml
+    reviewed: 2027-01-02
   google-cloud-lookml:
     kind: documentation
     citation: Google Cloud. *LookML*. docs.cloud.google.com.
     title: LookML
+    url: https://docs.cloud.google.com/looker/docs/write-lookml-intro
+    reviewed: 2027-01-02
   google-cloud-model-monitoring-overview:
     kind: documentation
     citation: Google Cloud. *Model Monitoring Overview*. docs.cloud.google.com.
     title: Model Monitoring Overview
+    url: https://docs.cloud.google.com/vertex-ai/docs/model-monitoring/overview
+    reviewed: 2027-01-02
   google-cloud-pub-sub-documentation:
     kind: documentation
     citation: Google Cloud. *Pub/Sub Documentation*. cloud.google.com.
     title: Pub/Sub Documentation
+    url: https://docs.cloud.google.com/pubsub/docs
+    reviewed: 2027-01-02
   google-cloud-sensitive-data-protection:
     kind: documentation
     citation: Google Cloud. *Sensitive Data Protection*. docs.cloud.google.com.
     title: Sensitive Data Protection
+    url: https://docs.cloud.google.com/sensitive-data-protection/docs
+    reviewed: 2027-01-02
   google-cloud-vector-search-overview:
     kind: documentation
     citation: Google Cloud. *Vector Search Overview*. docs.cloud.google.com.
     title: Vector Search Overview
+    url: https://docs.cloud.google.com/vertex-ai/docs/vector-search/overview
+    reviewed: 2027-01-02
   google-cloud-well-architected:
     kind: framework
     citation: 'Google Cloud. *Google Cloud Well-Architected Framework*. Consulted December 2026.'
@@ -4038,6 +4170,8 @@ sources:
     kind: documentation
     citation: Google Cloud. *Workflows Documentation*. cloud.google.com.
     title: Workflows Documentation
+    url: https://docs.cloud.google.com/workflows/docs
+    reviewed: 2027-01-02
   google-oss-fuzz-documentation:
     kind: documentation
     citation: Google. *OSS-Fuzz documentation*. Current version.
@@ -4051,6 +4185,8 @@ sources:
     kind: documentation
     citation: 'Google. *Protocol Buffers Documentation: Language Guide (editions)*. protobuf.dev.'
     title: 'Protocol Buffers Documentation: Language Guide (editions)'
+    url: https://protobuf.dev/programming-guides/editions/
+    reviewed: 2027-01-02
   google-sovereign-cloud-documentation:
     kind: documentation
     citation: Google Cloud. Documentation of sovereign cloud offerings.
@@ -4071,6 +4207,8 @@ sources:
     kind: documentation
     citation: Grafana Labs. *Grafana Documentation*. grafana.com/docs.
     title: Grafana Documentation
+    url: https://grafana.com/docs/grafana/latest/
+    reviewed: 2027-01-02
   graphql-spec:
     kind: standard
     citation: GraphQL Foundation. *GraphQL Specification*. spec.graphql.org.
@@ -4222,6 +4360,8 @@ sources:
     kind: documentation
     citation: HashiCorp. *Vault Documentation*. developer.hashicorp.com.
     title: Vault Documentation
+    url: https://developer.hashicorp.com/vault/docs/what-is-vault
+    reviewed: 2027-01-02
   hashimoto-2026-my-ai-adoption:
     kind: article
     citation: Hashimoto, M. "My AI Adoption Journey". mitchellh.com, 5 February 2026.

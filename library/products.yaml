@@ -7067,6 +7067,7 @@ products:
     licence: Apache-2.0
     status: active
     reviewed: 2027-01-02
+    notes: "Renamed OpenSharing: Databricks and the Linux Foundation announced it on 10 June 2026; the protocol now lives in the OpenSharing-IO GitHub organisation and Delta Sharing clients stay compatible."
   denodo-platform:
     name: Denodo Platform
     url: https://www.denodo.com/
