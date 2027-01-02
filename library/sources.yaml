@@ -37,6 +37,8 @@ sources:
     citation: 'Adamson, C. *Star Schema: The Complete Reference*. McGraw-Hill, 2010.'
     year: 2010
     title: 'Star Schema: The Complete Reference'
+    url: https://www.oreilly.com/library/view/star-schema-the/9780071744324/
+    reviewed: 2027-01-02
   adkins-2020-building-secure-reliable:
     kind: book
     citation: Adkins, H., Beyer, B., Blankinship, P., Lewandowski, P., Oprea, A. and Stubblefield, A.
@@ -212,6 +214,8 @@ sources:
       in Practice*. Morgan Kaufmann, 2015.'
     year: 2015
     title: 'Multi-Domain Master Data Management: Advanced MDM and Data Governance in Practice'
+    url: https://shop.elsevier.com/books/multi-domain-master-data-management/allen/978-0-12-800835-5
+    reviewed: 2027-01-02
   allspaw-2012-blameless-postmortems-just:
     kind: article
     citation: Allspaw, J. "Blameless PostMortems and a Just Culture". Code as Craft, Etsy, 2012.
@@ -396,6 +400,8 @@ sources:
       2006.'
     year: 2006
     title: 'Refactoring Databases: Evolutionary Database Design'
+    url: https://martinfowler.com/books/refactoringDatabases.html
+    reviewed: 2027-01-02
   amershi-2019-guidelines-human-ai:
     kind: article
     citation: Amershi, S. et al. "Guidelines for Human-AI Interaction". *CHI Conference on Human Factors
@@ -977,6 +983,8 @@ sources:
       2021.
     year: 2021
     title: Software Architecture in Practice
+    url: https://www.sei.cmu.edu/library/software-architecture-in-practice-fourth-edition/
+    reviewed: 2027-01-02
   bass-2025-engineering-ai-systems:
     kind: book
     citation: 'Bass, L., Lu, Q., Weber, I. and Zhu, L. *Engineering AI Systems: Architecture and DevOps
@@ -1012,6 +1020,8 @@ sources:
     citation: 'Beck, K. *Test-Driven Development: By Example*. Addison-Wesley, 2002.'
     year: 2002
     title: 'Test-Driven Development: By Example'
+    url: https://www.oreilly.com/library/view/test-driven-development/0321146530/
+    reviewed: 2027-01-02
   beck-2004-extreme-programming-explained:
     kind: book
     citation: 'Beck, K. and Andres, C. *Extreme Programming Explained: Embrace Change*, 2nd ed. Addison-Wesley,
@@ -1090,6 +1100,9 @@ sources:
     citation: Bergh, C., Benghiat, G. and Strod, E. *The DataOps Cookbook*, 2nd ed. DataKitchen, 2019.
     year: 2019
     title: The DataOps Cookbook
+    url: https://datakitchen.io/announcing-the-dataops-cookbook-third-edition/
+    notes: "DataKitchen published a third edition (Version 3, 2023)."
+    reviewed: 2027-01-02
   bernhardt-2012-boundaries:
     kind: web
     citation: Bernhardt, G. “Boundaries.” Conference talk, RubyConf, 2012.
@@ -1420,6 +1433,8 @@ sources:
     citation: 'Cagan, M. *Inspired: How to Create Tech Products Customers Love*, 2nd ed. Wiley, 2017.'
     year: 2017
     title: 'Inspired: How to Create Tech Products Customers Love'
+    url: https://www.oreilly.com/library/view/inspired-2nd-edition/9781119387503/
+    reviewed: 2027-01-02
   caltagirone-2013-diamond-model-intrusion:
     kind: framework
     citation: Caltagirone, S., Pendergast, A. and Betz, C. *The Diamond Model of Intrusion Analysis*.
@@ -2297,6 +2312,8 @@ sources:
     citation: Date, C. J. *An Introduction to Database Systems*, 8th ed. Addison-Wesley, 2003.
     year: 2003
     title: An Introduction to Database Systems
+    url: https://www.pearson.com/en-nz/subject-catalog/p/introduction-to-database-systems-an/P200000003393/9780321197849
+    reviewed: 2027-01-02
   datenschutzkonferenz-2025-orientierungshilfe-zu-datenschutzrechtlichen:
     kind: guideline
     citation: Datenschutzkonferenz. *Orientierungshilfe zu datenschutzrechtlichen Besonderheiten generativer
@@ -2354,6 +2371,8 @@ sources:
     citation: de Ruiter, J. et al. *Data Pipelines with Apache Airflow*, 2nd ed. Manning, 2025.
     year: 2025
     title: Data Pipelines with Apache Airflow
+    url: https://www.manning.com/books/data-pipelines-with-apache-airflow-second-edition
+    reviewed: 2027-01-02
   dean-2004-mapreduce-simplified-data:
     kind: article
     citation: 'Dean, J. and Ghemawat, S. "MapReduce: Simplified Data Processing on Large Clusters". *OSDI*,
@@ -2377,6 +2396,8 @@ sources:
     citation: DeBrie, A. *The DynamoDB Book*. Self-published, 2020.
     year: 2020
     title: The DynamoDB Book
+    url: https://www.dynamodbbook.com/
+    reviewed: 2027-01-02
   decandia-2007-dynamo-amazon-s:
     kind: article
     citation: 'DeCandia, G. et al. "Dynamo: Amazon''s Highly Available Key-value Store". *SOSP*, 2007.'
@@ -2401,6 +2422,8 @@ sources:
     citation: 'Dehghani, Z. *Data Mesh: Delivering Data-Driven Value at Scale*. O''Reilly Media, 2022.'
     year: 2022
     title: 'Data Mesh: Delivering Data-Driven Value at Scale'
+    url: https://www.oreilly.com/library/view/data-mesh/9781492092384/
+    reviewed: 2027-01-02
   dell-acqua-2023-navigating-jagged-technological:
     kind: article
     citation: 'Dell''Acqua, F. et al. "Navigating the Jagged Technological Frontier: Field Experimental
@@ -3306,6 +3329,8 @@ sources:
     citation: Ferguson, N., Schneier, B. and Kohno, T. *Cryptography Engineering*. Wiley, 2010.
     year: 2010
     title: Cryptography Engineering
+    url: https://www.schneier.com/books/cryptography-engineering/
+    reviewed: 2027-01-02
   fernandez-2013-security-patterns-practice:
     kind: book
     citation: 'Fernandez, E. B. *Security Patterns in Practice: Designing Secure Architectures Using Software
@@ -3487,6 +3512,8 @@ sources:
       Media, 2nd edition, 2022.
     year: 2022
     title: Building Evolutionary Architectures
+    url: https://www.oreilly.com/library/view/building-evolutionary-architectures-2nd/9781492097532/
+    reviewed: 2027-01-02
   formal-2021-splade-sparse-lexical:
     kind: article
     citation: 'Formal, T., Piwowarski, B. and Clinchant, S. "SPLADE: Sparse Lexical and Expansion Model
@@ -3500,6 +3527,8 @@ sources:
       IT Revolution, 2018.'
     year: 2018
     title: 'Accelerate: The Science of Lean Software and DevOps'
+    url: https://www.oreilly.com/library/view/accelerate/9781457191435/
+    reviewed: 2027-01-02
   forsgren-2021-space-developer-productivity:
     kind: article
     citation: Forsgren, N., Storey, M.-A., Maddila, C., Zimmermann, T., Houck, B. and Butler, J. "The
@@ -3535,6 +3564,8 @@ sources:
     citation: Fowler, M. *Patterns of Enterprise Application Architecture*. Addison-Wesley, 2002.
     year: 2002
     title: Patterns of Enterprise Application Architecture
+    url: https://martinfowler.com/books/eaa.html
+    reviewed: 2027-01-02
   fowler-2005-event-sourcing:
     kind: web
     citation: Fowler, M. “Event Sourcing.” martinfowler.com, 2005.
@@ -3575,6 +3606,8 @@ sources:
     citation: Franks, P. C. *Records and Information Management*, 3rd ed. ALA Neal-Schuman, 2025.
     year: 2025
     title: Records and Information Management
+    url: https://alastore.ala.org/RIM3ed
+    reviewed: 2027-01-02
   frcp-rule-37e:
     kind: law
     citation: United States Courts. *Federal Rules of Civil Procedure*, Rule 37(e). 2015 amendment.
@@ -3910,6 +3943,8 @@ sources:
     citation: Gorelik, A. *The Enterprise Big Data Lake*. O'Reilly, 2019.
     year: 2019
     title: The Enterprise Big Data Lake
+    url: https://www.oreilly.com/library/view/the-enterprise-big/9781491931547/
+    reviewed: 2027-01-02
   grafana-labs-grafana-documentation:
     kind: documentation
     citation: Grafana Labs. *Grafana Documentation*. grafana.com/docs.
@@ -3926,6 +3961,8 @@ sources:
       1992.'
     year: 1992
     title: 'Transaction Processing: Concepts and Techniques'
+    url: https://www.microsoft.com/en-us/research/publication/transaction-processing-concepts-and-techniques/
+    reviewed: 2027-01-02
   great-expectations-gx-core-documentation:
     kind: documentation
     citation: Great Expectations. *GX Core Documentation*. docs.greatexpectations.io.
@@ -3950,6 +3987,8 @@ sources:
     citation: 'Gregg, B. *Systems Performance: Enterprise and the Cloud*, 2nd ed. Addison-Wesley, 2020.'
     year: 2020
     title: 'Systems Performance: Enterprise and the Cloud'
+    url: https://brendangregg.com/systems-performance-2nd-edition-book.html
+    reviewed: 2027-01-02
   gregg-use-method:
     kind: web
     citation: 'Gregg, B. *The USE Method*. Consulted December 2026.'
@@ -4155,6 +4194,8 @@ sources:
     citation: Hohpe, G. and Woolf, B. *Enterprise Integration Patterns*. Addison-Wesley, 2003.
     year: 2003
     title: Enterprise Integration Patterns
+    url: https://martinfowler.com/books/eip.html
+    reviewed: 2027-01-02
   hohpe-2020-software-architect-elevator:
     kind: book
     citation: Hohpe, G. *The Software Architect Elevator*. O'Reilly Media, 2020.
@@ -4229,6 +4270,8 @@ sources:
       3rd ed. Wiley, 2014.'
     year: 2014
     title: 'How to Measure Anything: Finding the Value of Intangibles in Business'
+    url: https://www.oreilly.com/library/view/how-to-measure/9781118836446/
+    reviewed: 2027-01-02
   hubbard-2023-how-measure-anything:
     kind: book
     citation: Hubbard, D. W. and Seiersen, R. *How to Measure Anything in Cybersecurity Risk*, 2nd ed.
@@ -4241,6 +4284,8 @@ sources:
     citation: Hueske, F. and Kalavri, V. *Stream Processing with Apache Flink*. O'Reilly Media, 2019.
     year: 2019
     title: Stream Processing with Apache Flink
+    url: https://www.oreilly.com/library/view/stream-processing-with/9781491974285/
+    reviewed: 2027-01-02
   hughes-2023-software-transparency-supply:
     kind: book
     citation: 'Hughes, C. and Turner, T. *Software Transparency: Supply Chain Security in an Era of a
@@ -4268,6 +4313,8 @@ sources:
     citation: Humble, J. and Farley, D. *Continuous Delivery*. Addison-Wesley, 2010.
     year: 2010
     title: Continuous Delivery
+    url: https://martinfowler.com/books/continuousDelivery.html
+    reviewed: 2027-01-02
   humlum-2025-still-waters-rapid:
     kind: web
     citation: 'Humlum, A. and Vestergaard, E. *Still Waters, Rapid Currents: Early Labor Market Transformation
@@ -4306,6 +4353,8 @@ sources:
       2021.'
     year: 2021
     title: 'Forecasting: Principles and Practice'
+    url: https://otexts.com/fpp3/
+    reviewed: 2027-01-02
   iana-time-zone-database:
     kind: web
     citation: IANA. *Time Zone Database*. iana.org/time-zones.
@@ -4493,6 +4542,8 @@ sources:
     citation: Inmon, W. H. *Building the Data Warehouse*, 4th ed. Wiley, 2005.
     year: 2005
     title: Building the Data Warehouse
+    url: https://www.oreilly.com/library/view/building-the-data/9780764599446/
+    reviewed: 2027-01-02
   iptc-digital-source-type:
     kind: documentation
     citation: IPTC. *Digital Source Type* vocabulary.
@@ -5311,6 +5362,8 @@ sources:
     citation: 'Johnston, T. *Bitemporal Data: Theory and Practice*. Morgan Kaufmann, 2014.'
     year: 2014
     title: 'Bitemporal Data: Theory and Practice'
+    url: https://shop.elsevier.com/books/bitemporal-data/johnston/978-0-12-408067-6
+    reviewed: 2027-01-02
   jones-2016-service-level-objectives:
     kind: web
     citation: Jones, C., Wilkes, J., Murphy, N. and Smith, C. “Service Level Objectives.” In Beyer, B., Jones, C., Petoff, J. and Murphy, N. R. (eds.), *Site Reliability Engineering*. O’Reilly, 2016, Chapter 4. sre.google.
@@ -5418,6 +5471,8 @@ sources:
     citation: Karwin, B. *SQL Antipatterns, Volume 1*. Pragmatic Bookshelf, 2022.
     year: 2022
     title: SQL Antipatterns, Volume 1
+    url: https://www.oreilly.com/library/view/sql-antipatterns-volume/9798888650011/
+    reviewed: 2027-01-02
   kastner-2025-machine-learning-production:
     kind: book
     citation: 'Kästner, C. *Machine Learning in Production: From Models to Products*. MIT Press, 2025.'
@@ -5512,11 +5567,15 @@ sources:
     citation: Kimball, R. and Caserta, J. *The Data Warehouse ETL Toolkit*. Wiley, 2004.
     year: 2004
     title: The Data Warehouse ETL Toolkit
+    url: https://www.oreilly.com/library/view/the-data-warehouse/9780764567575/
+    reviewed: 2027-01-02
   kimball-2013-data-warehouse-toolkit:
     kind: book
     citation: Kimball, R. and Ross, M. *The Data Warehouse Toolkit*, 3rd ed. Wiley, 2013.
     year: 2013
     title: The Data Warehouse Toolkit
+    url: https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/books/data-warehouse-dw-toolkit/
+    reviewed: 2027-01-02
   kircher-2004-pattern-oriented-software:
     kind: book
     citation: 'Kircher, M. and Jain, P. *Pattern-Oriented Software Architecture, Volume 3: Patterns for
@@ -5702,6 +5761,9 @@ sources:
       Program*, 2nd ed. Academic Press, 2019.'
     year: 2019
     title: 'Data Governance: How to Design, Deploy, and Sustain an Effective Data Governance Program'
+    url: https://shop.elsevier.com/books/data-governance/ladley/978-0-443-36524-9
+    notes: "A new edition by John and Amy Ladley was published by Elsevier in 2026 (ISBN 978-0-443-36524-9)."
+    reviewed: 2027-01-02
   lakefs-lakefs-documentation:
     kind: documentation
     citation: lakeFS. *lakeFS Documentation*. docs.lakefs.io.
@@ -5747,6 +5809,8 @@ sources:
       for Competitive Advantage*. Routledge, 2018.'
     year: 2018
     title: 'Infonomics: How to Monetize, Manage, and Measure Information as an Asset for Competitive Advantage'
+    url: https://www.routledge.com/Infonomics-How-to-Monetize-Manage-and-Measure-Information-as-an-Asset/Laney/p/book/9781138090385
+    reviewed: 2027-01-02
   langchain-document-loaders:
     kind: documentation
     citation: LangChain. *Document Loaders*. docs.langchain.com.
@@ -5878,6 +5942,8 @@ sources:
       Morgan Kaufmann, 2015.
     year: 2015
     title: Building a Scalable Data Warehouse with Data Vault 2.0
+    url: https://shop.elsevier.com/books/building-a-scalable-data-warehouse-with-data-vault-20/linstedt/978-0-12-802510-9
+    reviewed: 2027-01-02
   linux-journal-2026-ai-uncovers-15:
     kind: article
     citation: Linux Journal. "AI Uncovers a 15-Year-Old Linux Kernel Root Vulnerability Hidden Since 2011".
@@ -5946,11 +6012,15 @@ sources:
     citation: Loshin, D. *Master Data Management*. Morgan Kaufmann, 2009.
     year: 2009
     title: Master Data Management
+    url: https://shop.elsevier.com/books/master-data-management/loshin/978-0-12-374225-4
+    reviewed: 2027-01-02
   loshin-2010-practitioner-s-data:
     kind: book
     citation: Loshin, D. *The Practitioner's Guide to Data Quality Improvement*. Morgan Kaufmann, 2010.
     year: 2010
     title: The Practitioner's Guide to Data Quality Improvement
+    url: https://shop.elsevier.com/books/the-practitioners-guide-to-data-quality-improvement/loshin/978-0-12-373717-5
+    reviewed: 2027-01-02
   lu-2019-multi-model-databases:
     kind: article
     citation: 'Lu, J. and Holubová, I. "Multi-model Databases: A New Journey to Handle the Variety of
@@ -6095,6 +6165,8 @@ sources:
       University Press, 2008.
     year: 2008
     title: Introduction to Information Retrieval
+    url: https://nlp.stanford.edu/IR-book/
+    reviewed: 2027-01-02
   market-agent-applications:
     kind: documentation
     citation: 'Applications for agents of several makers, from their documentation: Conductor (conductor.build),
@@ -6257,6 +6329,9 @@ sources:
       Intelligence*, 2nd ed. Kogan Page, 2021.'
     year: 2021
     title: 'Data Strategy: How to Profit from a World of Big Data, Analytics and Artificial Intelligence'
+    url: https://www.oreilly.com/library/view/data-strategy-3rd/9781398619609/
+    notes: "A third edition is published by Kogan Page (ISBN 9781398619609)."
+    reviewed: 2027-01-02
   martin-2002-agile-software-development:
     kind: book
     citation: 'Martin, R. C. *Agile Software Development: Principles, Patterns, and Practices*. Pearson,
@@ -6301,6 +6376,8 @@ sources:
       Systems*. Manning, 2015.'
     year: 2015
     title: 'Big Data: Principles and Best Practices of Scalable Realtime Data Systems'
+    url: https://www.manning.com/books/big-data
+    reviewed: 2027-01-02
   mastercard-2025-agent-pay:
     kind: documentation
     citation: Mastercard. *Agent Pay*. 2025.
@@ -6771,6 +6848,8 @@ sources:
     citation: Morris, K. *Infrastructure as Code*, 3rd ed. O'Reilly Media, 2025.
     year: 2025
     title: Infrastructure as Code
+    url: https://www.oreilly.com/library/view/infrastructure-as-code/9781098150341/
+    reviewed: 2027-01-02
   morris-infrastructure-as-code:
     kind: book
     citation: 'Kief Morris. *Infrastructure as Code: Designing and Delivering Dynamic Systems for the Cloud Age*, 3rd edition. O''Reilly Media, 2025.'
@@ -6785,11 +6864,16 @@ sources:
       Page, 2021.'
     year: 2021
     title: 'Be Data Literate: The Data Literacy Skills Everyone Needs to Succeed'
+    url: https://www.koganpage.com/business-and-management/be-data-literate-9781398617773
+    notes: "A second edition is published by Kogan Page (ISBN 9781398617773)."
+    reviewed: 2027-01-02
   moses-2022-data-quality-fundamentals:
     kind: book
     citation: Moses, B., Gavish, L. and Vorwerck, M. *Data Quality Fundamentals*. O'Reilly Media, 2022.
     year: 2022
     title: Data Quality Fundamentals
+    url: https://www.oreilly.com/library/view/data-quality-fundamentals/9781098112035/
+    reviewed: 2027-01-02
   mostly-ai-documentation:
     kind: documentation
     citation: MOSTLY AI. *Documentation*. mostly.ai/docs.
@@ -6907,6 +6991,8 @@ sources:
     citation: Newman, S. *Monolith to Microservices*. O'Reilly Media, 2019.
     year: 2019
     title: Monolith to Microservices
+    url: https://www.oreilly.com/library/view/monolith-to-microservices/9781492047834/
+    reviewed: 2027-01-02
   newman-2021-building-microservices:
     kind: book
     citation: Newman, S. *Building Microservices*, 2nd ed. O'Reilly Media, 2021.
@@ -7546,6 +7632,8 @@ sources:
     citation: Nygard, M. T. *Release It!*, 2nd ed. Pragmatic Bookshelf, 2018.
     year: 2018
     title: Release It!
+    url: https://www.oreilly.com/library/view/release-it-2nd/9781680504552/
+    reviewed: 2027-01-02
   nygard-2018-release-it-design:
     kind: book
     citation: Nygard, M. T. *Release It! Design and Deploy Production-Ready Software*. Pragmatic Bookshelf,
@@ -8369,6 +8457,8 @@ sources:
       Governance*, 2nd ed. Academic Press, 2020.'
     year: 2020
     title: 'Data Stewardship: An Actionable Guide to Effective Data Management and Data Governance'
+    url: https://shop.elsevier.com/books/data-stewardship/plotkin/978-0-12-822132-7
+    reviewed: 2027-01-02
   pmi-2021-pmbok-guide-7:
     kind: guideline
     citation: Project Management Institute. *The Standard for Project Management and A Guide to the Project
@@ -8435,6 +8525,8 @@ sources:
     citation: Preston, W. C. *Modern Data Protection*. O'Reilly Media, 2021.
     year: 2021
     title: Modern Data Protection
+    url: https://www.oreilly.com/library/view/modern-data-protection/9781492094043/
+    reviewed: 2027-01-02
   preston-werner-semantic-versioning:
     kind: specification
     citation: Preston-Werner, T. *Semantic Versioning*, version 2.0.0.
@@ -8579,11 +8671,15 @@ sources:
       Business Press, 2008.'
     year: 2008
     title: 'Data Driven: Profiting from Your Most Important Business Asset'
+    url: https://store.hbr.org/product/data-driven-profiting-from-your-most-important-business-asset/1912
+    reviewed: 2027-01-02
   redman-2016-getting-front-data:
     kind: book
     citation: 'Redman, T. C. *Getting in Front on Data: Who Does What*. Technics Publications, 2016.'
     year: 2016
     title: 'Getting in Front on Data: Who Does What'
+    url: https://technicspub.com/
+    reviewed: 2027-01-02
   redpanda-data-redpanda-documentation:
     kind: documentation
     citation: Redpanda Data. *Redpanda Documentation*. docs.redpanda.com.
@@ -9123,6 +9219,8 @@ sources:
     citation: Robinson, I., Webber, J. and Eifrem, E. *Graph Databases*, 2nd ed. O'Reilly, 2015.
     year: 2015
     title: Graph Databases
+    url: https://www.oreilly.com/library/view/graph-databases-2nd/9781491930885/
+    reviewed: 2027-01-02
   roddie-2023-practical-threat-detection:
     kind: web
     citation: Roddie, M., Deyalsingh, J. and Katz, G. J. *Practical Threat Detection Engineering*. Packt,
@@ -9185,6 +9283,8 @@ sources:
     citation: Sadalage, P. J. and Fowler, M. *NoSQL Distilled*. Addison-Wesley, 2012.
     year: 2012
     title: NoSQL Distilled
+    url: https://martinfowler.com/bliki/NosqlDistilled.html
+    reviewed: 2027-01-02
   sadowski-2018-modern-code-review:
     kind: article
     citation: 'Sadowski, C. et al. "Modern Code Review: A Case Study at Google". *ICSE-SEIP*, 2018.'
@@ -9378,6 +9478,8 @@ sources:
       Success*. Technics Publications, 2014.'
     year: 2014
     title: 'Non-Invasive Data Governance: The Path of Least Resistance and Greatest Success'
+    url: https://www.booktopia.com.au/non-invasive-data-governance-robert-seiner/book/9781935504856.html
+    reviewed: 2027-01-02
   sekaran-2026-why-microvms-architecture:
     kind: article
     citation: 'Sekaran, S. and Gumbley, C. "Why MicroVMs: The Architecture Behind Docker Sandboxes". Docker
@@ -9396,6 +9498,8 @@ sources:
     citation: Serra, J. *Deciphering Data Architectures*. O'Reilly Media, 2024.
     year: 2024
     title: Deciphering Data Architectures
+    url: https://www.oreilly.com/library/view/deciphering-data-architectures/9781098150754/
+    reviewed: 2027-01-02
   settles-2012-active-learning:
     kind: web
     citation: Settles, B. *Active Learning*. Morgan & Claypool, 2012.
@@ -9574,6 +9678,8 @@ sources:
       1999.
     year: 1999
     title: Developing Time-Oriented Database Applications in SQL
+    url: https://smsf.cs.arizona.edu/~rts/tdbbook.pdf
+    reviewed: 2027-01-02
   snowflake-about-secure-data:
     kind: documentation
     citation: Snowflake. *About Secure Data Sharing*. docs.snowflake.com.
@@ -9781,6 +9887,8 @@ sources:
     citation: Strengholt, P. *Data Management at Scale*, 2nd ed. O'Reilly Media, 2023.
     year: 2023
     title: Data Management at Scale
+    url: https://www.oreilly.com/library/view/data-management-at/9781098138851/
+    reviewed: 2027-01-02
   strom-2018-mitre-att-ck:
     kind: web
     citation: 'Strom, B. E., Applebaum, A., Miller, D. P., Nickels, K. C., Pennington, A. G. and Thomas,
@@ -10089,6 +10197,8 @@ sources:
     citation: Turnbull, D. and Berryman, J. *Relevant Search*. Manning, 2016.
     year: 2016
     title: Relevant Search
+    url: https://www.manning.com/books/relevant-search
+    reviewed: 2027-01-02
   twilio-segment-documentation:
     kind: documentation
     citation: Twilio. *Segment Documentation*. segment.com/docs.
@@ -10469,6 +10579,8 @@ sources:
     citation: 'White, T. *Hadoop: The Definitive Guide*, 4th ed. O''Reilly, 2015.'
     year: 2015
     title: 'Hadoop: The Definitive Guide'
+    url: https://www.oreilly.com/library/view/hadoop-the-definitive/9781491901687/
+    reviewed: 2027-01-02
   white-2023-prompt-pattern-catalog:
     kind: article
     citation: White, J. et al. "A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT".
@@ -10497,6 +10609,8 @@ sources:
     citation: Winand, M. *SQL Performance Explained*. Self-published, 2012.
     year: 2012
     title: SQL Performance Explained
+    url: https://use-the-index-luke.com/
+    reviewed: 2027-01-02
   winters-2020-software-engineering-google:
     kind: book
     citation: Winters, T., Manshreck, T. and Wright, H. *Software Engineering at Google*. O'Reilly Media,
@@ -10509,6 +10623,8 @@ sources:
       of Data Monetization*. MIT Press, 2023.'
     year: 2023
     title: 'Data Is Everybody''s Business: The Fundamentals of Data Monetization'
+    url: https://cisr.mit.edu/publication/data-everybodys-business-book
+    reviewed: 2027-01-02
   wlaschin-2018-domain-modeling-made:
     kind: book
     citation: Wlaschin, S. *Domain Modeling Made Functional*. Pragmatic Bookshelf, 2018.
