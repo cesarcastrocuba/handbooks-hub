@@ -644,6 +644,7 @@ products:
     category: endpoint-management
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   juniper-mist:
     name: HPE Mist
     url: https://www.juniper.net/us/en/products/mist-ai.html
@@ -659,6 +660,7 @@ products:
     category: lightweight-kubernetes-for-the-edge
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-02
   k3s:
     name: K3s
     url: https://k3s.io/
@@ -672,6 +674,7 @@ products:
     category: open-source-estimators
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-02
   kubevirt:
     name: KubeVirt
     url: https://kubevirt.io/
@@ -1025,6 +1028,7 @@ products:
     category: serverless-containers
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   amazon-ecs:
     name: 'Amazon ECS'
     url: https://aws.amazon.com/ecs/
@@ -1230,6 +1234,7 @@ products:
     category: model-server
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   sglang:
     name: 'SGLang'
     url: https://docs.sglang.ai/
@@ -1330,6 +1335,7 @@ products:
     category: edge-fleet
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   arista-eos:
     name: 'Arista EOS'
     url: https://www.arista.com/en/products/eos
@@ -1465,6 +1471,7 @@ products:
     category: api-gateway
     licence: 'Apache-2.0 core; enterprise editions are commercial'
     status: active
+    reviewed: 2027-01-02
   akamai-cdn:
     name: 'Akamai'
     url: https://www.akamai.com/solutions/content-delivery-network
@@ -1649,12 +1656,14 @@ products:
     category: autoscaling
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   keda:
     name: 'KEDA'
     url: https://keda.sh/
     category: autoscaling
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   apache-jmeter:
     name: 'Apache JMeter'
     url: https://jmeter.apache.org/
@@ -1939,12 +1948,14 @@ products:
     category: kubernetes-clients
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   kubectl:
     name: 'kubectl'
     url: https://kubernetes.io/docs/reference/kubectl/
     category: kubernetes-clients
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   lens:
     name: 'Lens'
     url: https://k8slens.dev/
@@ -2225,6 +2236,7 @@ products:
     category: infrastructure-security-scanners
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   conftest:
     name: 'Conftest'
     url: https://www.conftest.dev/
@@ -2535,6 +2547,7 @@ products:
     category: ai-diagnosis
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   holmesgpt:
     name: 'HolmesGPT'
     url: https://github.com/robusta-dev/holmesgpt
@@ -2623,6 +2636,7 @@ products:
     category: configuration-scanning
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   renovate:
     name: 'Renovate'
     url: https://docs.renovatebot.com/
