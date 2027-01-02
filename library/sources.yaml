@@ -203,6 +203,8 @@ sources:
     citation: Allspaw, J. "Blameless PostMortems and a Just Culture". Code as Craft, Etsy, 2012.
     year: 2012
     title: Blameless PostMortems and a Just Culture
+    url: https://www.etsy.com/codeascraft/blameless-postmortems
+    reviewed: 2027-01-02
   allspaw-2016-debriefing-facilitation:
     kind: web
     citation: Allspaw, J., Evans, M. and Schauenberg, D. *Debriefing Facilitation Guide*. Etsy, 2016.
@@ -442,6 +444,8 @@ sources:
     citation: Anthropic. "Introducing Contextual Retrieval". 2024.
     year: 2024
     title: Introducing Contextual Retrieval
+    url: https://www.anthropic.com/engineering/contextual-retrieval
+    reviewed: 2027-01-02
   anthropic-2025-disrupting-ai-orchestrated:
     kind: article
     citation: Anthropic. "Disrupting an AI-Orchestrated Cyber Espionage Campaign". 13 November 2025.
@@ -947,6 +951,8 @@ sources:
       Medium, 2018.'
     year: 2018
     title: 'Functional Data Engineering: A Modern Paradigm for Batch Data Processing'
+    url: https://maximebeauchemin.medium.com/functional-data-engineering-a-modern-paradigm-for-batch-data-processing-2327ec32c42a
+    reviewed: 2027-01-02
   beck-2002-test-driven-development:
     kind: book
     citation: 'Beck, K. *Test-Driven Development: By Example*. Addison-Wesley, 2002.'
@@ -1204,6 +1210,8 @@ sources:
     kind: article
     citation: Brooker, M. "Timeouts, Retries, and Backoff with Jitter". Amazon Builders' Library.
     title: Timeouts, Retries, and Backoff with Jitter
+    url: https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/
+    reviewed: 2027-01-02
   brooks-1975-mythical-man-month:
     kind: book
     citation: 'Brooks, F. P., Jr. *The Mythical Man-Month: Essays on Software Engineering*. Addison-Wesley,
@@ -1379,6 +1387,7 @@ sources:
       1506.08603, 2015.
     year: 2015
     title: Lightweight Asynchronous Snapshots for Distributed Dataflows
+    reviewed: 2027-01-02
   carvey-2018-investigating-windows-systems:
     kind: book
     citation: Carvey, H. *Investigating Windows Systems*. Academic Press, 2018.
@@ -1406,6 +1415,9 @@ sources:
       Foundation, 2022.
     year: 2022
     title: A Technical Analysis of Confidential Computing
+    url: https://confidentialcomputing.io/wp-content/uploads/sites/10/2023/03/CCC-A-Technical-Analysis-of-Confidential-Computing-v1.3_unlocked.pdf
+    notes: "Latest version found is v1.3 (March 2023)."
+    reviewed: 2027-01-02
   ccpa-2026-c2pa-technical-specification:
     kind: specification
     citation: Coalition for Content Provenance and Authenticity. *C2PA Technical Specification*, version
@@ -2289,6 +2301,8 @@ sources:
       2019.
     year: 2019
     title: How to Move Beyond a Monolithic Data Lake to a Distributed Data Mesh
+    url: https://martinfowler.com/articles/data-monolith-to-mesh.html
+    reviewed: 2027-01-02
   dehghani-2022-data-mesh-delivering:
     kind: book
     citation: 'Dehghani, Z. *Data Mesh: Delivering Data-Driven Value at Scale*. O''Reilly Media, 2022.'
@@ -2498,6 +2512,7 @@ sources:
       arXiv 2404.16130, 2024.'
     year: 2024
     title: 'From Local to Global: A Graph RAG Approach to Query-Focused Summarization'
+    reviewed: 2027-01-02
   editors:
     kind: documentation
     citation: 'Editors, agents and cloud agents, from their documentation: Aider, Amp, Anthropic Claude
@@ -2708,6 +2723,7 @@ sources:
       Demonstrations*, 2024.'
     year: 2024
     title: 'RAGAs: Automated Evaluation of Retrieval Augmented Generation'
+    reviewed: 2027-01-02
   etcd-documentation:
     kind: web
     citation: 'etcd project (CNCF). *etcd documentation*. Consulted December 2026.'
@@ -3381,6 +3397,7 @@ sources:
       for First Stage Ranking". *SIGIR*, 2021.'
     year: 2021
     title: 'SPLADE: Sparse Lexical and Expansion Model for First Stage Ranking'
+    reviewed: 2027-01-02
   forsgren-2018-accelerate-science-lean:
     kind: book
     citation: 'Forsgren, N., Humble, J. and Kim, G. *Accelerate: The Science of Lean Software and DevOps*.
@@ -3439,6 +3456,8 @@ sources:
     citation: Fowler, M. and Sadalage, P. "Evolutionary Database Design". martinfowler.com, 2016.
     year: 2016
     title: Evolutionary Database Design
+    url: https://martinfowler.com/articles/evodb.html
+    reviewed: 2027-01-02
   fowler-2017-event-driven:
     kind: web
     citation: Fowler, M. “What do you mean by ‘Event-Driven’?” martinfowler.com, 2017.
@@ -3453,6 +3472,8 @@ sources:
     citation: Fowler, M. "Strangler Fig Application". martinfowler.com, 2004, revised 2024.
     year: 2024
     title: Strangler Fig Application
+    url: https://martinfowler.com/bliki/StranglerFigApplication.html
+    reviewed: 2027-01-02
   franks-2025-records-information-management:
     kind: book
     citation: Franks, P. C. *Records and Information Management*, 3rd ed. ALA Neal-Schuman, 2025.
@@ -3518,6 +3539,7 @@ sources:
       2023.'
     year: 2023
     title: 'Retrieval-Augmented Generation for Large Language Models: A Survey'
+    reviewed: 2027-01-02
   garcia-molina-1987-sagas:
     kind: article
     citation: Garcia-Molina, H. and Salem, K. "Sagas". *ACM SIGMOD*, 1987.
@@ -3533,6 +3555,7 @@ sources:
     citation: Gebru, T. et al. "Datasheets for Datasets". *Communications of the ACM*, 64(12), 2021.
     year: 2021
     title: Datasheets for Datasets
+    reviewed: 2027-01-02
   geewax-2021-api-design-patterns:
     kind: book
     citation: Geewax, J. J. *API Design Patterns*. Manning, 2021.
@@ -3910,6 +3933,8 @@ sources:
     citation: Handy, T. "What, Exactly, Is dbt?". dbt Labs blog, 2017.
     year: 2017
     title: What, Exactly, Is dbt?
+    url: https://www.getdbt.com/blog/what-exactly-is-dbt
+    reviewed: 2027-01-02
   harmel-law-2024-facilitating-software-architecture:
     kind: web
     citation: Harmel-Law, A. *Facilitating Software Architecture*. O’Reilly, 2024.
@@ -5146,6 +5171,7 @@ sources:
       Transactions on Big Data*, 2021.
     year: 2021
     title: Billion-Scale Similarity Search with GPUs
+    reviewed: 2027-01-02
   johnsson-2019-secure-design:
     kind: book
     citation: Johnsson, D. B., Deogun, D. and Sawano, D. *Secure by Design*. Manning, 2019.
@@ -5305,6 +5331,7 @@ sources:
       Late Interaction over BERT". *SIGIR*, 2020.'
     year: 2020
     title: 'ColBERT: Efficient and Effective Passage Search via Contextualized Late Interaction over BERT'
+    reviewed: 2027-01-02
   khattab-2024-dspy-compiling-declarative:
     kind: article
     citation: 'Khattab, O. et al. "DSPy: Compiling Declarative Language Model Calls into State-of-the-Art
@@ -5447,11 +5474,15 @@ sources:
       abstraction". LinkedIn Engineering, 2013.'
     year: 2013
     title: 'The Log: What every software engineer should know about real-time data''s unifying abstraction'
+    url: https://engineering.linkedin.com/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying
+    reviewed: 2027-01-02
   kreps-2014-questioning-lambda-architecture:
     kind: article
     citation: Kreps, J. "Questioning the Lambda Architecture". O'Reilly Radar, 2014.
     year: 2014
     title: Questioning the Lambda Architecture
+    url: https://www.oreilly.com/radar/questioning-the-lambda-architecture/
+    reviewed: 2027-01-02
   kreps-2015-i-heart-logs:
     kind: book
     citation: 'Kreps, J. *I Heart Logs: Event Data, Stream Processing, and Data Integration*. O’Reilly,
@@ -5672,6 +5703,7 @@ sources:
       in Neural Information Processing Systems 33*, 2020.
     year: 2020
     title: Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks
+    reviewed: 2027-01-02
   li-2026-decomposing-measuring-evaluation:
     kind: article
     citation: Li, C. et al. "Decomposing and Measuring Evaluation Awareness". arXiv 2605.23055, 2026.
@@ -5766,6 +5798,7 @@ sources:
       Datasets and Benchmarks Track*, 2024.'
     year: 2024
     title: 'Consent in Crisis: The Rapid Decline of the AI Data Commons'
+    reviewed: 2027-01-02
   lopopolo-2026-harness-engineering-leveraging:
     kind: article
     citation: 'Lopopolo, R. "Harness Engineering: Leveraging Codex in an Agent-First World". OpenAI, 11
@@ -5902,6 +5935,7 @@ sources:
     year: 2020
     title: Efficient and Robust Approximate Nearest Neighbor Search Using Hierarchical Navigable Small
       World Graphs
+    reviewed: 2027-01-02
   mandiant-2025-defending-vsphere-unc3944:
     kind: article
     citation: Mandiant, Google Threat Intelligence Group. "Defending vSphere from UNC3944". 23 July 2025.
@@ -6580,6 +6614,7 @@ sources:
     citation: Morris, J. X. et al. "Text Embeddings Reveal (Almost) As Much As Text". *EMNLP*, 2023.
     year: 2023
     title: Text Embeddings Reveal (Almost) As Much As Text
+    reviewed: 2027-01-02
   morris-2025-infrastructure-as-code:
     kind: book
     citation: Morris, K. *Infrastructure as Code*, 3rd ed. O'Reilly Media, 2025.
@@ -6698,6 +6733,8 @@ sources:
       ncsc.gov.uk, 2023.
     year: 2023
     title: Principles for Ransomware-Resistant Cloud Backups
+    url: https://www.ncsc.gov.uk/collection/ransomware-resistant-backups/principles-for-ransomware-resistant-cloud-backups
+    reviewed: 2027-01-02
   neon-branching:
     kind: documentation
     citation: Neon. *Branching*. neon.com/docs.
@@ -7343,6 +7380,8 @@ sources:
     citation: Nygard, M. "Documenting Architecture Decisions". Cognitect blog, 2011.
     year: 2011
     title: Documenting Architecture Decisions
+    url: https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions
+    reviewed: 2027-01-02
   nygard-2018-release-it:
     kind: book
     citation: Nygard, M. T. *Release It!*, 2nd ed. Pragmatic Bookshelf, 2018.
@@ -8893,6 +8932,8 @@ sources:
       2006.'
     year: 2006
     title: 'Consumer-Driven Contracts: A Service Evolution Pattern'
+    url: https://martinfowler.com/articles/consumerDrivenContracts.html
+    reviewed: 2027-01-02
   robinson-2015-graph-databases:
     kind: book
     citation: Robinson, I., Webber, J. and Eifrem, E. *Graph Databases*, 2nd ed. O'Reilly, 2015.
@@ -9025,6 +9066,8 @@ sources:
     citation: Sato, D. "Parallel Change". martinfowler.com, 2014.
     year: 2014
     title: Parallel Change
+    url: https://martinfowler.com/bliki/ParallelChange.html
+    reviewed: 2027-01-02
   savoia-2007-crap-metric-crap4j:
     kind: web
     citation: Savoia, A. and Evans, B. *CRAP metric and Crap4j*. 2007.
@@ -9108,18 +9151,24 @@ sources:
     year: 2018
     title: 'The Sedona Principles, Third Edition: Best Practices, Recommendations & Principles for Addressing
       Electronic Document Production'
+    url: https://thesedonaconference.org/sites/default/files/publications/TSC%20Journal%20Vol%2019%20No%201%202018.pdf
+    reviewed: 2027-01-02
   sedona-2019-defensible-disposition:
     kind: article
     citation: The Sedona Conference. "Commentary on Defensible Disposition". *The Sedona Conference Journal*
       20, 2019.
     year: 2019
     title: Commentary on Defensible Disposition
+    url: https://thesedonaconference.org/publication/Commentary_on_Defensible_Disposition
+    reviewed: 2027-01-02
   sedona-2019-legal-holds:
     kind: article
     citation: 'The Sedona Conference. "Commentary on Legal Holds, Second Edition: The Trigger & The Process".
       *The Sedona Conference Journal* 20, 2019.'
     year: 2019
     title: 'Commentary on Legal Holds, Second Edition: The Trigger & The Process'
+    url: https://www.thesedonaconference.org/publication/Commentary_on_Legal_Holds
+    reviewed: 2027-01-02
   seemann-2022-code-that-fits:
     kind: book
     citation: 'Seemann, M. *Code That Fits in Your Head: Heuristics for Software Engineering*. Addison-Wesley,
