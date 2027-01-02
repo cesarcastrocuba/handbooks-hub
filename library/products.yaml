@@ -498,7 +498,7 @@ products:
     category: it-asset-and-discovery-suites
     licence: proprietary
     status: active
-    reviewed: 2027-01-01
+    reviewed: 2027-01-02
   flux:
     name: Flux
     url: https://fluxcd.io/
@@ -512,18 +512,21 @@ products:
     category: sd-wan-platforms
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   free5gc:
     name: free5GC
     url: https://free5gc.org/
     category: open-source-cellular-cores
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-02
   glpi:
     name: GLPI
     url: https://glpi-project.org/
     category: open-source-asset-and-infrastructure-records
     licence: GPL-3.0
     status: active
+    reviewed: 2027-01-02
   google-cloud:
     name: Google Cloud
     url: https://cloud.google.com/
@@ -1079,12 +1082,13 @@ products:
     reviewed: 2027-01-02
   gke-fleet-management:
     name: GKE fleet management
-    url: https://cloud.google.com/kubernetes-engine/fleet-management/docs
+    url: https://docs.cloud.google.com/kubernetes-engine/fleet-management/docs
     category: kubernetes-fleet
     licence: proprietary service
     status: active
     aliases:
     - Google Kubernetes Engine fleet management
+    reviewed: 2027-01-02
   open-cluster-management:
     name: 'Open Cluster Management'
     url: https://open-cluster-management.io/
@@ -1470,6 +1474,7 @@ products:
     category: cdn
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   amazon-route-53:
     name: 'Amazon Route 53'
     url: https://aws.amazon.com/route53/
@@ -1510,6 +1515,7 @@ products:
     category: edge-compute
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   consul:
     name: Consul
     url: https://developer.hashicorp.com/consul
@@ -1895,6 +1901,7 @@ products:
     category: development-environments
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   k9s:
     name: 'k9s'
     url: https://k9scli.io/
@@ -1991,12 +1998,14 @@ products:
     category: container-optimized-hosts
     licence: 'open source (various)'
     status: active
+    reviewed: 2027-01-02
   flatcar-container-linux:
     name: 'Flatcar Container Linux'
     url: https://www.flatcar.org/
     category: container-optimized-hosts
     licence: 'open source (various)'
     status: active
+    reviewed: 2027-01-02
   talos-linux:
     name: 'Talos Linux'
     url: https://www.talos.dev/
@@ -2061,6 +2070,7 @@ products:
     category: container-registries
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   harbor:
     name: 'Harbor'
     url: https://goharbor.io/
@@ -2112,6 +2122,7 @@ products:
     category: secret-scanning
     licence: 'MIT'
     status: active
+    reviewed: 2027-01-02
   sops:
     name: 'SOPS'
     url: https://getsops.io/
@@ -2285,12 +2296,14 @@ products:
     category: kubernetes-dns
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   external-secrets-operator:
     name: 'External Secrets Operator'
     url: https://external-secrets.io/
     category: secrets-management
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   secrets-store-csi-driver:
     name: 'Secrets Store CSI Driver'
     url: https://secrets-store-csi-driver.sigs.k8s.io/
@@ -2310,6 +2323,7 @@ products:
     category: kubernetes-network-plugins
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   nornir:
     name: 'Nornir'
     url: https://nornir.tech/
@@ -2455,6 +2469,7 @@ products:
     category: telemetry
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   vector:
     name: 'Vector'
     url: https://vector.dev/
@@ -2496,13 +2511,15 @@ products:
     - Claude Code on the web
     reviewed: 2027-01-02
   github-copilot-coding-agent:
-    name: GitHub Copilot coding agent
-    url: https://docs.github.com/en/copilot/concepts/agents/coding-agent
+    name: GitHub Copilot cloud agent
+    url: https://docs.github.com/en/copilot/concepts/agents/cloud-agent/about-cloud-agent
     category: coding-agents
     licence: Commercial
     status: active
     aliases:
     - Copilot coding agent
+    - GitHub Copilot coding agent
+    reviewed: 2027-01-02
   openai-codex:
     name: OpenAI Codex
     url: https://openai.com/codex/
@@ -2519,6 +2536,7 @@ products:
     category: coding-agents
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   terraform-mcp-server:
     name: 'Terraform MCP Server'
     url: https://github.com/hashicorp/terraform-mcp-server
