@@ -533,36 +533,42 @@ products:
     category: global-hyperscalers
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   google-cloud-asset-inventory:
     name: Google Cloud Asset Inventory
-    url: https://cloud.google.com/asset-inventory/docs/overview
+    url: https://docs.cloud.google.com/asset-inventory/docs/asset-inventory-overview
     category: cloud-native-inventories
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   google-cloud-carbon-footprint:
     name: Google Cloud Carbon Footprint
     url: https://cloud.google.com/carbon-footprint
     category: provider-carbon-reporting-tools
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   google-cloud-database-migration-service:
     name: Google Cloud Database Migration Service
     url: https://cloud.google.com/database-migration
     category: database-migration-services
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   google-cloud-foundation-fabric:
     name: Google Cloud Foundation Fabric
     url: https://github.com/GoogleCloudPlatform/cloud-foundation-fabric
     category: provider-landing-zone-services-and-accelerators
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-02
   google-cloud-interconnect:
     name: Google Cloud Interconnect
-    url: https://cloud.google.com/network-connectivity/docs/interconnect
+    url: https://docs.cloud.google.com/network-connectivity/docs/interconnect
     category: provider-dedicated-interconnects
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   google-cloud-migration-center:
     name: Google Cloud Migration Center
     url: https://cloud.google.com/migration-center/docs
@@ -1375,6 +1381,7 @@ products:
     category: load-balancer
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   aws-global-accelerator:
     name: 'AWS Global Accelerator'
     url: https://aws.amazon.com/global-accelerator/
@@ -1461,6 +1468,7 @@ products:
     category: cdn
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   cloudflare-application-services:
     name: 'Cloudflare'
     url: https://www.cloudflare.com/application-services/
@@ -1495,6 +1503,7 @@ products:
     category: dns
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   cloudflare-workers:
     name: 'Cloudflare Workers'
     url: https://developers.cloudflare.com/workers/
@@ -1595,7 +1604,7 @@ products:
     aliases:
     - Google Cloud Backup and DR Service
     - Google Cloud Backup and DR
-    reviewed: 2027-01-01
+    reviewed: 2027-01-02
   velero:
     name: 'Velero'
     url: https://velero.io/
@@ -1722,7 +1731,7 @@ products:
     category: cost-management
     licence: 'proprietary service'
     status: active
-    reviewed: 2027-01-01
+    reviewed: 2027-01-02
   kubecost:
     name: 'IBM Kubecost'
     aliases:
@@ -1770,7 +1779,7 @@ products:
     aliases:
     - Google Cloud Key Management Service
     - Google Cloud Key Management
-    reviewed: 2027-01-01
+    reviewed: 2027-01-02
   aws-secrets-manager:
     name: 'AWS Secrets Manager'
     url: https://aws.amazon.com/secrets-manager/
@@ -1940,6 +1949,7 @@ products:
     category: cloud-command-lines
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   oci-cli:
     name: 'OCI CLI'
     url: https://docs.oracle.com/iaas/Content/API/Concepts/cliconcepts.htm
@@ -1966,6 +1976,7 @@ products:
     category: managed-sessions
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   hashicorp-boundary:
     name: 'HashiCorp Boundary'
     url: https://www.boundaryproject.io/
