@@ -1667,10 +1667,11 @@ sources:
     title: 'Cognitive Complexity: A New Way of Measuring Understandability'
   campesato-2024-large-language-models:
     kind: book
-    citation: 'Campesato, O. *Large Language Models for Developers: A Prompt-Based Exploration*. Mercury
-      Learning and Information, 2024.'
+    citation: 'Campesato, O. *Large Language Models for Developers: A Prompt-based Exploration of LLMs*.
+      Mercury Learning and Information, 2024.'
     year: 2024
-    title: 'Large Language Models for Developers: A Prompt-Based Exploration'
+    title: 'Large Language Models for Developers: A Prompt-based Exploration of LLMs'
+    reviewed: 2027-01-02
   carbone-2015-apache-flink-stream:
     kind: article
     citation: 'Carbone, P. et al. "Apache Flink: Stream and Batch Processing in a Single Engine". *Bulletin
@@ -5987,9 +5988,10 @@ sources:
     year: 2019
   jacobson-2012-apis-strategy:
     kind: book
-    citation: 'Jacobson, D., Brail, G. and Woods, D. *APIs: A Strategy Guide*. O’Reilly, 2012.'
-    year: 2012
+    citation: 'Jacobson, D., Brail, G. and Woods, D. *APIs: A Strategy Guide*. O’Reilly, 2011.'
+    year: 2011
     title: 'APIs: A Strategy Guide'
+    reviewed: 2027-01-02
   janca-2020-alice-bob-learn:
     kind: book
     citation: Janca, T. *Alice and Bob Learn Application Security*. Wiley, 2020.
@@ -6239,6 +6241,7 @@ sources:
     citation: Khononov, V. *Learning Domain-Driven Design*. O’Reilly, 2022.
     year: 2022
     title: Learning Domain-Driven Design
+    reviewed: 2026-12-11
   khononov-2024-balancing-coupling-software:
     kind: book
     citation: Khononov, V. *Balancing Coupling in Software Design*. Addison-Wesley, 2024.
@@ -6401,6 +6404,7 @@ sources:
       2015.'
     year: 2015
     title: 'I Heart Logs: Event Data, Stream Processing, and Data Integration'
+    reviewed: 2027-01-02
   kreuzberger-2023-machine-learning-operations:
     kind: article
     citation: 'Kreuzberger, D., Kühl, N. and Hirschl, S. "Machine Learning Operations (MLOps): Overview,
@@ -6626,6 +6630,7 @@ sources:
     citation: Lemaire, M. *Refactoring at Scale*. O’Reilly, 2021.
     year: 2021
     title: Refactoring at Scale
+    reviewed: 2027-01-02
   leveson-2011-engineering-safer-world:
     kind: book
     citation: 'Leveson, N. *Engineering a Safer World: Systems Thinking Applied to Safety*. MIT Press,
@@ -9019,9 +9024,10 @@ sources:
     reviewed: 2027-01-01
   orosz-2024-software-engineer-s:
     kind: book
-    citation: Orosz, G. *The Software Engineer’s Guidebook*. Pragmatic Engineer, 2024.
-    year: 2024
+    citation: Orosz, G. *The Software Engineer’s Guidebook*. Pragmatic Engineer, 2023.
+    year: 2023
     title: The Software Engineer’s Guidebook
+    reviewed: 2027-01-02
   osmani-2025-beyond-vibe-coding:
     kind: book
     citation: Osmani, A. *Beyond Vibe Coding*. O'Reilly Media, 2025.
@@ -11409,6 +11415,7 @@ sources:
     citation: Tidwell, J., Brewer, C. and Valencia, A. *Designing Interfaces*, 3rd ed. O’Reilly, 2020.
     year: 2020
     title: Designing Interfaces
+    reviewed: 2026-11-08
   tiia-2024-artificial-intelligence-auditing:
     kind: framework
     citation: The Institute of Internal Auditors. *Artificial Intelligence Auditing Framework*. Updated
