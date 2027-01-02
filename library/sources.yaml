@@ -1456,6 +1456,8 @@ sources:
     label: FADP
     aliases:
     - Federal Act on Data Protection
+    url: https://www.edoeb.admin.ch/en/legal-basis-data-protection
+    reviewed: 2027-01-02
   chambers-2018-spark-definitive:
     kind: book
     citation: 'Chambers, B. and Zaharia, M. *Spark: The Definitive Guide*. O''Reilly Media, 2018.'
@@ -2742,6 +2744,8 @@ sources:
     aliases:
     - Implementing Decision (EU) 2021/914
     - SCCs
+    url: https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj
+    reviewed: 2027-01-02
   eu-digital-product-passport:
     kind: web
     citation: European Commission. *Digital Product Passport*. Single Market and Economy, 2026.
@@ -2764,9 +2768,11 @@ sources:
       (trade secrets). *Official Journal of the European Union*, 2016.
     label: Trade Secrets Directive
     year: 2016
-    title: Official Journal of the European Union
+    title: 'Directive (EU) 2016/943 on the protection of undisclosed know-how and business information (trade secrets) against their unlawful acquisition, use and disclosure'
     aliases:
     - Directive (EU) 2016/943
+    url: https://eur-lex.europa.eu/eli/dir/2016/943/oj
+    reviewed: 2027-01-02
   eu-directive-2019-790:
     kind: law
     citation: Directive (EU) 2019/790. *Directive on Copyright and Related Rights in the Digital Single
@@ -2775,6 +2781,7 @@ sources:
     year: 2019
     title: Directive on Copyright and Related Rights in the Digital Single Market
     url: https://eur-lex.europa.eu/eli/dir/2019/790/oj
+    reviewed: 2027-01-02
   eu-directive-2019-882:
     kind: law
     citation: Directive (EU) 2019/882 on the accessibility requirements for products and services (European
@@ -2794,6 +2801,8 @@ sources:
     aliases:
     - 'Corporate Sustainability Reporting Directive'
     - 'CSRD'
+    notes: "Amended by Directive (EU) 2026/470 (Omnibus I), which narrowed its scope."
+    reviewed: 2027-01-02
   eu-directive-2022-2555:
     kind: law
     citation: Directive (EU) 2022/2555 on measures for a high common level of cybersecurity across the
@@ -2813,6 +2822,7 @@ sources:
     url: https://eur-lex.europa.eu/eli/dir/2023/1791/oj
     aliases:
     - 'Energy Efficiency Directive'
+    reviewed: 2027-01-02
   eu-directive-2024-2831:
     kind: law
     citation: European Parliament and Council. *Directive (EU) 2024/2831 on improving working conditions
@@ -2831,14 +2841,15 @@ sources:
     url: https://eur-lex.europa.eu/eli/dir/2024/2853/oj
   eu-directive-2026-470:
     kind: law
-    citation: European Parliament and Council. *Directive (EU) 2026/470 (Omnibus I) amending the sustainability
-      reporting and due diligence directives*. Official Journal of the EU, February 2026.
+    citation: 'European Parliament and Council. *Directive (EU) 2026/470 of 24 February 2026 (Omnibus I) amending the sustainability reporting and due diligence directives*. Official Journal of the EU, February 2026.'
     year: 2026
     title: Directive (EU) 2026/470 (Omnibus I) amending the sustainability reporting and due diligence
       directives
     label: Omnibus I
     aliases:
     - Directive (EU) 2026/470
+    url: https://eur-lex.europa.eu/eli/dir/2026/470/oj
+    reviewed: 2027-01-02
   eu-implementing-regulation-2024-2690:
     kind: law
     citation: Commission Implementing Regulation (EU) 2024/2690 laying down rules for the application
@@ -2864,6 +2875,8 @@ sources:
     aliases:
     - DSA
     - Regulation (EU) 2022/2065
+    url: https://eur-lex.europa.eu/eli/reg/2022/2065/oj
+    reviewed: 2027-01-02
   eu-regulation-2022-2554:
     kind: law
     citation: Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA).
@@ -2900,6 +2913,9 @@ sources:
     label: Batteries Regulation
     aliases:
     - Regulation (EU) 2023/1542
+    url: https://eur-lex.europa.eu/eli/reg/2023/1542/oj
+    notes: "Due diligence obligations postponed by Regulation (EU) 2025/1561; battery passport dates unchanged."
+    reviewed: 2027-01-02
   eu-regulation-2023-2854:
     kind: law
     citation: Regulation (EU) 2023/2854. *Data Act*. 2023.
@@ -2934,6 +2950,8 @@ sources:
     label: 'Delegated Regulation (EU) 2024/1364'
     year: 2024
     url: https://eur-lex.europa.eu/eli/reg_del/2024/1364/oj
+    notes: "First phase (reporting). The Commission adopted the second-phase rating scheme in September 2026 (Council doc ST 13444/2026)."
+    reviewed: 2027-01-02
   eu-regulation-2024-1689:
     kind: law
     citation: Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial
