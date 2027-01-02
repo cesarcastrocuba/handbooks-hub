@@ -213,6 +213,7 @@ sources:
       whitepaper, 2023.
     year: 2023
     title: Reducing the Scope of Impact with Cell-Based Architecture
+    reviewed: 2026-12-17
   amazon-web-services-2025-aws-well-architected:
     kind: framework
     citation: 'Amazon Web Services. *AWS Well-Architected Framework: Generative AI Lens*. 2025.'
@@ -348,6 +349,7 @@ sources:
     citation: 'Amazon Web Services. “About the migration strategies.” *AWS Prescriptive Guidance: Guide
       for AWS Large Migrations*. docs.aws.amazon.com.'
     title: 'AWS Prescriptive Guidance: Guide for AWS Large Migrations'
+    reviewed: 2026-12-24
   amazon-web-services-aws-security-reference:
     kind: documentation
     citation: Amazon Web Services. *AWS Security Reference Architecture*; *AWS Foundational Security Best
@@ -365,6 +367,7 @@ sources:
     kind: web
     citation: 'Amazon Web Services. *Disaster Recovery of Workloads on AWS: Recovery in the Cloud* (whitepaper).'
     title: 'Disaster Recovery of Workloads on AWS: Recovery in the Cloud'
+    reviewed: 2026-12-15
   amazon-web-services-saas-lens-aws:
     kind: framework
     citation: 'Amazon Web Services. *SaaS Lens: AWS Well-Architected Framework*. docs.aws.amazon.com/wellarchitected.'
@@ -895,6 +898,7 @@ sources:
       CMU/SEI-2003-TR-016, Software Engineering Institute, Carnegie Mellon University, 2003.
     year: 2003
     title: Quality Attribute Workshops (QAWs), Third Edition
+    reviewed: 2026-12-30
   barke-2023-grounded-copilot-how:
     kind: article
     citation: 'Barke, S., James, M. B. and Polikarpova, N. "Grounded Copilot: How Programmers Interact
@@ -1073,6 +1077,7 @@ sources:
     kind: web
     citation: BIAN. *Banking Industry Architecture Network Service Landscape*. bian.org.
     title: Banking Industry Architecture Network Service Landscape
+    reviewed: 2027-01-01
   bianco-2013-pyramid-pain:
     kind: article
     citation: Bianco, D. J. "The Pyramid of Pain". Blog post, 2013.
@@ -1170,6 +1175,7 @@ sources:
     kind: web
     citation: Brandolini, A. *Introducing EventStorming*. Leanpub.
     title: Introducing EventStorming
+    reviewed: 2027-01-01
   breck-2017-ml-test-score:
     kind: article
     citation: 'Breck, E. et al. "The ML Test Score: A Rubric for ML Production Readiness and Technical
@@ -1763,6 +1769,7 @@ sources:
       Software Engineering Institute, Carnegie Mellon University, 2000.
     year: 2000
     title: Active Reviews for Intermediate Designs
+    reviewed: 2026-12-12
   clements-2002-documenting-software-architectures:
     kind: book
     citation: 'Clements, P. et al. *Documenting Software Architectures: Views and Beyond*. Addison-Wesley,
@@ -2003,6 +2010,7 @@ sources:
       sre.google.
     year: 2016
     title: Site Reliability Engineering
+    reviewed: 2027-01-01
   csa-security-guidance-5:
     kind: guideline
     citation: Cloud Security Alliance. *Security Guidance for Critical Areas of Focus in Cloud Computing,
@@ -2100,6 +2108,16 @@ sources:
     citation: Dahlquist, J. and Knight, R. *Principles of Finance*. OpenStax, 2022.
     year: 2022
     title: Principles of Finance
+    reviewed: 2027-01-01
+    status: superseded
+    superseded_by: dahlquist-2026-principles-finance-2e
+  dahlquist-2026-principles-finance-2e:
+    kind: web
+    citation: Dahlquist, J. and Knight, R. *Principles of Finance*, 2nd ed. OpenStax, 2026.
+    year: 2026
+    title: Principles of Finance 2e
+    url: https://openstax.org/books/principles-finance-2e/pages/preface
+    reviewed: 2027-01-01
   dallemule-2017-what-s-your:
     kind: article
     citation: DalleMule, L. and Davenport, T. H. "What's Your Data Strategy?". *Harvard Business Review*,
@@ -2440,6 +2458,7 @@ sources:
     url: https://dora.dev/
     aliases:
     - 'DORA research programme'
+    reviewed: 2027-01-01
   driessen-2010-git-branching-model:
     kind: web
     citation: Driessen, V. “A successful Git branching model.” nvie.com, 2010 (with a note of reflection
@@ -2761,6 +2780,7 @@ sources:
     year: 2026
     title: Digital Product Passport
     label: Digital Product Passport
+    reviewed: 2026-12-25
   eu-directive-2002-58:
     kind: law
     citation: European Union. *Directive 2002/58/EC — Privacy and electronic communications (ePrivacy
@@ -3874,6 +3894,7 @@ sources:
     kind: web
     citation: Hammant, P. *Trunk Based Development*. trunkbaseddevelopment.com.
     title: Trunk Based Development
+    reviewed: 2027-01-01
   hammer-1990-reengineering-work-don:
     kind: article
     citation: 'Hammer, M. "Reengineering Work: Don''t Automate, Obliterate". *Harvard Business Review*,
@@ -3913,6 +3934,7 @@ sources:
     citation: 'Helland, P. “Life beyond Distributed Transactions: an Apostate’s Opinion.” Conference on
       Innovative Data Systems Research (CIDR), 2007.'
     year: 2007
+    reviewed: 2026-12-27
   hellerstein-2007-architecture-database-system:
     kind: article
     citation: Hellerstein, J. M., Stonebraker, M. and Hamilton, J. "Architecture of a Database System".
@@ -5289,6 +5311,7 @@ sources:
       University, 2002.'
     year: 2002
     title: 'Making Architecture Design Decisions: An Economic Approach'
+    reviewed: 2026-12-20
   keeling-2017-design-it-programmer:
     kind: book
     citation: Keeling, M. *Design It! From Programmer to Software Architect*. Pragmatic Bookshelf, 2017.
@@ -5489,6 +5512,7 @@ sources:
     kind: web
     citation: Kubernetes Documentation. *Multi-tenancy*. kubernetes.io/docs/concepts/security/multi-tenancy.
     title: Multi-tenancy
+    reviewed: 2027-01-02
   kubernetes-gateway-api:
     kind: web
     citation: 'Kubernetes SIG Network. *Gateway API*. Consulted December 2026.'
@@ -5565,6 +5589,7 @@ sources:
       of the ACM* 21(7), 1978.
     year: 1978
     title: Communications of the ACM
+    reviewed: 2027-01-01
   lamport-2001-paxos-made-simple:
     kind: article
     citation: Lamport, L. "Paxos Made Simple". *ACM SIGACT News*, 2001.
@@ -6298,6 +6323,7 @@ sources:
     kind: web
     citation: Microsoft. *Architect multitenant solutions on Azure*. learn.microsoft.com/azure/architecture/guide/multitenant/overview.
     title: Architect multitenant solutions on Azure
+    reviewed: 2026-12-02
   microsoft-azure-backup-documentation:
     kind: documentation
     citation: Microsoft. *Azure Backup Documentation*. learn.microsoft.com.
@@ -6355,6 +6381,7 @@ sources:
     kind: web
     citation: Microsoft. *Durable Functions Overview*. Microsoft Learn.
     title: Durable Functions Overview
+    reviewed: 2026-12-20
   microsoft-entity-framework-core:
     kind: documentation
     citation: 'Microsoft. *Entity Framework Core: Migrations Overview*. learn.microsoft.com.'
@@ -6410,6 +6437,7 @@ sources:
     kind: web
     citation: Microsoft. *Noisy Neighbor antipattern*. learn.microsoft.com/azure/architecture/antipatterns/noisy-neighbor/noisy-neighbor.
     title: Noisy Neighbor antipattern
+    reviewed: 2026-12-11
   microsoft-pgbouncer-azure-database:
     kind: documentation
     citation: Microsoft. *PgBouncer in Azure Database for PostgreSQL Flexible Server*. learn.microsoft.com.
@@ -9468,6 +9496,7 @@ sources:
     kind: web
     citation: Starke, G. and Hruschka, P. *arc42 Architecture Documentation Template*. arc42.org.
     title: arc42 Architecture Documentation Template
+    reviewed: 2027-01-02
   starrocks-starrocks-documentation:
     kind: documentation
     citation: StarRocks. *StarRocks Documentation*. docs.starrocks.io.
@@ -9662,6 +9691,7 @@ sources:
     kind: web
     citation: 'Temporal Technologies. *Temporal Documentation: Workflows and Activities*. docs.temporal.io.'
     title: 'Temporal Documentation: Workflows and Activities'
+    reviewed: 2027-01-02
   thakur-2021-beir-heterogeneous-benchmark:
     kind: article
     citation: 'Thakur, N. et al. "BEIR: A Heterogeneous Benchmark for Zero-shot Evaluation of Information
@@ -9879,6 +9909,7 @@ sources:
     kind: web
     citation: Unicode Consortium. *Unicode Common Locale Data Repository (CLDR)*. cldr.unicode.org.
     title: Unicode Common Locale Data Repository (CLDR)
+    reviewed: 2027-01-01
   union-ai-pandera-documentation:
     kind: documentation
     citation: Union.ai. *Pandera Documentation*. pandera.readthedocs.io.
@@ -10393,6 +10424,7 @@ sources:
     kind: web
     citation: Young, G. *Versioning in an Event Sourced System*. Leanpub.
     title: Versioning in an Event Sourced System
+    reviewed: 2027-01-02
   zachman-1987-framework-information-systems:
     kind: article
     citation: Zachman, J. A. “A Framework for Information Systems Architecture.” *IBM Systems Journal*
