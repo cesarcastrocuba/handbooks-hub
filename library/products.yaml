@@ -506,6 +506,7 @@ products:
     category: database-migration-services
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   google-cloud-foundation-fabric:
     name: Google Cloud Foundation Fabric
     url: https://github.com/GoogleCloudPlatform/cloud-foundation-fabric
@@ -2735,6 +2736,7 @@ products:
     category: embedding-models
     licence: commercial service
     status: active
+    reviewed: 2027-01-02
   openai-embeddings:
     name: OpenAI embeddings
     url: https://platform.openai.com/docs/guides/embeddings
@@ -3166,6 +3168,8 @@ products:
     aliases:
     - Cursor CLI
     - Cursor background agents
+    notes: "SpaceX completed its acquisition of Anysphere, the maker of Cursor, in August 2026."
+    reviewed: 2027-01-02
   deepin:
     name: deepin
     url: https://www.deepin.org/
@@ -3250,6 +3254,7 @@ products:
     aliases:
     - GitHub Copilot CLI
     - GitHub Copilot cloud agent
+    reviewed: 2027-01-02
   gitingest:
     name: Gitingest
     url: https://github.com/coderamp-labs/gitingest
@@ -4157,6 +4162,7 @@ products:
     category: security-data-lakes
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   snowflake:
     name: Snowflake
     url: https://www.snowflake.com/
@@ -4468,6 +4474,7 @@ products:
     aliases:
     - AlloyDB for PostgreSQL
     - Google AlloyDB
+    reviewed: 2027-01-02
   amazon-aurora:
     name: Amazon Aurora
     url: https://aws.amazon.com/rds/aurora/
@@ -4747,6 +4754,7 @@ products:
     category: data-processing
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   docker-swarm:
     name: Docker Swarm
     url: https://docs.docker.com/engine/swarm/
@@ -6908,18 +6916,21 @@ products:
     category: confidential-computing
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-02
   coveo:
     name: Coveo
     url: https://www.coveo.com/
     category: search-engine
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   cube:
     name: Cube
     url: https://cube.dev/
     category: semantic-layers
     licence: Apache-2.0 core and commercial cloud
     status: active
+    reviewed: 2027-01-02
   cvat:
     name: CVAT
     url: https://www.cvat.ai/
@@ -6949,6 +6960,7 @@ products:
     category: data-modelling-tools
     licence: DBML Apache-2.0 and dbdiagram proprietary service
     status: active
+    reviewed: 2027-01-02
   dbt:
     name: dbt
     url: https://www.getdbt.com/
@@ -6965,6 +6977,7 @@ products:
     category: file-storage
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   debezium:
     name: Debezium
     url: https://debezium.io/
@@ -6978,24 +6991,28 @@ products:
     category: object-storage
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   dell-powerprotect-cyber-recovery:
     name: Dell PowerProtect Cyber Recovery
     url: https://www.dell.com/en-us/dt/data-protection/cyber-recovery-solution.htm
     category: backup-and-recovery
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   delta-sharing:
     name: Delta Sharing
     url: https://delta.io/sharing/
     category: data-sharing
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-02
   denodo-platform:
     name: Denodo Platform
     url: https://www.denodo.com/
     category: data-virtualization
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   dlt:
     name: dlt
     url: https://dlthub.com/
@@ -7016,6 +7033,7 @@ products:
     category: backup-and-recovery
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   duckdb:
     name: DuckDB
     url: https://duckdb.org/
@@ -7036,12 +7054,14 @@ products:
     category: embedding-models
     licence: MIT
     status: active
+    reviewed: 2027-01-02
   elastic-cloud:
     name: Elastic Cloud
     url: https://www.elastic.co/cloud
     category: search-engine
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   elementary:
     name: Elementary
     url: https://www.elementary-data.com/
@@ -7055,18 +7075,21 @@ products:
     category: key-management
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   er-studio:
     name: ER/Studio
-    url: https://www.idera.com/er-studio/
+    url: https://erstudio.com/
     category: data-modelling-tools
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   erwin-data-modeler:
     name: erwin Data Modeler
-    url: https://www.erwin.com/
+    url: https://www.quest.com/products/erwin-data-modeler
     category: data-modelling-tools
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   etcd:
     name: etcd
     url: https://etcd.io/
@@ -7094,12 +7117,15 @@ products:
     category: cost-management
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   fivetran:
     name: Fivetran
     url: https://www.fivetran.com/
     category: data-integration
     licence: proprietary service
     status: active
+    notes: "Fivetran and dbt Labs completed their merger in June 2026; both product names continue."
+    reviewed: 2027-01-02
   flink-cdc:
     name: Flink CDC
     url: https://nightlies.apache.org/flink/flink-cdc-docs-stable/
@@ -7127,14 +7153,18 @@ products:
     category: databases
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   google-biglake:
-    name: Google BigLake
-    url: https://cloud.google.com/biglake
+    name: Google Cloud Lakehouse for Apache Iceberg
+    url: https://cloud.google.com/products/lakehouse
     category: table-catalogs
     licence: proprietary cloud service
     status: active
     aliases:
+    - Lakehouse runtime catalog
+    - Google BigLake
     - Google BigLake metastore
+    reviewed: 2027-01-02
   google-bigquery:
     name: Google BigQuery
     url: https://cloud.google.com/bigquery
@@ -7144,30 +7174,37 @@ products:
     aliases:
     - BigQuery
     - Google Cloud BigQuery
+    reviewed: 2027-01-02
   google-cloud-attestation:
     name: Google Cloud Attestation
-    url: https://cloud.google.com/confidential-computing/confidential-space/docs/attestation
+    url: https://docs.cloud.google.com/confidential-computing/docs/attestation
     category: confidential-computing
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   google-cloud-certificate-authority-service:
     name: Google Cloud Certificate Authority Service
     url: https://cloud.google.com/security/products/certificate-authority-service
     category: certificate-authorities
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   google-cloud-composer:
-    name: Google Cloud Composer
+    name: Google Cloud Managed Service for Apache Airflow
     url: https://cloud.google.com/composer
+    aliases:
+    - Google Cloud Composer
     category: workflow-engines
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   google-cloud-confidential-vms:
     name: Google Cloud Confidential VMs
-    url: https://cloud.google.com/confidential-computing/confidential-vm/docs/confidential-vm-overview
+    url: https://docs.cloud.google.com/confidential-computing/confidential-vm/docs/confidential-vm-overview
     category: confidential-computing
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   google-cloud-dataform:
     name: Google Cloud Dataform
     url: https://cloud.google.com/dataform
@@ -7176,12 +7213,14 @@ products:
     status: active
     aliases:
     - Dataform
+    reviewed: 2027-01-02
   google-cloud-datastream:
     name: Google Cloud Datastream
     url: https://cloud.google.com/datastream
     category: change-data-capture
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   google-cloud-dual-run:
     name: Google Cloud Dual Run
     url: https://cloud.google.com/dual-run
@@ -7231,6 +7270,7 @@ products:
     category: kubernetes-storage
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-02
   grafana:
     name: Grafana
     url: https://grafana.com/oss/grafana/
@@ -7321,6 +7361,7 @@ products:
     category: ledger-databases
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-02
   ibm-cloud-pak-for-data:
     name: IBM Cloud Pak for Data
     url: https://www.ibm.com/products/cloud-pak-for-data
@@ -8265,6 +8306,7 @@ products:
     category: data-transformation
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   cohere-rerank:
     name: Cohere Rerank
     url: https://cohere.com/rerank
@@ -8278,6 +8320,7 @@ products:
     category: schema-registries
     licence: Confluent Community License and commercial
     status: active
+    reviewed: 2027-01-02
   datavault4dbt:
     name: datavault4dbt
     url: https://github.com/ScalefreeCOM/datavault4dbt
@@ -8325,6 +8368,7 @@ products:
     category: data-integration
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   google-tink:
     name: Google Tink
     url: https://developers.google.com/tink
