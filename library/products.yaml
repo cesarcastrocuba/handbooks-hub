@@ -493,6 +493,7 @@ products:
     category: private-cellular-platforms
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   flexera-one:
     name: Flexera One
     url: https://www.flexera.com/flexera-one
@@ -1036,6 +1037,7 @@ products:
     category: open-source-virtualization
     licence: GPL-2.0
     status: active
+    reviewed: 2027-01-02
   zscaler-zero-trust-exchange:
     name: Zscaler Zero Trust Exchange
     url: https://www.zscaler.com/products-and-solutions/zero-trust-exchange-zte
@@ -2115,6 +2117,7 @@ products:
     category: open-source-minimal-images
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   bottlerocket:
     name: 'Bottlerocket'
     url: https://bottlerocket.dev/
@@ -2620,6 +2623,7 @@ products:
     category: network-monitoring
     licence: 'AGPL-3.0'
     status: active
+    reviewed: 2027-01-02
   librenms:
     name: 'LibreNMS'
     url: https://www.librenms.org/
