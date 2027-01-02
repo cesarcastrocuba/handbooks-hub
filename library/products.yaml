@@ -174,72 +174,87 @@ products:
     category: multicloud-network-platforms
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   amazon-vpc-ipam:
     name: Amazon VPC IP Address Manager
     url: https://docs.aws.amazon.com/vpc/latest/ipam/
     category: cloud-provider-address-management
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   amazon-workspaces:
     name: Amazon WorkSpaces
     url: https://aws.amazon.com/workspaces/
     category: desktop-as-a-service-from-cloud-providers
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   ansible:
     name: Ansible
-    url: https://www.ansible.com/
+    url: https://www.redhat.com/en/ansible-collaborative
     category: fleet-gitops-and-configuration
     licence: GPL-3.0
     status: active
+    reviewed: 2027-01-02
   aviatrix:
     name: Aviatrix
-    url: https://aviatrix.com/
+    url: https://aviatrix.ai/
     category: multicloud-network-platforms
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   aws:
     name: Amazon Web Services
     url: https://aws.amazon.com/
     category: global-hyperscalers
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   aws-application-migration-service:
-    name: AWS Application Migration Service
+    name: AWS Transform MGN
     url: https://aws.amazon.com/application-migration-service/
     category: provider-migration-services
     licence: proprietary service
     status: active
+    aliases:
+    - AWS Application Migration Service
+    reviewed: 2027-01-02
   aws-config:
     name: AWS Config
     url: https://aws.amazon.com/config/
     category: cloud-native-inventories
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   aws-control-tower:
     name: AWS Control Tower
     url: https://aws.amazon.com/controltower/
     category: provider-landing-zone-services-and-accelerators
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   aws-customer-carbon-footprint-tool:
     name: AWS Customer Carbon Footprint Tool
     url: https://aws.amazon.com/aws-cost-management/aws-customer-carbon-footprint-tool/
     category: provider-carbon-reporting-tools
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   aws-database-migration-service:
     name: AWS Database Migration Service
     url: https://aws.amazon.com/dms/
     category: database-migration-services
     licence: proprietary service
     status: active
+    notes: "DMS Fleet Advisor support ended 20 May 2026; the core service continues."
+    reviewed: 2027-01-02
   aws-direct-connect:
     name: AWS Direct Connect
     url: https://aws.amazon.com/directconnect/
     category: provider-dedicated-interconnects
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   aws-european-sovereign-cloud:
     name: AWS European Sovereign Cloud
     url: https://aws.amazon.com/compliance/europe-digital-sovereignty/
@@ -253,121 +268,142 @@ products:
     category: provider-stacks-on-premises
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   aws-trainium:
     name: AWS Trainium
     url: https://aws.amazon.com/ai/machine-learning/trainium/
     category: accelerators-in-hyperscaler-clouds
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   azure-arc:
     name: Azure Arc
     url: https://azure.microsoft.com/products/azure-arc
     category: edge-platforms-from-vendors-and-providers
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   azure-database-migration-service:
     name: Azure Database Migration Service
     url: https://azure.microsoft.com/products/database-migration
     category: database-migration-services
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   azure-expressroute:
     name: Azure ExpressRoute
     url: https://azure.microsoft.com/products/expressroute
     category: provider-dedicated-interconnects
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   azure-landing-zones:
     name: Azure Landing Zones
     url: https://learn.microsoft.com/azure/cloud-adoption-framework/ready/landing-zone/
     category: provider-landing-zone-services-and-accelerators
     licence: MIT (reference code) / guidance
     status: active
+    reviewed: 2027-01-02
   azure-local:
     name: Azure Local
     url: https://azure.microsoft.com/products/local
     category: provider-stacks-on-premises
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   azure-migrate:
-    name: Azure Migrate
-    url: https://azure.microsoft.com/products/azure-migrate
+    name: Azure Catalyst
+    url: https://azure.microsoft.com/products/catalyst
     category: provider-migration-services
     licence: proprietary service
     status: active
+    aliases:
+    - Azure Migrate
+    reviewed: 2027-01-02
   azure-resource-graph:
     name: Azure Resource Graph
     url: https://learn.microsoft.com/azure/governance/resource-graph/
     category: cloud-native-inventories
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   azure-virtual-desktop:
     name: Azure Virtual Desktop
     url: https://azure.microsoft.com/products/virtual-desktop
     category: desktop-as-a-service-from-cloud-providers
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   azure-virtual-network-manager:
     name: Azure Virtual Network Manager
     url: https://learn.microsoft.com/azure/virtual-network-manager/
     category: cloud-provider-address-management
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   bleu:
     name: Bleu
     url: https://www.bleucloud.fr/
     category: sovereign-offerings-with-hyperscaler-technology
     licence: proprietary service
     status: active
-    reviewed: 2027-01-01
+    reviewed: 2027-01-02
   bluecat:
     name: BlueCat
     url: https://bluecatnetworks.com/
     category: dns-dhcp-and-ip-address-management-suites
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   celona:
     name: Celona
     url: https://www.celona.io/
     category: private-cellular-platforms
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   chainguard-containers:
     name: Chainguard Containers
     url: https://www.chainguard.dev/containers
     category: hardened-and-minimal-container-images
     licence: proprietary subscription
     status: active
+    reviewed: 2027-01-02
   cisco-catalyst-sd-wan:
     name: Cisco Catalyst SD-WAN
     url: https://www.cisco.com/site/us/en/solutions/networking/sdwan/index.html
     category: sd-wan-platforms
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   cisco-meraki:
     name: Cisco Meraki
-    url: https://meraki.cisco.com/
+    url: https://www.cisco.com/site/us/en/about/corporate-strategy-office/acquisitions/meraki/index.html
     category: cloud-managed-network-platforms-offered-as-a-service
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   citrix-daas:
     name: Citrix DaaS
     url: https://www.citrix.com/products/citrix-daas/
     category: virtual-desktop-platforms
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   cloud-carbon-footprint:
     name: Cloud Carbon Footprint
     url: https://www.cloudcarbonfootprint.org/
     category: open-source-estimators
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-02
   cloud-custodian:
     name: Cloud Custodian
     url: https://cloudcustodian.io/
     category: open-source-policy-engines-for-guardrails
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-02
   cloudflare-one:
     name: Cloudflare One
     url: https://www.cloudflare.com/zero-trust/
@@ -381,80 +417,91 @@ products:
     category: cloud-exchanges-and-naas-interconnection
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   coreweave:
     name: CoreWeave
     url: https://www.coreweave.com/
     category: specialized-gpu-clouds
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   data4:
     name: Data4
     url: https://www.data4group.com/
     category: european-colocation-operators
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   debian:
     name: Debian
     url: https://www.debian.org/
     category: enterprise-linux-distributions
     licence: open source (DFSG)
     status: active
+    reviewed: 2027-01-02
   delos-cloud:
     name: Delos Cloud
     url: https://www.deloscloud.de/
     category: sovereign-offerings-with-hyperscaler-technology
     licence: proprietary service
     status: active
-    reviewed: 2027-01-01
+    reviewed: 2027-01-02
   digital-realty:
     name: Digital Realty
     url: https://www.digitalrealty.com/
     category: global-colocation-and-interconnection
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   distroless:
     name: Distroless
     url: https://github.com/GoogleContainerTools/distroless
     category: open-source-minimal-images
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-02
   docker-hardened-images:
     name: Docker Hardened Images
     url: https://www.docker.com/products/hardened-images/
     category: hardened-and-minimal-container-images
-    licence: proprietary (verify licence terms)
+    licence: Apache-2.0 (Community tier); paid tiers proprietary
     status: active
+    reviewed: 2027-01-02
   efficientip:
     name: EfficientIP
     url: https://efficientip.com/
     category: dns-dhcp-and-ip-address-management-suites
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   equinix:
     name: Equinix
     url: https://www.equinix.com/
     category: global-colocation-and-interconnection
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   equinix-fabric:
     name: Equinix Fabric
     url: https://www.equinix.com/products/digital-infrastructure-services/equinix-fabric
     category: cloud-exchanges-and-naas-interconnection
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   ericsson-private-5g:
     name: Ericsson Private 5G
     url: https://www.ericsson.com/en/enterprise/private-5g
     category: private-cellular-platforms
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   flexera-one:
     name: Flexera One
     url: https://www.flexera.com/flexera-one
     category: it-asset-and-discovery-suites
     licence: proprietary
     status: active
-    reviewed: 2027-01-01
+    reviewed: 2027-01-02
   flux:
     name: Flux
     url: https://fluxcd.io/
@@ -468,96 +515,116 @@ products:
     category: sd-wan-platforms
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   free5gc:
     name: free5GC
     url: https://free5gc.org/
     category: open-source-cellular-cores
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-02
   glpi:
     name: GLPI
     url: https://glpi-project.org/
     category: open-source-asset-and-infrastructure-records
     licence: GPL-3.0
     status: active
+    reviewed: 2027-01-02
   google-cloud:
     name: Google Cloud
     url: https://cloud.google.com/
     category: global-hyperscalers
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   google-cloud-asset-inventory:
     name: Google Cloud Asset Inventory
-    url: https://cloud.google.com/asset-inventory/docs/overview
+    url: https://docs.cloud.google.com/asset-inventory/docs/asset-inventory-overview
     category: cloud-native-inventories
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   google-cloud-carbon-footprint:
     name: Google Cloud Carbon Footprint
     url: https://cloud.google.com/carbon-footprint
     category: provider-carbon-reporting-tools
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   google-cloud-database-migration-service:
     name: Google Cloud Database Migration Service
     url: https://cloud.google.com/database-migration
     category: database-migration-services
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   google-cloud-foundation-fabric:
     name: Google Cloud Foundation Fabric
     url: https://github.com/GoogleCloudPlatform/cloud-foundation-fabric
     category: provider-landing-zone-services-and-accelerators
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-02
   google-cloud-interconnect:
     name: Google Cloud Interconnect
-    url: https://cloud.google.com/network-connectivity/docs/interconnect
+    url: https://docs.cloud.google.com/network-connectivity/docs/interconnect
     category: provider-dedicated-interconnects
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   google-cloud-migration-center:
     name: Google Cloud Migration Center
-    url: https://cloud.google.com/migration-center/docs
+    url: https://docs.cloud.google.com/migration-center/docs
     category: provider-migration-services
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   google-cloud-tpu:
     name: Google Cloud TPU
     url: https://cloud.google.com/tpu
     category: accelerators-in-hyperscaler-clouds
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   google-cross-cloud-interconnect:
     name: Google Cross-Cloud Interconnect
-    url: https://cloud.google.com/network-connectivity/docs/interconnect/concepts/cci-overview
+    url: https://docs.cloud.google.com/network-connectivity/docs/interconnect/concepts/cci-overview
     category: provider-cross-cloud-interconnects
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   google-distributed-cloud:
     name: Google Distributed Cloud
     url: https://cloud.google.com/distributed-cloud
     category: provider-stacks-on-premises
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   hpe-aruba-central:
-    name: HPE Aruba Networking Central
+    name: HPE Aruba Central
     url: https://www.hpe.com/us/en/aruba-central.html
     category: cloud-managed-network-platforms-offered-as-a-service
     licence: proprietary service
     status: active
+    aliases:
+    - HPE Aruba Networking Central
+    reviewed: 2027-01-02
   hpe-aruba-edgeconnect:
-    name: HPE Aruba Networking EdgeConnect
+    name: HPE Networking EdgeConnect
     url: https://www.hpe.com/us/en/aruba-edgeconnect-sd-wan.html
     category: sd-wan-platforms
     licence: proprietary
     status: active
+    aliases:
+    - HPE Aruba Networking EdgeConnect
+    reviewed: 2027-01-02
   infoblox:
     name: Infoblox
     url: https://www.infoblox.com/
     category: dns-dhcp-and-ip-address-management-suites
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   ionos-cloud:
     name: IONOS Cloud
     url: https://cloud.ionos.com/
@@ -573,24 +640,30 @@ products:
     category: european-colocation-operators
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   jamf-pro:
     name: Jamf Pro
     url: https://www.jamf.com/products/jamf-pro/
     category: endpoint-management
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   juniper-mist:
-    name: Juniper Mist
+    name: HPE Mist
     url: https://www.juniper.net/us/en/products/mist-ai.html
     category: cloud-managed-network-platforms-offered-as-a-service
-    licence: proprietary service (verify brand after HPE acquisition)
+    licence: proprietary service
     status: active
+    aliases:
+    - Juniper Mist
+    reviewed: 2027-01-02
   k0s:
     name: k0s
     url: https://k0sproject.io/
     category: lightweight-kubernetes-for-the-edge
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-02
   k3s:
     name: K3s
     url: https://k3s.io/
@@ -604,72 +677,91 @@ products:
     category: open-source-estimators
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-02
   kubevirt:
     name: KubeVirt
     url: https://kubevirt.io/
     category: virtual-machines-on-kubernetes
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-02
   lambda-cloud:
     name: Lambda
-    url: https://lambda.ai/
+    url: https://lambda.com/
     category: specialized-gpu-clouds
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   lansweeper:
     name: Lansweeper
     url: https://www.lansweeper.com/
     category: it-asset-and-discovery-suites
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   megaport:
     name: Megaport
     url: https://www.megaport.com/
     category: cloud-exchanges-and-naas-interconnection
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   microk8s:
     name: MicroK8s
-    url: https://microk8s.io/
+    url: https://canonical.com/microk8s
     category: lightweight-kubernetes-for-the-edge
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-02
   microsoft-azure:
     name: Microsoft Azure
     url: https://azure.microsoft.com/
     category: global-hyperscalers
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
+  azure-carbon-optimization:
+    name: Azure carbon optimization
+    url: https://learn.microsoft.com/azure/carbon-optimization/overview
+    category: provider-carbon-reporting-tools
+    licence: proprietary service
+    status: active
+    reviewed: 2027-01-02
   microsoft-emissions-impact-dashboard:
     name: Microsoft Emissions Impact Dashboard
     url: https://www.microsoft.com/sustainability/emissions-impact-dashboard
     category: provider-carbon-reporting-tools
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   microsoft-hyper-v:
     name: Microsoft Hyper-V
     url: https://learn.microsoft.com/windows-server/virtualization/hyper-v/
     category: commercial-virtualization-platforms
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   microsoft-intune:
     name: Microsoft Intune
     url: https://www.microsoft.com/security/business/endpoint-management/microsoft-intune
     category: endpoint-management
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   nebius:
     name: Nebius
     url: https://nebius.com/
     category: specialized-gpu-clouds
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   netbox:
     name: NetBox
     url: https://github.com/netbox-community/netbox
     category: open-source-asset-and-infrastructure-records
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-02
   netskope-one:
     name: Netskope One
     url: https://www.netskope.com/netskope-one
@@ -685,84 +777,98 @@ products:
     category: private-cellular-platforms
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   ntt-global-data-centers:
     name: NTT Global Data Centers
     url: https://services.global.ntt/en-us/services-and-products/global-data-centers
     category: global-colocation-and-interconnection
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   nutanix-ahv:
     name: Nutanix AHV
     url: https://www.nutanix.com/products/ahv
     category: commercial-virtualization-platforms
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   nvidia-data-center-gpus:
     name: NVIDIA data centre GPUs
     url: https://www.nvidia.com/en-us/data-center/
     category: accelerators-in-hyperscaler-clouds
     licence: proprietary hardware
     status: active
+    reviewed: 2027-01-02
   oci-fastconnect:
     name: Oracle Cloud Infrastructure FastConnect
     url: https://www.oracle.com/cloud/networking/fastconnect/
     category: provider-dedicated-interconnects
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   oci-landing-zones:
     name: OCI Landing Zones
     url: https://github.com/oci-landing-zones
     category: provider-landing-zone-services-and-accelerators
     licence: UPL-1.0
     status: active
+    reviewed: 2027-01-02
   omnissa-horizon:
     name: Omnissa Horizon
     url: https://www.omnissa.com/products/horizon-8/
     category: virtual-desktop-platforms
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   omnissa-workspace-one:
     name: Omnissa Workspace ONE
     url: https://www.omnissa.com/products/workspace-one-uem/
     category: endpoint-management
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   open-policy-agent:
     name: Open Policy Agent
     url: https://www.openpolicyagent.org/
     category: open-source-policy-engines-for-guardrails
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-02
   open5gs:
     name: Open5GS
     url: https://open5gs.org/
     category: open-source-cellular-cores
     licence: AGPL-3.0
     status: active
+    reviewed: 2027-01-02
   openshift-virtualization:
     name: Red Hat OpenShift Virtualization
     url: https://www.redhat.com/en/technologies/cloud-computing/openshift/virtualization
     category: virtual-machines-on-kubernetes
     licence: proprietary subscription
     status: active
+    reviewed: 2027-01-02
   openstack:
     name: OpenStack
     url: https://www.openstack.org/
     category: open-source-virtualization
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-02
   oracle-cloud-at-customer:
     name: 'Oracle Cloud@Customer'
     url: https://www.oracle.com/cloud/cloud-at-customer/
     category: provider-stacks-on-premises
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   oracle-cloud-infrastructure:
     name: Oracle Cloud Infrastructure
     url: https://www.oracle.com/cloud/
     category: global-hyperscalers
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   ovhcloud:
     name: OVHcloud
     url: https://www.ovhcloud.com/
@@ -776,24 +882,28 @@ products:
     category: cloud-exchanges-and-naas-interconnection
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   phpipam:
     name: phpIPAM
     url: https://phpipam.net/
     category: open-source-source-of-truth-and-ipam
     licence: GPL-3.0
     status: active
+    reviewed: 2027-01-02
   prisma-sase:
     name: Prisma SASE
     url: https://www.paloaltonetworks.com/sase
     category: security-service-edge-and-sase-platforms
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   prisma-sd-wan:
     name: Prisma SD-WAN
     url: https://www.paloaltonetworks.com/sase/sd-wan
     category: sd-wan-platforms
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   proxmox-ve:
     name: Proxmox Virtual Environment
     url: https://www.proxmox.com/en/products/proxmox-virtual-environment/overview
@@ -802,30 +912,35 @@ products:
     status: active
     aliases:
     - Proxmox VE
+    reviewed: 2027-01-02
   rancher-fleet:
     name: Fleet
     url: https://fleet.rancher.io/
     category: fleet-gitops-and-configuration
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-02
   red-hat-device-edge:
     name: Red Hat Device Edge
     url: https://www.redhat.com/en/technologies/device-edge
     category: edge-platforms-from-vendors-and-providers
     licence: proprietary subscription
     status: active
+    reviewed: 2027-01-02
   red-hat-hardened-images:
     name: Red Hat Hardened Images
     url: https://www.redhat.com/en/blog/red-hat-hardened-images
     category: hardened-and-minimal-container-images
     licence: proprietary (Project Hummingbird)
     status: active
+    reviewed: 2027-01-02
   rhel:
     name: Red Hat Enterprise Linux
     url: https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux
     category: enterprise-linux-distributions
     licence: proprietary subscription
     status: active
+    reviewed: 2027-01-02
   s3ns:
     name: S3NS
     url: https://www.s3ns.io/
@@ -846,18 +961,21 @@ products:
     category: it-asset-and-discovery-suites
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   sles:
     name: SUSE Linux Enterprise Server
     url: https://www.suse.com/products/server/
     category: enterprise-linux-distributions
     licence: proprietary subscription
     status: active
+    reviewed: 2027-01-02
   sonic:
     name: SONiC
     url: https://sonicfoundation.dev/
     category: open-source-network-operating-systems
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-02
   stackit:
     name: STACKIT
     url: https://stackit.com/
@@ -871,48 +989,56 @@ products:
     category: edge-platforms-from-vendors-and-providers
     licence: proprietary subscription (open-source components)
     status: active
+    reviewed: 2027-01-02
   t-cloud-public:
     name: T Cloud Public
-    url: https://www.t-cloud.com/
+    url: https://geschaeftskunden.telekom.de/business/loesungen/digitalisierung/t-cloud
     category: regional-and-european-providers
     licence: 'proprietary service (verify name: formerly Open Telekom Cloud)'
     status: active
+    reviewed: 2027-01-02
   telehouse:
     name: Telehouse
     url: https://www.telehouse.net/
     category: european-colocation-operators
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   ubuntu:
     name: Ubuntu
     url: https://ubuntu.com/
     category: enterprise-linux-distributions
     licence: open source (support by subscription)
     status: active
+    reviewed: 2027-01-02
   velocloud-sd-wan:
     name: VeloCloud SD-WAN
     url: https://www.arista.com/en/products/velocloud-sd-wan
     category: sd-wan-platforms
     licence: proprietary (verify owner)
     status: active
+    reviewed: 2027-01-02
   vmware-vsphere:
     name: VMware vSphere
     url: https://www.vmware.com/products/cloud-infrastructure/vsphere
     category: commercial-virtualization-platforms
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   windows-365:
     name: Windows 365
     url: https://www.microsoft.com/windows-365
     category: desktop-as-a-service-from-cloud-providers
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   xcp-ng:
     name: XCP-ng
     url: https://xcp-ng.org/
     category: open-source-virtualization
     licence: GPL-2.0
     status: active
+    reviewed: 2027-01-02
   zscaler-zero-trust-exchange:
     name: Zscaler Zero Trust Exchange
     url: https://www.zscaler.com/products-and-solutions/zero-trust-exchange-zte
@@ -928,12 +1054,14 @@ products:
     category: provider-cross-cloud-interconnects
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   oracle-interconnect-azure:
     name: Oracle Interconnect for Microsoft Azure
     url: https://docs.oracle.com/en-us/iaas/Content/Network/Concepts/azure.htm
     category: provider-cross-cloud-interconnects
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   azure-container-apps:
     name: Azure Container Apps
     url: https://learn.microsoft.com/azure/container-apps/
@@ -942,36 +1070,42 @@ products:
     status: active
     aliases:
     - Container Apps
+    reviewed: 2027-01-02
   google-cloud-run:
     name: 'Google Cloud Run'
     url: https://cloud.google.com/run
     category: serverless-containers
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   knative:
     name: 'Knative'
     url: https://knative.dev/
     category: serverless-containers
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   amazon-ecs:
     name: 'Amazon ECS'
     url: https://aws.amazon.com/ecs/
     category: container-service
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   aws-fargate:
     name: 'AWS Fargate'
     url: https://aws.amazon.com/fargate/
     category: container-service
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   azure-container-instances:
     name: 'Azure Container Instances'
     url: https://learn.microsoft.com/azure/container-instances/
     category: container-service
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   cloud-hypervisor:
     name: 'Cloud Hypervisor'
     url: https://www.cloudhypervisor.org/
@@ -1006,6 +1140,7 @@ products:
     category: webassembly
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   wasmedge:
     name: 'WasmEdge'
     url: https://wasmedge.org/
@@ -1026,20 +1161,23 @@ products:
     category: kubernetes-fleet
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   gke-fleet-management:
     name: GKE fleet management
-    url: https://cloud.google.com/kubernetes-engine/fleet-management/docs
+    url: https://docs.cloud.google.com/kubernetes-engine/fleet-management/docs
     category: kubernetes-fleet
     licence: proprietary service
     status: active
     aliases:
     - Google Kubernetes Engine fleet management
+    reviewed: 2027-01-02
   open-cluster-management:
     name: 'Open Cluster Management'
     url: https://open-cluster-management.io/
     category: kubernetes-fleet
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   rancher:
     name: 'Rancher'
     url: https://www.rancher.com/
@@ -1053,30 +1191,37 @@ products:
     category: managed-kubernetes
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   azure-kubernetes-service:
     name: 'Azure Kubernetes Service'
     url: https://learn.microsoft.com/azure/aks/
     category: managed-kubernetes
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   google-kubernetes-engine:
     name: 'Google Kubernetes Engine'
     url: https://cloud.google.com/kubernetes-engine
     category: managed-kubernetes
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   oracle-kubernetes-engine:
-    name: 'Oracle Kubernetes Engine'
+    name: OCI Kubernetes Engine
     url: https://www.oracle.com/cloud/cloud-native/kubernetes-engine/
     category: managed-kubernetes
     licence: 'proprietary service'
     status: active
+    aliases:
+    - Oracle Kubernetes Engine
+    reviewed: 2027-01-02
   canonical-kubernetes:
     name: 'Canonical Kubernetes'
     url: https://ubuntu.com/kubernetes
     category: kubernetes-distribution
     licence: 'GPL-3.0 and Apache-2.0 components; commercial support'
     status: active
+    reviewed: 2027-01-02
   red-hat-openshift:
     name: 'Red Hat OpenShift'
     url: https://www.redhat.com/technologies/cloud-computing/openshift
@@ -1099,67 +1244,77 @@ products:
     category: kubernetes-storage
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   openebs:
     name: 'OpenEBS'
     url: https://openebs.io/
     category: kubernetes-storage
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   portworx:
     name: 'Portworx'
     url: https://portworx.com/
     category: kubernetes-storage
     licence: 'commercial'
     status: active
+    reviewed: 2027-01-02
   rook:
     name: 'Rook'
     url: https://rook.io/
     category: kubernetes-storage
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   cloudnativepg:
     name: 'CloudNativePG'
     url: https://cloudnative-pg.io/
     category: database-operator
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   percona-operators:
     name: 'Percona Operators'
     url: https://www.percona.com/software/percona-operators
     category: database-operator
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   vitess:
     name: 'Vitess'
     url: https://vitess.io/
     category: database-operator
     licence: 'Apache-2.0'
     status: active
-    reviewed: 2027-01-01
+    reviewed: 2027-01-02
   amd-instinct:
     name: 'AMD Instinct'
     url: https://www.amd.com/en/products/accelerators/instinct.html
     category: accelerator
     licence: 'proprietary hardware'
     status: active
+    reviewed: 2027-01-02
   kserve:
     name: 'KServe'
     url: https://kserve.github.io/website/
     category: model-server
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   sglang:
     name: 'SGLang'
     url: https://docs.sglang.ai/
     category: model-server
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   vllm:
     name: 'vLLM'
     url: https://docs.vllm.ai/
     category: model-server
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   amazon-bedrock-agentcore:
     name: Amazon Bedrock AgentCore Runtime
     url: https://aws.amazon.com/bedrock/agentcore/
@@ -1168,68 +1323,79 @@ products:
     status: active
     aliases:
     - Amazon Bedrock AgentCore
+    reviewed: 2027-01-02
   azure-container-apps-dynamic-sessions:
     name: 'Azure Container Apps dynamic sessions'
     url: https://learn.microsoft.com/azure/container-apps/sessions
     category: agent-runtime
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   microsoft-foundry-agent-service:
     name: Microsoft Foundry Agent Service
-    url: https://learn.microsoft.com/azure/ai-foundry/agents/overview
+    url: https://learn.microsoft.com/azure/foundry/agents/overview
     category: agent-runtime
     licence: proprietary service
     status: active
     aliases:
     - Foundry Agent Service
+    reviewed: 2027-01-02
   daytona:
     name: 'Daytona'
-    url: https://www.daytona.io/
+    url: https://www.daytona.com/
     category: agent-sandbox
     licence: 'AGPL-3.0; hosted service commercial'
     status: active
+    reviewed: 2027-01-02
   docker-sandboxes:
     name: 'Docker Sandboxes'
-    url: https://docs.docker.com/ai/sandboxes/
+    url: https://docs.docker.com/sandboxes/
     category: agent-sandbox
     licence: 'proprietary'
     status: active
+    reviewed: 2027-01-02
   e2b:
     name: 'E2B'
     url: https://e2b.dev/
     category: agent-sandbox
     licence: 'Apache-2.0; hosted service commercial'
     status: active
+    reviewed: 2027-01-02
   modal-sandboxes:
     name: 'Modal Sandboxes'
     url: https://modal.com/docs/guide/sandbox
     category: agent-sandbox
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   litert:
     name: 'LiteRT'
-    url: https://ai.google.dev/edge/litert
+    url: https://developers.google.com/edge/litert
     category: edge-inference
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   nvidia-tensorrt:
     name: 'NVIDIA TensorRT'
     url: https://developer.nvidia.com/tensorrt
     category: edge-inference
     licence: 'proprietary SDK; open-source parts Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   onnx-runtime:
     name: 'ONNX Runtime'
     url: https://onnxruntime.ai/
     category: edge-inference
     licence: 'MIT'
     status: active
+    reviewed: 2027-01-02
   openvino:
     name: 'OpenVINO'
     url: https://docs.openvino.ai/
     category: edge-inference
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   argo-cd:
     name: 'Argo CD'
     url: https://argo-cd.readthedocs.io/
@@ -1243,192 +1409,224 @@ products:
     category: edge-fleet
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   arista-eos:
     name: 'Arista EOS'
     url: https://www.arista.com/en/products/eos
     category: fabric-os
     licence: 'proprietary'
     status: active
+    reviewed: 2027-01-02
   cisco-nx-os:
     name: 'Cisco NX-OS'
-    url: https://www.cisco.com/site/us/en/products/networking/cloud-networking-switches/nx-os/index.html
+    url: https://www.cisco.com/c/en/us/support/ios-nx-os-software/nx-os-software/series.html
     category: fabric-os
     licence: 'proprietary'
     status: active
+    reviewed: 2027-01-02
   nokia-sr-linux:
     name: 'Nokia SR Linux'
     url: https://www.nokia.com/ip-networks/service-router-linux-NOS/
     category: fabric-os
     licence: 'proprietary'
     status: active
+    reviewed: 2027-01-02
   arista-cloudvision:
     name: 'Arista CloudVision'
     url: https://www.arista.com/en/products/eos/eos-cloudvision
     category: fabric-manager
     licence: 'proprietary'
     status: active
+    reviewed: 2027-01-02
   juniper-apstra:
     name: 'Juniper Apstra'
     url: https://www.juniper.net/us/en/products/network-automation/apstra.html
     category: fabric-manager
     licence: 'proprietary'
     status: active
+    reviewed: 2027-01-01
   nokia-eda:
     name: 'Nokia Event-Driven Automation'
     url: https://www.nokia.com/data-center-networks/data-center-fabric/event-driven-automation/
     category: fabric-manager
     licence: 'proprietary'
     status: active
+    reviewed: 2027-01-02
   aws-elastic-load-balancing:
     name: 'Elastic Load Balancing'
     url: https://aws.amazon.com/elasticloadbalancing/
     category: load-balancer
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   azure-load-balancer:
     name: 'Azure Load Balancer'
     url: https://learn.microsoft.com/azure/load-balancer/
     category: load-balancer
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   azure-application-gateway:
     name: 'Azure Application Gateway'
     url: https://learn.microsoft.com/azure/application-gateway/
     category: load-balancer
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   google-cloud-load-balancing:
     name: 'Cloud Load Balancing'
     url: https://cloud.google.com/load-balancing
     category: load-balancer
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   aws-global-accelerator:
     name: 'AWS Global Accelerator'
     url: https://aws.amazon.com/global-accelerator/
     category: global-entry
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   azure-front-door:
     name: 'Azure Front Door'
     url: https://learn.microsoft.com/azure/frontdoor/
     category: global-entry
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   envoy-gateway:
     name: 'Envoy Gateway'
     url: https://gateway.envoyproxy.io/
     category: gateway-api
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   istio:
     name: 'Istio'
     url: https://istio.io/
     category: service-mesh
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   nginx-gateway-fabric:
     name: 'NGINX Gateway Fabric'
-    url: https://docs.nginx.com/nginx-gateway-fabric/
+    url: https://docs.f5.com/nginx-gateway-fabric/2/
     category: gateway-api
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   traefik:
     name: 'Traefik Proxy'
     url: https://doc.traefik.io/traefik/
     category: gateway-api
     licence: 'MIT'
     status: active
+    reviewed: 2027-01-02
   amazon-api-gateway:
     name: 'Amazon API Gateway'
     url: https://aws.amazon.com/api-gateway/
     category: api-gateway
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   apigee:
     name: 'Apigee'
     url: https://cloud.google.com/apigee
     category: api-gateway
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   azure-api-management:
     name: 'Azure API Management'
     url: https://learn.microsoft.com/azure/api-management/
     category: api-gateway
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   kong-gateway:
     name: 'Kong Gateway'
     url: https://developer.konghq.com/gateway/
     category: api-gateway
     licence: 'Apache-2.0 core; enterprise editions are commercial'
     status: active
+    reviewed: 2027-01-02
   akamai-cdn:
     name: 'Akamai'
     url: https://www.akamai.com/solutions/content-delivery-network
     category: cdn
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   amazon-cloudfront:
     name: 'Amazon CloudFront'
     url: https://aws.amazon.com/cloudfront/
     category: cdn
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   google-cloud-cdn:
     name: 'Cloud CDN'
     url: https://cloud.google.com/cdn
     category: cdn
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   cloudflare-application-services:
     name: 'Cloudflare'
     url: https://www.cloudflare.com/application-services/
     category: cdn
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   fastly:
     name: 'Fastly'
     url: https://www.fastly.com/
     category: cdn
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   amazon-route-53:
     name: 'Amazon Route 53'
     url: https://aws.amazon.com/route53/
     category: dns
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   azure-dns:
     name: 'Azure DNS'
     url: https://learn.microsoft.com/azure/dns/
     category: dns
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   google-cloud-dns:
     name: 'Cloud DNS'
     url: https://cloud.google.com/dns
     category: dns
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   cloudflare-workers:
     name: 'Cloudflare Workers'
     url: https://developers.cloudflare.com/workers/
     category: edge-compute
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   cloudfront-functions:
     name: 'CloudFront Functions'
     url: https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/cloudfront-functions.html
     category: edge-compute
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   fastly-compute:
     name: 'Fastly Compute'
     url: https://www.fastly.com/products/edge-compute
     category: edge-compute
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   consul:
     name: Consul
     url: https://developer.hashicorp.com/consul
@@ -1437,13 +1635,14 @@ products:
     status: active
     aliases:
     - HashiCorp Consul
-    reviewed: 2027-01-01
+    reviewed: 2027-01-02
   linkerd:
     name: 'Linkerd'
     url: https://linkerd.io/
     category: service-mesh
     licence: 'Apache-2.0; stable releases from Buoyant are commercial'
     status: active
+    reviewed: 2027-01-02
   calico:
     name: 'Calico'
     url: https://docs.tigera.io/calico/latest/about/
@@ -1464,36 +1663,42 @@ products:
     category: failure-injection
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   azure-chaos-studio:
     name: 'Azure Chaos Studio'
     url: https://learn.microsoft.com/azure/chaos-studio/
     category: failure-injection
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   chaos-mesh:
     name: 'Chaos Mesh'
     url: https://chaos-mesh.org/
     category: failure-injection
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   litmuschaos:
     name: 'LitmusChaos'
     url: https://litmuschaos.io/
     category: failure-injection
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   aws-elastic-disaster-recovery:
     name: 'AWS Elastic Disaster Recovery'
     url: https://aws.amazon.com/disaster-recovery/
     category: disaster-recovery
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   azure-site-recovery:
     name: 'Azure Site Recovery'
     url: https://learn.microsoft.com/azure/site-recovery/
     category: disaster-recovery
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   google-backup-and-dr:
     name: Backup and DR Service
     url: https://cloud.google.com/backup-disaster-recovery
@@ -1503,14 +1708,14 @@ products:
     aliases:
     - Google Cloud Backup and DR Service
     - Google Cloud Backup and DR
-    reviewed: 2027-01-01
+    reviewed: 2027-01-02
   velero:
     name: 'Velero'
     url: https://velero.io/
     category: kubernetes-backup
     licence: 'Apache-2.0'
     status: active
-    reviewed: 2027-01-01
+    reviewed: 2027-01-02
   veeam-kasten:
     name: Veeam Kasten
     url: https://www.veeam.com/products/cloud/kubernetes-data-protection.html
@@ -1519,42 +1724,49 @@ products:
     status: active
     aliases:
     - Kasten
+    reviewed: 2027-01-02
   kubernetes-cluster-autoscaler:
     name: 'Cluster Autoscaler'
     url: https://github.com/kubernetes/autoscaler
     category: autoscaling
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   karpenter:
     name: 'Karpenter'
     url: https://karpenter.sh/
     category: autoscaling
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   keda:
     name: 'KEDA'
     url: https://keda.sh/
     category: autoscaling
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   apache-jmeter:
     name: 'Apache JMeter'
     url: https://jmeter.apache.org/
     category: load-testing
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   grafana-k6:
     name: 'Grafana k6'
     url: https://grafana.com/docs/k6/latest/
     category: load-testing
     licence: 'AGPL-3.0; cloud service is commercial'
     status: active
+    reviewed: 2027-01-02
   locust:
     name: 'Locust'
     url: https://locust.io/
     category: load-testing
     licence: 'MIT'
     status: active
+    reviewed: 2027-01-02
   opentelemetry-collector:
     name: 'OpenTelemetry Collector'
     url: https://opentelemetry.io/docs/collector/
@@ -1575,12 +1787,14 @@ products:
     category: observability
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   azure-monitor:
     name: 'Azure Monitor'
     url: https://learn.microsoft.com/azure/azure-monitor/
     category: observability
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   datadog:
     name: 'Datadog'
     url: https://www.datadoghq.com/
@@ -1601,52 +1815,58 @@ products:
     category: observability
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   grafana-cloud:
     name: 'Grafana Cloud'
     url: https://grafana.com/products/cloud/
     category: observability
     licence: 'proprietary service; Grafana is AGPL-3.0'
     status: active
+    reviewed: 2027-01-02
   aws-cost-explorer:
     name: 'AWS Cost Explorer'
     url: https://aws.amazon.com/aws-cost-management/aws-cost-explorer/
     category: cost-management
     licence: 'proprietary service'
     status: active
-    reviewed: 2027-01-01
+    reviewed: 2027-01-02
   microsoft-cost-management:
     name: 'Microsoft Cost Management'
     url: https://learn.microsoft.com/azure/cost-management-billing/
     category: cost-management
     licence: 'proprietary service'
     status: active
-    reviewed: 2027-01-01
+    reviewed: 2027-01-02
   google-cloud-billing:
     name: 'Google Cloud Billing reports'
     url: https://docs.cloud.google.com/billing/docs/reports
     category: cost-management
     licence: 'proprietary service'
     status: active
-    reviewed: 2027-01-01
+    reviewed: 2027-01-02
   kubecost:
-    name: 'Kubecost'
+    name: 'IBM Kubecost'
+    aliases:
+    - Kubecost
     url: https://www.ibm.com/products/kubecost
     category: cost-management
     licence: 'proprietary; free tier available'
     status: active
+    reviewed: 2027-01-01
   opencost:
     name: 'OpenCost'
     url: https://opencost.io/
     category: cost-management
     licence: 'Apache-2.0'
     status: active
-    reviewed: 2027-01-01
+    reviewed: 2027-01-02
   infracost:
     name: 'Infracost'
     url: https://www.infracost.io/
     category: cost-management
     licence: 'Apache-2.0 CLI; cloud service is commercial'
     status: active
+    reviewed: 2027-01-02
   aws-kms:
     name: AWS Key Management Service
     url: https://aws.amazon.com/kms/
@@ -1655,14 +1875,14 @@ products:
     status: active
     aliases:
     - AWS KMS
-    reviewed: 2027-01-01
+    reviewed: 2027-01-02
   azure-key-vault:
     name: 'Azure Key Vault'
     url: https://learn.microsoft.com/azure/key-vault/
     category: key-management
     licence: 'proprietary service'
     status: active
-    reviewed: 2027-01-01
+    reviewed: 2027-01-02
   google-cloud-kms:
     name: Cloud KMS
     url: https://docs.cloud.google.com/kms/docs
@@ -1672,13 +1892,14 @@ products:
     aliases:
     - Google Cloud Key Management Service
     - Google Cloud Key Management
-    reviewed: 2027-01-01
+    reviewed: 2027-01-02
   aws-secrets-manager:
     name: 'AWS Secrets Manager'
     url: https://aws.amazon.com/secrets-manager/
     category: secrets
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   hashicorp-vault:
     name: 'HashiCorp Vault'
     url: https://developer.hashicorp.com/vault
@@ -1699,6 +1920,7 @@ products:
     category: secrets
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   crossplane:
     name: 'Crossplane'
     url: https://www.crossplane.io/
@@ -1754,6 +1976,7 @@ products:
     category: diagrams-as-code
     licence: 'GPL-3.0 (other licences available)'
     status: active
+    reviewed: 2027-01-02
   structurizr:
     name: Structurizr
     url: https://structurizr.com/
@@ -1769,102 +1992,119 @@ products:
     category: configuration-management
     licence: 'Apache-2.0 and commercial'
     status: active
+    reviewed: 2027-01-02
   puppet:
     name: 'Puppet'
     url: https://www.puppet.com/
     category: configuration-management
     licence: 'Apache-2.0 and commercial'
     status: active
+    reviewed: 2027-01-02
   salt:
     name: 'Salt'
     url: https://saltproject.io/
     category: configuration-management
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   coder:
     name: 'Coder'
     url: https://coder.com/
     category: development-environments
     licence: 'AGPL-3.0 and commercial'
     status: active
+    reviewed: 2027-01-02
   dev-containers:
     name: 'Dev Containers'
     url: https://containers.dev/
     category: development-environments
     licence: 'open specification'
     status: active
+    reviewed: 2027-01-02
   github-codespaces:
     name: 'GitHub Codespaces'
     url: https://github.com/features/codespaces
     category: development-environments
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   k9s:
     name: 'k9s'
     url: https://k9scli.io/
     category: kubernetes-clients
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   kubectl:
     name: 'kubectl'
     url: https://kubernetes.io/docs/reference/kubectl/
     category: kubernetes-clients
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   lens:
     name: 'Lens'
-    url: https://k8slens.dev/
+    url: https://lenshq.io/
     category: kubernetes-clients
     licence: 'proprietary'
     status: active
+    reviewed: 2027-01-02
   aws-cli:
     name: 'AWS CLI'
     url: https://aws.amazon.com/cli/
     category: cloud-command-lines
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   azure-cli:
     name: 'Azure CLI'
     url: https://learn.microsoft.com/cli/azure/
     category: cloud-command-lines
     licence: 'MIT'
     status: active
+    reviewed: 2027-01-02
   google-cloud-cli:
     name: 'Google Cloud CLI'
     url: https://cloud.google.com/cli
     category: cloud-command-lines
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   oci-cli:
     name: 'OCI CLI'
     url: https://docs.oracle.com/iaas/Content/API/Concepts/cliconcepts.htm
     category: cloud-command-lines
     licence: 'UPL-1.0 or Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   aws-systems-manager-session-manager:
     name: 'AWS Systems Manager Session Manager'
     url: https://docs.aws.amazon.com/systems-manager/latest/userguide/session-manager.html
     category: managed-sessions
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   azure-bastion:
     name: 'Azure Bastion'
     url: https://learn.microsoft.com/azure/bastion/
     category: managed-sessions
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   google-cloud-iap:
     name: 'Google Cloud Identity-Aware Proxy'
     url: https://cloud.google.com/iap
     category: managed-sessions
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   hashicorp-boundary:
     name: 'HashiCorp Boundary'
-    url: https://www.boundaryproject.io/
+    url: https://developer.hashicorp.com/boundary
     category: access-platforms
     licence: 'BUSL-1.1 and commercial'
     status: active
+    reviewed: 2027-01-02
   teleport:
     name: 'Teleport'
     url: https://goteleport.com/
@@ -1878,96 +2118,112 @@ products:
     category: open-source-minimal-images
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   bottlerocket:
     name: 'Bottlerocket'
     url: https://bottlerocket.dev/
     category: container-optimized-hosts
     licence: 'Apache-2.0 or MIT'
     status: active
+    reviewed: 2027-01-02
   fedora-coreos:
     name: 'Fedora CoreOS'
     url: https://fedoraproject.org/coreos/
     category: container-optimized-hosts
     licence: 'open source (various)'
     status: active
+    reviewed: 2027-01-02
   flatcar-container-linux:
     name: 'Flatcar Container Linux'
     url: https://www.flatcar.org/
     category: container-optimized-hosts
     licence: 'open source (various)'
     status: active
+    reviewed: 2027-01-02
   talos-linux:
     name: 'Talos Linux'
     url: https://www.talos.dev/
     category: container-optimized-hosts
     licence: 'MPL-2.0'
     status: active
+    reviewed: 2027-01-02
   buildkit:
     name: 'BuildKit'
     url: https://github.com/moby/buildkit
     category: image-build-tools
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   buildah:
     name: 'Buildah'
     url: https://buildah.io/
     category: image-build-tools
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   packer:
     name: 'Packer'
-    url: https://www.packer.io/
+    url: https://developer.hashicorp.com/packer
     category: image-build-tools
     licence: 'BUSL-1.1'
     status: active
+    reviewed: 2027-01-02
   grype:
     name: 'Grype'
     url: https://github.com/anchore/grype
     category: image-scanners
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   syft:
     name: 'Syft'
     url: https://github.com/anchore/syft
     category: image-scanners
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   trivy:
     name: 'Trivy'
     url: https://trivy.dev/
     category: image-scanners
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   amazon-ecr:
     name: 'Amazon ECR'
     url: https://aws.amazon.com/ecr/
     category: container-registries
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   azure-container-registry:
     name: 'Azure Container Registry'
     url: https://learn.microsoft.com/azure/container-registry/
     category: container-registries
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   google-artifact-registry:
     name: 'Google Artifact Registry'
     url: https://cloud.google.com/artifact-registry
     category: container-registries
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   harbor:
     name: 'Harbor'
     url: https://goharbor.io/
     category: container-registries
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   aws-cloudformation:
     name: 'AWS CloudFormation'
     url: https://aws.amazon.com/cloudformation/
     category: infrastructure-code
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   aws-cdk:
     name: 'AWS CDK'
     url: https://aws.amazon.com/cdk/
@@ -1981,102 +2237,119 @@ products:
     category: infrastructure-code
     licence: 'MIT'
     status: active
+    reviewed: 2027-01-02
   terragrunt:
     name: 'Terragrunt'
     url: https://terragrunt.gruntwork.io/
     category: infrastructure-code-orchestration
     licence: 'MIT'
     status: active
+    reviewed: 2027-01-02
   terramate:
     name: 'Terramate'
     url: https://terramate.io/
     category: infrastructure-code-orchestration
     licence: 'MPL-2.0 and commercial'
     status: active
+    reviewed: 2027-01-02
   terraform-docs:
     name: 'terraform-docs'
     url: https://terraform-docs.io/
     category: infrastructure-code-documentation
     licence: 'MIT'
     status: active
+    reviewed: 2027-01-02
   gitleaks:
     name: 'Gitleaks'
     url: https://gitleaks.io/
     category: secret-scanning
     licence: 'MIT'
     status: active
+    reviewed: 2027-01-02
   sops:
     name: 'SOPS'
     url: https://getsops.io/
     category: encrypted-files
     licence: 'MPL-2.0'
     status: active
+    reviewed: 2027-01-02
   trufflehog:
     name: 'TruffleHog'
     url: https://trufflesecurity.com/trufflehog
     category: secret-scanning
     licence: 'AGPL-3.0'
     status: active
+    reviewed: 2027-01-02
   aws-account-factory-for-terraform:
     name: 'AWS Control Tower Account Factory for Terraform'
     url: https://docs.aws.amazon.com/controltower/latest/userguide/aft-overview.html
     category: account-vending
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   cloud-init:
     name: 'cloud-init'
     url: https://cloud-init.io/
     category: first-boot-configuration
     licence: 'Apache-2.0 or GPL-3.0'
     status: active
+    reviewed: 2027-01-02
   aws-ec2-image-builder:
     name: 'AWS EC2 Image Builder'
     url: https://aws.amazon.com/image-builder/
     category: machine-image-builders
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   azure-vm-image-builder:
     name: 'Azure VM Image Builder'
     url: https://learn.microsoft.com/azure/virtual-machines/image-builder-overview
     category: machine-image-builders
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   bootc:
     name: 'bootc'
-    url: https://bootc-dev.github.io/bootc/
+    url: https://bootc.dev/bootc/
     category: bootable-container-tooling
     licence: 'Apache-2.0 or MIT'
     status: active
+    reviewed: 2027-01-02
   tflint:
     name: 'TFLint'
     url: https://github.com/terraform-linters/tflint
     category: infrastructure-linters
     licence: 'MPL-2.0'
     status: active
+    reviewed: 2027-01-02
   checkov:
     name: 'Checkov'
     url: https://www.checkov.io/
     category: infrastructure-security-scanners
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   kics:
     name: 'KICS'
     url: https://kics.io/
     category: infrastructure-security-scanners
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   conftest:
     name: 'Conftest'
     url: https://www.conftest.dev/
     category: policy-engines
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   kyverno:
     name: 'Kyverno'
     url: https://kyverno.io/
     category: kubernetes-admission-policies
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   opa-gatekeeper:
     name: OPA Gatekeeper
     url: https://open-policy-agent.github.io/gatekeeper/
@@ -2085,36 +2358,42 @@ products:
     status: active
     aliases:
     - Gatekeeper
+    reviewed: 2027-01-02
   azure-policy:
     name: 'Azure Policy'
     url: https://learn.microsoft.com/azure/governance/policy/
     category: cloud-governance-rules
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   terratest:
     name: 'Terratest'
     url: https://terratest.gruntwork.io/
     category: infrastructure-test-frameworks
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   atlantis:
     name: 'Atlantis'
     url: https://www.runatlantis.io/
     category: infrastructure-code-run-controllers
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   hcp-terraform:
     name: 'HCP Terraform'
     url: https://www.hashicorp.com/products/terraform
     category: infrastructure-code-run-controllers
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   spacelift:
     name: 'Spacelift'
     url: https://spacelift.io/
     category: infrastructure-code-run-controllers
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   containerd:
     name: 'containerd'
     url: https://containerd.io/
@@ -2135,206 +2414,238 @@ products:
     category: pod-autoscalers
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   aws-controllers-for-kubernetes:
     name: 'AWS Controllers for Kubernetes'
     url: https://aws-controllers-k8s.github.io/community/
     category: cloud-resources-from-kubernetes
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   azure-service-operator:
     name: 'Azure Service Operator'
     url: https://azure.github.io/azure-service-operator/
     category: cloud-resources-from-kubernetes
     licence: 'MIT'
     status: active
+    reviewed: 2027-01-02
   config-connector:
     name: 'Config Connector'
-    url: https://cloud.google.com/config-connector/docs/overview
+    url: https://docs.cloud.google.com/config-connector/docs/overview
     category: cloud-resources-from-kubernetes
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   cert-manager:
     name: 'cert-manager'
     url: https://cert-manager.io/
     category: certificate-management
     licence: 'Apache-2.0'
     status: active
-    reviewed: 2027-01-01
+    reviewed: 2027-01-02
   externaldns:
     name: 'ExternalDNS'
     url: https://github.com/kubernetes-sigs/external-dns
     category: kubernetes-dns
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   external-secrets-operator:
     name: 'External Secrets Operator'
     url: https://external-secrets.io/
     category: secrets-management
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   secrets-store-csi-driver:
     name: 'Secrets Store CSI Driver'
     url: https://secrets-store-csi-driver.sigs.k8s.io/
     category: secrets-management
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   antrea:
     name: 'Antrea'
     url: https://antrea.io/
     category: kubernetes-network-plugins
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   flannel:
     name: 'Flannel'
     url: https://github.com/flannel-io/flannel
     category: kubernetes-network-plugins
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   nornir:
     name: 'Nornir'
     url: https://nornir.tech/
     category: network-automation
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   napalm:
     name: 'NAPALM'
-    url: https://napalm-automation.net/
+    url: https://github.com/napalm-automation/napalm
     category: network-automation
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   nautobot:
     name: 'Nautobot'
     url: https://networktocode.com/nautobot/
     category: network-source-of-truth
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   batfish:
     name: 'Batfish'
     url: https://www.batfish.org/
     category: network-analysis
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   containerlab:
     name: 'Containerlab'
     url: https://containerlab.dev/
     category: network-labs
     licence: 'BSD-3-Clause'
     status: active
+    reviewed: 2027-01-02
   bind9:
     name: 'BIND 9'
     url: https://www.isc.org/bind/
     category: dns-servers
     licence: 'MPL-2.0'
     status: active
+    reviewed: 2027-01-02
   coredns:
     name: 'CoreDNS'
     url: https://coredns.io/
     category: dns-servers
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   unbound:
     name: 'Unbound'
     url: https://nlnetlabs.nl/projects/unbound/about/
     category: dns-servers
     licence: 'BSD-3-Clause'
     status: active
+    reviewed: 2027-01-02
   powerdns:
     name: 'PowerDNS'
     url: https://www.powerdns.com/
     category: dns-servers
     licence: 'GPL-2.0'
     status: active
+    reviewed: 2027-01-02
   envoy:
     name: 'Envoy'
     url: https://www.envoyproxy.io/
     category: proxies
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   haproxy:
     name: 'HAProxy'
     url: https://www.haproxy.org/
     category: proxies
     licence: 'GPL-2.0'
     status: active
+    reviewed: 2027-01-02
   nginx:
     name: 'NGINX'
     url: https://nginx.org/
     category: proxies
     licence: 'BSD-2-Clause'
     status: active
+    reviewed: 2027-01-02
   strongswan:
     name: 'strongSwan'
     url: https://www.strongswan.org/
     category: vpn
     licence: 'GPL-2.0'
     status: active
+    reviewed: 2027-01-02
   wireguard:
     name: 'WireGuard'
     url: https://www.wireguard.com/
     category: vpn
     licence: 'GPL-2.0'
     status: active
+    reviewed: 2027-01-02
   certbot:
     name: 'Certbot'
     url: https://certbot.eff.org/
     category: certificate-management
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   step-ca:
     name: 'step-ca'
     url: https://smallstep.com/docs/step-ca/
     category: certificate-authorities
     licence: 'Apache-2.0'
     status: active
-    reviewed: 2027-01-01
+    reviewed: 2027-01-02
   tcpdump:
     name: 'tcpdump'
     url: https://www.tcpdump.org/
     category: packet-tools
     licence: 'BSD-3-Clause'
     status: active
+    reviewed: 2027-01-02
   wireshark:
     name: 'Wireshark'
     url: https://www.wireshark.org/
     category: packet-tools
     licence: 'GPL-2.0'
     status: active
+    reviewed: 2027-01-02
   mtr:
     name: 'mtr'
     url: https://github.com/traviscross/mtr
     category: network-diagnostics
     licence: 'GPL-2.0'
     status: active
+    reviewed: 2027-01-02
   iperf3:
     name: 'iperf3'
     url: https://software.es.net/iperf/
     category: network-diagnostics
     licence: 'BSD-3-Clause'
     status: active
+    reviewed: 2027-01-02
   zabbix:
     name: 'Zabbix'
     url: https://www.zabbix.com/
     category: network-monitoring
     licence: 'AGPL-3.0'
     status: active
+    reviewed: 2027-01-02
   librenms:
     name: 'LibreNMS'
     url: https://www.librenms.org/
     category: network-monitoring
     licence: 'GPL-3.0'
     status: active
+    reviewed: 2027-01-02
   fluent-bit:
     name: 'Fluent Bit'
     url: https://fluentbit.io/
     category: telemetry
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   vector:
     name: 'Vector'
     url: https://vector.dev/
     category: telemetry
     licence: 'MPL-2.0'
     status: active
+    reviewed: 2027-01-02
   grafana-loki:
     name: 'Grafana Loki'
     url: https://grafana.com/oss/loki/
@@ -2348,34 +2659,41 @@ products:
     category: trace-stores
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   k8sgpt:
     name: 'K8sGPT'
     url: https://k8sgpt.ai/
     category: ai-diagnosis
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   holmesgpt:
     name: 'HolmesGPT'
     url: https://github.com/robusta-dev/holmesgpt
     category: ai-diagnosis
     licence: 'MIT'
     status: active
+    reviewed: 2027-01-02
   claude-code:
     name: Claude Code
-    url: https://www.anthropic.com/claude-code
+    url: https://claude.com/product/claude-code
     category: coding-agents
     licence: Commercial
     status: active
     aliases:
     - Claude Code on the web
+    reviewed: 2027-01-02
   github-copilot-coding-agent:
-    name: GitHub Copilot coding agent
-    url: https://docs.github.com/en/copilot/concepts/agents/coding-agent
+    name: GitHub Copilot cloud agent
+    url: https://docs.github.com/en/copilot/concepts/agents/cloud-agent/about-cloud-agent
     category: coding-agents
     licence: Commercial
     status: active
+    reviewed: 2027-01-02
+    notes: Renamed from Copilot coding agent to Copilot cloud agent in 2026 (GitHub changelog).
     aliases:
     - Copilot coding agent
+    - GitHub Copilot coding agent
   openai-codex:
     name: OpenAI Codex
     url: https://openai.com/codex/
@@ -2386,12 +2704,14 @@ products:
     - Codex CLI
     - Codex cloud
     - Codex
+    reviewed: 2027-01-02
   gemini-cli:
     name: 'Gemini CLI'
     url: https://github.com/google-gemini/gemini-cli
     category: coding-agents
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   terraform-mcp-server:
     name: 'Terraform MCP Server'
     url: https://github.com/hashicorp/terraform-mcp-server
@@ -2405,48 +2725,56 @@ products:
     category: mcp-servers
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   azure-mcp-server:
     name: 'Azure MCP Server'
     url: https://github.com/microsoft/mcp
     category: mcp-servers
     licence: 'MIT'
     status: active
+    reviewed: 2027-01-02
   nvidia-gpu-operator:
     name: 'NVIDIA GPU Operator'
     url: https://docs.nvidia.com/datacenter/cloud-native/gpu-operator/latest/index.html
     category: accelerator-operators
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   kueue:
     name: 'Kueue'
     url: https://kueue.sigs.k8s.io/
     category: batch-scheduling
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   llm-d:
     name: 'llm-d'
     url: https://llm-d.ai/
     category: model-serving
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   kube-bench:
     name: 'kube-bench'
     url: https://github.com/aquasecurity/kube-bench
     category: configuration-scanning
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   renovate:
     name: 'Renovate'
     url: https://docs.renovatebot.com/
     category: dependency-updates
     licence: 'AGPL-3.0'
     status: active
+    reviewed: 2027-01-02
   dependabot:
     name: 'Dependabot'
     url: https://docs.github.com/en/code-security/dependabot
     category: dependency-updates
     licence: 'Commercial (included in GitHub)'
     status: active
+    reviewed: 2027-01-02
   # AI Systems Architecture market examples (AIS 4, 5, 6, 10, 11, 12, 13, 21). Licences of open-source
   # projects read from each repository's LICENSE file on 2026-12-29; not yet reviewed by a person.
   model-garden:
@@ -2457,14 +2785,19 @@ products:
     status: active
     aliases:
     - Model Garden in Gemini Enterprise Agent Platform
+    reviewed: 2027-01-01
   google-agent-engine:
-    name: Agent Engine
-    url: https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/overview
+    name: Agent Runtime
+    url: https://docs.cloud.google.com/gemini-enterprise-agent-platform/build/runtime
+    aliases:
+    - Agent Engine
+    - Vertex AI Agent Engine
+    - Agent Engine in Gemini Enterprise Agent Platform
+    - Agent Runtime in Gemini Enterprise Agent Platform
     category: agent-runtime
     licence: commercial service
     status: active
-    aliases:
-    - Agent Engine in Gemini Enterprise Agent Platform
+    reviewed: 2027-01-01
   google-agent-development-kit:
     name: Agent Development Kit
     url: https://google.github.io/adk-docs/
@@ -2473,68 +2806,82 @@ products:
     status: active
     aliases:
     - ADK
+    reviewed: 2027-01-01
   langgraph:
     name: LangGraph
     url: https://www.langchain.com/langgraph
     category: agent-framework
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   microsoft-agent-framework:
     name: Microsoft Agent Framework
     url: https://learn.microsoft.com/agent-framework/
     category: agent-framework
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   amazon-bedrock-guardrails:
     name: Amazon Bedrock Guardrails
     url: https://aws.amazon.com/bedrock/guardrails/
     category: guardrails
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   google-model-armor:
     name: Model Armor
     url: https://cloud.google.com/security/products/model-armor
     category: guardrails
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   azure-ai-content-safety:
     name: Azure AI Content Safety
     url: https://learn.microsoft.com/azure/ai-services/content-safety/
     category: guardrails
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   llama-guard:
     name: Llama Guard
     url: https://github.com/meta-llama/PurpleLlama
     category: guardrails
     licence: Llama community licence (model weights)
     status: active
+    reviewed: 2027-01-01
   nemo-guardrails:
     name: NeMo Guardrails
     url: https://github.com/NVIDIA/NeMo-Guardrails
     category: guardrails
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   amazon-bedrock-evaluations:
     name: Amazon Bedrock Evaluations
     url: https://aws.amazon.com/bedrock/evaluations/
     category: evaluation
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   google-gen-ai-evaluation-service:
-    name: Gen AI evaluation service
-    url: https://cloud.google.com/vertex-ai/generative-ai/docs/models/evaluation-overview
+    name: Agent Platform evaluations
+    url: https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/evaluation-overview
     category: evaluation
     licence: commercial service
     status: active
+    aliases:
+    - Gen AI evaluation service
+    - Vertex AI Gen AI evaluation service
+    reviewed: 2027-01-01
   microsoft-foundry-evaluations:
     name: Foundry evaluations
-    url: https://learn.microsoft.com/azure/ai-foundry/concepts/observability
+    url: https://learn.microsoft.com/azure/foundry/concepts/observability
     category: evaluation
     licence: commercial service
     status: active
     aliases:
     - Microsoft Foundry evaluations
+    reviewed: 2027-01-02
   deepeval:
     name: DeepEval
     url: https://github.com/confident-ai/deepeval
@@ -2548,6 +2895,7 @@ products:
     category: evaluation
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   ragas:
     name: Ragas
     url: https://github.com/explodinggradients/ragas
@@ -2561,12 +2909,14 @@ products:
     category: vector-search
     licence: commercial service
     status: active
+    reviewed: 2027-01-02
   amazon-s3-vectors:
     name: Amazon S3 Vectors
     url: https://aws.amazon.com/s3/features/vectors/
     category: vector-search
     licence: commercial service
     status: active
+    reviewed: 2027-01-02
   google-vector-search:
     name: Vector Search (Google Cloud)
     url: https://docs.cloud.google.com/vertex-ai/docs/vector-search-2/overview
@@ -2595,68 +2945,77 @@ products:
     category: local-model-runtime
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   llama-cpp:
     name: llama.cpp
     url: https://github.com/ggml-org/llama.cpp
     category: local-model-runtime
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   lm-studio:
     name: LM Studio
     url: https://lmstudio.ai/
     category: local-model-runtime
-    licence: proprietary
-    free for use at work: null
+    licence: 'proprietary, free for use at work'
     status: active
+    reviewed: 2027-01-01
   ollama:
     name: Ollama
     url: https://ollama.com/
     category: local-model-runtime
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   ramalama:
     name: RamaLama
     url: https://github.com/containers/ramalama
     category: local-model-runtime
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   tensorrt-llm:
     name: TensorRT-LLM
     url: https://github.com/NVIDIA/TensorRT-LLM
     category: model-serving
-    licence: Apache-2.0
-    with NVIDIA components under their own terms: null
+    licence: 'Apache-2.0, with NVIDIA components under their own terms'
     status: active
+    reviewed: 2027-01-01
   crawlee:
     name: Crawlee
     url: https://crawlee.dev/
     category: web-crawling
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   scrapy:
     name: Scrapy
     url: https://scrapy.org/
     category: web-crawling
     licence: BSD-3-Clause
     status: active
+    reviewed: 2027-01-01
   crawl4ai:
     name: Crawl4AI
     url: https://github.com/unclecode/crawl4ai
     category: web-extraction
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   firecrawl:
     name: Firecrawl
     url: https://www.firecrawl.dev/
     category: web-extraction
     licence: AGPL-3.0 (server); hosted service is commercial
     status: active
+    reviewed: 2027-01-01
   trafilatura:
     name: Trafilatura
     url: https://trafilatura.readthedocs.io/
     category: web-extraction
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   docling:
     name: Docling
     url: https://github.com/docling-project/docling
@@ -2670,12 +3029,14 @@ products:
     category: document-extraction
     licence: Apache-2.0 (code); model weights under separate terms
     status: active
+    reviewed: 2027-01-01
   mineru:
     name: MinerU
     url: https://github.com/opendatalab/MinerU
     category: document-extraction
     licence: MinerU Open Source License (Apache-2.0 with additional terms)
     status: active
+    reviewed: 2027-01-01
   unstructured:
     name: Unstructured
     url: https://github.com/Unstructured-IO/unstructured
@@ -2689,18 +3050,21 @@ products:
     category: document-extraction
     licence: commercial service
     status: active
+    reviewed: 2027-01-02
   azure-document-intelligence:
     name: Azure Document Intelligence
     url: https://learn.microsoft.com/azure/ai-services/document-intelligence/
     category: document-extraction
     licence: commercial service
     status: active
+    reviewed: 2027-01-02
   google-document-ai:
     name: Google Document AI
     url: https://cloud.google.com/document-ai
     category: document-extraction
     licence: commercial service
     status: active
+    reviewed: 2027-01-02
   llamaparse:
     name: LlamaParse
     url: https://www.llamaindex.ai/llamaparse
@@ -2714,48 +3078,57 @@ products:
     category: embedding-models
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   gemini-embedding:
     name: Gemini Embedding
     url: https://ai.google.dev/gemini-api/docs/embeddings
     category: embedding-models
     licence: commercial service
     status: active
+    reviewed: 2027-01-02
   openai-embeddings:
     name: OpenAI embeddings
     url: https://platform.openai.com/docs/guides/embeddings
     category: embedding-models
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   voyage-ai:
     name: Voyage AI
     url: https://www.voyageai.com/
     category: embedding-models
     licence: commercial service
     status: active
+    notes: "Acquired by MongoDB (announced February 2025)."
+    reviewed: 2027-01-01
   bge-m3:
     name: BGE-M3
     url: https://huggingface.co/BAAI/bge-m3
     category: embedding-models
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   multilingual-e5:
     name: Multilingual E5
     url: https://huggingface.co/intfloat/multilingual-e5-large
     category: embedding-models
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   nomic-embed:
     name: Nomic Embed
     url: https://huggingface.co/nomic-ai/nomic-embed-text-v1.5
     category: embedding-models
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   qwen3-embedding:
     name: Qwen3 Embedding
     url: https://huggingface.co/Qwen/Qwen3-Embedding-8B
     category: embedding-models
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   mongodb-atlas-vector-search:
     name: MongoDB Vector Search
     url: https://www.mongodb.com/products/platform/atlas-vector-search
@@ -2772,6 +3145,7 @@ products:
     category: vector-search
     licence: commercial
     status: active
+    reviewed: 2027-01-02
   pgvector:
     name: pgvector
     url: https://github.com/pgvector/pgvector
@@ -2780,13 +3154,12 @@ products:
     status: active
     aliases:
     - pgvector for PostgreSQL
+    reviewed: 2027-01-02
   elasticsearch:
     name: Elasticsearch
     url: https://www.elastic.co/elasticsearch
     category: search-engine
-    licence: AGPL-3.0
-    SSPL or Elastic License 2.0: null
-    at the user's choice; service is commercial: null
+    licence: 'AGPL-3.0, SSPL 1.0 or Elastic License 2.0, at the user''s choice; service is commercial'
     status: active
     reviewed: 2027-01-01
   opensearch:
@@ -2823,6 +3196,7 @@ products:
     category: vector-search
     licence: commercial service
     status: active
+    reviewed: 2027-01-02
   qdrant:
     name: Qdrant
     url: https://qdrant.tech/
@@ -2843,24 +3217,28 @@ products:
     category: document-assistants
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   khoj:
     name: Khoj
     url: https://khoj.dev/
     category: document-assistants
     licence: AGPL-3.0
     status: active
+    reviewed: 2027-01-01
   open-webui:
     name: Open WebUI
     url: https://openwebui.com/
     category: document-assistants
     licence: Open WebUI License (BSD-3-Clause with a branding clause)
     status: active
+    reviewed: 2027-01-01
   ragflow:
     name: RAGFlow
     url: https://ragflow.io/
     category: document-assistants
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   glean:
     name: Glean
     url: https://www.glean.com/
@@ -2873,6 +3251,7 @@ products:
     url: https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/overview
     aliases:
     - NotebookLM Enterprise
+    - Gemini Notebook Enterprise
     category: document-assistants
     licence: commercial service
     status: active
@@ -2884,6 +3263,7 @@ products:
     category: visual-flow-platforms
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   n8n:
     name: n8n
     url: https://n8n.io/
@@ -2897,6 +3277,7 @@ products:
     category: visual-flow-platforms
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   zapier:
     name: Zapier
     url: https://zapier.com/
@@ -2910,18 +3291,21 @@ products:
     category: visual-flow-platforms
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   dify:
     name: Dify
     url: https://dify.ai/
     category: visual-flow-platforms
     licence: Dify Open Source License (Apache-2.0 with additional conditions)
     status: active
+    reviewed: 2027-01-01
   langflow:
     name: Langflow
     url: https://www.langflow.org/
     category: visual-flow-platforms
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   boomi:
     name: Boomi
     url: https://boomi.com/
@@ -2949,84 +3333,98 @@ products:
     category: agent-framework
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   llamaindex-workflows:
     name: LlamaIndex Workflows
     url: https://docs.llamaindex.ai/en/stable/module_guides/workflow/
     category: agent-framework
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   openai-agents-sdk:
     name: OpenAI Agents SDK
     url: https://openai.github.io/openai-agents-python/
     category: agent-framework
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   strands-agents:
     name: Strands Agents
     url: https://strandsagents.com/
     category: agent-framework
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   paperclip:
     name: Paperclip
     url: https://github.com/paperclipai/paperclip
     category: agent-coordination
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   cognee:
     name: Cognee
     url: https://www.cognee.ai/
     category: agent-memory
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   mem0:
     name: Mem0
     url: https://mem0.ai/
     category: agent-memory
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   zep:
     name: Zep
     url: https://www.getzep.com/
     category: agent-memory
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   graphiti:
     name: Graphiti
     url: https://github.com/getzep/graphiti
     category: agent-memory
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   letta:
     name: Letta
     url: https://www.letta.com/
     category: agent-memory
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   google-synthid:
     name: Google SynthID
     url: https://deepmind.google/models/synthid/
     category: content-provenance
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   synthid-text:
     name: SynthID Text
     url: https://github.com/google-deepmind/synthid-text
     category: content-provenance
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   meta-video-seal:
     name: Meta Video Seal
     url: https://github.com/facebookresearch/videoseal
     category: content-provenance
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   trustmark:
     name: TrustMark
     url: https://github.com/adobe/trustmark
     category: content-provenance
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   arize-phoenix:
     name: Arize Phoenix
     url: https://phoenix.arize.com/
@@ -3038,8 +3436,7 @@ products:
     name: Langfuse
     url: https://langfuse.com/
     category: llm-observability
-    licence: MIT
-    except the enterprise directories: null
+    licence: 'MIT, except the enterprise directories'
     status: active
     reviewed: 2027-01-01
   mlflow:
@@ -3055,18 +3452,21 @@ products:
     category: llm-observability
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   datadog-llm-observability:
     name: Datadog LLM Observability
     url: https://www.datadoghq.com/product/llm-observability/
     category: llm-observability
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   langsmith:
     name: LangSmith
     url: https://www.langchain.com/langsmith
     category: llm-observability
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   weights-biases-weave:
     name: Weights & Biases Weave
     url: https://wandb.ai/site/weave/
@@ -3082,60 +3482,70 @@ products:
     category: coding-agent-layers
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   aider:
     name: Aider
     url: https://github.com/Aider-AI/aider
     category: coding-agents
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   amp:
     name: Amp
     url: https://ampcode.com/
     category: coding-agents
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   archify:
     name: Archify
     url: https://github.com/tt-a1i/archify
     category: diagrams-as-code
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   bluefin:
     name: Bluefin
     url: https://github.com/ublue-os/bluefin
     category: desktop-operating-systems
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   bmad-method:
     name: BMad Method
     url: https://github.com/bmad-code-org/BMAD-METHOD
     category: spec-driven-tools
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   braintrust:
     name: Braintrust
     url: https://www.braintrust.dev/
     category: llm-observability
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   cline:
     name: Cline
     url: https://github.com/cline/cline
     category: coding-agents
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   conductor-build:
     name: Conductor
     url: https://conductor.build/
     category: agent-desktop-apps
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   continue-dev:
     name: Continue
     url: https://github.com/continuedev/continue
     category: coding-agents
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   cursor:
     name: Cursor
     url: https://cursor.com/
@@ -3145,30 +3555,36 @@ products:
     aliases:
     - Cursor CLI
     - Cursor background agents
+    notes: "SpaceX completed its acquisition of Anysphere, the maker of Cursor, in August 2026."
+    reviewed: 2027-01-02
   deepin:
     name: deepin
     url: https://www.deepin.org/
     category: desktop-operating-systems
     licence: GPL-3.0 (desktop environment)
     status: active
+    reviewed: 2027-01-01
   deepwiki:
     name: DeepWiki
     url: https://deepwiki.com/
     category: repository-context
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   deepwiki-open:
     name: DeepWiki-Open
     url: https://github.com/AsyncFuncAI/deepwiki-open
     category: repository-context
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   devin:
     name: Devin
     url: https://devin.ai/
     category: coding-agents
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   docker:
     name: Docker
     url: https://www.docker.com/
@@ -3188,6 +3604,7 @@ products:
     category: agent-desktop-apps
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   everything-claude-code:
     name: ECC
     url: https://github.com/affaan-m/everything-claude-code
@@ -3196,30 +3613,35 @@ products:
     status: active
     aliases:
     - AgentShield
+    reviewed: 2027-01-01
   factory-ai:
     name: Factory
     url: https://factory.ai/
     category: software-factory
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   fern:
     name: Fern
     url: https://buildwithfern.com/
     category: documentation-platforms
-    licence: commercial service
+    licence: Apache-2.0 (CLI and generators); hosting is a commercial service
     status: active
+    reviewed: 2027-01-01
   gentle-ai:
     name: Gentle AI
     url: https://github.com/Gentleman-Programming/gentle-ai
     category: coding-agent-layers
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   gitbook:
     name: GitBook
     url: https://www.gitbook.com/
     category: documentation-platforms
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   github-copilot:
     name: GitHub Copilot
     url: https://github.com/features/copilot
@@ -3229,12 +3651,14 @@ products:
     aliases:
     - GitHub Copilot CLI
     - GitHub Copilot cloud agent
+    reviewed: 2027-01-02
   gitingest:
     name: Gitingest
     url: https://github.com/coderamp-labs/gitingest
     category: repository-context
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   google-antigravity:
     name: Google Antigravity
     url: https://antigravity.google/
@@ -3244,12 +3668,14 @@ products:
     aliases:
     - Antigravity
     - Antigravity CLI
+    reviewed: 2027-01-01
   google-code-wiki:
     name: Code Wiki
     url: https://codewiki.google/
     category: repository-context
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   google-jules:
     name: Google Jules
     url: https://jules.google/
@@ -3258,24 +3684,28 @@ products:
     status: active
     aliases:
     - Jules
+    reviewed: 2027-01-01
   goose:
     name: Goose
     url: https://github.com/block/goose
     category: coding-agents
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   gstack:
     name: gstack
     url: https://github.com/garrytan/gstack
     category: coding-agent-layers
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   harness-cosmos:
     name: Harness Cosmos
     url: https://www.harness.io/products/cosmos-software-factory-agent
     category: software-factory
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   haystack:
     name: Haystack
     url: https://github.com/deepset-ai/haystack
@@ -3289,6 +3719,7 @@ products:
     category: terminals-for-agents
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   inspect-ai:
     name: Inspect
     url: https://github.com/UKGovernmentBEIS/inspect_ai
@@ -3297,18 +3728,21 @@ products:
     status: active
     aliases:
     - Inspect AI
+    reviewed: 2027-01-01
   jetbrains-ai-assistant:
     name: JetBrains AI Assistant
     url: https://www.jetbrains.com/ai/
     category: coding-agents
     licence: commercial service
     status: active
+    reviewed: 2026-10-04
   junie:
     name: Junie
     url: https://www.jetbrains.com/junie/
     category: coding-agents
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   kiro:
     name: Kiro
     url: https://kiro.dev/
@@ -3317,6 +3751,7 @@ products:
     status: active
     aliases:
     - Kiro CLI
+    reviewed: 2027-01-01
   langchain:
     name: LangChain
     url: https://github.com/langchain-ai/langchain
@@ -3330,6 +3765,7 @@ products:
     category: llm-app-framework
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   llamaindex:
     name: LlamaIndex
     url: https://github.com/run-llama/llama_index
@@ -3343,6 +3779,7 @@ products:
     category: desktop-operating-systems
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   mastra:
     name: Mastra Factory
     url: https://github.com/mastra-ai/mastra
@@ -3351,6 +3788,7 @@ products:
     status: active
     aliases:
     - Mastra
+    reviewed: 2027-01-01
   mermaid:
     name: Mermaid
     url: https://github.com/mermaid-js/mermaid
@@ -3364,42 +3802,49 @@ products:
     category: documentation-platforms
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   omarchy:
     name: Omarchy
     url: https://github.com/basecamp/omarchy
     category: desktop-operating-systems
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   openai-evals:
     name: OpenAI Evals
     url: https://github.com/openai/evals
     category: evaluation
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   opencode:
     name: OpenCode
     url: https://github.com/sst/opencode
     category: coding-agents
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   openhands:
     name: OpenHands
     url: https://github.com/All-Hands-AI/OpenHands
     category: coding-agents
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   openspec:
     name: OpenSpec
     url: https://github.com/Fission-AI/OpenSpec
     category: spec-driven-tools
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   orca-stably:
     name: Orca
     url: https://github.com/stablyai/orca
     category: agent-desktop-apps
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   paradev:
     name: Paradev
     url: https://github.com/ParadevAI/Paradev
@@ -3408,6 +3853,7 @@ products:
     status: active
     aliases:
     - Superset
+    reviewed: 2027-01-01
   podman:
     name: Podman
     url: https://github.com/containers/podman
@@ -3421,55 +3867,63 @@ products:
     category: llm-app-framework
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   readme-com:
     name: ReadMe
     url: https://readme.com/
     category: documentation-platforms
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   repomix:
     name: Repomix
     url: https://github.com/yamadashy/repomix
     category: repository-context
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   roo-code:
     name: Roo Code
     url: https://github.com/RooCodeInc/Roo-Code
     category: coding-agents
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   ruler:
     name: Ruler
     url: https://github.com/intellectronica/ruler
     category: agent-configuration
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   rulesync:
     name: Rulesync
     url: https://github.com/dyoshikawa/rulesync
     category: agent-configuration
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   smolagents:
     name: smolagents
     url: https://github.com/huggingface/smolagents
     category: llm-app-framework
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   spec-kit:
     name: Spec Kit
     url: https://github.com/github/spec-kit
     category: spec-driven-tools
     licence: MIT
     status: active
-    reviewed: 2026-12-09
+    reviewed: 2027-01-01
   spring-ai:
     name: Spring AI
     url: https://github.com/spring-projects/spring-ai
     category: llm-app-framework
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   superclaude:
     name: SuperClaude
     url: https://github.com/SuperClaude-Org/SuperClaude_Framework
@@ -3478,24 +3932,28 @@ products:
     status: active
     aliases:
     - SuperClaude Framework
+    reviewed: 2027-01-01
   superpowers:
     name: Superpowers
     url: https://github.com/obra/superpowers
     category: coding-agent-layers
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   tessl:
     name: Tessl
     url: https://tessl.io/
     category: spec-driven-tools
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   tmux:
     name: tmux
     url: https://github.com/tmux/tmux
     category: terminals-for-agents
     licence: ISC
     status: active
+    reviewed: 2027-01-01
   vercel-ai-sdk:
     name: Vercel AI SDK
     url: https://github.com/vercel/ai
@@ -3504,12 +3962,14 @@ products:
     status: active
     aliases:
     - AI SDK
+    reviewed: 2027-01-01
   vercel-skills:
     name: skills (Vercel Labs)
     url: https://github.com/vercel-labs/skills
     category: agent-configuration
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   warp:
     name: Warp
     url: https://github.com/warpdotdev/Warp
@@ -3518,30 +3978,38 @@ products:
     status: active
     aliases:
     - Warp Factories
+    reviewed: 2027-01-01
   windows-11:
     name: Windows 11
     url: https://www.microsoft.com/windows/
     category: desktop-operating-systems
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   windsurf:
-    name: Windsurf
-    url: https://windsurf.com/
+    name: Devin Desktop
+    aliases:
+    - Windsurf
+    url: https://devin.ai/desktop
     category: coding-agents
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
+    notes: Windsurf was renamed Devin Desktop (Cognition).
   zed:
     name: Zed
     url: https://github.com/zed-industries/zed
     category: coding-agents
     licence: GPL-3.0, AGPL-3.0 and Apache-2.0 by component
     status: active
+    reviewed: 2027-01-01
   zellij:
     name: Zellij
     url: https://github.com/zellij-org/zellij
     category: terminals-for-agents
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   google-cloud-identity:
     name: Google Cloud Identity
     url: https://cloud.google.com/identity
@@ -3857,145 +4325,170 @@ products:
     category: application-security-testing
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   checkmarx-one:
     name: Checkmarx One
     url: https://checkmarx.com/
     category: application-security-testing
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   claude-security:
     name: Claude Security
     url: https://claude.com/solutions/cybersecurity
     category: security-agents
     licence: proprietary service
     status: active
+    reviewed: 2026-12-18
   codemender:
     name: CodeMender
     url: https://blog.google/technology/safety-security/ai-security-frontier-strategy-tools/
     category: security-agents
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   codex-security:
     name: Codex Security
-    url: https://openai.com/codex/
+    url: https://openai.com/index/codex-security-now-in-research-preview/
     category: security-agents
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
+    notes: Research preview.
   codeql:
     name: CodeQL
     url: https://codeql.github.com/
     category: application-security-testing
-    licence: MIT (queries and libraries); CodeQL CLI under GitHub terms
-    free for public code: null
+    licence: 'MIT (queries and libraries); CodeQL CLI under GitHub terms, free for public code'
     status: active
+    reviewed: 2027-01-01
   coderabbit:
     name: CodeRabbit
     url: https://www.coderabbit.ai/
     category: ai-code-review
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   copilot-code-review:
     name: Copilot code review
     url: https://docs.github.com/en/copilot/concepts/agents/code-review
     category: ai-code-review
     licence: proprietary service
     status: active
+    reviewed: 2026-10-15
   gitguardian:
     name: GitGuardian
     url: https://www.gitguardian.com/
     category: secrets-detection
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   github-advanced-security:
     name: GitHub Advanced Security
     url: https://github.com/security/advanced-security
     category: application-security-testing
     licence: proprietary service
     status: active
+    reviewed: 2026-11-29
+    notes: Sold as GitHub Secret Protection and GitHub Code Security.
   github-secret-scanning:
     name: GitHub secret scanning
     url: https://docs.github.com/en/code-security/secret-scanning
     category: secrets-detection
     licence: proprietary service
     status: active
+    reviewed: 2026-12-09
   greptile:
     name: Greptile
     url: https://www.greptile.com/
     category: ai-code-review
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   mend:
     name: Mend
     url: https://www.mend.io/
     category: application-security-testing
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   osv-scanner:
     name: OSV-Scanner
     url: https://github.com/google/osv-scanner
     category: application-security-testing
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   owasp-dependency-check:
     name: OWASP Dependency-Check
     url: https://github.com/jeremylong/DependencyCheck
     category: application-security-testing
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   pr-agent:
     name: PR-Agent
     url: https://github.com/qodo-ai/pr-agent
     category: ai-code-review
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   semgrep-ce:
     name: Semgrep Community Edition
     url: https://github.com/semgrep/semgrep
     category: application-security-testing
     licence: LGPL-2.1
     status: active
+    reviewed: 2027-01-01
   snyk-code:
     name: Snyk Code
     url: https://snyk.io/product/snyk-code/
     category: application-security-testing
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   snyk-open-source:
     name: Snyk Open Source
     url: https://snyk.io/product/open-source-security-management/
     category: application-security-testing
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   sonarqube-community-build:
     name: SonarQube Community Build
     url: https://github.com/SonarSource/sonarqube
     category: application-security-testing
     licence: LGPL-3.0
     status: active
+    reviewed: 2027-01-01
   sonatype-lifecycle:
     name: Sonatype Lifecycle
     url: https://www.sonatype.com/products/sonatype-lifecycle
     category: application-security-testing
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   veracode:
     name: Veracode
     url: https://www.veracode.com/
     category: application-security-testing
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   cdxgen:
     name: cdxgen
     url: https://github.com/CycloneDX/cdxgen
     category: sbom-tools
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   cedar:
     name: Cedar
     url: https://www.cedarpolicy.com/
     category: policy-engines
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   hashicorp-sentinel:
     name: HashiCorp Sentinel
     url: https://developer.hashicorp.com/sentinel
@@ -4004,6 +4497,7 @@ products:
     status: active
     aliases:
     - Sentinel
+    reviewed: 2026-12-28
   azure-pipelines:
     name: Azure Pipelines
     url: https://azure.microsoft.com/en-us/products/devops/pipelines
@@ -4019,18 +4513,21 @@ products:
     category: delivery-platforms
     licence: proprietary service
     status: active
+    reviewed: 2026-10-15
   bitbucket:
     name: Bitbucket
     url: https://bitbucket.org/
     category: delivery-platforms
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   github:
     name: GitHub
     url: https://github.com/
     category: delivery-platforms
     licence: proprietary service
     status: active
+    reviewed: 2026-12-25
   gitlab:
     name: GitLab
     url: https://about.gitlab.com/
@@ -4044,36 +4541,42 @@ products:
     category: delivery-platforms
     licence: proprietary service
     status: active
+    reviewed: 2026-12-18
   gitlab-ci-cd:
     name: GitLab CI/CD
     url: https://docs.gitlab.com/ci/
     category: delivery-platforms
     licence: MIT (Community Edition); enterprise editions are commercial
     status: active
+    reviewed: 2027-01-01
   jenkins:
     name: Jenkins
     url: https://www.jenkins.io/
     category: delivery-platforms
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   buildkite:
     name: Buildkite
     url: https://buildkite.com/
     category: delivery-platforms
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   circleci:
     name: CircleCI
     url: https://circleci.com/
     category: delivery-platforms
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   tekton:
     name: Tekton
     url: https://tekton.dev/
     category: delivery-platforms
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   google-security-operations:
     name: Google Security Operations
     url: https://cloud.google.com/security/products/security-operations
@@ -4082,144 +4585,173 @@ products:
     status: active
     aliases:
     - Google Security Operations SOAR
+    reviewed: 2026-10-27
   microsoft-sentinel:
     name: Microsoft Sentinel
     url: https://www.microsoft.com/en-us/security/business/siem-and-xdr/microsoft-sentinel
     category: siem
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
+    notes: Runs in the Microsoft Defender portal; Sentinel in the Azure portal ends 31 March 2027.
   crowdstrike-falcon-next-gen-siem:
     name: CrowdStrike Falcon Next-Gen SIEM
     url: https://www.crowdstrike.com/platform/next-gen-siem/
     category: siem
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   elastic-security:
     name: Elastic Security
     url: https://www.elastic.co/security
     category: siem
     licence: Elastic License 2.0, SSPL or AGPL-3.0; hosted service commercial
     status: active
+    reviewed: 2027-01-01
   splunk-enterprise-security:
     name: Splunk Enterprise Security
     url: https://www.splunk.com/en_us/products/enterprise-security.html
     category: siem
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   sumo-logic:
     name: Sumo Logic
     url: https://www.sumologic.com/
     category: siem
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   wazuh:
     name: Wazuh
     url: https://wazuh.com/
     category: siem
     licence: GPL-2.0 and AGPL-3.0
     status: active
+    reviewed: 2027-01-01
   amazon-security-lake:
     name: Amazon Security Lake
     url: https://aws.amazon.com/security-lake/
     category: security-data-lakes
     licence: proprietary service
     status: active
+    reviewed: 2026-11-24
   cribl-lake:
     name: Cribl Lake
     url: https://cribl.io/lake/
     category: security-data-lakes
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   databricks:
     name: Databricks
     url: https://www.databricks.com/
     category: security-data-lakes
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   snowflake:
     name: Snowflake
     url: https://www.snowflake.com/
     category: security-data-lakes
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   clickhouse:
     name: ClickHouse
     url: https://clickhouse.com/
     category: security-data-lakes
     licence: Apache-2.0; hosted service commercial
     status: active
+    reviewed: 2027-01-02
   microsoft-defender-xdr:
     name: Microsoft Defender XDR
-    url: https://www.microsoft.com/en-us/security/business/siem-and-xdr/microsoft-defender-xdr
+    url: https://learn.microsoft.com/defender-xdr
     category: xdr
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   crowdstrike-falcon:
     name: CrowdStrike Falcon
     url: https://www.crowdstrike.com/platform/
     category: xdr
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   cortex-xdr:
     name: Palo Alto Networks Cortex XDR
     url: https://www.paloaltonetworks.com/cortex/cortex-xdr
     category: xdr
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   sentinelone-singularity:
     name: SentinelOne Singularity
     url: https://www.sentinelone.com/platform/
     category: xdr
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   trend-vision-one:
-    name: Trend Vision One
-    url: https://www.trendmicro.com/en_us/business/products/one-platform.html
+    name: TrendAI Vision One
+    aliases:
+    - Trend Vision One
+    url: https://www.trendaisecurity.com/en-us/platform
     category: xdr
     licence: proprietary service
     status: active
+    reviewed: 2026-12-31
+    notes: Trend Micro's platform now sold under the TrendAI brand.
   microsoft-sentinel-playbooks:
     name: Microsoft Sentinel playbooks
     url: https://learn.microsoft.com/en-us/azure/sentinel/automation/automate-responses-with-playbooks
     category: soar
     licence: proprietary service
     status: active
+    reviewed: 2026-11-30
   cortex-xsoar:
     name: Palo Alto Networks Cortex XSOAR
     url: https://www.paloaltonetworks.com/cortex/cortex-xsoar
     category: soar
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   splunk-soar:
     name: Splunk SOAR
     url: https://www.splunk.com/en_us/products/splunk-security-orchestration-and-automation.html
     category: soar
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
+    notes: Also delivered natively within Splunk Enterprise Security.
   tines:
     name: Tines
     url: https://www.tines.com/
     category: soar
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   torq:
     name: Torq
     url: https://torq.io/
     category: soar
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   shuffle:
     name: Shuffle
     url: https://shuffler.io/
     category: soar
     licence: AGPL-3.0; hosted service commercial
     status: active
+    reviewed: 2027-01-01
   cribl-stream:
     name: Cribl Stream
     url: https://cribl.io/stream/
     category: telemetry
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   aws-cloudtrail:
     name: AWS CloudTrail
     url: https://aws.amazon.com/cloudtrail/
@@ -4228,12 +4760,14 @@ products:
     status: active
     aliases:
     - CloudTrail
+    reviewed: 2026-10-18
   google-cloud-audit-logs:
     name: Cloud Audit Logs
-    url: https://cloud.google.com/logging/docs/audit
+    url: https://docs.cloud.google.com/logging/docs/audit
     category: cloud-audit-logs
     licence: proprietary service
     status: active
+    reviewed: 2026-12-31
   azure-activity-log:
     name: Azure Activity log
     url: https://learn.microsoft.com/en-us/azure/azure-monitor/platform/activity-log
@@ -4242,6 +4776,7 @@ products:
     status: active
     aliases:
     - Activity log
+    reviewed: 2026-12-22
   amazon-guardduty:
     name: Amazon GuardDuty
     url: https://aws.amazon.com/guardduty/
@@ -4250,6 +4785,7 @@ products:
     status: active
     aliases:
     - GuardDuty
+    reviewed: 2026-12-23
   aws-security-hub:
     name: AWS Security Hub
     url: https://aws.amazon.com/security-hub/
@@ -4258,6 +4794,7 @@ products:
     status: active
     aliases:
     - Security Hub
+    reviewed: 2026-12-06
   google-security-command-center:
     name: Security Command Center
     url: https://cloud.google.com/security/products/security-command-center
@@ -4271,6 +4808,7 @@ products:
     category: cloud-threat-detection
     licence: proprietary service
     status: active
+    reviewed: 2026-10-26
   grr:
     name: GRR Rapid Response
     url: https://github.com/google/grr
@@ -4279,60 +4817,75 @@ products:
     status: active
     aliases:
     - GRR
+    reviewed: 2027-01-01
   velociraptor:
     name: Velociraptor
     url: https://docs.velociraptor.app/
     category: forensic-tools
     licence: AGPL-3.0
     status: active
+    reviewed: 2027-01-01
   kape:
     name: KAPE
     url: https://www.kroll.com/en/services/cyber/incident-response-recovery/kroll-artifact-parser-and-extractor-kape
     category: forensic-tools
-    licence: proprietary; free for some uses
+    licence: proprietary; free for internal, government, education and research use, not for paid work on third-party networks
     status: active
+    reviewed: 2027-01-01
   memprocfs:
     name: MemProcFS
     url: https://github.com/ufrisk/MemProcFS
     category: forensic-tools
     licence: AGPL-3.0
     status: active
+    reviewed: 2027-01-01
   volatility-3:
     name: Volatility 3
     url: https://volatilityfoundation.org/
     category: forensic-tools
     licence: Volatility Software License 1.0
     status: active
+    reviewed: 2027-01-01
   magnet-axiom:
-    name: Magnet AXIOM
+    name: Magnet Axiom
+    aliases:
+    - Magnet AXIOM
     url: https://www.magnetforensics.com/products/magnet-axiom/
     category: forensic-tools
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   autopsy:
     name: Autopsy
     url: https://www.autopsy.com/
     category: forensic-tools
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   the-sleuth-kit:
     name: The Sleuth Kit
     url: https://www.sleuthkit.org/sleuthkit/
     category: forensic-tools
     licence: IPL-1.0, CPL-1.0 and GPL-2.0 (mixed)
     status: active
+    reviewed: 2027-01-01
   encase-forensic:
-    name: EnCase Forensic
+    name: OpenText Forensic
+    aliases:
+    - EnCase Forensic
     url: https://www.opentext.com/products/encase-forensic
     category: forensic-tools
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
+    notes: EnCase Forensic renamed OpenText Forensic (same product).
   x-ways-forensics:
     name: X-Ways Forensics
     url: https://www.x-ways.net/forensics/
     category: forensic-tools
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   plaso:
     name: Plaso
     url: https://github.com/log2timeline/plaso
@@ -4341,60 +4894,73 @@ products:
     status: active
     aliases:
     - log2timeline
+    reviewed: 2027-01-01
   timesketch:
     name: Timesketch
     url: https://timesketch.org/
     category: forensic-tools
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   cellebrite:
     name: Cellebrite
     url: https://cellebrite.com/
     category: forensic-tools
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   magnet-graykey:
-    name: Magnet GrayKey
+    name: Magnet Graykey
+    aliases:
+    - Magnet GrayKey
     url: https://www.magnetforensics.com/products/magnet-graykey/
     category: forensic-tools
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   msab-xry:
     name: MSAB XRY
     url: https://www.msab.com/product/xry-extract/
     category: forensic-tools
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   yara:
     name: YARA
     url: https://virustotal.github.io/yara/
     category: detection-rule-engines
     licence: BSD-3-Clause
     status: active
+    reviewed: 2027-01-01
+    notes: In maintenance mode; VirusTotal develops YARA-X as its successor.
   yara-x:
     name: YARA-X
     url: https://virustotal.github.io/yara-x/
     category: detection-rule-engines
     licence: BSD-3-Clause
     status: active
+    reviewed: 2027-01-01
   snort:
     name: Snort
     url: https://www.snort.org/
     category: detection-rule-engines
     licence: GPL-2.0
     status: active
+    reviewed: 2027-01-01
   suricata:
     name: Suricata
     url: https://suricata.io/
     category: detection-rule-engines
     licence: GPL-2.0
     status: active
+    reviewed: 2027-01-01
   zeek:
     name: Zeek
     url: https://zeek.org/
     category: detection-rule-engines
     licence: BSD-3-Clause
     status: active
+    reviewed: 2027-01-01
   aws-app-runner:
     name: AWS App Runner
     url: https://aws.amazon.com/apprunner/
@@ -4408,6 +4974,7 @@ products:
     category: data-processing
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   aws-infrastructure-composer:
     name: AWS Infrastructure Composer
     url: https://aws.amazon.com/infrastructure-composer/
@@ -4447,18 +5014,21 @@ products:
     aliases:
     - AlloyDB for PostgreSQL
     - Google AlloyDB
+    reviewed: 2027-01-02
   amazon-aurora:
     name: Amazon Aurora
     url: https://aws.amazon.com/rds/aurora/
     category: databases
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   amazon-ec2:
     name: Amazon EC2
     url: https://aws.amazon.com/ec2/
     category: virtual-machines
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   amazon-eks-anywhere:
     name: Amazon EKS Anywhere
     url: https://aws.amazon.com/eks/eks-anywhere/
@@ -4495,12 +5065,14 @@ products:
     category: databases
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   amazon-s3:
     name: Amazon S3
     url: https://aws.amazon.com/s3/
     category: object-storage
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   amazon-sqs:
     name: Amazon SQS
     url: https://aws.amazon.com/sqs/
@@ -4595,18 +5167,21 @@ products:
     category: object-storage
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   azure-database-for-postgresql:
     name: Azure Database for PostgreSQL
     url: https://azure.microsoft.com/en-us/products/postgresql
     category: databases
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   azure-database-for-mysql:
     name: Azure Database for MySQL
     url: https://azure.microsoft.com/en-us/products/mysql
     category: databases
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   azure-databricks:
     name: Azure Databricks
     url: https://azure.microsoft.com/en-us/products/databricks
@@ -4641,6 +5216,7 @@ products:
     category: databases
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   azure-service-bus:
     name: Azure Service Bus
     url: https://azure.microsoft.com/en-us/products/service-bus
@@ -4691,6 +5267,7 @@ products:
     category: object-storage
     licence: LGPL-2.1 or LGPL-3.0
     status: active
+    reviewed: 2027-01-02
   cloud-foundry-korifi:
     name: Cloud Foundry Korifi
     url: https://www.cloudfoundry.org/technology/korifi/
@@ -4704,12 +5281,14 @@ products:
     category: databases
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   google-cloud-storage:
     name: Cloud Storage
     url: https://cloud.google.com/storage
     category: object-storage
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   cloudcraft:
     name: Cloudcraft
     url: https://www.cloudcraft.co/
@@ -4730,6 +5309,7 @@ products:
     category: data-processing
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   docker-swarm:
     name: Docker Swarm
     url: https://docs.docker.com/engine/swarm/
@@ -4877,13 +5457,13 @@ products:
     reviewed: 2027-01-01
   lucid-cloud-accelerator:
     name: Lucid Cloud Accelerator
-    url: https://lucid.co/
+    url: https://lucid.co/enterprise/cloud-accelerator
     category: diagrams-as-code
     licence: proprietary service
     status: active
     aliases:
     - Lucid diagram to code
-    reviewed: 2026-12-31
+    reviewed: 2027-01-01
   google-managed-kafka:
     name: Managed Service for Apache Kafka
     url: https://cloud.google.com/products/managed-service-for-apache-kafka
@@ -4952,6 +5532,7 @@ products:
     category: databases
     licence: GPL-2.0; commercial editions
     status: active
+    reviewed: 2027-01-01
   new-relic:
     name: New Relic
     url: https://newrelic.com/
@@ -4982,6 +5563,7 @@ products:
     category: databases
     licence: PostgreSQL License
     status: active
+    reviewed: 2027-01-01
   google-pub-sub:
     name: Pub/Sub
     url: https://cloud.google.com/pubsub
@@ -5073,6 +5655,7 @@ products:
     category: diagrams-as-code
     licence: AGPL-3.0
     status: active
+    reviewed: 2027-01-02
   vmware-tanzu-platform:
     name: VMware Tanzu Platform
     url: https://www.vmware.com/products/app-platform/tanzu-platform
@@ -6107,6 +6690,7 @@ products:
     category: media-sanitization
     licence: GPL-2.0
     status: active
+    reviewed: 2027-01-02
   objectdb:
     name: ObjectDB
     url: https://www.objectdb.com/
@@ -6134,12 +6718,16 @@ products:
     category: archiving-and-records
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   opentext-infoarchive:
-    name: OpenText InfoArchive
+    name: OpenText Information Archive
     url: https://www.opentext.com/
+    aliases:
+    - OpenText InfoArchive
     category: archiving-and-records
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   perforce-delphix:
     name: Perforce Delphix
     url: https://www.perforce.com/products/delphix
@@ -6148,49 +6736,57 @@ products:
     status: active
     aliases:
     - Delphix
+    reviewed: 2027-01-02
   profisee:
     name: Profisee
     url: https://profisee.com/
     category: master-data-management
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   proofpoint-archive:
     name: Proofpoint Archive
     url: https://www.proofpoint.com/
     category: archiving-and-records
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   qlik-sense:
     name: Qlik Sense
     url: https://www.qlik.com/
     category: bi-analytics
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   rag-engine-gemini-enterprise-agent-platform:
     name: RAG Engine in Gemini Enterprise Agent Platform
-    url: https://cloud.google.com/
+    url: https://docs.cloud.google.com/gemini-enterprise-agent-platform/build/rag-engine/rag-overview
     category: retrieval-services
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   redis:
     name: Redis
     url: https://redis.io/
     category: databases
-    licence: AGPL-3.0
-    RSALv2 or SSPL for Redis Open Source; commercial: null
+    licence: 'AGPL-3.0, RSALv2 or SSPL for Redis Open Source; commercial'
     status: active
+    reviewed: 2027-01-01
   relativity:
     name: Relativity
     url: https://www.relativity.com/
     category: ediscovery
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   reltio:
     name: Reltio
     url: https://www.reltio.com/
     category: master-data-management
     licence: proprietary
     status: active
+    notes: "SAP completed its acquisition of Reltio in May 2026 (Reltio, an SAP company)."
+    reviewed: 2027-01-02
   restic:
     name: restic
     url: https://restic.net/
@@ -6204,58 +6800,69 @@ products:
     category: ediscovery
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   rubrik:
     name: Rubrik
     url: https://www.rubrik.com/
     category: backup-and-recovery
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   scylladb:
     name: ScyllaDB
     url: https://www.scylladb.com/
     category: databases
     licence: source-available and commercial
     status: active
+    reviewed: 2027-01-01
   search-gemini-enterprise-agent-platform:
     name: Search in Gemini Enterprise Agent Platform
-    url: https://cloud.google.com/
+    url: https://cloud.google.com/products/gemini-enterprise-agent-platform/agent-search
     category: retrieval-services
     licence: proprietary cloud service
     status: active
     aliases:
+    - Agent Search on Gemini Enterprise Agent Platform
     - Vertex AI Search
     - Agent Search in Gemini Enterprise Agent Platform
     - Agent Search
+    reviewed: 2027-01-02
   securiti:
     name: Securiti
     url: https://securiti.ai/
     category: privacy-management
     licence: proprietary
     status: active
+    notes: "Veeam completed its acquisition of Securiti AI in December 2025."
+    reviewed: 2027-01-02
   semarchy:
     name: Semarchy
     url: https://www.semarchy.com/
     category: master-data-management
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   servicenow-irm:
     name: ServiceNow Integrated Risk Management
     url: https://www.servicenow.com/
     category: grc-platforms
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   smarsh:
     name: Smarsh
     url: https://www.smarsh.com/
     category: archiving-and-records
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   snowflake-horizon-catalog:
     name: Snowflake Horizon Catalog
-    url: https://www.snowflake.com/
+    url: https://docs.snowflake.com/en/user-guide/snowflake-horizon
     category: data-catalogs
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   soda:
     name: Soda
     url: https://www.soda.io/
@@ -6271,86 +6878,102 @@ products:
     status: active
     aliases:
     - Stibo Systems
+    reviewed: 2027-01-02
   symantec-dlp:
     name: Symantec Data Loss Prevention
-    url: https://www.broadcom.com/products/cybersecurity
+    url: https://www.broadcom.com/products/cybersecurity/information-protection/data-loss-prevention
     category: data-loss-prevention
     licence: proprietary
     status: active
     aliases:
     - Symantec
+    reviewed: 2027-01-02
   tableau:
     name: Tableau
     url: https://www.tableau.com/
     category: bi-analytics
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   thales-ciphertrust-manager:
     name: Thales CipherTrust Manager
-    url: https://cpl.thalesgroup.com/
+    url: https://cpl.thalesgroup.com/encryption/ciphertrust-manager
     category: key-management
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   tidb:
     name: TiDB
     url: https://www.pingcap.com/
     category: databases
     licence: Apache-2.0 and commercial cloud
     status: active
+    reviewed: 2027-01-02
   tigergraph:
     name: TigerGraph
     url: https://www.tigergraph.com/
     category: databases
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   tonic-ai:
     name: Tonic.ai
     url: https://www.tonic.ai/
     category: de-identification
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   trustarc:
     name: TrustArc
     url: https://trustarc.com/
     category: privacy-management
     licence: proprietary
     status: active
+    notes: "Main Capital Partners acquired TrustArc in October 2025."
+    reviewed: 2027-01-02
   usercentrics:
     name: Usercentrics
     url: https://usercentrics.com/
     category: consent-management
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   valkey:
     name: Valkey
     url: https://valkey.io/
     category: databases
     licence: BSD-3-Clause
     status: active
+    reviewed: 2027-01-01
   vanta:
     name: Vanta
     url: https://www.vanta.com/
     category: grc-platforms
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   varonis:
     name: Varonis
     url: https://www.varonis.com/
     category: data-discovery
     licence: proprietary
     status: active
+    notes: "Proofpoint completed its acquisition of Varonis on 28 December 2026."
+    reviewed: 2027-01-02
   veeam:
     name: Veeam
     url: https://www.veeam.com/
     category: backup-and-recovery
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   whitecanyon-wipedrive:
     name: WhiteCanyon WipeDrive
     url: https://www.whitecanyon.com/
     category: media-sanitization
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   yugabytedb:
     name: YugabyteDB
     url: https://www.yugabyte.com/
@@ -6364,12 +6987,15 @@ products:
     category: ediscovery
     licence: proprietary
     status: active
+    notes: "Exterro acquired Zapproved in January 2023."
+    reviewed: 2027-01-02
   acceldata:
     name: Acceldata
     url: https://www.acceldata.io/
     category: data-observability
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   aerospike:
     name: Aerospike
     url: https://aerospike.com/
@@ -6385,24 +7011,28 @@ products:
     status: active
     aliases:
     - Airbyte Cloud
+    reviewed: 2027-01-01
   algolia:
     name: Algolia
     url: https://www.algolia.com/
     category: search-engine
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   amazon-athena:
     name: Amazon Athena
     url: https://aws.amazon.com/athena/
     category: query-engines
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   amazon-documentdb:
     name: Amazon DocumentDB
     url: https://aws.amazon.com/documentdb/
     category: databases
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   amazon-ebs-csi-driver:
     name: Amazon EBS CSI driver
     url: https://github.com/kubernetes-sigs/aws-ebs-csi-driver
@@ -6416,44 +7046,52 @@ products:
     category: databases
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   amazon-fsx-for-lustre:
     name: Amazon FSx for Lustre
     url: https://aws.amazon.com/fsx/lustre/
     category: file-storage
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   amazon-keyspaces:
     name: Amazon Keyspaces
     url: https://aws.amazon.com/keyspaces/
     category: databases
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   amazon-managed-service-for-apache-flink:
     name: Amazon Managed Service for Apache Flink
     url: https://aws.amazon.com/managed-service-apache-flink/
     category: event-streaming
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   amazon-mwaa:
     name: Amazon Managed Workflows for Apache Airflow
     url: https://aws.amazon.com/managed-workflows-for-apache-airflow/
     category: workflow-engines
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   amazon-quick-suite:
-    name: Amazon Quick Suite
+    name: AWS Quick
     url: https://aws.amazon.com/quicksuite/
     category: bi-analytics
     licence: proprietary cloud service
     status: active
     aliases:
+    - Amazon Quick Suite
     - Amazon QuickSight
+    reviewed: 2027-01-02
   amazon-redshift:
     name: Amazon Redshift
     url: https://aws.amazon.com/redshift/
     category: data-warehouses
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   amazon-sagemaker-ai:
     name: Amazon SageMaker AI
     url: https://aws.amazon.com/sagemaker/ai/
@@ -6462,6 +7100,7 @@ products:
     status: active
     aliases:
     - Amazon SageMaker
+    reviewed: 2027-01-02
   amazon-timestream:
     name: Amazon Timestream
     url: https://aws.amazon.com/timestream/
@@ -6470,24 +7109,30 @@ products:
     status: active
     aliases:
     - Amazon Timestream for InfluxDB
+    notes: "Timestream for LiveAnalytics closed to new customers on 20 June 2025; AWS recommends Timestream for InfluxDB."
+    reviewed: 2027-01-02
   amazon-titan-embeddings:
     name: Amazon Titan Embeddings
-    url: https://aws.amazon.com/bedrock/amazon-models/titan/
+    url: https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-titan-text-embeddings-v2-2.md
     category: embedding-models
     licence: proprietary cloud service
     status: active
+    notes: "Titan Text Embeddings V2 is active on Bedrock (no end-of-life date); Amazon Nova Multimodal Embeddings launched in October 2025."
+    reviewed: 2027-01-02
   anomalo:
     name: Anomalo
     url: https://www.anomalo.com/
     category: data-observability
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   apache-age:
     name: Apache AGE
     url: https://age.apache.org/
     category: databases
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-02
   apache-airflow:
     name: Apache Airflow
     url: https://airflow.apache.org/
@@ -6501,6 +7146,7 @@ products:
     category: databases
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   apache-datafusion:
     name: Apache DataFusion
     url: https://datafusion.apache.org/
@@ -6521,6 +7167,7 @@ products:
     category: data-warehouses
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   apache-druid:
     name: Apache Druid
     url: https://druid.apache.org/
@@ -6637,12 +7284,15 @@ products:
     category: databases
     licence: Business Source License community edition and commercial edition
     status: active
+    reviewed: 2027-01-01
   archon-data-store:
     name: Archon Data Store
     url: https://www.platform3solutions.com/
     category: archiving-and-records
     licence: proprietary
     status: active
+    notes: "Platform 3 Solutions now trades as Archon (site banner, January 2027)."
+    reviewed: 2027-01-02
   arize-ax:
     name: Arize AX
     url: https://arize.com/
@@ -6651,174 +7301,207 @@ products:
     status: active
     aliases:
     - Arize
+    reviewed: 2027-01-01
   astronomer:
     name: Astronomer
     url: https://www.astronomer.io/
     category: workflow-engines
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   atscale:
     name: AtScale
     url: https://www.atscale.com/
     category: semantic-layers
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   aws-clean-rooms:
     name: AWS Clean Rooms
     url: https://aws.amazon.com/clean-rooms/
     category: data-sharing
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   aws-data-exchange:
     name: AWS Data Exchange
     url: https://aws.amazon.com/data-exchange/
     category: data-sharing
     licence: proprietary cloud service
     status: active
+    notes: "End of support announced 15 December 2026: no new subscribers after 15 January 2027, service ends 28 February 2028; AWS recommends Data as a Service on AWS Marketplace."
+    reviewed: 2027-01-02
   aws-lake-formation:
     name: AWS Lake Formation
     url: https://aws.amazon.com/lake-formation/
     category: data-access-governance
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   aws-mainframe-modernization:
     name: AWS Mainframe Modernization
     url: https://aws.amazon.com/mainframe-modernization/
     category: provider-migration-services
     licence: proprietary cloud service
     status: active
+    notes: "The Self-Managed Experience is no longer available to new customers."
+    reviewed: 2027-01-02
   aws-nitro-enclaves:
     name: AWS Nitro Enclaves
     url: https://aws.amazon.com/ec2/nitro/nitro-enclaves/
     category: confidential-computing
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   aws-private-ca:
     name: AWS Private Certificate Authority
     url: https://aws.amazon.com/private-ca/
     category: certificate-authorities
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   azure-attestation:
     name: Azure Attestation
     url: https://learn.microsoft.com/azure/attestation/
     category: confidential-computing
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   azure-cloud-hsm:
     name: Azure Cloud HSM
     url: https://learn.microsoft.com/azure/cloud-hsm/overview
     category: key-management
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   azure-confidential-computing:
     name: Azure confidential computing
     url: https://azure.microsoft.com/solutions/confidential-compute/
     category: confidential-computing
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   azure-confidential-ledger:
     name: Azure Confidential Ledger
     url: https://learn.microsoft.com/azure/confidential-ledger/
     category: ledger-databases
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   azure-cost-management:
-    name: Azure Cost Management
+    name: Microsoft Cost Management
     url: https://azure.microsoft.com/products/cost-management/
+    aliases:
+    - Azure Cost Management
     category: cost-management
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   azure-data-explorer:
     name: Azure Data Explorer
     url: https://azure.microsoft.com/products/data-explorer/
     category: databases
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   azure-data-factory:
     name: Azure Data Factory
     url: https://azure.microsoft.com/products/data-factory/
     category: data-integration
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   azure-disk-csi-driver:
     name: Azure Disk CSI driver
     url: https://github.com/kubernetes-sigs/azuredisk-csi-driver
     category: kubernetes-storage
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-02
   azure-hdinsight:
     name: Azure HDInsight
     url: https://azure.microsoft.com/products/hdinsight/
     category: data-processing
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   azure-managed-instance-for-apache-cassandra:
     name: Azure Managed Instance for Apache Cassandra
     url: https://learn.microsoft.com/azure/managed-instance-apache-cassandra/
     category: databases
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   azure-managed-lustre:
     name: Azure Managed Lustre
     url: https://learn.microsoft.com/azure/azure-managed-lustre/
     category: file-storage
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   azure-managed-redis:
     name: Azure Managed Redis
     url: https://learn.microsoft.com/azure/redis/
     category: databases
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   azure-schema-registry:
     name: Azure Schema Registry
     url: https://learn.microsoft.com/azure/event-hubs/schema-registry-overview
     category: schema-registries
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   azure-stream-analytics:
     name: Azure Stream Analytics
     url: https://azure.microsoft.com/products/stream-analytics/
     category: event-streaming
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   barman:
     name: Barman
     url: https://pgbarman.org/
     category: backup-and-recovery
     licence: GPL-3.0
     status: active
+    reviewed: 2027-01-01
   beegfs:
     name: BeeGFS
     url: https://www.beegfs.io/
     category: file-storage
     licence: open source with commercial support
     status: active
+    reviewed: 2027-01-02
   bge:
     name: BGE
     url: https://github.com/FlagOpen/FlagEmbedding
     category: embedding-models
     licence: MIT
     status: active
+    reviewed: 2027-01-02
   bigeye:
     name: Bigeye
     url: https://www.bigeye.com/
     category: data-observability
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   capital-one-slingshot:
     name: Capital One Slingshot
-    url: https://www.capitalone.com/software/products/slingshot/
+    url: https://capitalonesoftware.com/slingshot
     category: cost-management
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   cirata-data-migrator:
     name: Cirata Data Migrator
     url: https://cirata.com/
     category: data-migration
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   citus:
     name: Citus
     url: https://www.citusdata.com/
@@ -6827,36 +7510,42 @@ products:
     status: active
     aliases:
     - Citus for PostgreSQL
+    reviewed: 2027-01-01
   cloudflare-r2:
     name: Cloudflare R2
     url: https://www.cloudflare.com/developer-platform/products/r2/
     category: object-storage
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   cloudian-hyperstore:
     name: Cloudian HyperStore
     url: https://cloudian.com/
     category: object-storage
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   confidential-containers:
     name: Confidential Containers
     url: https://confidentialcontainers.org/
     category: confidential-computing
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-02
   coveo:
     name: Coveo
     url: https://www.coveo.com/
     category: search-engine
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   cube:
     name: Cube
     url: https://cube.dev/
     category: semantic-layers
     licence: Apache-2.0 core and commercial cloud
     status: active
+    reviewed: 2027-01-02
   cvat:
     name: CVAT
     url: https://www.cvat.ai/
@@ -6886,6 +7575,7 @@ products:
     category: data-modelling-tools
     licence: DBML Apache-2.0 and dbdiagram proprietary service
     status: active
+    reviewed: 2027-01-02
   dbt:
     name: dbt
     url: https://www.getdbt.com/
@@ -6902,6 +7592,7 @@ products:
     category: file-storage
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   debezium:
     name: Debezium
     url: https://debezium.io/
@@ -6915,24 +7606,29 @@ products:
     category: object-storage
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   dell-powerprotect-cyber-recovery:
     name: Dell PowerProtect Cyber Recovery
     url: https://www.dell.com/en-us/dt/data-protection/cyber-recovery-solution.htm
     category: backup-and-recovery
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   delta-sharing:
     name: Delta Sharing
     url: https://delta.io/sharing/
     category: data-sharing
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-02
+    notes: "Renamed OpenSharing: Databricks and the Linux Foundation announced it on 10 June 2026; the protocol now lives in the OpenSharing-IO GitHub organisation and Delta Sharing clients stay compatible."
   denodo-platform:
     name: Denodo Platform
     url: https://www.denodo.com/
     category: data-virtualization
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   dlt:
     name: dlt
     url: https://dlthub.com/
@@ -6946,12 +7642,14 @@ products:
     category: query-engines
     licence: Apache-2.0 community edition and commercial edition
     status: active
+    reviewed: 2027-01-01
   druva:
     name: Druva
     url: https://www.druva.com/
     category: backup-and-recovery
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   duckdb:
     name: DuckDB
     url: https://duckdb.org/
@@ -6972,12 +7670,14 @@ products:
     category: embedding-models
     licence: MIT
     status: active
+    reviewed: 2027-01-02
   elastic-cloud:
     name: Elastic Cloud
     url: https://www.elastic.co/cloud
     category: search-engine
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   elementary:
     name: Elementary
     url: https://www.elementary-data.com/
@@ -6991,18 +7691,21 @@ products:
     category: key-management
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   er-studio:
     name: ER/Studio
-    url: https://www.idera.com/er-studio/
+    url: https://erstudio.com/
     category: data-modelling-tools
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   erwin-data-modeler:
     name: erwin Data Modeler
-    url: https://www.erwin.com/
+    url: https://www.quest.com/products/erwin-data-modeler
     category: data-modelling-tools
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   etcd:
     name: etcd
     url: https://etcd.io/
@@ -7030,12 +7733,15 @@ products:
     category: cost-management
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   fivetran:
     name: Fivetran
     url: https://www.fivetran.com/
     category: data-integration
     licence: proprietary service
     status: active
+    notes: "Fivetran and dbt Labs completed their merger in June 2026; both product names continue."
+    reviewed: 2027-01-02
   flink-cdc:
     name: Flink CDC
     url: https://nightlies.apache.org/flink/flink-cdc-docs-stable/
@@ -7056,20 +7762,25 @@ products:
     category: databases
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   gemstone-s:
     name: GemStone/S
     url: https://gemtalksystems.com/
     category: databases
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   google-biglake:
-    name: Google BigLake
-    url: https://cloud.google.com/biglake
+    name: Google Cloud Lakehouse for Apache Iceberg
+    url: https://cloud.google.com/products/lakehouse
     category: table-catalogs
     licence: proprietary cloud service
     status: active
     aliases:
+    - Lakehouse runtime catalog
+    - Google BigLake
     - Google BigLake metastore
+    reviewed: 2027-01-02
   google-bigquery:
     name: Google BigQuery
     url: https://cloud.google.com/bigquery
@@ -7079,30 +7790,37 @@ products:
     aliases:
     - BigQuery
     - Google Cloud BigQuery
+    reviewed: 2027-01-02
   google-cloud-attestation:
     name: Google Cloud Attestation
-    url: https://cloud.google.com/confidential-computing/confidential-space/docs/attestation
+    url: https://docs.cloud.google.com/confidential-computing/docs/attestation
     category: confidential-computing
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   google-cloud-certificate-authority-service:
     name: Google Cloud Certificate Authority Service
     url: https://cloud.google.com/security/products/certificate-authority-service
     category: certificate-authorities
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   google-cloud-composer:
-    name: Google Cloud Composer
+    name: Google Cloud Managed Service for Apache Airflow
     url: https://cloud.google.com/composer
+    aliases:
+    - Google Cloud Composer
     category: workflow-engines
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   google-cloud-confidential-vms:
     name: Google Cloud Confidential VMs
-    url: https://cloud.google.com/confidential-computing/confidential-vm/docs/confidential-vm-overview
+    url: https://docs.cloud.google.com/confidential-computing/confidential-vm/docs/confidential-vm-overview
     category: confidential-computing
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   google-cloud-dataform:
     name: Google Cloud Dataform
     url: https://cloud.google.com/dataform
@@ -7111,18 +7829,21 @@ products:
     status: active
     aliases:
     - Dataform
+    reviewed: 2027-01-02
   google-cloud-datastream:
     name: Google Cloud Datastream
     url: https://cloud.google.com/datastream
     category: change-data-capture
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   google-cloud-dual-run:
     name: Google Cloud Dual Run
-    url: https://cloud.google.com/dual-run
+    url: https://docs.cloud.google.com/mainframe-dual-run/docs/dual-run-overview
     category: provider-migration-services
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   google-cloud-firestore:
     name: Google Cloud Firestore
     url: https://cloud.google.com/firestore
@@ -7132,12 +7853,14 @@ products:
     aliases:
     - Firestore
     - Google Firestore
+    reviewed: 2027-01-02
   google-cloud-managed-lustre:
     name: Google Cloud Managed Lustre
-    url: https://cloud.google.com/products/managed-lustre
+    url: https://docs.cloud.google.com/managed-lustre/docs/overview
     category: file-storage
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   google-cloud-memorystore:
     name: Google Cloud Memorystore
     url: https://cloud.google.com/memorystore
@@ -7146,6 +7869,7 @@ products:
     status: active
     aliases:
     - Memorystore
+    reviewed: 2027-01-02
   google-cloud-single-tenant-hsm:
     name: Google Cloud Single-tenant HSM
     url: https://docs.cloud.google.com/kms/docs/single-tenant-hsm
@@ -7154,30 +7878,35 @@ products:
     category: key-management
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   google-cloud-sovereign-solutions:
     name: Google Cloud sovereign solutions
     url: https://cloud.google.com/sovereign-cloud
     category: sovereign-offerings-with-hyperscaler-technology
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   google-persistent-disk-csi-driver:
     name: Google Persistent Disk CSI driver
     url: https://github.com/kubernetes-sigs/gcp-compute-persistent-disk-csi-driver
     category: kubernetes-storage
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-02
   grafana:
     name: Grafana
     url: https://grafana.com/oss/grafana/
     category: observability
     licence: AGPL-3.0
     status: active
+    reviewed: 2027-01-01
   gramine:
     name: Gramine
     url: https://gramineproject.io/
     category: confidential-computing
     licence: LGPL-3.0
     status: active
+    reviewed: 2027-01-02
   graphwise-graphdb:
     name: Graphwise GraphDB
     url: https://graphwise.ai/
@@ -7186,6 +7915,7 @@ products:
     status: active
     aliases:
     - GraphDB
+    reviewed: 2027-01-02
   gretel:
     name: Gretel
     url: https://gretel.ai/
@@ -7200,6 +7930,7 @@ products:
     category: data-quality
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   h3:
     name: H3
     url: https://h3geo.org/
@@ -7213,6 +7944,7 @@ products:
     category: data-modelling-tools
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   hashicorp-raft:
     name: HashiCorp Raft
     url: https://github.com/hashicorp/raft
@@ -7248,30 +7980,35 @@ products:
     category: file-storage
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   hyperledger-fabric:
     name: Hyperledger Fabric
     url: https://www.lfdecentralizedtrust.org/projects/fabric
     category: ledger-databases
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-02
   ibm-cloud-pak-for-data:
     name: IBM Cloud Pak for Data
     url: https://www.ibm.com/products/cloud-pak-for-data
     category: data-platforms
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   ibm-data-replication:
     name: IBM Data Replication
     url: https://www.ibm.com/products/data-replication
     category: change-data-capture
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   ibm-data-virtualization:
     name: IBM Data Virtualization
-    url: https://www.ibm.com/products/watsonx-data-integration
+    url: https://www.ibm.com/products/watson-query
     category: data-virtualization
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   ibm-datastax-enterprise:
     name: IBM DataStax Enterprise
     url: https://www.ibm.com/products/datastax-enterprise
@@ -7286,18 +8023,21 @@ products:
     category: databases
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   ibm-guardium-data-protection:
     name: IBM Guardium Data Protection
     url: https://www.ibm.com/products/guardium-data-protection
     category: database-activity-monitoring
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   ibm-storage-scale:
     name: IBM Storage Scale
     url: https://www.ibm.com/products/storage-scale
     category: file-storage
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   immudb:
     name: immudb
     url: https://immudb.io/
@@ -7311,12 +8051,15 @@ products:
     category: database-activity-monitoring
     licence: proprietary
     status: active
+    notes: "Imperva is part of Thales (acquisition completed December 2023)."
+    reviewed: 2027-01-02
   incident-io:
     name: incident.io
     url: https://incident.io/
     category: incident-management
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   influxdb:
     name: InfluxDB
     url: https://www.influxdata.com/
@@ -7325,30 +8068,35 @@ products:
     status: active
     aliases:
     - InfluxDB Cloud
+    reviewed: 2027-01-01
   intel-trust-authority:
     name: Intel Trust Authority
     url: https://www.intel.com/content/www/us/en/security/trust-authority.html
     category: confidential-computing
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   k2view:
     name: K2view
     url: https://www.k2view.com/
     category: data-platforms
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   karapace:
     name: Karapace
     url: https://www.karapace.io/
     category: schema-registries
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-02
   keep:
     name: Keep
     url: https://www.keephq.dev/
     category: incident-management
     licence: MIT
     status: active
+    reviewed: 2027-01-02
   label-studio:
     name: Label Studio
     url: https://labelstud.io/
@@ -7362,6 +8110,7 @@ products:
     category: data-labelling
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   lakefs:
     name: lakeFS
     url: https://lakefs.io/
@@ -7377,6 +8126,7 @@ products:
     category: table-catalogs
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   lance:
     name: Lance
     url: https://lancedb.github.io/lance/
@@ -7404,30 +8154,35 @@ products:
     category: file-storage
     licence: GPL-2.0
     status: active
+    reviewed: 2027-01-02
   mariadb:
     name: MariaDB
     url: https://mariadb.org/
     category: databases
     licence: GPL-2.0
     status: active
+    reviewed: 2027-01-01
   materialize:
     name: Materialize
     url: https://materialize.com/
     category: event-streaming
     licence: Business Source License and commercial cloud
     status: active
+    reviewed: 2027-01-01
   matillion:
     name: Matillion
     url: https://www.matillion.com/
     category: data-integration
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   meilisearch:
     name: Meilisearch
     url: https://www.meilisearch.com/
     category: search-engine
     licence: MIT community edition and commercial cloud
     status: active
+    reviewed: 2027-01-01
   meltano:
     name: Meltano
     url: https://meltano.com/
@@ -7441,18 +8196,22 @@ products:
     category: databases
     licence: BSD-3-Clause
     status: active
+    reviewed: 2027-01-01
   memgraph:
     name: Memgraph
     url: https://memgraph.com/
     category: databases
     licence: Business Source License community edition and commercial enterprise edition
     status: active
+    reviewed: 2027-01-01
   microsoft-cloud-for-sovereignty:
     name: Microsoft Cloud for Sovereignty
     url: https://www.microsoft.com/industry/sovereignty/cloud
     category: sovereign-offerings-with-hyperscaler-technology
     licence: proprietary cloud service
     status: active
+    notes: "Microsoft now presents this offer as Microsoft Sovereign Cloud (record microsoft-sovereign-cloud); this record is kept until the Data Architecture book moves its span."
+    reviewed: 2027-01-02
   microsoft-graphrag:
     name: Microsoft GraphRAG
     url: https://microsoft.github.io/graphrag/
@@ -7466,6 +8225,8 @@ products:
     category: privacy-enhancing-computation
     licence: MIT
     status: active
+    notes: "Last release 4.1.1, January 2023 (NuGet)."
+    reviewed: 2027-01-02
   microsoft-sql-server:
     name: Microsoft SQL Server
     url: https://www.microsoft.com/sql-server
@@ -7474,12 +8235,14 @@ products:
     status: active
     aliases:
     - SQL Server
+    reviewed: 2027-01-02
   motherduck:
     name: MotherDuck
     url: https://motherduck.com/
     category: data-warehouses
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   neon:
     name: Neon
     url: https://neon.com/
@@ -7496,36 +8259,43 @@ products:
     status: active
     aliases:
     - NetApp ONTAP with Trident
+    reviewed: 2027-01-02
   netapp-storagegrid:
     name: NetApp StorageGRID
     url: https://www.netapp.com/data-storage/storagegrid/
     category: object-storage
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   nobl9:
     name: Nobl9
     url: https://www.nobl9.com/
     category: slo-tools
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   onyx:
     name: Onyx
     url: https://onyx.app/
     category: enterprise-search
     licence: MIT community edition and commercial edition
     status: active
+    reviewed: 2027-01-02
   open-enclave-sdk:
     name: Open Enclave SDK
     url: https://openenclave.io/sdk/
     category: confidential-computing
     licence: MIT
     status: active
+    notes: "Last release 0.19.4, October 2023 (NuGet)."
+    reviewed: 2027-01-02
   openfhe:
     name: OpenFHE
     url: https://openfhe.org/
     category: privacy-enhancing-computation
     licence: BSD-2-Clause
     status: active
+    reviewed: 2027-01-01
   openlineage:
     name: OpenLineage
     url: https://openlineage.io/
@@ -7539,123 +8309,154 @@ products:
     category: telemetry
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-02
   opentext-vertica:
-    name: OpenText Vertica
+    name: Vertica
     url: https://www.vertica.com/
+    aliases:
+    - OpenText Vertica
     category: data-warehouses
     licence: proprietary
     status: active
+    notes: "OpenText sold Vertica to Rocket Software in 2026."
+    reviewed: 2027-01-02
   ora2pg:
     name: Ora2Pg
     url: https://ora2pg.darold.net/
     category: database-migration-tools
     licence: GPL-3.0
     status: active
+    reviewed: 2027-01-02
   oracle-audit-vault-and-database-firewall:
     name: Oracle Audit Vault and Database Firewall
     url: https://www.oracle.com/security/database-security/audit-vault-database-firewall/
     category: database-activity-monitoring
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   oracle-autonomous-database:
-    name: Oracle Autonomous Database
+    name: Oracle Autonomous AI Database
     url: https://www.oracle.com/autonomous-database/
     category: databases
     licence: proprietary cloud service
     status: active
     aliases:
+    - Oracle Autonomous Database
     - Autonomous Database
     - Oracle Autonomous Data Warehouse
+    notes: "Rebranded Oracle Autonomous AI Database (Oracle release notes, service rebranding)."
+    reviewed: 2027-01-02
   oracle-database:
-    name: Oracle Database
+    name: Oracle AI Database
     url: https://www.oracle.com/database/
+    aliases:
+    - Oracle Database
     category: databases
     licence: proprietary
     status: active
+    notes: "Oracle renamed the product Oracle AI Database with release 26ai (October 2025)."
+    reviewed: 2027-01-02
   oracle-goldengate:
     name: Oracle GoldenGate
     url: https://www.oracle.com/integration/goldengate/
     category: change-data-capture
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   oracle-nosql-database-cloud-service:
     name: Oracle NoSQL Database Cloud Service
     url: https://www.oracle.com/database/nosql/
     category: databases
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   oracle-sql-developer-data-modeler:
     name: Oracle SQL Developer Data Modeler
     url: https://www.oracle.com/database/sqldeveloper/technologies/sql-data-modeler/
     category: data-modelling-tools
     licence: proprietary freeware
     status: active
+    reviewed: 2027-01-02
   pagerduty:
     name: PagerDuty
     url: https://www.pagerduty.com/
     category: incident-management
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   percona-monitoring-and-management:
     name: Percona Monitoring and Management
     url: https://www.percona.com/software/database-tools/percona-monitoring-and-management
     category: database-monitoring
     licence: AGPL-3.0
     status: active
+    reviewed: 2027-01-02
   percona-audit-log-plugin:
-    name: Percona Audit Log Plugin
+    name: Percona Audit Log Filter
     url: https://docs.percona.com/percona-server/8.4/audit-log-filter-overview.html
+    aliases:
+    - Percona Audit Log Plugin
     category: database-auditing
     licence: GPL-2.0
     status: active
+    notes: "In Percona Server 8.4 the Audit Log Filter component replaces the deprecated audit log plugin."
+    reviewed: 2027-01-02
   pganalyze:
     name: pganalyze
     url: https://pganalyze.com/
     category: database-monitoring
     licence: proprietary service with a BSD-3-Clause collector
     status: active
+    reviewed: 2027-01-02
   pgaudit:
     name: pgAudit
     url: https://www.pgaudit.org/
     category: database-auditing
     licence: PostgreSQL licence
     status: active
+    reviewed: 2027-01-02
   pgbackrest:
     name: pgBackRest
     url: https://pgbackrest.org/
     category: backup-and-recovery
     licence: MIT
     status: active
+    reviewed: 2027-01-02
   pgbouncer:
     name: PgBouncer
     url: https://www.pgbouncer.org/
     category: connection-poolers
     licence: ISC
     status: active
+    reviewed: 2027-01-01
   pgloader:
     name: pgloader
     url: https://pgloader.io/
     category: database-migration-tools
     licence: PostgreSQL licence
     status: active
+    reviewed: 2027-01-02
   pgmodeler:
     name: pgModeler
     url: https://pgmodeler.io/
     category: data-modelling-tools
     licence: GPL-3.0
     status: active
+    reviewed: 2027-01-02
   postgis:
     name: PostGIS
     url: https://postgis.net/
     category: geospatial-libraries
     licence: GPL-2.0
     status: active
+    reviewed: 2027-01-02
   precisely-connect:
     name: Precisely Connect
-    url: https://www.precisely.com/product/precisely-connect/connect
+    url: https://www.precisely.com/product/precisely-connect/precisely-connect/
     category: change-data-capture
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   prefect:
     name: Prefect
     url: https://www.prefect.io/
@@ -7675,9 +8476,13 @@ products:
   privacera:
     name: Privacera
     url: https://privacera.com/
+    aliases:
+    - Trust3 AI
     category: data-access-governance
     licence: proprietary
     status: active
+    notes: "Privacera rebranded its platform Trust3 AI in March 2026 (Trust3 AI by Privacera)."
+    reviewed: 2027-01-02
   project-nessie:
     name: Project Nessie
     url: https://projectnessie.org/
@@ -7691,12 +8496,14 @@ products:
     category: data-protection
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   proxysql:
     name: ProxySQL
     url: https://proxysql.com/
     category: connection-poolers
     licence: GPL-3.0
     status: active
+    reviewed: 2027-01-01
   pyrra:
     name: Pyrra
     url: https://github.com/pyrra-dev/pyrra
@@ -7710,6 +8517,7 @@ products:
     category: change-data-capture
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   qlik-talend-cloud:
     name: Qlik Talend Cloud
     url: https://www.qlik.com/us/products/qlik-talend-cloud
@@ -7718,18 +8526,21 @@ products:
     status: active
     aliases:
     - Talend Data Fabric
+    reviewed: 2027-01-02
   questdb:
     name: QuestDB
     url: https://questdb.com/
     category: databases
     licence: Apache-2.0 open source and commercial enterprise edition
     status: active
+    reviewed: 2027-01-01
   redgate-monitor:
     name: Redgate Monitor
     url: https://www.red-gate.com/products/redgate-monitor/
     category: database-monitoring
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   risingwave:
     name: RisingWave
     url: https://risingwave.com/
@@ -7738,54 +8549,65 @@ products:
     status: active
     aliases:
     - RisingWave Cloud
+    reviewed: 2027-01-01
   rootly:
     name: Rootly
     url: https://rootly.com/
     category: incident-management
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   rundeck:
     name: Rundeck
     url: https://www.rundeck.com/
     category: runbook-automation
     licence: Apache-2.0 community edition
     status: active
+    reviewed: 2027-01-01
   s2-geometry:
     name: S2 Geometry
     url: https://s2geometry.io/
     category: geospatial-libraries
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-02
   sap-hana:
     name: SAP HANA
     url: https://www.sap.com/products/data-cloud/hana.html
     category: databases
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   sas-data-maker:
     name: SAS Data Maker
     url: https://www.sas.com/en_us/software/data-maker.html
     category: synthetic-data
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   scale-ai:
     name: Scale AI
     url: https://scale.com/
     category: data-labelling
     licence: proprietary service
     status: active
+    notes: "Meta took a 49 % stake in Scale AI in June 2025; several AI labs then reduced their work with it."
+    reviewed: 2027-01-02
   scality-ring:
     name: Scality RING
     url: https://www.scality.com/ring/
     category: object-storage
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   scann:
     name: ScaNN
     url: https://github.com/google-research/google-research/tree/master/scann
     category: vector-search
     licence: Apache-2.0
     status: active
+    notes: "Last release 1.4.2, August 2025."
+    reviewed: 2027-01-01
   seaweedfs:
     name: SeaweedFS
     url: https://seaweedfs.com/
@@ -7799,6 +8621,7 @@ products:
     category: cost-management
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   sentence-transformers:
     name: Sentence Transformers
     url: https://www.sbert.net/
@@ -7812,24 +8635,30 @@ products:
     category: runbook-automation
     licence: proprietary service
     status: active
+    notes: "NVIDIA agreed to buy Shoreline in June 2024; the site still presents the product but shows no sign-up or pricing."
+    reviewed: 2027-01-02
   sifflet:
     name: Sifflet
     url: https://www.siffletdata.com/
     category: data-observability
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   singlestore:
     name: SingleStore
     url: https://www.singlestore.com/
     category: databases
     licence: proprietary
     status: active
+    notes: "Vector Capital led a growth buyout of SingleStore in September 2025."
+    reviewed: 2027-01-02
   skyflow:
     name: Skyflow
     url: https://www.skyflow.com/
     category: data-protection
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   sloth:
     name: Sloth
     url: https://sloth.dev/
@@ -7843,30 +8672,35 @@ products:
     category: database-monitoring
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   solix-enterprise-data-management-suite:
     name: Solix Enterprise Data Management Suite
     url: https://www.solix.com/
     category: archiving-and-records
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   sqitch:
     name: Sqitch
     url: https://sqitch.org/
     category: schema-migration
     licence: MIT
     status: active
+    reviewed: 2027-01-02
   sqldbm:
     name: SqlDBM
     url: https://sqldbm.com/
     category: data-modelling-tools
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   sqlines:
     name: SQLines
     url: https://www.sqlines.com/
     category: database-migration-tools
     licence: Apache-2.0 tools and commercial services
     status: active
+    reviewed: 2027-01-02
   sqlmesh:
     name: SQLMesh
     url: https://sqlmesh.com/
@@ -7880,30 +8714,35 @@ products:
     category: query-engines
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   stardog:
     name: Stardog
     url: https://www.stardog.com/
     category: databases
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   starrocks:
     name: StarRocks
     url: https://www.starrocks.io/
     category: data-warehouses
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   striim:
     name: Striim
     url: https://www.striim.com/
     category: change-data-capture
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   surrealdb:
     name: SurrealDB
     url: https://surrealdb.com/
     category: databases
     licence: Business Source License and commercial cloud
     status: active
+    reviewed: 2027-01-01
   synthcity:
     name: Synthcity
     url: https://github.com/vanderschaarlab/synthcity
@@ -7933,6 +8772,8 @@ products:
     category: data-warehouses
     licence: proprietary
     status: active
+    notes: "Teradata introduced the Teradata Autonomous Knowledge Platform in May 2026; VantageCloud pages remain live."
+    reviewed: 2027-01-02
   thales-ciphertrust:
     name: Thales CipherTrust
     url: https://cpl.thalesgroup.com/encryption/ciphertrust-platform
@@ -7941,24 +8782,28 @@ products:
     status: active
     aliases:
     - Thales CipherTrust Tokenization
+    reviewed: 2027-01-02
   thales-luna:
     name: Thales Luna
     url: https://cpl.thalesgroup.com/encryption/hardware-security-modules
     category: key-management
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   tibco-data-virtualization:
     name: TIBCO Data Virtualization
     url: https://www.tibco.com/products/data-virtualization
     category: data-virtualization
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   timescaledb:
     name: TimescaleDB
     url: https://www.tigerdata.com/timescaledb
     category: databases
     licence: Apache-2.0 core and Timescale License
     status: active
+    reviewed: 2027-01-01
   trino:
     name: Trino
     url: https://trino.io/
@@ -7972,18 +8817,21 @@ products:
     category: search-engine
     licence: GPL-3.0 and commercial cloud
     status: active
+    reviewed: 2027-01-01
   unravel-data:
     name: Unravel Data
     url: https://www.unraveldata.com/
     category: cost-management
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   utimaco:
     name: Utimaco
     url: https://utimaco.com/
     category: key-management
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   vanna:
     name: Vanna
     url: https://vanna.ai/
@@ -7997,24 +8845,28 @@ products:
     category: cost-management
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   vectorize:
     name: Vectorize
     url: https://vectorize.io/
     category: retrieval-services
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   veraison:
     name: Veraison
     url: https://github.com/veraison
     category: confidential-computing
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   very-good-security:
     name: Very Good Security
     url: https://www.verygoodsecurity.com/
     category: data-protection
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   victoriametrics:
     name: VictoriaMetrics
     url: https://victoriametrics.com/
@@ -8028,12 +8880,14 @@ products:
     category: databases
     licence: GPL-2.0 open source edition and commercial edition
     status: active
+    reviewed: 2027-01-01
   volt-active-data:
     name: Volt Active Data
     url: https://www.voltactivedata.com/
     category: databases
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   webdataset:
     name: WebDataset
     url: https://github.com/webdataset/webdataset
@@ -8047,30 +8901,39 @@ products:
     category: data-versioning
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   weka:
     name: WEKA
     url: https://www.weka.io/
+    aliases:
+    - WEKA NeuralMesh
     category: file-storage
     licence: proprietary
     status: active
+    notes: "WEKA sells its software as NeuralMesh (GA 2025, NeuralMesh 6 in July 2026)."
+    reviewed: 2027-01-02
   zerto:
     name: Zerto
     url: https://www.zerto.com/
     category: disaster-recovery
     licence: proprietary
     status: active
+    notes: "Zerto is part of HPE (HPE Zerto)."
+    reviewed: 2027-01-02
   zodb:
     name: ZODB
     url: https://zodb.org/
     category: databases
     licence: ZPL-2.1
     status: active
+    reviewed: 2027-01-01
   adobe-real-time-cdp:
     name: Adobe Real-Time CDP
     url: https://business.adobe.com/products/real-time-customer-data-platform/rtcdp.html
     category: customer-data-platforms
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   alembic:
     name: Alembic
     url: https://alembic.sqlalchemy.org/
@@ -8084,6 +8947,7 @@ products:
     category: table-catalogs
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   apache-atlas:
     name: Apache Atlas
     url: https://atlas.apache.org/
@@ -8127,6 +8991,7 @@ products:
     category: data-transformation
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-02
   aws-encryption-sdk:
     name: AWS Encryption SDK
     url: https://docs.aws.amazon.com/encryption-sdk/latest/developer-guide/introduction.html
@@ -8140,12 +9005,14 @@ products:
     category: ml-platforms
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   bge-reranker:
     name: BGE reranker
     url: https://github.com/FlagOpen/FlagEmbedding
     category: rerankers
     licence: MIT
     status: active
+    reviewed: 2027-01-02
   census:
     name: Census
     url: https://www.getcensus.com/
@@ -8167,24 +9034,28 @@ products:
     category: data-transformation
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   cohere-rerank:
     name: Cohere Rerank
     url: https://cohere.com/rerank
     category: rerankers
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   confluent-schema-registry:
     name: Confluent Schema Registry
     url: https://docs.confluent.io/platform/current/schema-registry/index.html
     category: schema-registries
     licence: Confluent Community License and commercial
     status: active
+    reviewed: 2027-01-02
   datavault4dbt:
     name: datavault4dbt
     url: https://github.com/ScalefreeCOM/datavault4dbt
     category: data-transformation
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-02
   deequ:
     name: Deequ
     url: https://github.com/awslabs/deequ
@@ -8198,12 +9069,14 @@ products:
     category: schema-migration
     licence: BSD-3-Clause
     status: active
+    reviewed: 2027-01-01
   entity-framework-core:
     name: Entity Framework Core
     url: https://learn.microsoft.com/ef/core/
     category: schema-migration
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   evidently:
     name: Evidently
     url: https://www.evidentlyai.com/
@@ -8217,12 +9090,14 @@ products:
     category: model-monitoring
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   google-cloud-data-fusion:
     name: Google Cloud Data Fusion
     url: https://cloud.google.com/data-fusion
     category: data-integration
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   google-tink:
     name: Google Tink
     url: https://developers.google.com/tink
@@ -8238,6 +9113,7 @@ products:
     category: reverse-etl
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   kafka-connect:
     name: Kafka Connect
     url: https://kafka.apache.org/documentation/#connect
@@ -8258,6 +9134,7 @@ products:
     category: encryption-libraries
     licence: ISC
     status: active
+    reviewed: 2027-01-02
   nannyml:
     name: NannyML
     url: https://www.nannyml.com/
@@ -8279,38 +9156,44 @@ products:
     category: backup-and-recovery
     licence: GPL-2.0
     status: active
+    reviewed: 2027-01-02
   pgpool-ii:
     name: Pgpool-II
     url: https://www.pgpool.net/
     category: connection-poolers
     licence: PostgreSQL licence
     status: active
+    reviewed: 2027-01-02
   planetscale:
     name: PlanetScale
     url: https://planetscale.com/
     category: databases
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   oracle-rman:
     name: Oracle Recovery Manager
-    url: https://docs.oracle.com/en/database/oracle/oracle-database/23/bradv/
+    url: https://docs.oracle.com/en/database/oracle/oracle-database/26/bradv/
     category: backup-and-recovery
     licence: proprietary
     status: active
     aliases:
     - RMAN
+    reviewed: 2027-01-02
   rudderstack:
     name: RudderStack
     url: https://www.rudderstack.com/
     category: customer-data-platforms
     licence: Elastic License 2.0 core and commercial cloud
     status: active
+    reviewed: 2027-01-02
   salesforce-data-360:
     name: Salesforce Data 360
     url: https://www.salesforce.com/data/
     category: customer-data-platforms
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   spacy:
     name: spaCy
     url: https://spacy.io/
@@ -8324,39 +9207,49 @@ products:
     category: observability
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   superannotate:
     name: SuperAnnotate
     url: https://www.superannotate.com/
     category: data-labelling
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   synthpop:
     name: Synthpop
     url: https://www.synthpop.org.uk/
     category: synthetic-data
     licence: GPL-2.0
     status: active
+    reviewed: 2027-01-02
   twilio-segment:
     name: Twilio Segment
     url: https://segment.com/
     category: customer-data-platforms
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   vaultspeed:
     name: VaultSpeed
     url: https://vaultspeed.com/
     category: data-transformation
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   wherescape:
     name: WhereScape
     url: https://www.wherescape.com/
     category: data-transformation
     licence: proprietary
     status: active
+    notes: "WhereScape is part of Idera."
+    reviewed: 2027-01-02
   xata:
     name: Xata
     url: https://xata.io/
     category: databases
     licence: proprietary service
     status: active
+
+    notes: "ClickHouse announced it is acquiring Xata (9 November 2026); Xata branching moves into ClickHouse Managed Postgres."
+    reviewed: 2027-01-02
