@@ -234,6 +234,8 @@ products:
     category: database-migration-services
     licence: proprietary service
     status: active
+    notes: "DMS Fleet Advisor support ended 20 May 2026; the core service continues."
+    reviewed: 2027-01-02
   aws-direct-connect:
     name: AWS Direct Connect
     url: https://aws.amazon.com/directconnect/
@@ -1169,6 +1171,7 @@ products:
     status: active
     aliases:
     - Amazon Bedrock AgentCore
+    reviewed: 2027-01-02
   azure-container-apps-dynamic-sessions:
     name: 'Azure Container Apps dynamic sessions'
     url: https://learn.microsoft.com/azure/container-apps/sessions
@@ -1352,12 +1355,14 @@ products:
     category: api-gateway
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   azure-api-management:
     name: 'Azure API Management'
     url: https://learn.microsoft.com/azure/api-management/
     category: api-gateway
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   kong-gateway:
     name: 'Kong Gateway'
     url: https://developer.konghq.com/gateway/
@@ -1489,12 +1494,14 @@ products:
     category: disaster-recovery
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   azure-site-recovery:
     name: 'Azure Site Recovery'
     url: https://learn.microsoft.com/azure/site-recovery/
     category: disaster-recovery
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   google-backup-and-dr:
     name: Backup and DR Service
     url: https://cloud.google.com/backup-disaster-recovery
@@ -1576,6 +1583,7 @@ products:
     category: observability
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   azure-monitor:
     name: 'Azure Monitor'
     url: https://learn.microsoft.com/azure/azure-monitor/
@@ -1680,6 +1688,7 @@ products:
     category: secrets
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   hashicorp-vault:
     name: 'HashiCorp Vault'
     url: https://developer.hashicorp.com/vault
@@ -2363,12 +2372,13 @@ products:
     status: active
   claude-code:
     name: Claude Code
-    url: https://www.anthropic.com/claude-code
+    url: https://claude.com/product/claude-code
     category: coding-agents
     licence: Commercial
     status: active
     aliases:
     - Claude Code on the web
+    reviewed: 2027-01-02
   github-copilot-coding-agent:
     name: GitHub Copilot coding agent
     url: https://docs.github.com/en/copilot/concepts/agents/coding-agent
@@ -2562,12 +2572,14 @@ products:
     category: vector-search
     licence: commercial service
     status: active
+    reviewed: 2027-01-02
   amazon-s3-vectors:
     name: Amazon S3 Vectors
     url: https://aws.amazon.com/s3/features/vectors/
     category: vector-search
     licence: commercial service
     status: active
+    reviewed: 2027-01-02
   google-vector-search:
     name: Vector Search (Google Cloud)
     url: https://docs.cloud.google.com/vertex-ai/docs/vector-search-2/overview
@@ -2690,6 +2702,7 @@ products:
     category: document-extraction
     licence: commercial service
     status: active
+    reviewed: 2027-01-02
   azure-document-intelligence:
     name: Azure Document Intelligence
     url: https://learn.microsoft.com/azure/ai-services/document-intelligence/
@@ -4156,6 +4169,7 @@ products:
     category: security-data-lakes
     licence: Apache-2.0; hosted service commercial
     status: active
+    reviewed: 2027-01-02
   microsoft-defender-xdr:
     name: Microsoft Defender XDR
     url: https://www.microsoft.com/en-us/security/business/siem-and-xdr/microsoft-defender-xdr
@@ -4416,6 +4430,7 @@ products:
     category: data-processing
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   aws-infrastructure-composer:
     name: AWS Infrastructure Composer
     url: https://aws.amazon.com/infrastructure-composer/
@@ -4459,12 +4474,14 @@ products:
     category: databases
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   amazon-ec2:
     name: Amazon EC2
     url: https://aws.amazon.com/ec2/
     category: virtual-machines
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   amazon-eks-anywhere:
     name: Amazon EKS Anywhere
     url: https://aws.amazon.com/eks/eks-anywhere/
@@ -4501,12 +4518,14 @@ products:
     category: databases
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   amazon-s3:
     name: Amazon S3
     url: https://aws.amazon.com/s3/
     category: object-storage
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   amazon-sqs:
     name: Amazon SQS
     url: https://aws.amazon.com/sqs/
@@ -4598,6 +4617,7 @@ products:
     category: object-storage
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   azure-database-for-postgresql:
     name: Azure Database for PostgreSQL
     url: https://azure.microsoft.com/en-us/products/postgresql
@@ -4641,6 +4661,7 @@ products:
     category: databases
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   azure-service-bus:
     name: Azure Service Bus
     url: https://azure.microsoft.com/en-us/products/service-bus
@@ -4687,6 +4708,7 @@ products:
     category: object-storage
     licence: LGPL-2.1 or LGPL-3.0
     status: active
+    reviewed: 2027-01-02
   cloud-foundry-korifi:
     name: Cloud Foundry Korifi
     url: https://www.cloudfoundry.org/technology/korifi/
@@ -6351,6 +6373,7 @@ products:
     category: data-observability
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   aerospike:
     name: Aerospike
     url: https://aerospike.com/
@@ -6373,18 +6396,21 @@ products:
     category: search-engine
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   amazon-athena:
     name: Amazon Athena
     url: https://aws.amazon.com/athena/
     category: query-engines
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   amazon-documentdb:
     name: Amazon DocumentDB
     url: https://aws.amazon.com/documentdb/
     category: databases
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   amazon-ebs-csi-driver:
     name: Amazon EBS CSI driver
     url: https://github.com/kubernetes-sigs/aws-ebs-csi-driver
@@ -6398,44 +6424,52 @@ products:
     category: databases
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   amazon-fsx-for-lustre:
     name: Amazon FSx for Lustre
     url: https://aws.amazon.com/fsx/lustre/
     category: file-storage
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   amazon-keyspaces:
     name: Amazon Keyspaces
     url: https://aws.amazon.com/keyspaces/
     category: databases
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   amazon-managed-service-for-apache-flink:
     name: Amazon Managed Service for Apache Flink
     url: https://aws.amazon.com/managed-service-apache-flink/
     category: event-streaming
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   amazon-mwaa:
     name: Amazon Managed Workflows for Apache Airflow
     url: https://aws.amazon.com/managed-workflows-for-apache-airflow/
     category: workflow-engines
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   amazon-quick-suite:
-    name: Amazon Quick Suite
+    name: AWS Quick
     url: https://aws.amazon.com/quicksuite/
     category: bi-analytics
     licence: proprietary cloud service
     status: active
     aliases:
+    - Amazon Quick Suite
     - Amazon QuickSight
+    reviewed: 2027-01-02
   amazon-redshift:
     name: Amazon Redshift
     url: https://aws.amazon.com/redshift/
     category: data-warehouses
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   amazon-sagemaker-ai:
     name: Amazon SageMaker AI
     url: https://aws.amazon.com/sagemaker/ai/
@@ -6444,6 +6478,7 @@ products:
     status: active
     aliases:
     - Amazon SageMaker
+    reviewed: 2027-01-02
   amazon-timestream:
     name: Amazon Timestream
     url: https://aws.amazon.com/timestream/
@@ -6452,12 +6487,16 @@ products:
     status: active
     aliases:
     - Amazon Timestream for InfluxDB
+    notes: "Timestream for LiveAnalytics closed to new customers on 20 June 2025; AWS recommends Timestream for InfluxDB."
+    reviewed: 2027-01-02
   amazon-titan-embeddings:
     name: Amazon Titan Embeddings
-    url: https://aws.amazon.com/bedrock/amazon-models/titan/
+    url: https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-titan-text-embeddings-v2-2.md
     category: embedding-models
     licence: proprietary cloud service
     status: active
+    notes: "Titan Text Embeddings V2 is active on Bedrock (no end-of-life date); Amazon Nova Multimodal Embeddings launched in October 2025."
+    reviewed: 2027-01-02
   anomalo:
     name: Anomalo
     url: https://www.anomalo.com/
@@ -6471,6 +6510,7 @@ products:
     category: databases
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-02
   apache-airflow:
     name: Apache Airflow
     url: https://airflow.apache.org/
@@ -6629,6 +6669,8 @@ products:
     category: archiving-and-records
     licence: proprietary
     status: active
+    notes: "Platform 3 Solutions now trades as Archon (site banner, January 2027)."
+    reviewed: 2027-01-02
   arize-ax:
     name: Arize AX
     url: https://arize.com/
@@ -6644,90 +6686,109 @@ products:
     category: workflow-engines
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   atscale:
     name: AtScale
     url: https://www.atscale.com/
     category: semantic-layers
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   aws-clean-rooms:
     name: AWS Clean Rooms
     url: https://aws.amazon.com/clean-rooms/
     category: data-sharing
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   aws-data-exchange:
     name: AWS Data Exchange
     url: https://aws.amazon.com/data-exchange/
     category: data-sharing
     licence: proprietary cloud service
     status: active
+    notes: "End of support announced 15 December 2026: no new subscribers after 15 January 2027, service ends 28 February 2028; AWS recommends Data as a Service on AWS Marketplace."
+    reviewed: 2027-01-02
   aws-lake-formation:
     name: AWS Lake Formation
     url: https://aws.amazon.com/lake-formation/
     category: data-access-governance
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   aws-mainframe-modernization:
     name: AWS Mainframe Modernization
     url: https://aws.amazon.com/mainframe-modernization/
     category: provider-migration-services
     licence: proprietary cloud service
     status: active
+    notes: "The Self-Managed Experience is no longer available to new customers."
+    reviewed: 2027-01-02
   aws-nitro-enclaves:
     name: AWS Nitro Enclaves
     url: https://aws.amazon.com/ec2/nitro/nitro-enclaves/
     category: confidential-computing
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   aws-private-ca:
     name: AWS Private Certificate Authority
     url: https://aws.amazon.com/private-ca/
     category: certificate-authorities
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   azure-attestation:
     name: Azure Attestation
     url: https://learn.microsoft.com/azure/attestation/
     category: confidential-computing
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   azure-cloud-hsm:
     name: Azure Cloud HSM
     url: https://learn.microsoft.com/azure/cloud-hsm/overview
     category: key-management
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   azure-confidential-computing:
     name: Azure confidential computing
     url: https://azure.microsoft.com/solutions/confidential-compute/
     category: confidential-computing
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   azure-confidential-ledger:
     name: Azure Confidential Ledger
     url: https://learn.microsoft.com/azure/confidential-ledger/
     category: ledger-databases
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   azure-cost-management:
-    name: Azure Cost Management
+    name: Microsoft Cost Management
     url: https://azure.microsoft.com/products/cost-management/
+    aliases:
+    - Azure Cost Management
     category: cost-management
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   azure-data-explorer:
     name: Azure Data Explorer
     url: https://azure.microsoft.com/products/data-explorer/
     category: databases
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   azure-data-factory:
     name: Azure Data Factory
     url: https://azure.microsoft.com/products/data-factory/
     category: data-integration
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   azure-disk-csi-driver:
     name: Azure Disk CSI driver
     url: https://github.com/kubernetes-sigs/azuredisk-csi-driver
@@ -6740,36 +6801,42 @@ products:
     category: data-processing
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   azure-managed-instance-for-apache-cassandra:
     name: Azure Managed Instance for Apache Cassandra
     url: https://learn.microsoft.com/azure/managed-instance-apache-cassandra/
     category: databases
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   azure-managed-lustre:
     name: Azure Managed Lustre
     url: https://learn.microsoft.com/azure/azure-managed-lustre/
     category: file-storage
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   azure-managed-redis:
     name: Azure Managed Redis
     url: https://learn.microsoft.com/azure/redis/
     category: databases
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   azure-schema-registry:
     name: Azure Schema Registry
     url: https://learn.microsoft.com/azure/event-hubs/schema-registry-overview
     category: schema-registries
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   azure-stream-analytics:
     name: Azure Stream Analytics
     url: https://azure.microsoft.com/products/stream-analytics/
     category: event-streaming
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   barman:
     name: Barman
     url: https://pgbarman.org/
@@ -6783,12 +6850,14 @@ products:
     category: file-storage
     licence: open source with commercial support
     status: active
+    reviewed: 2027-01-02
   bge:
     name: BGE
     url: https://github.com/FlagOpen/FlagEmbedding
     category: embedding-models
     licence: MIT
     status: active
+    reviewed: 2027-01-02
   bigeye:
     name: Bigeye
     url: https://www.bigeye.com/
@@ -6798,16 +6867,18 @@ products:
     reviewed: 2027-01-01
   capital-one-slingshot:
     name: Capital One Slingshot
-    url: https://www.capitalone.com/software/products/slingshot/
+    url: https://capitalonesoftware.com/slingshot
     category: cost-management
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   cirata-data-migrator:
     name: Cirata Data Migrator
     url: https://cirata.com/
     category: data-migration
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   citus:
     name: Citus
     url: https://www.citusdata.com/
@@ -6823,12 +6894,14 @@ products:
     category: object-storage
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   cloudian-hyperstore:
     name: Cloudian HyperStore
     url: https://cloudian.com/
     category: object-storage
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   confidential-containers:
     name: Confidential Containers
     url: https://confidentialcontainers.org/
@@ -8091,6 +8164,7 @@ products:
     category: customer-data-platforms
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   alembic:
     name: Alembic
     url: https://alembic.sqlalchemy.org/
@@ -8104,6 +8178,7 @@ products:
     category: table-catalogs
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   apache-atlas:
     name: Apache Atlas
     url: https://atlas.apache.org/
@@ -8147,6 +8222,7 @@ products:
     category: data-transformation
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-02
   aws-encryption-sdk:
     name: AWS Encryption SDK
     url: https://docs.aws.amazon.com/encryption-sdk/latest/developer-guide/introduction.html
@@ -8160,12 +8236,14 @@ products:
     category: ml-platforms
     licence: proprietary cloud service
     status: active
+    reviewed: 2027-01-02
   bge-reranker:
     name: BGE reranker
     url: https://github.com/FlagOpen/FlagEmbedding
     category: rerankers
     licence: MIT
     status: active
+    reviewed: 2027-01-02
   census:
     name: Census
     url: https://www.getcensus.com/
