@@ -2394,6 +2394,7 @@ terms:
     - abuse-case
     broader:
     - threat-model
+    reviewed: 2027-01-01
   attestation:
     term: Attestation
     definition: Evidence, produced by hardware or a platform, that a workload or device is what it claims
@@ -3226,6 +3227,7 @@ terms:
     note: Bypasses a delivery control, such as a gate, and is reviewed afterwards.
     not_confused_with:
     - break-glass-access
+    reviewed: 2027-01-01
   break-glass-access:
     term: Break-glass access
     definition: Emergency access used when normal privileged access fails, with sealed credentials, a two-person
@@ -3342,6 +3344,7 @@ terms:
     - security
     - cloud-infrastructure
     note: Shared across trust zones, a poisoned cache entry reaches trusted builds.
+    reviewed: 2027-01-01
   building-block:
     term: Building block
     definition: A reusable package of capability that can be combined with others to deliver architectures
@@ -6019,6 +6022,7 @@ terms:
     areas:
     - security
     note: Lets customers' tools match advisories to their inventory automatically.
+    reviewed: 2027-01-01
   csf:
     term: CSF
     definition: 'Cybersecurity Framework: the NIST framework organized around govern, identify, protect,
@@ -6147,6 +6151,7 @@ terms:
     note: An identifier, not a severity; severity comes from CVSS and priority from context.
     not_confused_with:
     - cwe
+    reviewed: 2027-01-01
   cve-numbering-authority:
     term: CNA
     definition: 'CVE numbering authority: an organization authorized to assign CVE identifiers within its
@@ -7518,6 +7523,7 @@ terms:
     note: In this book, decisions of delivery security, catalogued in Appendix F.
     not_confused_with:
     - architecture-decision-record
+    reviewed: 2027-01-01
   decision-rights:
     term: Decision rights
     definition: The written split of who proposes, decides and is consulted for each kind of decision.
@@ -7897,6 +7903,7 @@ terms:
     areas:
     - security
     note: Lets responders go from a running workload to its owner, change and provenance in minutes.
+    reviewed: 2027-01-01
   deployment-stamp:
     term: Deployment stamp
     definition: An independent copy of a whole stack that hosts a group of tenants, limiting blast radius
@@ -8192,6 +8199,7 @@ terms:
     note: Ends at disclosure, or earlier if the vulnerability is exploited.
     broader:
     - coordinated-vulnerability-disclosure
+    reviewed: 2027-01-01
   disposition:
     term: Disposition
     definition: 'The treatment chosen for an application in a migration: retire, retain, rehost, relocate, replatform, refactor or repurchase.'
@@ -9274,6 +9282,7 @@ terms:
     areas:
     - security
     note: ENISA's database set up under NIS2; consulted beside the NVD and the CVE list.
+    reviewed: 2027-01-01
   evaluation:
     term: Evaluation
     definition: Systematic testing of outputs against defined expectations, before release and in operation.
@@ -9388,6 +9397,7 @@ terms:
     - security
     - ai
     note: Rerun on every change of model, prompt, sources or tools, like a regression test.
+    reviewed: 2027-01-01
   evaluation-weight:
     term: Evaluation weight
     definition: The effort and stakeholder time a change receives, from a peer review to a full ATAM with
@@ -9738,6 +9748,7 @@ terms:
     note: Generated in draft from manifests and observed behaviour, then reviewed.
     broader:
     - runtime-sensor
+    reviewed: 2027-01-01
   exploratory-testing:
     term: Exploratory testing
     definition: Simultaneous learning, test design and execution by a person investigating the behaviour
@@ -10019,6 +10030,7 @@ terms:
     note: A defect of the rule, tracked per rule; too many teach engineers to ignore results.
     book_definitions:
       DIR: An alert raised on benign activity.
+    reviewed: 2027-01-01
   false-precision:
     term: False precision
     definition: The appearance of rigor produced by scores whose weights cannot be defended.
@@ -11829,6 +11841,7 @@ terms:
     areas:
     - security
     note: The common envelope for provenance, SBOM and test attestations.
+    reviewed: 2027-01-01
   inbox:
     term: Inbox
     definition: A table recording processed message identifiers so that duplicate deliveries are ignored.
@@ -13509,6 +13522,7 @@ terms:
     areas:
     - security
     note: Fixes versions and hashes; without it a build can resolve a new, malicious release.
+    reviewed: 2027-01-01
   log:
     term: Log
     definition: A timestamped record of a discrete event, structured so it can be queried and correlated.
@@ -14696,6 +14710,7 @@ terms:
     - security
     - cloud-infrastructure
     note: Keeps compilers and build tools out of the image that runs.
+    reviewed: 2027-01-01
   multi-tenancy:
     term: Multi-tenancy
     definition: Serving several customer organizations from one solution while keeping each one’s data,
@@ -15302,6 +15317,7 @@ terms:
     - security
     broader:
     - vex
+    reviewed: 2027-01-01
   operating-model:
     term: Operating model
     definition: The way an enterprise organizes processes, data, technology and people to deliver value,
@@ -15714,6 +15730,7 @@ terms:
     areas:
     - security
     note: Publishing a fix tells attackers where to look; AI shortens the time to an exploit.
+    reviewed: 2027-01-01
   patch-management:
     term: Patch management
     definition: The controlled application of firmware, operating-system, middleware, runtime and application
@@ -16028,6 +16045,7 @@ terms:
     - security
     - cloud-infrastructure
     note: Runs with the pipeline's credentials, so a shared runner carries one job's compromise to the next.
+    reviewed: 2027-01-01
   pipes-and-filters:
     term: Pipes and filters
     definition: A style that processes data through a chain of independent processing steps.
@@ -16212,6 +16230,7 @@ terms:
     - cloud-infrastructure
     broader:
     - pod-security-standards
+    reviewed: 2027-01-01
   pod-security-standards:
     term: Pod Security Standards
     definition: Kubernetes profiles — privileged, baseline and restricted — for workload security settings.
@@ -16220,6 +16239,7 @@ terms:
     - security
     - cloud-infrastructure
     note: Three profiles; Pod Security Admission enforces them per namespace.
+    reviewed: 2027-01-01
   point-in-time-correctness:
     term: Point-in-time correctness
     definition: Using only data known at the time of each training example.
@@ -16828,6 +16848,7 @@ terms:
     - security
     - governance-compliance
     note: Includes remote data processing that the product needs; an internal system is not one.
+    reviewed: 2027-01-01
   productivity-j-curve:
     term: Productivity J-curve
     definition: The observation that a new general-purpose technology first costs productivity, because
@@ -18298,6 +18319,7 @@ terms:
     note: Lets anyone rebuild and compare; hermetic builds make it easier but do not guarantee it.
     not_confused_with:
     - hermetic-build
+    reviewed: 2027-01-01
   reranker:
     term: Reranker
     definition: A model that reads question and passage together and orders the candidates by how well they
@@ -19093,6 +19115,7 @@ terms:
     areas:
     - security
     note: One format for results lets many tools feed one findings store.
+    reviewed: 2027-01-01
   sase:
     term: SASE
     definition: 'Secure access service edge: wide-area connectivity and security services delivered together from the cloud; its security part is the security service edge.'
@@ -19619,6 +19642,7 @@ terms:
     note: In delivery, enforced by required independent review and separate deployment identities.
     not_confused_with:
     - separation-of-duties
+    reviewed: 2027-01-01
   sei:
     term: SEI
     definition: 'Software Engineering Institute at Carnegie Mellon University: the body that developed ATAM,
@@ -19638,6 +19662,7 @@ terms:
     broader:
     - supply-chain-attack
     note: Steals publishing rights from each victim, so it spreads without the attacker publishing again.
+    reviewed: 2027-01-01
   semantic-layer:
     term: Semantic layer
     definition: Shared definitions of measures and dimensions used by every tool.
@@ -21206,6 +21231,7 @@ terms:
     - security
     - governance-compliance
     note: Set per product and stated to buyers; vulnerability handling continues throughout.
+    reviewed: 2027-01-01
   supporting-subdomain:
     term: Supporting subdomain
     definition: A subdomain needed by the business but not a differentiator.
@@ -22306,6 +22332,7 @@ terms:
     areas:
     - security
     note: Makes every signature visible, so a misused identity can be detected.
+    reviewed: 2027-01-01
   triage:
     term: Triage
     definition: The quick decision on what happens next with a proposal or a use.
@@ -22358,6 +22385,7 @@ terms:
     areas:
     - security
     note: Decides which changes need a threat model, so modelling follows change rather than calendar.
+    reviewed: 2027-01-01
   true-positive:
     term: True positive
     definition: An alert raised on activity that is actually malicious or matches the detection's intent.
@@ -22407,6 +22435,7 @@ terms:
     - security
     - cloud-infrastructure
     note: Restricts which repository, branch and environment may assume a role; the weak point of federation.
+    reviewed: 2027-01-01
   trust-zone:
     term: Trust zone
     definition: A class of content or components according to how far their origin can be trusted.
@@ -22422,6 +22451,7 @@ terms:
     areas:
     - security
     note: Owned by the platform team; teams call it rather than copy it.
+    reviewed: 2027-01-01
   trusted-execution-environment:
     term: Trusted execution environment
     definition: A hardware-protected area of a processor where code and data are shielded from the host.
@@ -22476,6 +22506,7 @@ terms:
     - supply-chain-attack
     not_confused_with:
     - package-hallucination
+    reviewed: 2027-01-01
   uat:
     term: UAT
     definition: 'User acceptance testing: business users confirming that a change meets their acceptance
@@ -22913,6 +22944,7 @@ terms:
     areas:
     - security
     note: Blocks exploitation at run time until the code fix is deployed.
+    reviewed: 2027-01-01
   virtualization-data:
     term: Virtualization (data)
     definition: Querying data where it lives through a layer that hides its location.
@@ -22990,6 +23022,7 @@ terms:
     note: Buys time; the fix still has to follow.
     not_confused_with:
     - virtual-patch
+    reviewed: 2027-01-01
   w3c:
     term: W3C
     definition: 'World Wide Web Consortium: the standards body that publishes WCAG and Trace Context.'
@@ -23265,6 +23298,7 @@ terms:
     areas:
     - security
     note: Untrusted titles or branch names reach a shell; a workflow linter finds the pattern.
+    reviewed: 2027-01-01
   workflow-orchestrator:
     term: Workflow orchestrator
     definition: A service that persists the state of a multi-step process and drives its steps, waits, retries
