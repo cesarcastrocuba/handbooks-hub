@@ -702,24 +702,35 @@ products:
     category: cloud-exchanges-and-naas-interconnection
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   microk8s:
     name: MicroK8s
-    url: https://microk8s.io/
+    url: https://canonical.com/microk8s
     category: lightweight-kubernetes-for-the-edge
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-02
   microsoft-azure:
     name: Microsoft Azure
     url: https://azure.microsoft.com/
     category: global-hyperscalers
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
+  azure-carbon-optimization:
+    name: Azure carbon optimization
+    url: https://learn.microsoft.com/azure/carbon-optimization/overview
+    category: provider-carbon-reporting-tools
+    licence: proprietary service
+    status: active
+    reviewed: 2027-01-02
   microsoft-emissions-impact-dashboard:
     name: Microsoft Emissions Impact Dashboard
     url: https://www.microsoft.com/sustainability/emissions-impact-dashboard
     category: provider-carbon-reporting-tools
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   microsoft-hyper-v:
     name: Microsoft Hyper-V
     url: https://learn.microsoft.com/windows-server/virtualization/hyper-v/
@@ -1186,6 +1197,7 @@ products:
     category: kubernetes-storage
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   openebs:
     name: 'OpenEBS'
     url: https://openebs.io/
@@ -1274,6 +1286,7 @@ products:
     status: active
     aliases:
     - Foundry Agent Service
+    reviewed: 2027-01-02
   daytona:
     name: 'Daytona'
     url: https://www.daytona.com/
@@ -1303,10 +1316,11 @@ products:
     status: active
   litert:
     name: 'LiteRT'
-    url: https://ai.google.dev/edge/litert
+    url: https://developers.google.com/edge/litert
     category: edge-inference
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   nvidia-tensorrt:
     name: 'NVIDIA TensorRT'
     url: https://developer.nvidia.com/tensorrt
@@ -1608,6 +1622,7 @@ products:
     category: failure-injection
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   aws-elastic-disaster-recovery:
     name: 'AWS Elastic Disaster Recovery'
     url: https://aws.amazon.com/disaster-recovery/
@@ -1688,6 +1703,7 @@ products:
     category: load-testing
     licence: 'MIT'
     status: active
+    reviewed: 2027-01-02
   opentelemetry-collector:
     name: 'OpenTelemetry Collector'
     url: https://opentelemetry.io/docs/collector/
@@ -1757,7 +1773,7 @@ products:
     category: cost-management
     licence: 'proprietary service'
     status: active
-    reviewed: 2027-01-01
+    reviewed: 2027-01-02
   google-cloud-billing:
     name: 'Google Cloud Billing reports'
     url: https://docs.cloud.google.com/billing/docs/reports
@@ -2639,6 +2655,7 @@ products:
     category: model-serving
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   kube-bench:
     name: 'kube-bench'
     url: https://github.com/aquasecurity/kube-bench
