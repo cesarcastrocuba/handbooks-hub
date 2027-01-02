@@ -1984,6 +1984,7 @@ sources:
     citation: Cronk, R. J. *Strategic Privacy by Design*, 2nd ed. IAPP, 2022.
     year: 2022
     title: Strategic Privacy by Design
+    reviewed: 2027-01-02
   crossley-2024-software-supply-chain:
     kind: book
     citation: Crossley, C. *Software Supply Chain Security*. O'Reilly, 2024.
@@ -2125,6 +2126,7 @@ sources:
     citation: Damji, J. S. et al. *Learning Spark*, 2nd ed. O'Reilly Media, 2020.
     year: 2020
     title: Learning Spark
+    reviewed: 2027-01-02
   daneshyan-2025-smartnote-llm-powered:
     kind: article
     citation: 'Daneshyan, F. et al. "SmartNote: An LLM-Powered, Personalised Release Note Generator That
@@ -3176,6 +3178,7 @@ sources:
     citation: Feathers, M. *Working Effectively with Legacy Code*. Prentice Hall, 2004.
     year: 2004
     title: Working Effectively with Legacy Code
+    reviewed: 2027-01-02
   federal-reserve-2026-revised-guidance-model:
     kind: framework
     citation: Federal Reserve, OCC and FDIC. *Revised Guidance on Model Risk Management* (SR 26-2). April
@@ -3968,6 +3971,7 @@ sources:
     citation: Hidalgo, A. *Implementing Service Level Objectives*. O’Reilly, 2020.
     year: 2020
     title: Implementing Service Level Objectives
+    reviewed: 2027-01-02
   hightouch-documentation:
     kind: documentation
     citation: Hightouch. *Documentation*. hightouch.com/docs.
@@ -5629,6 +5633,7 @@ sources:
       2024.'
     year: 2024
     title: 'Delta Lake: The Definitive Guide'
+    reviewed: 2027-01-02
   lehman-1980-programs-life-cycles:
     kind: article
     citation: Lehman, M. M. "Programs, Life Cycles, and Laws of Software Evolution". *Proceedings of the
@@ -7463,6 +7468,8 @@ sources:
       and Enable Innovation*. O''Reilly Media, 2023.'
     year: 2023
     title: 'The Enterprise Data Catalog: Improve Data Discovery, Ensure Data Governance, and Enable Innovation'
+    notes: "A second edition appeared in 2026 (distributed by Actian, June 2026)."
+    reviewed: 2027-01-02
   olewicki-2024-impact-llm-based:
     kind: article
     citation: 'Olewicki, D. et al. "Impact of LLM-based Review Comment Generation in Practice: A Mixed
@@ -9193,6 +9200,7 @@ sources:
       2024.'
     year: 2024
     title: 'Apache Iceberg: The Definitive Guide'
+    reviewed: 2027-01-02
   shortridge-2023-security-chaos-engineering:
     kind: book
     citation: 'Shortridge, K. with Rinehart, A. *Security Chaos Engineering: Sustaining Resilience in
