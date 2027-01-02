@@ -4500,13 +4500,14 @@ products:
     reviewed: 2026-12-28
   azure-pipelines:
     name: Azure Pipelines
-    url: https://azure.microsoft.com/en-us/products/devops/pipelines
+    url: https://learn.microsoft.com/en-us/azure/devops/pipelines/overview
     category: delivery-platforms
     licence: proprietary service
     status: active
     aliases:
     - Azure DevOps (Azure Pipelines)
     - Azure DevOps
+    reviewed: 2027-01-02
   azure-repos:
     name: Azure Repos
     url: https://azure.microsoft.com/en-us/products/devops/repos

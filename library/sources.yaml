@@ -2988,6 +2988,7 @@ sources:
     url: https://dora.dev/
     aliases:
     - 'DORA research programme'
+    reviewed: 2027-01-02
   driessen-2010-git-branching-model:
     kind: web
     citation: Driessen, V. “A successful Git branching model.” nvie.com, 2010 (with a note of reflection
