@@ -170,6 +170,8 @@ sources:
     kind: documentation
     citation: Airbyte. *Airbyte Documentation*. docs.airbyte.com.
     title: Airbyte Documentation
+    url: https://docs.airbyte.com/
+    reviewed: 2027-01-02
   aiven-karapace:
     kind: web
     citation: Aiven. *Karapace*. github.com/Aiven-Open/karapace.
@@ -203,6 +205,9 @@ sources:
     kind: documentation
     citation: Alation. *Documentation*. docs.alation.com.
     title: Documentation
+    url: https://www.alation.com/en/latest/
+    notes: "Alation's documentation is now served under alation.com/en/latest/."
+    reviewed: 2027-01-02
   albada-2025-building-applications-ai:
     kind: book
     citation: Albada, M. *Building Applications with AI Agents*. O'Reilly Media, 2025.
@@ -271,99 +276,148 @@ sources:
     kind: documentation
     citation: Amazon Web Services. *Amazon Bedrock Evaluations*. docs.aws.amazon.com.
     title: Amazon Bedrock Evaluations
+    url: https://docs.aws.amazon.com/bedrock/latest/userguide/evaluation.html
+    reviewed: 2027-01-02
   amazon-web-services-amazon-bedrock-knowledge:
     kind: documentation
     citation: Amazon Web Services. "Amazon Bedrock Knowledge Bases". docs.aws.amazon.com.
     title: Amazon Bedrock Knowledge Bases
+    url: https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base.html
+    reviewed: 2027-01-02
   amazon-web-services-amazon-dynamodb-developer:
     kind: documentation
     citation: 'Amazon Web Services. *Amazon DynamoDB Developer Guide: Best Practices for Designing and
       Architecting*. docs.aws.amazon.com.'
     title: 'Amazon DynamoDB Developer Guide: Best Practices for Designing and Architecting'
+    url: https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/BestPractices.html
+    reviewed: 2027-01-02
   amazon-web-services-amazon-emr-management:
     kind: documentation
     citation: Amazon Web Services. *Amazon EMR Management Guide*. docs.aws.amazon.com.
     title: Amazon EMR Management Guide
+    url: https://docs.aws.amazon.com/emr/latest/ManagementGuide/emr-what-is-emr.html
+    reviewed: 2027-01-02
   amazon-web-services-amazon-kinesis-data:
     kind: documentation
     citation: Amazon Web Services. *Amazon Kinesis Data Streams*. docs.aws.amazon.com.
     title: Amazon Kinesis Data Streams
+    url: https://docs.aws.amazon.com/streams/latest/dev/
+    reviewed: 2027-01-02
   amazon-web-services-amazon-macie-user:
     kind: documentation
     citation: Amazon Web Services. *Amazon Macie User Guide*.
     title: Amazon Macie User Guide
+    url: https://docs.aws.amazon.com/macie/latest/user/what-is-macie.html
+    reviewed: 2027-01-02
   amazon-web-services-amazon-managed-service:
     kind: documentation
     citation: Amazon Web Services. *Amazon Managed Service for Apache Flink*. docs.aws.amazon.com.
     title: Amazon Managed Service for Apache Flink
+    url: https://docs.aws.amazon.com/managed-flink/
+    reviewed: 2027-01-02
   amazon-web-services-amazon-managed-streaming:
     kind: documentation
     citation: Amazon Web Services. *Amazon Managed Streaming for Apache Kafka (MSK)*. docs.aws.amazon.com.
     title: Amazon Managed Streaming for Apache Kafka (MSK)
+    url: https://docs.aws.amazon.com/msk/latest/developerguide/what-is-msk.html
+    reviewed: 2027-01-02
   amazon-web-services-amazon-managed-workflows:
     kind: documentation
     citation: Amazon Web Services. *Amazon Managed Workflows for Apache Airflow*. docs.aws.amazon.com.
     title: Amazon Managed Workflows for Apache Airflow
+    url: https://docs.aws.amazon.com/mwaa/latest/userguide/what-is-mwaa.html
+    reviewed: 2027-01-02
   amazon-web-services-amazon-rds-proxy:
     kind: documentation
     citation: Amazon Web Services. *Amazon RDS Proxy*. docs.aws.amazon.com.
     title: Amazon RDS Proxy
+    url: https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/rds-proxy.html
+    reviewed: 2027-01-02
   amazon-web-services-amazon-redshift:
     kind: documentation
     citation: Amazon Web Services. *Amazon Redshift*. docs.aws.amazon.com.
     title: Amazon Redshift
+    url: https://docs.aws.amazon.com/redshift/
+    reviewed: 2027-01-02
   amazon-web-services-amazon-s3-tables:
     kind: documentation
     citation: Amazon Web Services. *Amazon S3 Tables*. docs.aws.amazon.com.
     title: Amazon S3 Tables
+    url: https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-tables.html
+    reviewed: 2027-01-02
   amazon-web-services-amazon-s3-vectors:
     kind: documentation
     citation: Amazon Web Services. *Amazon S3 Vectors*. docs.aws.amazon.com.
     title: Amazon S3 Vectors
+    url: https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-vectors.html
+    reviewed: 2027-01-02
   amazon-web-services-amazon-sagemaker-feature:
     kind: documentation
     citation: Amazon Web Services. *Amazon SageMaker Feature Store*. docs.aws.amazon.com.
     title: Amazon SageMaker Feature Store
+    url: https://docs.aws.amazon.com/sagemaker/latest/dg/feature-store.html
+    reviewed: 2027-01-02
   amazon-web-services-amazon-sagemaker-ground:
     kind: documentation
     citation: Amazon Web Services. *Amazon SageMaker Ground Truth*. docs.aws.amazon.com.
     title: Amazon SageMaker Ground Truth
+    url: https://docs.aws.amazon.com/sagemaker/latest/dg/sms.html
+    reviewed: 2027-01-02
   amazon-web-services-amazon-sagemaker-model:
     kind: documentation
     citation: Amazon Web Services. *Amazon SageMaker Model Monitor*. docs.aws.amazon.com.
     title: Amazon SageMaker Model Monitor
+    url: https://docs.aws.amazon.com/sagemaker/latest/dg/model-monitor.html
+    notes: "SageMaker Model Monitor is no longer open to new customers; existing customers keep it, no new features planned (AWS availability-change page). AWS points to open-source monitoring samples, QuickSight and CloudWatch."
+    reviewed: 2027-01-02
   amazon-web-services-amazon-textract-developer:
     kind: documentation
     citation: Amazon Web Services. *Amazon Textract Developer Guide*. docs.aws.amazon.com.
     title: Amazon Textract Developer Guide
+    url: https://docs.aws.amazon.com/textract/latest/dg/what-is.html
+    reviewed: 2027-01-02
   amazon-web-services-aws-backup-developer:
     kind: documentation
     citation: Amazon Web Services. *AWS Backup Developer Guide*. docs.aws.amazon.com.
     title: AWS Backup Developer Guide
+    url: https://docs.aws.amazon.com/aws-backup/latest/devguide/whatisbackup.html
+    reviewed: 2027-01-02
   amazon-web-services-aws-database-migration:
     kind: documentation
     citation: Amazon Web Services. *AWS Database Migration Service User Guide*. docs.aws.amazon.com.
     title: AWS Database Migration Service User Guide
+    url: https://docs.aws.amazon.com/dms/latest/userguide/Welcome.html
+    reviewed: 2027-01-02
   amazon-web-services-aws-encryption-sdk:
     kind: documentation
     citation: Amazon Web Services. *AWS Encryption SDK Developer Guide*. docs.aws.amazon.com.
     title: AWS Encryption SDK Developer Guide
+    url: https://docs.aws.amazon.com/encryption-sdk/latest/developer-guide/introduction.html
+    reviewed: 2027-01-02
   amazon-web-services-aws-glue-data:
     kind: documentation
     citation: Amazon Web Services. *AWS Glue Data Catalog*. docs.aws.amazon.com.
     title: AWS Glue Data Catalog
+    url: https://docs.aws.amazon.com/glue/latest/dg/catalog-and-crawler.html
+    reviewed: 2027-01-02
   amazon-web-services-aws-glue-developer:
     kind: documentation
     citation: Amazon Web Services. *AWS Glue Developer Guide*. docs.aws.amazon.com.
     title: AWS Glue Developer Guide
+    url: https://docs.aws.amazon.com/glue/latest/dg/what-is-glue.html
+    reviewed: 2027-01-02
   amazon-web-services-aws-glue-schema:
     kind: documentation
     citation: Amazon Web Services. *AWS Glue Schema Registry*. docs.aws.amazon.com.
     title: AWS Glue Schema Registry
+    url: https://docs.aws.amazon.com/glue/latest/dg/schema-registry.html
+    reviewed: 2027-01-02
   amazon-web-services-aws-key-management:
     kind: documentation
     citation: Amazon Web Services. *AWS Key Management Service Developer Guide*. docs.aws.amazon.com.
     title: AWS Key Management Service Developer Guide
+    url: https://docs.aws.amazon.com/kms/latest/developerguide/overview.html
+    reviewed: 2027-01-02
   amazon-web-services-aws-prescriptive-guidance:
     kind: web
     citation: 'Amazon Web Services. “About the migration strategies.” *AWS Prescriptive Guidance: Guide
@@ -378,6 +432,8 @@ sources:
     kind: documentation
     citation: Amazon Web Services. *AWS Step Functions Developer Guide*. docs.aws.amazon.com.
     title: AWS Step Functions Developer Guide
+    url: https://docs.aws.amazon.com/step-functions/latest/dg/welcome.html
+    reviewed: 2027-01-02
   amazon-web-services-aws-well-architected:
     kind: framework
     citation: 'Amazon Web Services. *AWS Well-Architected Framework: Machine Learning Lens*.'
@@ -546,10 +602,14 @@ sources:
     kind: documentation
     citation: Anthropic. *Claude Code Documentation*. code.claude.com/docs.
     title: Claude Code Documentation
+    url: https://code.claude.com/docs/en/overview
+    reviewed: 2027-01-02
   anysphere-cursor-documentation:
     kind: documentation
     citation: Anysphere. *Cursor Documentation*. cursor.com/docs.
     title: Cursor Documentation
+    url: https://cursor.com/docs
+    reviewed: 2027-01-02
   apache-iceberg-documentation-maintenance-expire-snapshots:
     kind: article
     citation: 'Apache Iceberg documentation. "Maintenance: Expire Snapshots". iceberg.apache.org.'
@@ -566,6 +626,8 @@ sources:
     kind: documentation
     citation: Apache Software Foundation. *Apache Airflow Documentation*. airflow.apache.org.
     title: Apache Airflow Documentation
+    url: https://airflow.apache.org/docs/
+    reviewed: 2027-01-02
   apache-software-foundation-apache-atlas:
     kind: web
     citation: Apache Software Foundation. *Apache Atlas*. atlas.apache.org.
@@ -576,6 +638,8 @@ sources:
     kind: documentation
     citation: Apache Software Foundation. *Apache Beam Documentation*. beam.apache.org.
     title: Apache Beam Documentation
+    url: https://beam.apache.org/documentation/
+    reviewed: 2027-01-02
   apache-software-foundation-apache-druid:
     kind: web
     citation: Apache Software Foundation. *Apache Druid*. druid.apache.org.
@@ -586,22 +650,32 @@ sources:
     kind: documentation
     citation: Apache Software Foundation. *Apache Flink Documentation*. flink.apache.org.
     title: Apache Flink Documentation
+    url: https://flink.apache.org/
+    reviewed: 2027-01-02
   apache-software-foundation-apache-hadoop-documentation:
     kind: documentation
     citation: Apache Software Foundation. *Apache Hadoop Documentation*. hadoop.apache.org.
     title: Apache Hadoop Documentation
+    url: https://hadoop.apache.org/docs/current/
+    reviewed: 2027-01-02
   apache-software-foundation-apache-hudi-documentation:
     kind: documentation
     citation: Apache Software Foundation. *Apache Hudi Documentation*. hudi.apache.org.
     title: Apache Hudi Documentation
+    url: https://hudi.apache.org/docs/overview
+    reviewed: 2027-01-02
   apache-software-foundation-apache-kafka-documentation:
     kind: documentation
     citation: Apache Software Foundation. *Apache Kafka Documentation*. kafka.apache.org.
     title: Apache Kafka Documentation
+    url: https://kafka.apache.org/documentation/
+    reviewed: 2027-01-02
   apache-software-foundation-apache-paimon-documentation:
     kind: documentation
     citation: Apache Software Foundation. *Apache Paimon Documentation*. paimon.apache.org.
     title: Apache Paimon Documentation
+    url: https://paimon.apache.org/docs/master/
+    reviewed: 2027-01-02
   apache-software-foundation-apache-pinot:
     kind: web
     citation: Apache Software Foundation. *Apache Pinot*. pinot.apache.org.
@@ -612,15 +686,21 @@ sources:
     kind: documentation
     citation: Apache Software Foundation. *Apache Polaris Documentation*. polaris.apache.org.
     title: Apache Polaris Documentation
+    url: https://polaris.apache.org/docs/
+    reviewed: 2027-01-02
   apache-software-foundation-apache-pulsar-documentation:
     kind: documentation
     citation: Apache Software Foundation. *Apache Pulsar Documentation*. pulsar.apache.org.
     title: Apache Pulsar Documentation
+    url: https://pulsar.apache.org/docs
+    reviewed: 2027-01-02
   apache-software-foundation-apache-spark-documentation:
     kind: documentation
     citation: 'Apache Software Foundation. *Apache Spark Documentation: Performance Tuning and Adaptive
       Query Execution*. spark.apache.org.'
     title: 'Apache Spark Documentation: Performance Tuning and Adaptive Query Execution'
+    url: https://spark.apache.org/docs/latest/sql-performance-tuning.html
+    reviewed: 2027-01-02
   apache-software-foundation-arrow-database-connectivity:
     kind: web
     citation: Apache Software Foundation. *Arrow Database Connectivity (ADBC)*. arrow.apache.org.
@@ -649,13 +729,19 @@ sources:
     kind: documentation
     citation: Apache Software Foundation. *Structured Streaming Programming Guide*. spark.apache.org.
     title: Structured Streaming Programming Guide
+    url: https://spark.apache.org/docs/latest/streaming/
+    reviewed: 2027-01-02
   apache-tika-documentation:
     kind: documentation
     citation: Apache Tika documentation. tika.apache.org.
+    url: https://tika.apache.org/
+    reviewed: 2027-01-02
   apicurio-apicurio-registry-documentation:
     kind: documentation
     citation: Apicurio. *Apicurio Registry Documentation*. apicur.io.
     title: Apicurio Registry Documentation
+    url: https://www.apicur.io/registry/docs/
+    reviewed: 2027-01-02
   apqc-process-classification-framework:
     kind: framework
     citation: APQC. *Process Classification Framework*, cross-industry and retail versions.
@@ -692,18 +778,26 @@ sources:
     kind: documentation
     citation: Argo Project. *Argo Workflows Documentation*. argoproj.github.io.
     title: Argo Workflows Documentation
+    url: https://argo-workflows.readthedocs.io/
+    reviewed: 2027-01-02
   ariga-atlas-documentation:
     kind: documentation
     citation: Ariga. *Atlas Documentation*. atlasgo.io.
     title: Atlas Documentation
+    url: https://atlasgo.io/docs
+    reviewed: 2027-01-02
   arize-ai-documentation:
     kind: documentation
     citation: Arize AI. *Documentation*. arize.com/docs.
     title: Documentation
+    url: https://arize.com/docs/ax
+    reviewed: 2027-01-02
   arize-ai-phoenix-documentation:
     kind: documentation
     citation: Arize AI. *Phoenix Documentation*. arize.com/docs/phoenix.
     title: Phoenix Documentation
+    url: https://arize.com/docs/phoenix/
+    reviewed: 2027-01-02
   arma-recordkeeping-principles:
     kind: framework
     citation: ARMA International. *Generally Accepted Recordkeeping Principles*. ARMA.
@@ -768,6 +862,8 @@ sources:
     kind: documentation
     citation: Astronomer. *Astro Documentation*. astronomer.io/docs.
     title: Astro Documentation
+    url: https://www.astronomer.io/docs/astro
+    reviewed: 2027-01-02
   asyncapi-spec:
     kind: standard
     citation: AsyncAPI Initiative. *AsyncAPI Specification*. asyncapi.com.
@@ -806,6 +902,8 @@ sources:
     kind: documentation
     citation: Atlan. *Documentation*. docs.atlan.com.
     title: Documentation
+    url: https://docs.atlan.com/
+    reviewed: 2027-01-02
   atlow-2026-automated-diagnosis-repair:
     kind: article
     citation: 'Atlow, M. et al. "Automated Diagnosis and Repair of Failing Tests in Continuous Integration:
@@ -820,6 +918,8 @@ sources:
     kind: documentation
     citation: AtScale. *Documentation*. documentation.atscale.com.
     title: Documentation
+    url: https://documentation.atscale.com/
+    reviewed: 2027-01-02
   aumuller-2020-ann-benchmarks-benchmarking:
     kind: article
     citation: 'Aumüller, M., Bernhardsson, E. and Faithfull, A. "ANN-Benchmarks: A Benchmarking Tool for
@@ -845,6 +945,8 @@ sources:
     kind: documentation
     citation: AutomateDV. *AutomateDV Documentation*. automate-dv.readthedocs.io.
     title: AutomateDV Documentation
+    url: https://automate-dv.readthedocs.io/en/latest/
+    reviewed: 2027-01-02
   avro-spec:
     kind: standard
     citation: Apache Software Foundation. *Apache Avro Specification*. avro.apache.org.
@@ -870,6 +972,8 @@ sources:
   aws-s3-user-guide:
     kind: documentation
     citation: 'Amazon Web Services. Amazon S3 User Guide: storage classes, lifecycle and Object Lock.'
+    url: https://docs.aws.amazon.com/AmazonS3/latest/userguide/storage-class-intro.html
+    reviewed: 2027-01-02
   aws-well-architected-framework:
     kind: framework
     citation: 'Amazon Web Services. *AWS Well-Architected Framework*. Consulted December 2026.'
@@ -960,6 +1064,8 @@ sources:
     kind: documentation
     citation: Barman. *Barman Documentation*. pgbarman.org.
     title: Barman Documentation
+    url: https://docs.pgbarman.org/
+    reviewed: 2027-01-02
   barocas-2023-fairness-machine-learning:
     kind: book
     citation: 'Barocas, S., Hardt, M. and Narayanan, A. *Fairness and Machine Learning: Limitations and
@@ -1152,10 +1258,14 @@ sources:
     kind: documentation
     citation: Bigeye. *Documentation*. docs.bigeye.com.
     title: Documentation
+    url: https://docs.bigeye.com/
+    reviewed: 2027-01-02
   bigid-documentation:
     kind: documentation
     citation: BigID. *Documentation*. bigid.com.
     title: Documentation
+    url: https://www.docs.bigid.com/
+    reviewed: 2027-01-02
   birsan-2021-dependency-confusion-how:
     kind: article
     citation: 'Birsan, A. "Dependency Confusion: How I Hacked Into Apple, Microsoft and Dozens of Other
@@ -1998,6 +2108,8 @@ sources:
     kind: documentation
     citation: Confident AI. *DeepEval Documentation*. deepeval.com/docs.
     title: DeepEval Documentation
+    url: https://deepeval.com/docs
+    reviewed: 2027-01-02
   configuration-synchronizers:
     kind: documentation
     citation: 'Configuration synchronizers, from their documentation: Ruler, Rulesync, skills (Vercel
@@ -2207,6 +2319,8 @@ sources:
     kind: documentation
     citation: Dagster Labs. *Dagster Documentation*. docs.dagster.io.
     title: Dagster Documentation
+    url: https://docs.dagster.io
+    reviewed: 2027-01-02
   dahlquist-2022-principles-finance:
     kind: web
     citation: Dahlquist, J. and Knight, R. *Principles of Finance*. OpenStax, 2022.
@@ -2259,6 +2373,8 @@ sources:
     kind: documentation
     citation: Data Contract CLI. *Documentation*. cli.datacontract.com.
     title: Documentation
+    url: https://cli.datacontract.com
+    reviewed: 2027-01-02
   databricks-clone-table:
     kind: documentation
     citation: Databricks. *Clone a Table*. docs.databricks.com.
@@ -2307,6 +2423,8 @@ sources:
     kind: documentation
     citation: DataHub Project. *DataHub Documentation*. LF AI & Data Foundation.
     title: DataHub Documentation
+    url: https://docs.datahub.com/
+    reviewed: 2027-01-02
   date-2003-introduction-database-systems:
     kind: book
     citation: Date, C. J. *An Introduction to Database Systems*, 8th ed. Addison-Wesley, 2003.
@@ -2502,6 +2620,8 @@ sources:
     kind: documentation
     citation: 'Django Software Foundation. *Django Documentation: Migrations*. docs.djangoproject.com.'
     title: 'Django Documentation: Migrations'
+    url: https://docs.djangoproject.com/
+    reviewed: 2027-01-02
   dlthub-dlt-documentation:
     kind: documentation
     citation: dltHub. *dlt Documentation*. dlthub.com/docs.
@@ -3257,6 +3377,8 @@ sources:
     kind: documentation
     citation: Explosion. *spaCy Documentation*. spacy.io.
     title: spaCy Documentation
+    url: https://spacy.io
+    reviewed: 2027-01-02
   extraction-of-documents:
     kind: documentation
     citation: 'Extraction of documents, from their documentation: Amazon Textract, Azure Document Intelligence,
@@ -3967,6 +4089,8 @@ sources:
     kind: documentation
     citation: Great Expectations. *GX Core Documentation*. docs.greatexpectations.io.
     title: GX Core Documentation
+    url: https://docs.greatexpectations.io
+    reviewed: 2027-01-02
   green-2022-flaws-policies-requiring:
     kind: article
     citation: Green, B. "The Flaws of Policies Requiring Human Oversight of Government Algorithms". *Computer
@@ -4112,6 +4236,8 @@ sources:
   hdfs-documentation:
     kind: documentation
     citation: Apache Software Foundation. HDFS Architecture and HDFS Erasure Coding. Apache Hadoop documentation.
+    url: https://hadoop.apache.org/docs/current/hadoop-project-dist/hadoop-hdfs/
+    reviewed: 2027-01-02
   helland-2007-life-beyond-distributed:
     kind: web
     citation: 'Helland, P. “Life beyond Distributed Transactions: an Apostate’s Opinion.” Conference on
@@ -4234,6 +4360,8 @@ sources:
     kind: documentation
     citation: Hopsworks. *Hopsworks Documentation*. docs.hopsworks.ai.
     title: Hopsworks Documentation
+    url: https://docs.hopsworks.ai/latest
+    reviewed: 2027-01-02
   hou-2024-large-language-models:
     kind: article
     citation: 'Hou, X. et al. "Large Language Models for Software Engineering: A Systematic Literature
@@ -5823,6 +5951,8 @@ sources:
     kind: documentation
     citation: Langfuse. *Langfuse Documentation*. langfuse.com/docs.
     title: Langfuse Documentation
+    url: https://langfuse.com/docs
+    reviewed: 2027-01-02
   lankhorst-2017-enterprise-architecture-work:
     kind: book
     citation: 'Lankhorst, M. et al. *Enterprise Architecture at Work: Modelling, Communication and Analysis*.
@@ -6444,6 +6574,8 @@ sources:
     kind: documentation
     citation: Meltano. *Meltano Documentation and the Singer Specification*. docs.meltano.com.
     title: Meltano Documentation and the Singer Specification
+    url: https://docs.meltano.com
+    reviewed: 2027-01-02
   memory-for-agents:
     kind: documentation
     citation: 'Memory for agents, from their documentation: Cognee, Graphiti and Zep, Letta, Mem0.'
@@ -6729,6 +6861,8 @@ sources:
     kind: documentation
     citation: Milvus. *Milvus Documentation*. milvus.io/docs.
     title: Milvus Documentation
+    url: https://milvus.io/docs
+    reviewed: 2027-01-02
   mitchell-2019-model-cards-model:
     kind: article
     citation: Mitchell, M. et al. "Model Cards for Model Reporting". *Proceedings of the Conference on
@@ -7898,6 +8032,8 @@ sources:
     kind: documentation
     citation: OpenMetadata. *OpenMetadata Documentation*. docs.open-metadata.org.
     title: OpenMetadata Documentation
+    url: https://docs.open-metadata.org/
+    reviewed: 2027-01-02
   opensearch-project-ingest-pipelines:
     kind: documentation
     citation: OpenSearch Project. *Ingest Pipelines*. docs.opensearch.org.
@@ -8596,6 +8732,8 @@ sources:
     kind: documentation
     citation: Ragas. *Ragas Documentation*. docs.ragas.io.
     title: Ragas Documentation
+    url: https://docs.ragas.io
+    reviewed: 2027-01-02
   rais-2024-zero-trust-networks:
     kind: book
     citation: 'Rais, R., Morillo, C., Gilman, E. and Barth, D. *Zero Trust Networks: Building Secure Systems
@@ -9774,6 +9912,8 @@ sources:
     kind: documentation
     citation: SQLAlchemy. *Alembic Documentation*. alembic.sqlalchemy.org.
     title: Alembic Documentation
+    url: https://alembic.sqlalchemy.org/en/latest/
+    reviewed: 2027-01-02
   sqlmesh-project-sqlmesh:
     kind: web
     citation: SQLMesh project. *SQLMesh*. Linux Foundation. github.com/SQLMesh/sqlmesh.
@@ -10007,6 +10147,8 @@ sources:
     kind: documentation
     citation: Temporal Technologies. *Temporal Documentation*. docs.temporal.io.
     title: Temporal Documentation
+    url: https://docs.temporal.io/
+    reviewed: 2027-01-02
   temporal-technologies-temporal-documentation-workflows:
     kind: web
     citation: 'Temporal Technologies. *Temporal Documentation: Workflows and Activities*. docs.temporal.io.'
@@ -10234,6 +10376,8 @@ sources:
     kind: documentation
     citation: Union.ai. *Pandera Documentation*. pandera.readthedocs.io.
     title: Pandera Documentation
+    url: https://pandera.readthedocs.io
+    reviewed: 2027-01-02
   unit-42-2026-openclaw-s-skill:
     kind: article
     citation: Unit 42, Palo Alto Networks. "OpenClaw's Skill Marketplace and the Emerging AI Supply Chain
