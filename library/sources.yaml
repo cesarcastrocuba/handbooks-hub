@@ -7178,14 +7178,20 @@ sources:
     kind: documentation
     citation: MongoDB. *Atlas Vector Search*. mongodb.com/docs.
     title: Atlas Vector Search
+    url: https://www.mongodb.com/docs/atlas/atlas-vector-search/
+    reviewed: 2027-01-02
   mongodb-data-modeling:
     kind: documentation
     citation: MongoDB. *Data Modeling*. mongodb.com/docs.
     title: Data Modeling
+    url: https://www.mongodb.com/docs/manual/data-modeling/
+    reviewed: 2027-01-02
   mongodb-mongodb-manual:
     kind: documentation
     citation: MongoDB. *MongoDB Manual*. mongodb.com/docs.
     title: MongoDB Manual
+    url: https://www.mongodb.com/docs/manual/
+    reviewed: 2027-01-02
   monte-carlo-documentation:
     kind: documentation
     citation: Monte Carlo. *Documentation*. docs.getmontecarlo.com.
@@ -7240,6 +7246,8 @@ sources:
     kind: documentation
     citation: MOSTLY AI. *Documentation*. mostly.ai/docs.
     title: Documentation
+    url: https://docs.mostly.ai/
+    reviewed: 2027-01-02
   mqtt-5-0:
     kind: standard
     citation: OASIS. *MQTT Version 5.0*. OASIS Standard, 2019.
@@ -7283,6 +7291,9 @@ sources:
     kind: documentation
     citation: NannyML. *NannyML Documentation*. nannyml.readthedocs.io.
     title: NannyML Documentation
+    url: https://nannyml.readthedocs.io/
+    notes: "NannyML was acquired by Soda; the open-source library is still documented at nannyml.readthedocs.io."
+    reviewed: 2027-01-02
   narayanan-2008-robust-de-anonymization:
     kind: article
     citation: Narayanan, A. and Shmatikov, V. "Robust De-anonymization of Large Sparse Datasets". *IEEE
@@ -7340,10 +7351,14 @@ sources:
     kind: documentation
     citation: Neon. *Branching*. neon.com/docs.
     title: Branching
+    url: https://neon.com/docs/introduction/branching
+    reviewed: 2027-01-02
   new-relic-documentation:
     kind: documentation
     citation: New Relic. *Documentation*. docs.newrelic.com.
     title: Documentation
+    url: https://docs.newrelic.com/
+    reviewed: 2027-01-02
   newman-2015-backends-for-frontends:
     kind: web
     citation: 'Newman, S. “Pattern: Backends For Frontends.” samnewman.io, 2015.'
@@ -8173,6 +8188,8 @@ sources:
     citation: Open Policy Agent project. *Open Policy Agent documentation*, as a labelled example. Current
       version.
     title: Open Policy Agent documentation
+    url: https://www.openpolicyagent.org/docs
+    reviewed: 2027-01-02
   open-weight-model-families:
     kind: documentation
     citation: 'Open-weight model families, from their model cards and licences: Gemma (Google), gpt-oss
@@ -8200,6 +8217,8 @@ sources:
     kind: documentation
     citation: OpenAI. *Codex Documentation*. developers.openai.com.
     title: Codex Documentation
+    url: https://developers.openai.com/codex
+    reviewed: 2027-01-02
   openapi-3-2:
     kind: standard
     citation: OpenAPI Initiative. *OpenAPI Specification 3.2.0*. September 2025.
@@ -8220,6 +8239,8 @@ sources:
     kind: documentation
     citation: OpenBao. *OpenBao Documentation*. openbao.org.
     title: OpenBao Documentation
+    url: https://openbao.org/docs/
+    reviewed: 2027-01-02
   openconfig:
     kind: web
     citation: 'OpenConfig working group. *OpenConfig* (data models and gNMI specification). Consulted December 2026.'
@@ -8266,10 +8287,14 @@ sources:
     kind: documentation
     citation: OpenSearch Project. *Ingest Pipelines*. docs.opensearch.org.
     title: Ingest Pipelines
+    url: https://docs.opensearch.org/latest/ingest-pipelines/
+    reviewed: 2027-01-02
   opensearch-project-vector-search:
     kind: documentation
     citation: OpenSearch Project. *Vector Search*. docs.opensearch.org.
     title: Vector Search
+    url: https://docs.opensearch.org/latest/vector-search/
+    reviewed: 2027-01-02
   openssf-2023-concise-guide-developing:
     kind: guideline
     citation: Open Source Security Foundation. *Concise Guide for Developing More Secure Software*. OpenSSF,
@@ -8336,14 +8361,20 @@ sources:
     kind: documentation
     citation: Oracle. *AI Vector Search User's Guide*. docs.oracle.com.
     title: AI Vector Search User's Guide
+    url: https://docs.oracle.com/en/database/oracle/oracle-database/26/vecse/
+    reviewed: 2027-01-02
   oracle-database-backup-recovery:
     kind: documentation
     citation: Oracle. *Database Backup and Recovery User's Guide (RMAN)*. docs.oracle.com.
     title: Database Backup and Recovery User's Guide (RMAN)
+    url: https://docs.oracle.com/en/database/oracle/oracle-database/26/bradv/
+    reviewed: 2027-01-02
   oracle-oracle-goldengate-documentation:
     kind: documentation
     citation: Oracle. *Oracle GoldenGate Documentation*. docs.oracle.com.
     title: Oracle GoldenGate Documentation
+    url: https://docs.oracle.com/en/database/goldengate/core/26/
+    reviewed: 2027-01-02
   oracle-well-architected-framework:
     kind: framework
     citation: Oracle. *Well-Architected Framework for Oracle Cloud Infrastructure*. docs.oracle.com/en/solutions/oci-best-practices.
@@ -8733,10 +8764,14 @@ sources:
     kind: documentation
     citation: Percona. *Percona XtraBackup Documentation*. docs.percona.com.
     title: Percona XtraBackup Documentation
+    url: https://docs.percona.com/percona-xtrabackup/8.4/
+    reviewed: 2027-01-02
   perforce-delphix-documentation:
     kind: documentation
     citation: Perforce. *Delphix Documentation*. help.delphix.com.
     title: Delphix Documentation
+    url: https://help.delphix.com/cd/current/content/overview.htm
+    reviewed: 2027-01-02
   perry-1992-foundations-study-software:
     kind: article
     citation: Perry, D. E. and Wolf, A. L. "Foundations for the Study of Software Architecture". *ACM
@@ -8770,19 +8805,27 @@ sources:
     kind: documentation
     citation: pgBackRest. *User Guide*. pgbackrest.org.
     title: User Guide
+    url: https://pgbackrest.org/user-guide.html
+    reviewed: 2027-01-02
   pgbouncer-pgbouncer-documentation:
     kind: documentation
     citation: PgBouncer. *PgBouncer Documentation*. pgbouncer.org.
     title: PgBouncer Documentation
+    url: https://www.pgbouncer.org/config.html
+    reviewed: 2027-01-02
   pgdg-pgpool-ii-documentation:
     kind: documentation
     citation: Pgpool Global Development Group. *Pgpool-II Documentation*. pgpool.net.
     title: Pgpool-II Documentation
+    url: https://pgpool.net/documentation/
+    reviewed: 2027-01-02
   pgdg-postgresql-documentation-copy:
     kind: documentation
     citation: 'PostgreSQL Global Development Group. *PostgreSQL Documentation: COPY, Explicit Locking,
       Routine Vacuuming*. postgresql.org.'
     title: 'PostgreSQL Documentation: COPY, Explicit Locking, Routine Vacuuming'
+    url: https://www.postgresql.org/docs/current/sql-copy.html
+    reviewed: 2027-01-02
   pgvector-pgvector-open-source:
     kind: web
     citation: 'pgvector. *pgvector: Open-Source Vector Similarity Search for Postgres*. github.com/pgvector/pgvector.'
@@ -8805,6 +8848,8 @@ sources:
     kind: documentation
     citation: Pinecone. *Documentation*. docs.pinecone.io.
     title: Documentation
+    url: https://docs.pinecone.io/
+    reviewed: 2027-01-02
   piskala-2026-spec-driven-development:
     kind: article
     citation: 'Piskala, D. B. "Spec-Driven Development: From Code to Contract in the Age of AI Coding
@@ -8815,6 +8860,8 @@ sources:
     kind: documentation
     citation: PlanetScale. *Branching*. planetscale.com/docs.
     title: Branching
+    url: https://planetscale.com/docs/concepts/branching
+    reviewed: 2027-01-02
   plotkin-2020-data-stewardship-actionable:
     kind: book
     citation: 'Plotkin, D. *Data Stewardship: An Actionable Guide to Effective Data Management and Data
@@ -8884,6 +8931,8 @@ sources:
     kind: documentation
     citation: Prefect. *Prefect Documentation*. docs.prefect.io.
     title: Prefect Documentation
+    url: https://docs.prefect.io/v3/get-started
+    reviewed: 2027-01-02
   preston-2021-modern-data-protection:
     kind: book
     citation: Preston, W. C. *Modern Data Protection*. O'Reilly Media, 2021.
@@ -8901,14 +8950,20 @@ sources:
     kind: documentation
     citation: Project Nessie. *Nessie Documentation*. projectnessie.org.
     title: Nessie Documentation
+    url: https://projectnessie.org/guides/
+    reviewed: 2027-01-02
   prometheus-documentation:
     kind: documentation
     citation: Prometheus. *Documentation*. prometheus.io/docs.
     title: Documentation
+    url: https://prometheus.io/docs/
+    reviewed: 2027-01-02
   proxysql-proxysql-documentation:
     kind: documentation
     citation: ProxySQL. *ProxySQL Documentation*. proxysql.com.
     title: ProxySQL Documentation
+    url: https://proxysql.com/documentation/
+    reviewed: 2027-01-02
   ptes:
     kind: framework
     citation: PTES Technical Guidelines working group. *Penetration Testing Execution Standard*. Current
@@ -8933,6 +8988,8 @@ sources:
     kind: documentation
     citation: Qdrant. *Documentation*. qdrant.tech/documentation.
     title: Documentation
+    url: https://qdrant.tech/documentation/
+    reviewed: 2027-01-02
   qian-2024-chatdev-communicative-agents:
     kind: article
     citation: 'Qian, C. et al. "ChatDev: Communicative Agents for Software Development". *ACL*, 2024.'
@@ -8942,6 +8999,8 @@ sources:
     kind: documentation
     citation: Qlik. *Qlik Replicate Documentation*. help.qlik.com.
     title: Qlik Replicate Documentation
+    url: https://help.qlik.com/en-US/replicate/
+    reviewed: 2027-01-02
   raasveldt-2019-duckdb-embeddable-analytical:
     kind: article
     citation: 'Raasveldt, M. and Mühleisen, H. "DuckDB: an Embeddable Analytical Database". *SIGMOD*,
@@ -9027,10 +9086,14 @@ sources:
     kind: documentation
     citation: Redgate. *Flyway Documentation*. documentation.red-gate.com.
     title: Flyway Documentation
+    url: https://documentation.red-gate.com/fd
+    reviewed: 2027-01-02
   redis-redis-documentation:
     kind: documentation
     citation: Redis. *Redis Documentation*. redis.io/docs.
     title: Redis Documentation
+    url: https://redis.io/docs/latest/
+    reviewed: 2027-01-02
   redman-2008-data-driven-profiting:
     kind: book
     citation: 'Redman, T. C. *Data Driven: Profiting from Your Most Important Business Asset*. Harvard
@@ -9050,6 +9113,8 @@ sources:
     kind: documentation
     citation: Redpanda Data. *Redpanda Documentation*. docs.redpanda.com.
     title: Redpanda Documentation
+    url: https://docs.redpanda.com/
+    reviewed: 2027-01-02
   reed-1960-polynomial-codes-over:
     kind: article
     citation: Reed, I. S. and Solomon, G. "Polynomial Codes over Certain Finite Fields". *Journal of SIAM*,
@@ -9558,6 +9623,8 @@ sources:
     kind: documentation
     citation: RisingWave Labs. *RisingWave Documentation*. docs.risingwave.com.
     title: RisingWave Documentation
+    url: https://docs.risingwave.com/
+    reviewed: 2027-01-02
   roberts-2023-intelligence-driven-incident:
     kind: web
     citation: 'Roberts, S. J. and Brown, R. *Intelligence-Driven Incident Response: Outwitting the Adversary*.
@@ -9636,6 +9703,8 @@ sources:
     kind: documentation
     citation: RudderStack. *Reverse ETL*. rudderstack.com/docs.
     title: Reverse ETL
+    url: https://www.rudderstack.com/docs/sources/reverse-etl/
+    reviewed: 2027-01-02
   rumelt-2011-good-strategy-bad:
     kind: web
     citation: 'Rumelt, R. *Good Strategy/Bad Strategy: The Difference and Why It Matters*. Crown Business,
@@ -9685,6 +9754,8 @@ sources:
     kind: documentation
     citation: Salesforce. *Data 360*. help.salesforce.com.
     title: Data 360
+    url: https://developer.salesforce.com/docs/data
+    reviewed: 2027-01-02
   saltzer-1975-protection-information-computer:
     kind: article
     citation: Saltzer, J. H. and Schroeder, M. D. "The Protection of Information in Computer Systems".
@@ -9728,6 +9799,8 @@ sources:
     kind: documentation
     citation: Scale AI. *Documentation*. scale.com/docs.
     title: Documentation
+    url: https://scale.com/docs
+    reviewed: 2027-01-02
   scaled-agile-safe-scaled-agile:
     kind: framework
     citation: Scaled Agile, Inc. *SAFe — Scaled Agile Framework*. scaledagileframework.com.
@@ -9947,6 +10020,8 @@ sources:
     kind: documentation
     citation: Sifflet. *Documentation*. docs.siffletdata.com.
     title: Documentation
+    url: https://docs.siffletdata.com/
+    reviewed: 2027-01-02
   sigma-specification-2:
     kind: standard
     citation: SigmaHQ. *Sigma Specification*. Version 2.0, 2024.
@@ -10038,6 +10113,8 @@ sources:
     kind: documentation
     citation: SNIA. *SNIA Dictionary*. Storage Networking Industry Association.
     title: SNIA Dictionary
+    url: https://www.snia.org/resources/online-dictionary
+    reviewed: 2027-01-02
   snodgrass-1999-developing-time-oriented:
     kind: book
     citation: Snodgrass, R. T. *Developing Time-Oriented Database Applications in SQL*. Morgan Kaufmann,
@@ -10050,34 +10127,51 @@ sources:
     kind: documentation
     citation: Snowflake. *About Secure Data Sharing*. docs.snowflake.com.
     title: About Secure Data Sharing
+    url: https://docs.snowflake.com/en/user-guide/data-sharing-intro
+    reviewed: 2027-01-02
   snowflake-cloning-considerations:
     kind: documentation
     citation: Snowflake. *Cloning Considerations*. docs.snowflake.com.
     title: Cloning Considerations
+    url: https://docs.snowflake.com/en/user-guide/object-clone
+    reviewed: 2027-01-02
   snowflake-dynamic-tables:
     kind: documentation
     citation: Snowflake. *Dynamic Tables*. docs.snowflake.com.
     title: Dynamic Tables
+    url: https://docs.snowflake.com/en/user-guide/dynamic-tables-about
+    reviewed: 2027-01-02
   snowflake-semantic-views:
     kind: documentation
     citation: Snowflake. *Semantic Views*. docs.snowflake.com.
     title: Semantic Views
+    url: https://docs.snowflake.com/en/user-guide/views-semantic/overview
+    reviewed: 2027-01-02
   snowflake-snowflake-documentation:
     kind: documentation
     citation: Snowflake. *Snowflake Documentation*. docs.snowflake.com.
     title: Snowflake Documentation
+    url: https://docs.snowflake.com/
+    reviewed: 2027-01-02
   snowflake-snowflake-horizon-catalog:
     kind: documentation
     citation: Snowflake. *Snowflake Horizon Catalog*. docs.snowflake.com.
     title: Snowflake Horizon Catalog
+    url: https://docs.snowflake.com/en/user-guide/snowflake-horizon
+    reviewed: 2027-01-02
   snowflake-snowflake-intelligence:
     kind: documentation
-    citation: Snowflake. *Snowflake Intelligence*. docs.snowflake.com.
-    title: Snowflake Intelligence
+    citation: Snowflake. *Snowflake CoWork* (formerly Snowflake Intelligence). docs.snowflake.com.
+    title: Snowflake CoWork (formerly Snowflake Intelligence)
+    url: https://docs.snowflake.com/user-guide/snowflake-cortex/snowflake-intelligence
+    notes: "Renamed Snowflake CoWork at Snowflake Summit (June 2026); citation and title updated."
+    reviewed: 2027-01-02
   snowflake-snowflake-open-catalog:
     kind: documentation
     citation: Snowflake. *Snowflake Open Catalog*. docs.snowflake.com.
     title: Snowflake Open Catalog
+    url: https://docs.snowflake.com/en/user-guide/opencatalog/overview
+    reviewed: 2027-01-02
   soc-cmm:
     kind: framework
     citation: 'van Os, R. *SOC-CMM: Security Operations Center Capability Maturity Model*. Current version.'
@@ -10087,6 +10181,8 @@ sources:
     kind: documentation
     citation: Soda. *Soda Core and Soda Cloud Documentation*. docs.soda.io.
     title: Soda Core and Soda Cloud Documentation
+    url: https://docs.soda.io/
+    reviewed: 2027-01-02
   solovyeva-2025-leveraging-llms-automated:
     kind: article
     citation: 'Solovyeva, L. et al. "Leveraging LLMs for Automated Translation of Legacy Code: A Case
@@ -10129,6 +10225,8 @@ sources:
     kind: documentation
     citation: Splunk. *Splunk Observability Cloud*. help.splunk.com.
     title: Splunk Observability Cloud
+    url: https://help.splunk.com/en/splunk-observability-cloud
+    reviewed: 2027-01-02
   spracklen-2025-we-have-package:
     kind: article
     citation: Spracklen, J. et al. "We Have a Package for You! A Comprehensive Analysis of Package Hallucinations
@@ -10174,6 +10272,8 @@ sources:
     kind: documentation
     citation: StarRocks. *StarRocks Documentation*. docs.starrocks.io.
     title: StarRocks Documentation
+    url: https://docs.starrocks.io/docs/introduction/
+    reviewed: 2027-01-02
   state-of-california-2026-transparency-frontier-artificial:
     kind: law
     citation: State of California. *Transparency in Frontier Artificial Intelligence Act* (SB 53). Signed
@@ -10281,6 +10381,8 @@ sources:
     kind: documentation
     citation: SuperAnnotate. *Documentation*. doc.superannotate.com.
     title: Documentation
+    url: https://doc.superannotate.com/
+    reviewed: 2027-01-02
   sutton-2007-fuzzing-brute-force:
     kind: book
     citation: 'Sutton, M., Greene, A. and Amini, P. *Fuzzing: Brute Force Vulnerability Discovery*. Addison-Wesley,
@@ -10306,6 +10408,8 @@ sources:
     kind: documentation
     citation: Tableau. *Tableau Semantics*. help.tableau.com.
     title: Tableau Semantics
+    url: https://help.tableau.com/current/pro/desktop/en-us/examples_tableau_semantics.htm
+    reviewed: 2027-01-02
   tafreshipour-2025-prompting-wild-empirical:
     kind: article
     citation: 'Tafreshipour, M. et al. "Prompting in the Wild: An Empirical Study of Prompt Evolution
@@ -10524,6 +10628,8 @@ sources:
     kind: documentation
     citation: Tonic.ai. *Documentation*. docs.tonic.ai.
     title: Documentation
+    url: https://docs.tonic.ai/
+    reviewed: 2027-01-02
   tornhill-2024-your-code-as:
     kind: book
     citation: Tornhill, A. *Your Code as a Crime Scene*, 2nd ed. Pragmatic Bookshelf, 2024.
@@ -10556,6 +10662,8 @@ sources:
     kind: documentation
     citation: Trino Software Foundation. *Trino Documentation*. trino.io.
     title: Trino Documentation
+    url: https://trino.io/docs/current/
+    reviewed: 2027-01-02
   tune-2024-architecture-modernization-socio:
     kind: book
     citation: 'Tune, N. and Perrin, J.-G. *Architecture Modernization: Socio-Technical Alignment of Software,
@@ -10573,6 +10681,9 @@ sources:
     kind: documentation
     citation: Twilio. *Segment Documentation*. segment.com/docs.
     title: Segment Documentation
+    url: https://www.twilio.com/docs/segment
+    notes: "Segment documentation now lives at twilio.com/docs/segment."
+    reviewed: 2027-01-02
   tyree-2005-architecture-decisions-demystifying:
     kind: article
     citation: 'Tyree, J. and Akerman, A. "Architecture Decisions: Demystifying Architecture". *IEEE Software*,
@@ -10616,6 +10727,8 @@ sources:
     kind: documentation
     citation: Unity Catalog. *Unity Catalog Documentation*. LF AI & Data Foundation.
     title: Unity Catalog Documentation
+    url: https://docs.unitycatalog.io/
+    reviewed: 2027-01-02
   universal-commerce-protocol-2026:
     kind: specification
     citation: Universal Commerce Protocol. Specification, Google and partners. 2026.
@@ -10625,6 +10738,8 @@ sources:
     kind: documentation
     citation: Unstructured. *Unstructured Documentation*. docs.unstructured.io.
     title: Unstructured Documentation
+    url: https://docs.unstructured.io/
+    reviewed: 2027-01-02
   usdj-2025-justice-department-announces:
     kind: article
     citation: United States Department of Justice. "Justice Department Announces Coordinated, Nationwide
@@ -10682,6 +10797,8 @@ sources:
     kind: documentation
     citation: VaultSpeed. *VaultSpeed Documentation*. vaultspeed.com.
     title: VaultSpeed Documentation
+    url: https://docs.vaultspeed.com/
+    reviewed: 2027-01-02
   vavilapalli-2013-apache-hadoop-yarn:
     kind: article
     citation: 'Vavilapalli, V. K. et al. "Apache Hadoop YARN: Yet Another Resource Negotiator". *SoCC*,
@@ -10725,6 +10842,8 @@ sources:
     kind: documentation
     citation: Vespa. *Vespa Documentation*. docs.vespa.ai.
     title: Vespa Documentation
+    url: https://docs.vespa.ai/
+    reviewed: 2027-01-02
   vijayan-2026-ai-led-remediation:
     kind: article
     citation: Vijayan, J. "AI-Led Remediation Crisis Prompts HackerOne to Pause Bug Bounties". *Dark Reading*,
@@ -10888,6 +11007,8 @@ sources:
     kind: documentation
     citation: Weaviate. *Documentation*. docs.weaviate.io.
     title: Documentation
+    url: https://docs.weaviate.io/
+    reviewed: 2027-01-02
   webassembly-community-group-2025-wasm-3-0:
     kind: article
     citation: WebAssembly Community Group. "Wasm 3.0 Completed". webassembly.org, 17 September 2025.
@@ -11074,6 +11195,8 @@ sources:
     kind: documentation
     citation: Xata. *Documentation*. xata.io/docs.
     title: Documentation
+    url: https://xata.io/docs
+    reviewed: 2027-01-02
   xia-2026-passes-alone-fails:
     kind: article
     citation: 'Xia, H., Wu, E. and Park, Y. "Passes Alone, Fails Together: Benchmarking Semantic Coordination
