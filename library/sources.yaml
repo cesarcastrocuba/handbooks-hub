@@ -1224,11 +1224,15 @@ sources:
       1975.'
     year: 1975
     title: 'The Mythical Man-Month: Essays on Software Engineering'
+    status: superseded
+    superseded_by: brooks-1995-mythical-man-month
+    reviewed: 2026-12-30
   brooks-1995-mythical-man-month:
     kind: book
     citation: Brooks, F. P. *The Mythical Man-Month*, anniversary ed. Addison-Wesley, 1995.
     year: 1995
     title: The Mythical Man-Month
+    reviewed: 2026-12-30
   brooks-1995-no-silver-bullet:
     kind: article
     citation: 'Brooks, F. P. "No Silver Bullet: Essence and Accidents of Software Engineering". 1986.
@@ -1477,6 +1481,17 @@ sources:
       Addison-Wesley, 2016.'
     year: 2016
     title: 'Designing Software Architectures: A Practical Approach'
+    status: superseded
+    superseded_by: cervantes-2024-designing-software-architectures
+    reviewed: 2026-12-18
+  cervantes-2024-designing-software-architectures:
+    kind: book
+    citation: 'Cervantes, H. and Kazman, R. *Designing Software Architectures: A Practical Approach*, 2nd ed.
+      Addison-Wesley, 2024.'
+    year: 2024
+    title: 'Designing Software Architectures: A Practical Approach'
+    url: https://www.oreilly.com/library/view/designing-software-architectures/9780138108069/
+    reviewed: 2026-12-18
   ch-fadp:
     kind: law
     citation: Swiss Confederation. Federal Act on Data Protection (FADP). 2020, in force 2023.
@@ -2004,6 +2019,7 @@ sources:
     citation: Crispin, L. and Gregory, J. *Agile Testing*. Addison-Wesley, 2008.
     year: 2008
     title: Agile Testing
+    reviewed: 2027-01-02
   cronk-2022-strategic-privacy-design:
     kind: book
     citation: Cronk, R. J. *Strategic Privacy by Design*, 2nd ed. IAPP, 2022.
@@ -9941,6 +9957,7 @@ sources:
       Strategy, and Structure*. Manning, 2024.'
     year: 2024
     title: 'Architecture Modernization: Socio-Technical Alignment of Software, Strategy, and Structure'
+    reviewed: 2027-01-02
   turnbull-2016-relevant-search:
     kind: book
     citation: Turnbull, D. and Berryman, J. *Relevant Search*. Manning, 2016.
@@ -10093,6 +10110,7 @@ sources:
     citation: Vernon, V. *Domain-Driven Design Distilled*. Addison-Wesley, 2016.
     year: 2016
     title: Domain-Driven Design Distilled
+    reviewed: 2027-01-02
   vespa-vespa-documentation:
     kind: documentation
     citation: Vespa. *Vespa Documentation*. docs.vespa.ai.
