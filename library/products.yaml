@@ -1099,6 +1099,7 @@ products:
     category: kubernetes-storage
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-01
   openebs:
     name: 'OpenEBS'
     url: https://openebs.io/
@@ -6775,6 +6776,7 @@ products:
     category: backup-and-recovery
     licence: GPL-3.0
     status: active
+    reviewed: 2027-01-01
   beegfs:
     name: BeeGFS
     url: https://www.beegfs.io/
@@ -7045,6 +7047,7 @@ products:
     category: databases
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   gemstone-s:
     name: GemStone/S
     url: https://gemtalksystems.com/
@@ -8022,6 +8025,7 @@ products:
     category: confidential-computing
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   very-good-security:
     name: Very Good Security
     url: https://www.verygoodsecurity.com/
@@ -8080,6 +8084,7 @@ products:
     category: databases
     licence: ZPL-2.1
     status: active
+    reviewed: 2027-01-01
   adobe-real-time-cdp:
     name: Adobe Real-Time CDP
     url: https://business.adobe.com/products/real-time-customer-data-platform/rtcdp.html
@@ -8214,12 +8219,14 @@ products:
     category: schema-migration
     licence: BSD-3-Clause
     status: active
+    reviewed: 2027-01-01
   entity-framework-core:
     name: Entity Framework Core
     url: https://learn.microsoft.com/ef/core/
     category: schema-migration
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   evidently:
     name: Evidently
     url: https://www.evidentlyai.com/
