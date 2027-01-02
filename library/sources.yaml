@@ -64,8 +64,9 @@ sources:
     citation: 'Alexandru Agache, Marc Brooker, Andreea Florescu, Alexandra Iordache, Anthony Liguori, Rolf Neugebauer, Phil Piwonka and Diana-Maria Popa. "Firecracker: Lightweight Virtualization for Serverless Applications". *17th USENIX Symposium on Networked Systems Design and Implementation (NSDI 20)*, 2020.'
     label: 'Agache et al.'
     year: 2020
-    title: '17th USENIX Symposium on Networked Systems Design and Implementation (NSDI 20)'
+    title: 'Firecracker: Lightweight Virtualization for Serverless Applications'
     url: https://www.usenix.org/conference/nsdi20/presentation/agache
+    reviewed: 2027-01-02
   agarwal-2026-ai-ides-or:
     kind: article
     citation: Agarwal, S., He, H. and Vasilescu, B. "AI IDEs or Autonomous Agents? Measuring the Impact
@@ -1483,6 +1484,7 @@ sources:
     title: Enterprise Cloud Strategy
     aliases:
     - '*Enterprise Cloud Strategy*'
+    reviewed: 2027-01-02
   brooker-timeouts-retries-backoff:
     kind: article
     citation: Brooker, M. "Timeouts, Retries, and Backoff with Jitter". Amazon Builders' Library.
@@ -1932,6 +1934,8 @@ sources:
       benchmarks. Current versions.
     title: CIS Kubernetes Benchmark
     label: CIS Kubernetes Benchmark
+    url: https://www.cisecurity.org/benchmark/kubernetes
+    reviewed: 2027-01-02
   cisa-2021-incident-vulnerability-playbooks:
     kind: web
     citation: Cybersecurity and Infrastructure Security Agency. *Federal Government Cybersecurity Incident
@@ -2025,9 +2029,11 @@ sources:
       Continuously updated.
     title: Known Exploited Vulnerabilities Catalog
     label: Known Exploited Vulnerabilities Catalog
+    url: https://www.cisa.gov/known-exploited-vulnerabilities-catalog
     aliases:
     - KEV catalog
     - KEV
+    reviewed: 2027-01-02
   cisa-secure-software-attestation-form:
     kind: web
     citation: Cybersecurity and Infrastructure Security Agency. *Secure Software Development Attestation
@@ -2940,8 +2946,9 @@ sources:
     citation: 'Donenfeld, J. A. "WireGuard: Next Generation Kernel Network Tunnel". *Network and Distributed System Security Symposium (NDSS)*, 2017.'
     label: 'Donenfeld (2017)'
     year: 2017
-    title: 'Network and Distributed System Security Symposium (NDSS)'
+    title: 'WireGuard: Next Generation Kernel Network Tunnel'
     url: https://www.wireguard.com/papers/wireguard.pdf
+    reviewed: 2027-01-02
   dong-2025-memory-injection-attacks:
     kind: article
     citation: Dong, S. et al. "Memory Injection Attacks on LLM Agents via Query-Only Interaction". arXiv
@@ -3183,6 +3190,7 @@ sources:
     label: EN 50600
     title: Information Technology — Data Centre Facilities and Infrastructures
     url: https://www.cenelec.eu/
+    reviewed: 2027-01-02
   enisa-2010-incident-management-guide:
     kind: web
     citation: European Union Agency for Cybersecurity (ENISA). *Good Practice Guide for Incident Management*.
@@ -3821,6 +3829,7 @@ sources:
     year: 2015
     title: 'Filesystem Hierarchy Standard'
     url: https://refspecs.linuxfoundation.org/FHS_3.0/fhs/index.html
+    reviewed: 2027-01-02
   fiddler-ai-documentation:
     kind: documentation
     citation: Fiddler AI. *Documentation*. docs.fiddler.ai.
@@ -4561,6 +4570,7 @@ sources:
     year: 2026
     title: 'The USE Method'
     url: https://www.brendangregg.com/usemethod.html
+    reviewed: 2027-01-02
   greshake-2023-not-what-you:
     kind: article
     citation: 'Greshake, K. et al. "Not What You''ve Signed Up For: Compromising Real-World LLM-Integrated
@@ -6717,6 +6727,7 @@ sources:
     year: 2026
     title: 'Kernel Virtual Machine'
     url: https://linux-kvm.org/
+    reviewed: 2027-01-02
   liquibase-liquibase-documentation:
     kind: documentation
     citation: Liquibase. *Liquibase Documentation*. docs.liquibase.com.
@@ -8647,6 +8658,7 @@ sources:
     year: 2024
     title: 'OCI Image Format Specification'
     url: https://github.com/opencontainers/image-spec
+    reviewed: 2027-01-02
   ocsf:
     kind: standard
     citation: Open Cybersecurity Schema Framework project. *OCSF Schema*. Current version.
@@ -8869,6 +8881,7 @@ sources:
     year: 2026
     title: 'OpenConfig'
     url: https://www.openconfig.net/
+    reviewed: 2027-01-02
   opengitops-principles:
     kind: framework
     citation: 'OpenGitOps (CNCF GitOps Working Group). *GitOps Principles*, version 1.0.0. 2021.'
@@ -11215,6 +11228,7 @@ sources:
     year: 2026
     title: 'systemd System and Service Manager'
     url: https://systemd.io/
+    reviewed: 2027-01-02
   tableau-tableau-semantics:
     kind: documentation
     citation: Tableau. *Tableau Semantics*. help.tableau.com.
