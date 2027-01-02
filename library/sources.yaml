@@ -1052,6 +1052,8 @@ sources:
     url: https://sre.google/sre-book/table-of-contents/
     aliases:
     - 'Site Reliability Engineering'
+    notes: "O'Reilly lists a newer Site Reliability Engineering edition (ISBN 9798341607675); check at the next edition."
+    reviewed: 2027-01-02
   beyer-2018-site-reliability-workbook:
     kind: book
     citation: Beyer, B. et al. *The Site Reliability Workbook*. O'Reilly Media, 2018.
@@ -1467,6 +1469,7 @@ sources:
     citation: 'Chambers, B. and Zaharia, M. *Spark: The Definitive Guide*. O''Reilly Media, 2018.'
     year: 2018
     title: 'Spark: The Definitive Guide'
+    reviewed: 2027-01-02
   chandramouli-2024-strategies-integration-software:
     kind: report
     citation: Chandramouli, R. and others. *Strategies for the Integration of Software Supply Chain Security
@@ -2108,6 +2111,8 @@ sources:
     year: 2024
     title: 'DAMA-DMBOK: Data Management Body of Knowledge'
     label: DAMA-DMBOK
+    notes: "DAMA runs the DMBOK 3.0 project; the 2.0 revised edition is current."
+    reviewed: 2027-01-02
   dama-international-2017-dama-dmbok-data:
     kind: web
     citation: 'DAMA International. *DAMA-DMBOK: Data Management Body of Knowledge*. Technics Publications,
@@ -2322,6 +2327,8 @@ sources:
     citation: Densmore, J. *Data Pipelines Pocket Reference*. O'Reilly Media, 2021.
     year: 2021
     title: Data Pipelines Pocket Reference
+    notes: "A second edition is published by O'Reilly (ISBN 9781098192129)."
+    reviewed: 2027-01-02
   department-for-science-2024-frontier-ai-safety:
     kind: web
     citation: Department for Science, Innovation and Technology. *Frontier AI Safety Commitments, AI Seoul
@@ -4133,6 +4140,7 @@ sources:
     citation: Huyen, C. *Designing Machine Learning Systems*. O'Reilly Media, 2022.
     year: 2022
     title: Designing Machine Learning Systems
+    reviewed: 2027-01-02
   huyen-2025-ai-engineering-building:
     kind: book
     citation: 'Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O''Reilly Media,
@@ -5225,6 +5233,8 @@ sources:
     citation: Karau, H. and Warren, R. *High Performance Spark*. O'Reilly Media, 2017.
     year: 2017
     title: High Performance Spark
+    notes: "A second edition is published by O'Reilly (ISBN 9781098145842)."
+    reviewed: 2027-01-02
   karger-1997-consistent-hashing-random:
     kind: article
     citation: Karger, D. et al. "Consistent Hashing and Random Trees". *STOC*, 1997.
@@ -5367,6 +5377,7 @@ sources:
       Media, 2026.
     year: 2026
     title: Designing Data-Intensive Applications
+    reviewed: 2027-01-02
   kmip-2-1:
     kind: standard
     citation: OASIS. *Key Management Interoperability Protocol Specification*, version 2.1, 2020.
@@ -8372,6 +8383,7 @@ sources:
     citation: Reis, J. and Housley, M. *Fundamentals of Data Engineering*. O'Reilly Media, 2022.
     year: 2022
     title: Fundamentals of Data Engineering
+    reviewed: 2027-01-02
   repository-context:
     kind: documentation
     citation: 'Repository context, diagrams and documentation, from their documentation: Aider (repository
@@ -8838,6 +8850,8 @@ sources:
     citation: Richardson, C. *Microservices Patterns*. Manning, 2019.
     year: 2019
     title: Microservices Patterns
+    notes: "A second edition is in Manning early access (MEAP announced June 2025)."
+    reviewed: 2027-01-02
   richer-2017-oauth-2-action:
     kind: book
     citation: Richer, J. and Sanso, A. *OAuth 2 in Action*. Manning, 2017.
@@ -9155,6 +9169,7 @@ sources:
     citation: 'Shapira, G. et al. *Kafka: The Definitive Guide*, 2nd ed. O''Reilly Media, 2021.'
     year: 2021
     title: 'Kafka: The Definitive Guide'
+    reviewed: 2027-01-02
   shapiro-2011-conflict-free-replicated:
     kind: article
     citation: Shapiro, M. et al. "Conflict-Free Replicated Data Types". *SSS*, 2011.
@@ -9258,6 +9273,8 @@ sources:
     citation: Skelton, M. and Pais, M. *Team Topologies*. IT Revolution, 2019.
     year: 2019
     title: Team Topologies
+    notes: "A second edition was published in September 2025 (IT Revolution)."
+    reviewed: 2027-01-02
   skelton-2025-team-topologies-organizing:
     kind: book
     citation: 'Skelton, M. and Pais, M. *Team Topologies: Organizing Business and Technology Teams for
@@ -9486,6 +9503,7 @@ sources:
     title: Cloud FinOps
     aliases:
     - 'Cloud FinOps'
+    reviewed: 2027-01-02
   straiker-2025:
     kind: web
     citation: Straiker. Report on the Villager penetration testing framework. 11 September 2025.
