@@ -222,6 +222,7 @@ terms:
     full_name: Atomicity, consistency, isolation, durability
     areas:
     - data
+    reviewed: 2027-01-01
   acl:
     term: ACL
     definition: 'Access control list: the set of permissions attached to a resource or a network path.'
@@ -1017,6 +1018,7 @@ terms:
     book_definitions:
       DG: AI literacy is the ability of staff to understand how AI systems use data, what they can do and which
         rules apply.
+    reviewed: 2027-01-01
   ai-management-system:
     term: AI management system
     definition: The policies, objectives, processes and reviews with which an organization directs its
@@ -1276,6 +1278,7 @@ terms:
     - ai
     book_definitions:
       DA: Approximate nearest neighbour
+    reviewed: 2027-01-01
   annex-a:
     term: Annex A
     definition: The list of 38 reference controls in ISO/IEC 42001, arranged in nine groups.
@@ -1715,6 +1718,7 @@ terms:
     full_name: Adaptive query execution
     areas:
     - data
+    reviewed: 2027-01-01
   arc42:
     term: arc42
     definition: A pragmatic, freely available template for documenting software architecture in twelve sections.
@@ -2796,6 +2800,7 @@ terms:
     full_name: Basel Committee on Banking Supervision
     areas:
     - data
+    reviewed: 2027-01-01
   bcp:
     term: BCP
     definition: 'Business continuity plan: the documented plan for continuing critical business services
@@ -3032,6 +3037,7 @@ terms:
     - data
     book_definitions:
       DE: Best Matching 25, a keyword ranking function
+    reviewed: 2027-01-01
   bola:
     term: BOLA
     definition: 'Broken object-level authorization: an API returns or changes objects the caller is not
@@ -4087,6 +4093,7 @@ terms:
     book_definitions:
       DE: Reading the changes of a source database as a stream of inserts, updates and deletes.
       DA: Reading changes from a database's log and publishing them as events.
+    reviewed: 2027-01-01
   change-feed:
     term: Change feed
     definition: A stream of changes from a source system that downstream stores and indexers consume.
@@ -6192,12 +6199,14 @@ terms:
     full_name: Directed acyclic graph
     areas:
     - data
+    reviewed: 2027-01-01
   dama-acronym:
     term: DAMA
     definition: Data Management Association International
     full_name: Data Management Association International
     areas:
     - data
+    reviewed: 2027-01-01
   dama-dmbok:
     term: DAMA-DMBOK
     definition: The Data Management Body of Knowledge published by DAMA International.
@@ -6983,18 +6992,15 @@ terms:
     source: book:SA:9.3.6; 10.4.4
     areas:
     - architecture
+    - data
     note: Compares counts or totals between source and target after each load.
     reviewed: 2027-01-01
     example:
       source: book:DE:11.4
       text: After a replay doubled loyalty points, the pipeline compared total points issued with the loyalty
         system before publishing.
-  data-reconciliation:
-    term: Reconciliation
-    definition: Comparing counts or totals between a source and a target.
-    source: book:DE:5.5.5
-    areas:
-    - data
+    book_definitions:
+      DE: Comparing a source and a target to detect missing, extra or different records.
   data-residency:
     term: Data residency
     definition: The location where data is stored and processed.
@@ -7106,6 +7112,7 @@ terms:
     book_definitions:
       DG: Data sovereignty is the principle that data is subject to the laws and control of the jurisdictions
         that can reach it.
+    reviewed: 2027-01-01
   data-space:
     term: Data space
     definition: An arrangement in which independent organizations share data under common rules, identities
@@ -7328,12 +7335,14 @@ terms:
     full_name: Data Management Capability Assessment Model
     areas:
     - data
+    reviewed: 2027-01-01
   dcat-acronym:
     term: DCAT
     definition: Data Catalog Vocabulary
     full_name: Data Catalog Vocabulary
     areas:
     - data
+    reviewed: 2027-01-01
   ddd:
     term: DDD
     definition: 'Domain-driven design: strategic patterns such as bounded contexts, ubiquitous language
@@ -7617,6 +7626,7 @@ terms:
     full_name: Data encryption key
     areas:
     - data
+    reviewed: 2027-01-01
   delegated-access:
     term: Delegated access
     definition: A limited part of the rights of a principal, given to an agent for a certain task.
@@ -8203,6 +8213,7 @@ terms:
     full_name: Data Management Body of Knowledge
     areas:
     - data
+    reviewed: 2027-01-01
   dmn-acronym:
     term: DMN
     definition: Decision Model and Notation
@@ -8387,6 +8398,7 @@ terms:
     full_name: Data protection officer
     areas:
     - data
+    reviewed: 2027-01-01
   dpop:
     term: DPoP
     definition: 'Demonstrating proof of possession: an OAuth mechanism that binds tokens to a key held by
@@ -8405,6 +8417,7 @@ terms:
     full_name: Disaster recovery
     areas:
     - data
+    reviewed: 2027-01-01
   drift:
     term: Drift
     definition: A gradual change in data, behaviour or context that makes an earlier evaluation less valid.
@@ -8653,6 +8666,7 @@ terms:
     - data
     - governance-compliance
     full_name: European Data Protection Board
+    reviewed: 2027-01-01
   edr:
     term: EDR
     definition: 'Endpoint detection and response: agent-based telemetry, detection and response actions
@@ -8674,6 +8688,7 @@ terms:
     full_name: European Economic Area
     areas:
     - data
+    reviewed: 2027-01-01
   effective-challenge:
     term: Effective challenge
     definition: Critical examination by people with the competence, independence and standing to change
@@ -8730,6 +8745,7 @@ terms:
     full_name: Extract, load, transform
     areas:
     - data
+    reviewed: 2027-01-01
   embedded-ai:
     term: Embedded AI
     definition: AI functions inside a purchased product, often activated by an update.
@@ -9008,6 +9024,7 @@ terms:
     full_name: Enterprise resource planning
     areas:
     - data
+    reviewed: 2027-01-01
   error-amplification:
     term: Error amplification
     definition: The growth of an error as it passes through several agents that each trust the previous
@@ -9131,6 +9148,7 @@ terms:
     full_name: Extract, transform, load
     areas:
     - data
+    reviewed: 2027-01-01
   etsi-acronym:
     term: ETSI
     definition: European Telecommunications Standards Institute
@@ -9758,6 +9776,7 @@ terms:
     full_name: Swiss Federal Act on Data Protection
     areas:
     - data
+    reviewed: 2027-01-01
   fail-closed:
     term: Fail closed
     definition: A design in which an error or missing decision results in denial rather than access.
@@ -10273,6 +10292,7 @@ terms:
     - cloud-infrastructure
     book_definitions:
       DA: A common format for cloud cost and usage data, published by the FinOps Foundation.
+    reviewed: 2027-01-01
   formal-verification:
     term: Formal verification
     definition: A mathematical proof, checked by a machine, that code fulfils a formal specification for
@@ -10319,6 +10339,7 @@ terms:
     full_name: Format-preserving encryption
     areas:
     - data
+    reviewed: 2027-01-01
   framework:
     term: Framework
     definition: A structured body of guidance — framework, method, notation or standard — that answers a
@@ -10664,6 +10685,7 @@ terms:
     full_name: Graph Query Language
     areas:
     - data
+    reviewed: 2027-01-01
   graceful-degradation:
     term: Graceful degradation
     definition: A designed reduced mode that keeps the critical part of a journey working during a failure.
@@ -10956,6 +10978,7 @@ terms:
     full_name: Hadoop Distributed File System
     areas:
     - data
+    reviewed: 2027-01-01
   headroom:
     term: 'Headroom'
     definition: 'Spare capacity kept above the expected peak to absorb forecast errors, failures and sudden spikes.'
@@ -11069,6 +11092,7 @@ terms:
     - ai
     book_definitions:
       DA: A graph-based index for approximate nearest neighbour search.
+    reviewed: 2027-01-01
   honeytoken:
     term: Honeytoken
     definition: A decoy credential, key or record whose use raises an alert.
@@ -11109,6 +11133,7 @@ terms:
     book_definitions:
       DG: Horizon scanning watches law, technology and practice for changes that will affect data governance,
         and decides when to act on each.
+    reviewed: 2027-01-01
   horizontal-pod-autoscaling:
     term: 'Horizontal pod autoscaling'
     definition: 'Kubernetes feature that changes the number of replicas of a workload based on observed metrics.'
@@ -11155,6 +11180,7 @@ terms:
     full_name: Hybrid transactional and analytical processing
     areas:
     - data
+    reviewed: 2027-01-01
   http:
     term: HTTP
     definition: 'Hypertext Transfer Protocol: the application protocol most synchronous APIs use.'
@@ -12309,6 +12335,7 @@ terms:
     full_name: Input and output operations per second
     areas:
     - data
+    reviewed: 2027-01-01
   iot:
     term: IoT
     definition: 'Internet of Things: networks of physical devices that sense, act and exchange data.'
@@ -12510,6 +12537,7 @@ terms:
     full_name: Key-encryption key
     areas:
     - data
+    reviewed: 2027-01-01
   kev:
     term: KEV
     definition: 'Known Exploited Vulnerabilities catalogue: CISA''s list of vulnerabilities with evidence
@@ -12679,6 +12707,7 @@ terms:
     full_name: Key management service
     areas:
     - data
+    reviewed: 2027-01-01
   knowledge-authority:
     term: Knowledge authority
     definition: The rule that decides which source wins when sources disagree.
@@ -13007,6 +13036,7 @@ terms:
     full_name: Legal Entity Identifier
     areas:
     - data
+    reviewed: 2027-01-01
   lessons-learned:
     term: Lessons learned
     definition: Findings from an incident or exercise that are turned into owned, tracked actions.
@@ -13658,6 +13688,7 @@ terms:
     areas:
     - ai
     - architecture
+    reviewed: 2027-01-01
   mdm:
     term: MDM
     definition: 'Master data management: governance of shared reference entities and identity resolution
@@ -14411,6 +14442,7 @@ terms:
     full_name: Massively parallel processing
     areas:
     - data
+    reviewed: 2027-01-01
   mqtt:
     term: MQTT
     definition: A lightweight publish-subscribe messaging protocol designed for constrained devices and
@@ -14572,6 +14604,7 @@ terms:
     full_name: Multi-version concurrency control
     areas:
     - data
+    reviewed: 2027-01-01
   n-1-query-problem:
     term: N+1 query problem
     definition: Issuing one query for a list and then one more for each item.
@@ -14795,6 +14828,7 @@ terms:
     full_name: Non-relational databases, "not only SQL"
     areas:
     - data
+    reviewed: 2027-01-01
   notification-clock:
     term: Notification clock
     definition: A legal or contractual deadline for notifying an authority, partner or person, starting
@@ -14844,6 +14878,7 @@ terms:
     full_name: Open Archival Information System
     areas:
     - data
+    reviewed: 2027-01-01
   oauth-2-0:
     term: OAuth 2.0
     definition: An authorization framework that delegates access to a token, with a flow that decides which
@@ -14933,6 +14968,7 @@ terms:
     full_name: Open Data Contract Standard
     areas:
     - data
+    reviewed: 2027-01-01
   oecd-acronym:
     term: OECD
     definition: Organisation for Economic Co-operation and Development
@@ -15003,12 +15039,14 @@ terms:
     full_name: Online analytical processing
     areas:
     - data
+    reviewed: 2027-01-01
   oltp-acronym:
     term: OLTP
     definition: Online transaction processing
     full_name: Online transaction processing
     areas:
     - data
+    reviewed: 2027-01-01
   on-call:
     term: On-call
     definition: A rota of people who can be paged to respond outside normal hours.
@@ -15776,6 +15814,7 @@ terms:
     full_name: Personally identifiable information
     areas:
     - data
+    reviewed: 2027-01-01
   pilot-light:
     term: Pilot light
     definition: A disaster recovery pattern with data replicated and minimal systems ready to scale up.
@@ -15832,6 +15871,7 @@ terms:
     - data
     book_definitions:
       DE: Point-in-time recovery
+    reviewed: 2027-01-01
   pivot-step:
     term: Pivot step
     definition: The saga step after which the transaction can only move forward.
@@ -15877,6 +15917,7 @@ terms:
     book_definitions:
       DG: A placement policy is a set of rules that assigns data sets to tiers by their access pattern, recovery
         objectives, retention and classification.
+    reviewed: 2027-01-01
   plan-based-check:
     term: Plan-based check
     definition: A policy check run against the planned changes of an infrastructure tool before they are
@@ -17536,6 +17577,7 @@ terms:
       DA: The largest acceptable loss of data, measured in time.
       DG: A recovery point objective is the maximum amount of data, measured in time, that may be lost when
         a data set is recovered.
+    reviewed: 2027-01-01
   recovery-priorities:
     term: Recovery Priorities
     definition: Recovery priorities are the agreed order in which data sets and services are restored after
@@ -17572,6 +17614,7 @@ terms:
       DA: The longest acceptable time to restore service.
       DG: A recovery time objective is the maximum time within which a data set must be restored to a usable
         state after an incident.
+    reviewed: 2027-01-01
   recovery-vault:
     term: Recovery vault
     definition: An isolated environment, with its own identity, that holds immutable copies of the data
@@ -18900,6 +18943,7 @@ terms:
     full_name: Slowly changing dimension
     areas:
     - data
+    reviewed: 2027-01-01
   scenario-based-testing:
     term: Scenario-based testing
     definition: Testing that derives cases from prioritized quality scenarios, each with a measurable pass
@@ -20383,6 +20427,7 @@ terms:
     full_name: Property graph queries in SQL
     areas:
     - data
+    reviewed: 2027-01-01
   sre:
     term: SRE
     definition: 'Site reliability engineering: the discipline that applies software engineering to operations,
@@ -21308,6 +21353,7 @@ terms:
     full_name: Trusted execution environment
     areas:
     - data
+    reviewed: 2027-01-01
   telecom-expense-management:
     term: Telecom expense management
     definition: The tracking of invoices, inventories and usage of all telecom services.
@@ -22160,6 +22206,7 @@ terms:
     full_name: Time to live
     areas:
     - data
+    reviewed: 2027-01-01
   tuning:
     term: Tuning
     definition: The change of the parameters of a model with the enterprise's own examples.
@@ -22731,6 +22778,7 @@ terms:
     full_name: Write-ahead log
     areas:
     - data
+    reviewed: 2027-01-01
   walking-skeleton:
     term: Walking skeleton
     definition: A thin, deployable end-to-end slice that exercises every layer and becomes the base for
@@ -22748,6 +22796,7 @@ terms:
     full_name: Write-audit-publish
     areas:
     - data
+    reviewed: 2027-01-01
   wardley-map:
     term: Wardley map
     definition: A map of a value chain positioned by the evolution of each component, used to inform strategic
@@ -22777,6 +22826,7 @@ terms:
     - architecture
     book_definitions:
       DA: A disaster recovery pattern with a scaled-down but running copy of the system in another site.
+    reviewed: 2027-01-01
   warn-then-enforce:
     term: Warn, Then Enforce
     definition: Warn-then-enforce is a rollout pattern in which a new rule first reports violations without
@@ -23140,6 +23190,7 @@ terms:
     full_name: Yet Another Resource Negotiator, the resource manager of Hadoop
     areas:
     - data
+    reviewed: 2027-01-01
   zachman-framework:
     term: Zachman Framework
     definition: An ontology for classifying enterprise architecture descriptions by perspective and question.
