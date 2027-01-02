@@ -12,6 +12,8 @@ sources:
       *Foundations and Trends in Databases*, 2013.
     year: 2013
     title: The Design and Implementation of Modern Column-Oriented Database Systems
+    url: https://www.nowpublishers.com/article/Details/DBS-024
+    reviewed: 2027-01-02
   abreu-2025-moving-faster-reducing:
     kind: article
     citation: 'Abreu, R. et al. "Moving Faster and Reducing Risk: Using LLMs in Release Deployment". *ICSE-SEIP*,
@@ -172,6 +174,8 @@ sources:
     year: 2015
     title: 'The Dataflow Model: A Practical Approach to Balancing Correctness, Latency, and Cost in Massive-Scale,
       Unbounded, Out-of-Order Data Processing'
+    url: https://www.vldb.org/pvldb/vol8/p1792-Akidau.pdf
+    reviewed: 2027-01-02
   akidau-2018-streaming-systems:
     kind: web
     citation: Akidau, T., Chernyak, S. and Lax, R. *Streaming Systems*. O’Reilly, 2018.
@@ -406,12 +410,16 @@ sources:
       arXiv 2010.12597, 2020.'
     year: 2020
     title: 'DBLog: A Watermark Based Change-Data-Capture Framework'
+    url: https://arxiv.org/abs/2010.12597
+    reviewed: 2027-01-02
   angles-2017-foundations-modern-query:
     kind: article
     citation: Angles, R. et al. "Foundations of Modern Query Languages for Graph Databases". *ACM Computing
       Surveys*, 2017.
     year: 2017
     title: Foundations of Modern Query Languages for Graph Databases
+    url: https://arxiv.org/abs/1610.06264
+    reviewed: 2027-01-02
   anomalo-product-documentation:
     kind: documentation
     citation: Anomalo. *Product Documentation*. anomalo.com.
@@ -530,10 +538,14 @@ sources:
     kind: article
     citation: 'Apache Iceberg documentation. "Maintenance: Expire Snapshots". iceberg.apache.org.'
     title: 'Maintenance: Expire Snapshots'
+    url: https://iceberg.apache.org/docs/latest/maintenance/
+    reviewed: 2027-01-02
   apache-parquet-parquet-modular-encryption:
     kind: article
     citation: Apache Parquet. "Parquet Modular Encryption". parquet.apache.org.
     title: Parquet Modular Encryption
+    url: https://parquet.apache.org/docs/file-format/data-pages/encryption/
+    reviewed: 2027-01-02
   apache-software-foundation-apache-airflow-documentation:
     kind: documentation
     citation: Apache Software Foundation. *Apache Airflow Documentation*. airflow.apache.org.
@@ -676,18 +688,24 @@ sources:
       SIGMOD*, 2015.'
     year: 2015
     title: 'Spark SQL: Relational Data Processing in Spark'
+    url: https://www.doi.org/10.1145/2723372.2742797
+    reviewed: 2027-01-02
   armbrust-2020-delta-lake-high:
     kind: article
     citation: 'Armbrust, M. et al. "Delta Lake: High-Performance ACID Table Storage over Cloud Object
       Stores". *Proceedings of the VLDB Endowment* 13(12), 2020.'
     year: 2020
     title: 'Delta Lake: High-Performance ACID Table Storage over Cloud Object Stores'
+    url: https://vldb.org/pvldb/vol13/p3411-armbrust.pdf
+    reviewed: 2027-01-02
   armbrust-2021-lakehouse-new-generation:
     kind: article
     citation: 'Armbrust, M., Ghodsi, A., Xin, R. and Zaharia, M. "Lakehouse: A New Generation of Open
       Platforms that Unify Data Warehousing and Advanced Analytics". *CIDR*, 2021.'
     year: 2021
     title: 'Lakehouse: A New Generation of Open Platforms that Unify Data Warehousing and Advanced Analytics'
+    url: https://vldb.org/cidrdb/2021/lakehouse-a-new-generation-of-open-platforms-that-unify-data-warehousing-and-advanced-analytics.html
+    reviewed: 2027-01-02
   arrow-columnar-format:
     kind: standard
     citation: Apache Software Foundation. *Apache Arrow Columnar Format*. arrow.apache.org.
@@ -752,6 +770,8 @@ sources:
     citation: Atkinson, M. et al. "The Object-Oriented Database System Manifesto". *DOOD*, 1989.
     year: 1989
     title: The Object-Oriented Database System Manifesto
+    url: https://www.cs.cmu.edu/afs/cs/user/clamen/OODBMS/Manifesto/htManifesto/Manifesto.html
+    reviewed: 2027-01-02
   atlan-documentation:
     kind: documentation
     citation: Atlan. *Documentation*. docs.atlan.com.
@@ -776,6 +796,8 @@ sources:
       Approximate Nearest Neighbor Algorithms". *Information Systems*, 2020.'
     year: 2020
     title: 'ANN-Benchmarks: A Benchmarking Tool for Approximate Nearest Neighbor Algorithms'
+    url: https://arxiv.org/abs/1807.05614
+    reviewed: 2027-01-02
   austin-1996-measuring-managing-performance:
     kind: book
     citation: Austin, R. D. *Measuring and Managing Performance in Organizations*. Dorset House, 1996.
@@ -868,6 +890,8 @@ sources:
     citation: 'Bailis, P. et al. "Highly Available Transactions: Virtues and Limitations". *PVLDB*, 2013.'
     year: 2013
     title: 'Highly Available Transactions: Virtues and Limitations'
+    url: https://www.vldb.org/pvldb/vol7/p181-bailis.pdf
+    reviewed: 2027-01-02
   bainbridge-1983-ironies-automation:
     kind: article
     citation: Bainbridge, L. "Ironies of Automation". *Automatica*, 19(6), 1983.
@@ -937,6 +961,8 @@ sources:
       Informatica*, 1972.
     year: 1972
     title: Organization and Maintenance of Large Ordered Indexes
+    url: https://www.doi.org/10.1007/BF00288683
+    reviewed: 2027-01-02
   bcbs-239:
     kind: guideline
     citation: Basel Committee on Banking Supervision. *Principles for Effective Risk Data Aggregation
@@ -1118,6 +1144,8 @@ sources:
       of the ACM*, 1970.
     year: 1970
     title: Space/Time Trade-offs in Hash Coding with Allowable Errors
+    url: https://cacm.acm.org/research/space-time-trade-offs-in-hash-coding-with-allowable-errors
+    reviewed: 2027-01-02
   bockeler-2025-understanding-spec-driven:
     kind: article
     citation: 'Böckeler, B. "Understanding Spec-Driven-Development: Kiro, spec-kit, and Tessl". martinfowler.com,
@@ -1155,6 +1183,8 @@ sources:
       2005.'
     year: 2005
     title: 'MonetDB/X100: Hyper-Pipelining Query Execution'
+    url: https://ir.cwi.nl/pub/16497/
+    reviewed: 2027-01-02
   boyens-2022-cybersecurity-supply-chain:
     kind: report
     citation: Boyens, J. et al. *Cybersecurity Supply Chain Risk Management Practices for Systems and
@@ -1181,6 +1211,8 @@ sources:
     citation: Breck, E. et al. "Data Validation for Machine Learning". *Proceedings of SysML*, 2019.
     year: 2019
     title: Data Validation for Machine Learning
+    url: https://research.google/pubs/data-validation-for-machine-learning/
+    reviewed: 2027-01-02
   breshears-2009-art-concurrency:
     kind: book
     citation: Breshears, C. *The Art of Concurrency*. O’Reilly, 2009.
@@ -1199,6 +1231,8 @@ sources:
     citation: Brewer, E. "Towards Robust Distributed Systems". Keynote, *PODC*, 2000.
     year: 2000
     title: Towards Robust Distributed Systems
+    url: https://people.eecs.berkeley.edu/~brewer/papers
+    reviewed: 2027-01-02
   briggs-2017-enterprise-cloud-strategy:
     kind: book
     citation: 'Briggs, B. and Kassner, E. *Enterprise Cloud Strategy*, 2nd edition. Microsoft Press, 2017.'
@@ -1381,6 +1415,8 @@ sources:
       of the IEEE Computer Society Technical Committee on Data Engineering* 38(4), 2015.'
     year: 2015
     title: 'Apache Flink: Stream and Batch Processing in a Single Engine'
+    url: https://research.tudelft.nl/en/publications/apache-flink-stream-and-batch-processing-in-a-single-engine
+    reviewed: 2027-01-02
   carbone-2015-lightweight-asynchronous-snapshots:
     kind: article
     citation: Carbone, P. et al. "Lightweight Asynchronous Snapshots for Distributed Dataflows". arXiv
@@ -1490,16 +1526,20 @@ sources:
     title: Strategies for the Integration of Software Supply Chain Security in DevSecOps CI/CD Pipelines
   chandy-1985-distributed-snapshots-determining:
     kind: article
-    citation: 'Chandy, K. M. and Lamport, L. "Distributed Snapshots: Determining Global States of Distributed
-      Systems". *ACM Transactions on Computer Systems* 3(1), 1985.'
+    citation: 'Chandy, K. M. and Lamport, L. "Distributed Snapshots: Determining Global States of a Distributed
+      System". *ACM Transactions on Computer Systems* 3(1), 1985.'
     year: 1985
     title: 'Distributed Snapshots: Determining Global States of Distributed Systems'
+    url: https://www.microsoft.com/en-us/research/publication/distributed-snapshots-determining-global-states-distributed-system/
+    reviewed: 2027-01-02
   chang-2006-bigtable-distributed-storage:
     kind: article
     citation: 'Chang, F. et al. "Bigtable: A Distributed Storage System for Structured Data". *OSDI*,
       2006.'
     year: 2006
     title: 'Bigtable: A Distributed Storage System for Structured Data'
+    url: https://research.google/pubs/bigtable-a-distributed-storage-system-for-structured-data/
+    reviewed: 2027-01-02
   chang-2024-leveling-up-fuzzing:
     kind: article
     citation: 'Chang, O., Liu, D. and Metzman, J. "Leveling Up Fuzzing: Finding more vulnerabilities with
@@ -1861,6 +1901,7 @@ sources:
       the ACM*, 1970.
     year: 1970
     title: A Relational Model of Data for Large Shared Data Banks
+    reviewed: 2027-01-02
   cohere-rerank:
     kind: documentation
     citation: Cohere. *Rerank*. docs.cohere.com.
@@ -1939,12 +1980,16 @@ sources:
     citation: 'Corbett, J. C. et al. "Spanner: Google''s Globally-Distributed Database". *OSDI*, 2012.'
     year: 2012
     title: 'Spanner: Google''s Globally-Distributed Database'
+    url: https://research.google/pubs/spanner-googles-globally-distributed-database-2/
+    reviewed: 2027-01-02
   cormack-2009-reciprocal-rank-fusion:
     kind: article
     citation: Cormack, G., Clarke, C. and Büttcher, S. "Reciprocal Rank Fusion Outperforms Condorcet and
       Individual Rank Learning Methods". *ACM SIGIR Conference*, 2009.
     year: 2009
     title: Reciprocal Rank Fusion Outperforms Condorcet and Individual Rank Learning Methods
+    url: https://www.doi.org/10.1145/1571941.1572114
+    reviewed: 2027-01-02
   coso-2013-internal-control:
     kind: framework
     citation: COSO. *Internal Control — Integrated Framework*. Committee of Sponsoring Organizations of
@@ -2062,6 +2107,7 @@ sources:
       1992.
     year: 1992
     title: The WyCash Portfolio Management System
+    reviewed: 2027-01-02
   currie-2024-building-green-software:
     kind: book
     citation: Currie, A., Hsu, S. and Bergman, S. *Building Green Software*. O’Reilly, 2024.
@@ -2102,6 +2148,8 @@ sources:
     citation: Dageville, B. et al. "The Snowflake Elastic Data Warehouse". *SIGMOD*, 2016.
     year: 2016
     title: The Snowflake Elastic Data Warehouse
+    url: https://www.snowflake.com/resource/sigmod-2016-paper-snowflake-elastic-data-warehouse/
+    reviewed: 2027-01-02
   dagster-labs-dagster-documentation:
     kind: documentation
     citation: Dagster Labs. *Dagster Documentation*. docs.dagster.io.
@@ -2117,6 +2165,8 @@ sources:
       May–June 2017.
     year: 2017
     title: What's Your Data Strategy?
+    url: https://store.hbr.org/product/what-s-your-data-strategy/R1703H
+    reviewed: 2027-01-02
   dama-dmbok-2r:
     kind: book
     citation: 'DAMA International. *DAMA-DMBOK: Data Management Body of Knowledge*, 2nd ed., revised.
@@ -2151,6 +2201,7 @@ sources:
       Platform". *Proceedings of ACM SoCC*, 2012.
     year: 2012
     title: All Aboard the Databus! LinkedIn's Scalable Consistent Change Data Capture Platform
+    reviewed: 2027-01-02
   data-contract-cli-documentation:
     kind: documentation
     citation: Data Contract CLI. *Documentation*. cli.datacontract.com.
@@ -2271,6 +2322,8 @@ sources:
       2004.'
     year: 2004
     title: 'MapReduce: Simplified Data Processing on Large Clusters'
+    url: https://research.google/pubs/pub62/
+    reviewed: 2027-01-02
   dean-2013-tail-scale:
     kind: article
     citation: Dean, J. and Barroso, L. A. "The Tail at Scale". *Communications of the ACM*, 56(2), 2013.
@@ -2291,6 +2344,8 @@ sources:
     citation: 'DeCandia, G. et al. "Dynamo: Amazon''s Highly Available Key-value Store". *SOSP*, 2007.'
     year: 2007
     title: 'Dynamo: Amazon''s Highly Available Key-value Store'
+    url: https://dx.doi.org/10.1145/1294261.1294281
+    reviewed: 2027-01-02
   deepset-haystack-documentation:
     kind: documentation
     citation: deepset. *Haystack Documentation*. docs.haystack.deepset.ai.
@@ -3207,6 +3262,7 @@ sources:
       Statistical Association*, 64(328), 1969.
     year: 1969
     title: A Theory for Record Linkage
+    reviewed: 2027-01-02
   ferguson-2010-cryptography-engineering:
     kind: book
     citation: Ferguson, N., Schneier, B. and Kohno, T. *Cryptography Engineering*. Wiley, 2010.
@@ -3545,6 +3601,7 @@ sources:
     citation: Garcia-Molina, H. and Salem, K. "Sagas". *ACM SIGMOD*, 1987.
     year: 1987
     title: Sagas
+    reviewed: 2027-01-02
   gawande-2009-checklist-manifesto:
     kind: book
     citation: Gawande, A. *The Checklist Manifesto*. Metropolitan Books, 2009.
@@ -3572,6 +3629,7 @@ sources:
       Symposium on Theory of Computing*, 2009.
     year: 2009
     title: Fully Homomorphic Encryption Using Ideal Lattices
+    reviewed: 2027-01-02
   ghaleb-2026-when-ai-agents:
     kind: article
     citation: 'Ghaleb, T. A. "When AI Agents Touch CI/CD Configurations: Frequency and Success". *MSR*,
@@ -3583,6 +3641,8 @@ sources:
     citation: Ghemawat, S., Gobioff, H. and Leung, S.-T. "The Google File System". *SOSP*, 2003.
     year: 2003
     title: The Google File System
+    url: https://research.google/pubs/the-google-file-system/
+    reviewed: 2027-01-02
   ghg-protocol-corporate-standard:
     kind: standard
     citation: 'World Resources Institute and World Business Council for Sustainable Development. *The Greenhouse Gas Protocol: A Corporate Accounting and Reporting Standard*, revised edition. 2004.'
@@ -3860,6 +3920,8 @@ sources:
     year: 2023
     title: 'Not What You''ve Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect
       Prompt Injection'
+    url: https://arxiv.org/abs/2302.12173
+    reviewed: 2027-01-02
   grigorik-2013-high-performance-browser:
     kind: book
     citation: Grigorik, I. *High Performance Browser Networking*. O’Reilly, 2013.
@@ -3890,22 +3952,29 @@ sources:
       *ICML*, 2020.
     year: 2020
     title: Accelerating Large-Scale Inference with Anisotropic Vector Quantization
+    url: https://arxiv.org/abs/1908.10396
+    reviewed: 2027-01-02
   gupta-2015-amazon-redshift-case:
     kind: article
     citation: Gupta, A. et al. "Amazon Redshift and the Case for Simpler Data Warehouses". *SIGMOD*, 2015.
     year: 2015
     title: Amazon Redshift and the Case for Simpler Data Warehouses
+    url: https://www.amazon.science/publications/amazon-redshift-and-the-case-for-simpler-data-warehouses
+    reviewed: 2027-01-02
   guttman-1984-r-trees-dynamic:
     kind: article
     citation: 'Guttman, A. "R-Trees: A Dynamic Index Structure for Spatial Searching". *SIGMOD*, 1984.'
     year: 1984
     title: 'R-Trees: A Dynamic Index Structure for Spatial Searching'
+    reviewed: 2027-01-02
   hai-2016-constance-intelligent-data:
     kind: article
     citation: 'Hai, R., Geisler, S. and Quix, C. "Constance: An Intelligent Data Lake System". *SIGMOD*,
       2016.'
     year: 2016
     title: 'Constance: An Intelligent Data Lake System'
+    url: https://research.tudelft.nl/en/publications/constance-an-intelligent-data-lake-system/
+    reviewed: 2027-01-02
   haigh-2026-major-step-change:
     kind: article
     citation: Haigh, P. "A Major Step Change in AI's Offensive Cyber Capability Demands a Response". National
@@ -3918,6 +3987,8 @@ sources:
     citation: 'Halevy, A. et al. "Goods: Organizing Google''s Datasets". *Proceedings of SIGMOD*, 2016.'
     year: 2016
     title: 'Goods: Organizing Google''s Datasets'
+    url: https://research.google/pubs/goods-organizing-googles-datasets/
+    reviewed: 2027-01-02
   hammant-trunk-based-development:
     kind: web
     citation: Hammant, P. *Trunk Based Development*. trunkbaseddevelopment.com.
@@ -3969,6 +4040,8 @@ sources:
       *Foundations and Trends in Databases*, 2007.
     year: 2007
     title: Architecture of a Database System
+    url: https://nowpublishers.com/article/Details/DBS-002
+    reviewed: 2027-01-02
   herdr-herdr-documentation:
     kind: web
     citation: Herdr. *Herdr Documentation*. herdr.dev.
@@ -3979,6 +4052,8 @@ sources:
       Objects". *ACM TOPLAS*, 1990.'
     year: 1990
     title: 'Linearizability: A Correctness Condition for Concurrent Objects'
+    url: https://www.cs.columbia.edu/~wing/publications/HerlihyWing90.pdf
+    reviewed: 2027-01-02
   heuer-1999-psychology-intelligence-analysis:
     kind: web
     citation: Heuer, R. J. *Psychology of Intelligence Analysis*. Center for the Study of Intelligence,
@@ -4029,6 +4104,8 @@ sources:
     citation: Hogan, A. et al. "Knowledge Graphs". *ACM Computing Surveys*, 2021.
     year: 2021
     title: Knowledge Graphs
+    url: https://arxiv.org/abs/2003.02320
+    reviewed: 2027-01-02
   hohpe-2003-enterprise-integration-patterns:
     kind: book
     citation: Hohpe, G. and Woolf, B. *Enterprise Integration Patterns*. Addison-Wesley, 2003.
@@ -4095,6 +4172,8 @@ sources:
     citation: 'Huang, D. et al. "TiDB: A Raft-based HTAP Database". *PVLDB*, 2020.'
     year: 2020
     title: 'TiDB: A Raft-based HTAP Database'
+    url: https://pingcap.com/blog/vldb-2020-tidb-a-raft-based-htap-database/
+    reviewed: 2027-01-02
   huang-2024-large-language-models:
     kind: article
     citation: Huang, J. et al. "Large Language Models Cannot Self-Correct Reasoning Yet". *ICLR*, 2024.
@@ -5141,18 +5220,23 @@ sources:
       Transactions on Information Systems* 20(4), 2002.
     year: 2002
     title: Cumulated Gain-Based Evaluation of IR Techniques
+    reviewed: 2027-01-02
   jegou-2011-product-quantization-nearest:
     kind: article
     citation: Jégou, H., Douze, M. and Schmid, C. "Product Quantization for Nearest Neighbor Search".
       *IEEE Transactions on Pattern Analysis and Machine Intelligence*, 2011.
     year: 2011
     title: Product Quantization for Nearest Neighbor Search
+    url: https://hal-univ-rennes1.archives-ouvertes.fr/inria-00514462
+    reviewed: 2027-01-02
   jensen-2017-time-management-systems:
     kind: article
     citation: 'Jensen, S. K., Pedersen, T. B. and Thomsen, C. "Time Series Management Systems: A Survey".
       *IEEE Transactions on Knowledge and Data Engineering*, 2017.'
     year: 2017
     title: 'Time Series Management Systems: A Survey'
+    url: https://arxiv.org/abs/1710.01077
+    reviewed: 2027-01-02
   jia-2011-analysis-survey-development:
     kind: article
     citation: Jia, Y. and Harman, M. "An Analysis and Survey of the Development of Mutation Testing".
@@ -5270,6 +5354,8 @@ sources:
     citation: Karger, D. et al. "Consistent Hashing and Random Trees". *STOC*, 1997.
     year: 1997
     title: Consistent Hashing and Random Trees
+    url: https://people.csail.mit.edu/karger/Papers/web.pdf
+    reviewed: 2027-01-02
   karpathy-2017-software-2-0:
     kind: article
     citation: Karpathy, A. "Software 2.0". 2017.
@@ -5468,6 +5554,7 @@ sources:
       *Proceedings of NetDB*, 2011.'
     year: 2011
     title: 'Kafka: A Distributed Messaging System for Log Processing'
+    reviewed: 2027-01-02
   kreps-2013-log-what-every:
     kind: article
     citation: 'Kreps, J. "The Log: What every software engineer should know about real-time data''s unifying
@@ -5579,6 +5666,7 @@ sources:
       SIGOPS Operating Systems Review*, 2010.'
     year: 2010
     title: 'Cassandra: A Decentralized Structured Storage System'
+    reviewed: 2027-01-02
   lakshmanan-2020-machine-learning-design:
     kind: book
     citation: Lakshmanan, V., Robinson, S. and Munn, M. *Machine Learning Design Patterns*. O'Reilly Media,
@@ -5601,6 +5689,8 @@ sources:
     citation: Lamport, L. "Paxos Made Simple". *ACM SIGACT News*, 2001.
     year: 2001
     title: Paxos Made Simple
+    url: https://www.microsoft.com/research/publication/paxos-made-simple
+    reviewed: 2027-01-02
   lancedb-lancedb-documentation:
     kind: documentation
     citation: LanceDB. *LanceDB Documentation*. lancedb.com/docs.
@@ -5821,6 +5911,8 @@ sources:
       Data". *ACM Computing Surveys*, 2019.'
     year: 2019
     title: 'Multi-model Databases: A New Journey to Handle the Variety of Data'
+    url: https://www.doi.org/10.1145/3323214
+    reviewed: 2027-01-02
   lu-2023-responsible-ai-best:
     kind: book
     citation: 'Lu, Q., Zhu, L., Whittle, J. and Xu, X. *Responsible AI: Best Practices for Creating Trustworthy
@@ -5889,6 +5981,8 @@ sources:
       Shift in Data Architectures". *Procedia Computer Science* 196, 2022.'
     year: 2022
     title: 'Data Mesh: Concepts and Principles of a Paradigm Shift in Data Architectures'
+    url: https://hdl.handle.net/1822/78127
+    reviewed: 2027-01-02
   maciver-2019-hypothesis-new-approach:
     kind: article
     citation: 'MacIver, D. R. et al. "Hypothesis: A New Approach to Property-Based Testing". *Journal
@@ -6209,11 +6303,15 @@ sources:
       54(6), 2021.
     year: 2021
     title: A Survey on Bias and Fairness in Machine Learning
+    url: https://arxiv.org/abs/1908.09635
+    reviewed: 2027-01-02
   melnik-2010-dremel-interactive-analysis:
     kind: article
     citation: 'Melnik, S. et al. "Dremel: Interactive Analysis of Web-Scale Datasets". *PVLDB*, 2010.'
     year: 2010
     title: 'Dremel: Interactive Analysis of Web-Scale Datasets'
+    url: https://research.google/pubs/pub36632/
+    reviewed: 2027-01-02
   meltano-meltano-documentation-singer:
     kind: documentation
     citation: Meltano. *Meltano Documentation and the Singer Specification*. docs.meltano.com.
@@ -6227,6 +6325,8 @@ sources:
       1987.
     year: 1987
     title: A Digital Signature Based on a Conventional Encryption Function
+    url: https://www.doi.org/10.1007/3-540-48184-2_32
+    reviewed: 2027-01-02
   meszaros-2007-xunit-test-patterns:
     kind: book
     citation: 'Meszaros, G. *xUnit Test Patterns: Refactoring Test Code*. Addison-Wesley, 2007.'
@@ -6692,6 +6792,8 @@ sources:
       Symposium on Security and Privacy*, 2008.
     year: 2008
     title: Robust De-anonymization of Large Sparse Datasets
+    url: https://collaborate.princeton.edu/en/publications/robust-de-anonymization-of-large-sparse-datasets/
+    reviewed: 2027-01-02
   narayanan-2024-ai-snake-oil:
     kind: book
     citation: 'Narayanan, A. and Kapoor, S. *AI Snake Oil: What Artificial Intelligence Can Do, What It
@@ -6703,6 +6805,8 @@ sources:
     citation: 'Nargesian, F. et al. "Data Lake Management: Challenges and Opportunities". *PVLDB*, 2019.'
     year: 2019
     title: 'Data Lake Management: Challenges and Opportunities'
+    url: https://www.vldb.org/pvldb/vol12/p1986-nargesian.pdf
+    reviewed: 2027-01-02
   narkhede-2017-kafka-definitive:
     kind: book
     citation: 'Narkhede, N., Shapira, G. and Palino, T. *Kafka: The Definitive Guide*. O’Reilly, 2017.'
@@ -6790,6 +6894,8 @@ sources:
     citation: Nishtala, R. et al. "Scaling Memcache at Facebook". *NSDI*, 2013.
     year: 2013
     title: Scaling Memcache at Facebook
+    url: https://www.usenix.org/conference/nsdi13/technical-sessions/presentation/nishtala
+    reviewed: 2027-01-02
   nist-2020-nist-privacy-framework:
     kind: framework
     title: 'NIST Privacy Framework: A Tool for Improving Privacy through Enterprise Risk Management'
@@ -7354,6 +7460,8 @@ sources:
       R". *Journal of Statistical Software* 74(11), 2016.'
     year: 2016
     title: 'synthpop: Bespoke Creation of Synthetic Data in R'
+    url: https://www.jstatsoft.org/v074/i11
+    reviewed: 2027-01-02
   nsa-cisa-2023-defending-ci-cd:
     kind: guideline
     citation: NSA and CISA. *Defending Continuous Integration/Continuous Delivery (CI/CD) Environments*.
@@ -7406,6 +7514,8 @@ sources:
     citation: O'Neil, P. et al. "The Log-Structured Merge-Tree (LSM-Tree)". *Acta Informatica*, 1996.
     year: 1996
     title: The Log-Structured Merge-Tree (LSM-Tree)
+    url: https://www.doi.org/10.1007/S002360050048
+    reviewed: 2027-01-02
   object-management-group-business-motivation-model:
     kind: framework
     citation: Object Management Group. *Business Motivation Model (BMM)*.
@@ -7919,6 +8029,7 @@ sources:
       1999.'
     year: 1999
     title: 'The PageRank Citation Ranking: Bringing Order to the Web'
+    reviewed: 2027-01-02
   palantir-ads-framework:
     kind: framework
     citation: Palantir. *Alerting and Detection Strategy Framework*. 2017.
@@ -7931,6 +8042,8 @@ sources:
       Journal*, 2024.
     year: 2024
     title: Survey of Vector Database Management Systems
+    url: https://arxiv.org/abs/2310.14021
+    reviewed: 2027-01-02
   pang-2019-zanzibar-google-s:
     kind: article
     citation: 'Pang, R. et al. "Zanzibar: Google''s Consistent, Global Authorization System". *USENIX
@@ -8082,6 +8195,7 @@ sources:
       2015.'
     year: 2015
     title: 'Gorilla: A Fast, Scalable, In-Memory Time Series Database'
+    reviewed: 2027-01-02
   peng-2023-impact-ai-developer:
     kind: article
     citation: 'Peng, S. et al. "The Impact of AI on Developer Productivity: Evidence from GitHub Copilot".
@@ -8226,6 +8340,8 @@ sources:
       Machine Learning: A Survey". *ACM SIGMOD Record* 47(2), 2018.'
     year: 2018
     title: 'Data Lifecycle Challenges in Production Machine Learning: A Survey'
+    url: https://sigmodrecord.org/2018/10/19/data-lifecycle-challenges-in-production-machine-learning-a-survey/
+    reviewed: 2027-01-02
   popescu-2026-investigating-autonomous-agent:
     kind: article
     citation: 'Popescu, R. M. et al. "Investigating Autonomous Agent Contributions in the Wild: Activity
@@ -8243,6 +8359,8 @@ sources:
     kind: article
     citation: PostgreSQL documentation. "Continuous Archiving and Point-in-Time Recovery". postgresql.org.
     title: Continuous Archiving and Point-in-Time Recovery
+    url: https://www.postgresql.org/docs/current/continuous-archiving.html
+    reviewed: 2027-01-02
   prather-2024-widening-gap-benefits:
     kind: article
     citation: 'Prather, J. et al. "The Widening Gap: The Benefits and Harms of Generative AI for Novice
@@ -8294,6 +8412,8 @@ sources:
       Dataset Documentation for Responsible AI". *ACM FAccT*, 2022.'
     year: 2022
     title: 'Data Cards: Purposeful and Transparent Dataset Documentation for Responsible AI'
+    url: https://research.google/pubs/data-cards-purposeful-and-transparent-dataset-documentation-for-responsible-ai/
+    reviewed: 2027-01-02
   qdrant-documentation:
     kind: documentation
     citation: Qdrant. *Documentation*. qdrant.tech/documentation.
@@ -8313,6 +8433,8 @@ sources:
       2019.'
     year: 2019
     title: 'DuckDB: an Embeddable Analytical Database'
+    url: https://duckdb.org/library/duckdb-sigmod-demo/
+    reviewed: 2027-01-02
   radhakrishna-2026-uncle-bob-vs:
     kind: article
     citation: 'Radhakrishna, M. V. "Uncle Bob vs. Grady Booch: Rethinking Code Reviews in the Age of AI".
@@ -8413,6 +8535,7 @@ sources:
       1960.
     year: 1960
     title: Polynomial Codes over Certain Finite Fields
+    reviewed: 2027-01-02
   reilly-2022-staff-engineer-s:
     kind: book
     citation: Reilly, T. *The Staff Engineer's Path*. O'Reilly Media, 2022.
@@ -8926,6 +9049,8 @@ sources:
       *Foundations and Trends in Information Retrieval*, 2009.'
     year: 2009
     title: 'The Probabilistic Relevance Framework: BM25 and Beyond'
+    url: https://nowpublishers.com/article/Details/INR-019
+    reviewed: 2027-01-02
   robinson-2006-consumer-driven-contracts:
     kind: article
     citation: 'Robinson, I. "Consumer-Driven Contracts: A Service Evolution Pattern". martinfowler.com,
@@ -8956,6 +9081,7 @@ sources:
       *Data & Knowledge Engineering*, 2010.'
     year: 2010
     title: 'Anchor Modeling: Agile Information Modeling in Evolving Data Environments'
+    reviewed: 2027-01-02
   rosenthal-2020-chaos-engineering-system:
     kind: book
     citation: 'Rosenthal, C. and Jones, N. *Chaos Engineering: System Resiliency in Practice*. O''Reilly
@@ -9091,6 +9217,8 @@ sources:
       the VLDB Endowment* 11(12), 2018.
     year: 2018
     title: Automating Large-Scale Data Quality Verification
+    url: https://www.vldb.org/pvldb/vol11/p1781-schelter.pdf
+    reviewed: 2027-01-02
   schick-2023-toolformer-language-models:
     kind: article
     citation: 'Schick, T. et al. "Toolformer: Language Models Can Teach Themselves to Use Tools". *Advances
@@ -9136,6 +9264,8 @@ sources:
       Information Processing Systems* 28, 2015.
     year: 2015
     title: Hidden Technical Debt in Machine Learning Systems
+    url: https://proceedings.neurips.cc/paper/2015/file/86df7dcfd896fcaf2674f757a2463eba-Paper.pdf
+    reviewed: 2027-01-02
   sec-2023-cybersecurity-disclosure-rule:
     kind: law
     citation: U.S. Securities and Exchange Commission. *Cybersecurity Risk Management, Strategy, Governance,
@@ -9199,6 +9329,7 @@ sources:
       *SIGMOD*, 1979.
     year: 1979
     title: Access Path Selection in a Relational Database Management System
+    reviewed: 2027-01-02
   serra-2024-deciphering-data-architectures:
     kind: book
     citation: Serra, J. *Deciphering Data Architectures*. O'Reilly Media, 2024.
@@ -9231,6 +9362,8 @@ sources:
     citation: Shapiro, M. et al. "Conflict-Free Replicated Data Types". *SSS*, 2011.
     year: 2011
     title: Conflict-Free Replicated Data Types
+    url: https://link.springer.com/doi/10.1007/978-3-642-24550-3_29
+    reviewed: 2027-01-02
   shen-2026-how-ai-impacts:
     kind: article
     citation: Shen, J. H. and Tamkin, A. "How AI Impacts Skill Formation". arXiv 2601.20245, 2026.
@@ -9268,6 +9401,8 @@ sources:
     citation: Shvachko, K. et al. "The Hadoop Distributed File System". *IEEE MSST*, 2010.
     year: 2010
     title: The Hadoop Distributed File System
+    url: https://ieeexplore.ieee.org/document/5496972
+    reviewed: 2027-01-02
   siard:
     kind: standard
     citation: 'Swiss Federal Archives. *SIARD: Software Independent Archiving of Relational Databases*,
@@ -9541,18 +9676,22 @@ sources:
     citation: 'Stonebraker, M. et al. "C-Store: A Column-oriented DBMS". *VLDB*, 2005.'
     year: 2005
     title: 'C-Store: A Column-oriented DBMS'
+    reviewed: 2027-01-02
   stonebraker-2005-one-size-fits:
     kind: article
     citation: 'Stonebraker, M. and Çetintemel, U. "''One Size Fits All'': An Idea Whose Time Has Come
       and Gone". *ICDE*, 2005.'
     year: 2005
     title: '''One Size Fits All'': An Idea Whose Time Has Come and Gone'
+    reviewed: 2027-01-02
   stonebraker-2024-what-goes-around:
     kind: article
     citation: Stonebraker, M. and Pavlo, A. "What Goes Around Comes Around... And Around...". *ACM SIGMOD
       Record*, 2024.
     year: 2024
     title: What Goes Around Comes Around... And Around...
+    url: https://sigmodrecord.org/2024/06/30/what-goes-around-comes-around-and-around/
+    reviewed: 2027-01-02
   storment-2023-cloud-finops:
     kind: book
     citation: Storment, J.R. and Fuller, M. *Cloud FinOps*. O'Reilly Media, 2nd edition, 2023.
@@ -9588,6 +9727,8 @@ sources:
       on a Single Node". *NeurIPS*, 2019.'
     year: 2019
     title: 'DiskANN: Fast Accurate Billion-point Nearest Neighbor Search on a Single Node'
+    url: https://papers.nips.cc/paper/2019/hash/09853c7fb1d3f8ee67a61b6bf4a7f8e6-Abstract.html
+    reviewed: 2027-01-02
   summiting-the-pyramid:
     kind: framework
     citation: MITRE Center for Threat-Informed Defense. *Summiting the Pyramid*. MITRE, 2023.
@@ -9610,6 +9751,8 @@ sources:
       Fuzziness and Knowledge-Based Systems*, 10(5), 2002.'
     year: 2002
     title: 'k-Anonymity: A Model for Protecting Privacy'
+    url: https://dataprivacylab.org/projects/kanonymity/
+    reviewed: 2027-01-02
   systemd-documentation:
     kind: web
     citation: 'systemd project. *systemd System and Service Manager*, documentation. Consulted December 2026.'
@@ -9632,6 +9775,8 @@ sources:
     citation: 'Taft, R. et al. "CockroachDB: The Resilient Geo-Distributed SQL Database". *SIGMOD*, 2020.'
     year: 2020
     title: 'CockroachDB: The Resilient Geo-Distributed SQL Database'
+    url: https://www.cockroachlabs.com/guides/cockroachdb-the-resilient-geo-distributed-sql-database-sigmod-2020/
+    reviewed: 2027-01-02
   tahiti:
     kind: framework
     citation: 'Dutch Payments Association. *TaHiTI: Targeted Hunting integrating Threat Intelligence*.
@@ -9765,6 +9910,8 @@ sources:
       2009.'
     year: 2009
     title: 'Hive: A Warehousing Solution over a Map-Reduce Framework'
+    url: https://www.vldb.org/pvldb/vol2/vldb09-938.pdf
+    reviewed: 2027-01-02
   tiber-eu:
     kind: framework
     citation: 'European Central Bank. *TIBER-EU Framework: How to implement the European framework for
@@ -9993,6 +10140,7 @@ sources:
       2013.'
     year: 2013
     title: 'Apache Hadoop YARN: Yet Another Resource Negotiator'
+    reviewed: 2027-01-02
   veeam-help-center:
     kind: web
     citation: Veeam. *Help Center*. helpcenter.veeam.com.
@@ -10007,6 +10155,7 @@ sources:
       Relational Databases". *SIGMOD*, 2017.'
     year: 2017
     title: 'Amazon Aurora: Design Considerations for High Throughput Cloud-Native Relational Databases'
+    reviewed: 2027-01-02
   verizon-2026-dbir:
     kind: report
     citation: Verizon. *2026 Data Breach Investigations Report*. Verizon, 2026.
@@ -10137,12 +10286,16 @@ sources:
       *Journal of Management Information Systems*, 12(4), 1996.'
     year: 1996
     title: 'Beyond Accuracy: What Data Quality Means to Data Consumers'
+    url: https://web.mit.edu/tdqm/www/tdqmpub/beyondaccuracy_files/beyondaccuracy.html
+    reviewed: 2027-01-02
   wang-2021-consistency-completeness-rethinking:
     kind: article
     citation: 'Wang, G. et al. "Consistency and Completeness: Rethinking Distributed Stream Processing
       in Apache Kafka". *Proceedings of ACM SIGMOD*, 2021.'
     year: 2021
     title: 'Consistency and Completeness: Rethinking Distributed Stream Processing in Apache Kafka'
+    url: https://www.confluent.io/resources/white-paper/distributed-stream-processing-in-kafka
+    reviewed: 2027-01-02
   wang-2026-who-pays-price:
     kind: article
     citation: Wang, Z., Li, Y. et al. "Who Pays the Price? Stakeholder-Centric Prompt Injection Benchmarking
@@ -10205,6 +10358,8 @@ sources:
       2006.'
     year: 2006
     title: 'Ceph: A Scalable, High-Performance Distributed File System'
+    url: https://www.usenix.org/conference/osdi-06/ceph-scalable-high-performance-distributed-file-system
+    reviewed: 2027-01-02
   weill-2024-building-enterprise-ai:
     kind: report
     citation: Weill, P., Woerner, S. L. and Sebastian, I. M. "Building Enterprise AI Maturity". MIT CISR
@@ -10441,6 +10596,8 @@ sources:
       Cluster Computing". *NSDI*, 2012.'
     year: 2012
     title: 'Resilient Distributed Datasets: A Fault-Tolerant Abstraction for In-Memory Cluster Computing'
+    url: https://www.usenix.org/conference/nsdi12/technical-sessions/presentation/zaharia
+    reviewed: 2027-01-02
   zalewski-2011-tangled-web-securing:
     kind: book
     citation: 'Zalewski, M. *The Tangled Web: A Guide to Securing Modern Web Applications*. No Starch
