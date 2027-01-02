@@ -571,10 +571,11 @@ products:
     reviewed: 2027-01-02
   google-cloud-migration-center:
     name: Google Cloud Migration Center
-    url: https://cloud.google.com/migration-center/docs
+    url: https://docs.cloud.google.com/migration-center/docs
     category: provider-migration-services
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   google-cloud-tpu:
     name: Google Cloud TPU
     url: https://cloud.google.com/tpu
@@ -584,10 +585,11 @@ products:
     reviewed: 2027-01-02
   google-cross-cloud-interconnect:
     name: Google Cross-Cloud Interconnect
-    url: https://cloud.google.com/network-connectivity/docs/interconnect/concepts/cci-overview
+    url: https://docs.cloud.google.com/network-connectivity/docs/interconnect/concepts/cci-overview
     category: provider-cross-cloud-interconnects
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   google-distributed-cloud:
     name: Google Distributed Cloud
     url: https://cloud.google.com/distributed-cloud
@@ -1655,6 +1657,7 @@ products:
     category: load-testing
     licence: 'AGPL-3.0; cloud service is commercial'
     status: active
+    reviewed: 2027-01-02
   locust:
     name: 'Locust'
     url: https://locust.io/
@@ -1716,6 +1719,7 @@ products:
     category: observability
     licence: 'proprietary service; Grafana is AGPL-3.0'
     status: active
+    reviewed: 2027-01-02
   aws-cost-explorer:
     name: 'AWS Cost Explorer'
     url: https://aws.amazon.com/aws-cost-management/aws-cost-explorer/
@@ -1985,10 +1989,11 @@ products:
     reviewed: 2027-01-02
   hashicorp-boundary:
     name: 'HashiCorp Boundary'
-    url: https://www.boundaryproject.io/
+    url: https://developer.hashicorp.com/boundary
     category: access-platforms
     licence: 'BUSL-1.1 and commercial'
     status: active
+    reviewed: 2027-01-02
   teleport:
     name: 'Teleport'
     url: https://goteleport.com/
@@ -2055,6 +2060,7 @@ products:
     category: image-scanners
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   syft:
     name: 'Syft'
     url: https://github.com/anchore/syft
@@ -2094,6 +2100,7 @@ products:
     category: container-registries
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   aws-cloudformation:
     name: 'AWS CloudFormation'
     url: https://aws.amazon.com/cloudformation/
@@ -2253,6 +2260,7 @@ products:
     category: infrastructure-code-run-controllers
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   spacelift:
     name: 'Spacelift'
     url: https://spacelift.io/
@@ -2412,6 +2420,7 @@ products:
     category: proxies
     licence: 'GPL-2.0'
     status: active
+    reviewed: 2027-01-02
   nginx:
     name: 'NGINX'
     url: https://nginx.org/
@@ -2518,6 +2527,7 @@ products:
     category: ai-diagnosis
     licence: 'MIT'
     status: active
+    reviewed: 2027-01-02
   claude-code:
     name: Claude Code
     url: https://claude.com/product/claude-code
