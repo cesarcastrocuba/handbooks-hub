@@ -2714,6 +2714,7 @@ products:
     category: embedding-models
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   gemini-embedding:
     name: Gemini Embedding
     url: https://ai.google.dev/gemini-api/docs/embeddings
@@ -2726,12 +2727,15 @@ products:
     category: embedding-models
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   voyage-ai:
     name: Voyage AI
     url: https://www.voyageai.com/
     category: embedding-models
     licence: commercial service
     status: active
+    notes: "Acquired by MongoDB (announced February 2025)."
+    reviewed: 2027-01-01
   bge-m3:
     name: BGE-M3
     url: https://huggingface.co/BAAI/bge-m3
@@ -2750,6 +2754,7 @@ products:
     category: embedding-models
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   qwen3-embedding:
     name: Qwen3 Embedding
     url: https://huggingface.co/Qwen/Qwen3-Embedding-8B
@@ -3067,6 +3072,7 @@ products:
     category: llm-observability
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   weights-biases-weave:
     name: Weights & Biases Weave
     url: https://wandb.ai/site/weave/
@@ -3118,6 +3124,7 @@ products:
     category: llm-observability
     licence: commercial service
     status: active
+    reviewed: 2027-01-01
   cline:
     name: Cline
     url: https://github.com/cline/cline
@@ -4926,6 +4933,7 @@ products:
     category: databases
     licence: GPL-2.0; commercial editions
     status: active
+    reviewed: 2027-01-01
   new-relic:
     name: New Relic
     url: https://newrelic.com/
@@ -4956,6 +4964,7 @@ products:
     category: databases
     licence: PostgreSQL License
     status: active
+    reviewed: 2027-01-01
   google-pub-sub:
     name: Pub/Sub
     url: https://cloud.google.com/pubsub
@@ -6147,6 +6156,7 @@ products:
     licence: AGPL-3.0
     RSALv2 or SSPL for Redis Open Source; commercial: null
     status: active
+    reviewed: 2027-01-01
   relativity:
     name: Relativity
     url: https://www.relativity.com/
@@ -6184,6 +6194,7 @@ products:
     category: databases
     licence: source-available and commercial
     status: active
+    reviewed: 2027-01-01
   search-gemini-enterprise-agent-platform:
     name: Search in Gemini Enterprise Agent Platform
     url: https://cloud.google.com/
@@ -6295,6 +6306,7 @@ products:
     category: databases
     licence: BSD-3-Clause
     status: active
+    reviewed: 2027-01-01
   vanta:
     name: Vanta
     url: https://www.vanta.com/
@@ -6353,6 +6365,7 @@ products:
     status: active
     aliases:
     - Airbyte Cloud
+    reviewed: 2027-01-01
   algolia:
     name: Algolia
     url: https://www.algolia.com/
@@ -6450,6 +6463,7 @@ products:
     category: data-observability
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   apache-age:
     name: Apache AGE
     url: https://age.apache.org/
@@ -6469,6 +6483,7 @@ products:
     category: databases
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   apache-datafusion:
     name: Apache DataFusion
     url: https://datafusion.apache.org/
@@ -6489,6 +6504,7 @@ products:
     category: data-warehouses
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   apache-druid:
     name: Apache Druid
     url: https://druid.apache.org/
@@ -6605,6 +6621,7 @@ products:
     category: databases
     licence: Business Source License community edition and commercial edition
     status: active
+    reviewed: 2027-01-01
   archon-data-store:
     name: Archon Data Store
     url: https://www.platform3solutions.com/
@@ -6619,6 +6636,7 @@ products:
     status: active
     aliases:
     - Arize
+    reviewed: 2027-01-01
   astronomer:
     name: Astronomer
     url: https://www.astronomer.io/
@@ -6775,6 +6793,7 @@ products:
     category: data-observability
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   capital-one-slingshot:
     name: Capital One Slingshot
     url: https://www.capitalone.com/software/products/slingshot/
@@ -6795,6 +6814,7 @@ products:
     status: active
     aliases:
     - Citus for PostgreSQL
+    reviewed: 2027-01-01
   cloudflare-r2:
     name: Cloudflare R2
     url: https://www.cloudflare.com/developer-platform/products/r2/
@@ -6914,6 +6934,7 @@ products:
     category: query-engines
     licence: Apache-2.0 community edition and commercial edition
     status: active
+    reviewed: 2027-01-01
   druva:
     name: Druva
     url: https://www.druva.com/
@@ -7140,6 +7161,7 @@ products:
     category: observability
     licence: AGPL-3.0
     status: active
+    reviewed: 2027-01-01
   gramine:
     name: Gramine
     url: https://gramineproject.io/
@@ -7168,6 +7190,7 @@ products:
     category: data-quality
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   h3:
     name: H3
     url: https://h3geo.org/
@@ -7293,6 +7316,7 @@ products:
     status: active
     aliases:
     - InfluxDB Cloud
+    reviewed: 2027-01-01
   intel-trust-authority:
     name: Intel Trust Authority
     url: https://www.intel.com/content/www/us/en/security/trust-authority.html
@@ -7330,6 +7354,7 @@ products:
     category: data-labelling
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   lakefs:
     name: lakeFS
     url: https://lakefs.io/
@@ -7345,6 +7370,7 @@ products:
     category: table-catalogs
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   lance:
     name: Lance
     url: https://lancedb.github.io/lance/
@@ -7378,12 +7404,14 @@ products:
     category: databases
     licence: GPL-2.0
     status: active
+    reviewed: 2027-01-01
   materialize:
     name: Materialize
     url: https://materialize.com/
     category: event-streaming
     licence: Business Source License and commercial cloud
     status: active
+    reviewed: 2027-01-01
   matillion:
     name: Matillion
     url: https://www.matillion.com/
@@ -7396,6 +7424,7 @@ products:
     category: search-engine
     licence: MIT community edition and commercial cloud
     status: active
+    reviewed: 2027-01-01
   meltano:
     name: Meltano
     url: https://meltano.com/
@@ -7409,12 +7438,14 @@ products:
     category: databases
     licence: BSD-3-Clause
     status: active
+    reviewed: 2027-01-01
   memgraph:
     name: Memgraph
     url: https://memgraph.com/
     category: databases
     licence: Business Source License community edition and commercial enterprise edition
     status: active
+    reviewed: 2027-01-01
   microsoft-cloud-for-sovereignty:
     name: Microsoft Cloud for Sovereignty
     url: https://www.microsoft.com/industry/sovereignty/cloud
@@ -7494,6 +7525,7 @@ products:
     category: privacy-enhancing-computation
     licence: BSD-2-Clause
     status: active
+    reviewed: 2027-01-01
   openlineage:
     name: OpenLineage
     url: https://openlineage.io/
@@ -7600,6 +7632,7 @@ products:
     category: connection-poolers
     licence: ISC
     status: active
+    reviewed: 2027-01-01
   pgloader:
     name: pgloader
     url: https://pgloader.io/
@@ -7665,6 +7698,7 @@ products:
     category: connection-poolers
     licence: GPL-3.0
     status: active
+    reviewed: 2027-01-01
   pyrra:
     name: Pyrra
     url: https://github.com/pyrra-dev/pyrra
@@ -7692,6 +7726,7 @@ products:
     category: databases
     licence: Apache-2.0 open source and commercial enterprise edition
     status: active
+    reviewed: 2027-01-01
   redgate-monitor:
     name: Redgate Monitor
     url: https://www.red-gate.com/products/redgate-monitor/
@@ -7706,6 +7741,7 @@ products:
     status: active
     aliases:
     - RisingWave Cloud
+    reviewed: 2027-01-01
   rootly:
     name: Rootly
     url: https://rootly.com/
@@ -7718,6 +7754,7 @@ products:
     category: runbook-automation
     licence: Apache-2.0 community edition
     status: active
+    reviewed: 2027-01-01
   s2-geometry:
     name: S2 Geometry
     url: https://s2geometry.io/
@@ -7754,6 +7791,8 @@ products:
     category: vector-search
     licence: Apache-2.0
     status: active
+    notes: "Last release 1.4.2, August 2025."
+    reviewed: 2027-01-01
   seaweedfs:
     name: SeaweedFS
     url: https://seaweedfs.com/
@@ -7786,6 +7825,7 @@ products:
     category: data-observability
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   singlestore:
     name: SingleStore
     url: https://www.singlestore.com/
@@ -7854,12 +7894,14 @@ products:
     category: databases
     licence: proprietary
     status: active
+    reviewed: 2027-01-01
   starrocks:
     name: StarRocks
     url: https://www.starrocks.io/
     category: data-warehouses
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-01
   striim:
     name: Striim
     url: https://www.striim.com/
@@ -7872,6 +7914,7 @@ products:
     category: databases
     licence: Business Source License and commercial cloud
     status: active
+    reviewed: 2027-01-01
   synthcity:
     name: Synthcity
     url: https://github.com/vanderschaarlab/synthcity
@@ -7927,6 +7970,7 @@ products:
     category: databases
     licence: Apache-2.0 core and Timescale License
     status: active
+    reviewed: 2027-01-01
   trino:
     name: Trino
     url: https://trino.io/
@@ -7940,6 +7984,7 @@ products:
     category: search-engine
     licence: GPL-3.0 and commercial cloud
     status: active
+    reviewed: 2027-01-01
   unravel-data:
     name: Unravel Data
     url: https://www.unraveldata.com/
@@ -7996,6 +8041,7 @@ products:
     category: databases
     licence: GPL-2.0 open source edition and commercial edition
     status: active
+    reviewed: 2027-01-01
   volt-active-data:
     name: Volt Active Data
     url: https://www.voltactivedata.com/
@@ -8015,6 +8061,7 @@ products:
     category: data-versioning
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   weka:
     name: WEKA
     url: https://www.weka.io/
@@ -8141,6 +8188,7 @@ products:
     category: rerankers
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   confluent-schema-registry:
     name: Confluent Schema Registry
     url: https://docs.confluent.io/platform/current/schema-registry/index.html
@@ -8185,6 +8233,7 @@ products:
     category: model-monitoring
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   google-cloud-data-fusion:
     name: Google Cloud Data Fusion
     url: https://cloud.google.com/data-fusion
@@ -8298,6 +8347,7 @@ products:
     category: data-labelling
     licence: proprietary service
     status: active
+    reviewed: 2027-01-01
   synthpop:
     name: Synthpop
     url: https://www.synthpop.org.uk/
