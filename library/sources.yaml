@@ -738,6 +738,7 @@ sources:
     citation: Atchison, L. *Architecting for Scale*, 2nd ed. O’Reilly, 2020.
     year: 2020
     title: Architecting for Scale
+    reviewed: 2026-12-18
   atchison-2020-architecting-scale-how:
     kind: book
     citation: 'Atchison, L. *Architecting for Scale: How to Maintain High Availability and Manage Risk
@@ -1011,16 +1012,21 @@ sources:
     citation: Bellemare, A. *Building Event-Driven Microservices*. O’Reilly, 2020.
     year: 2020
     title: Building Event-Driven Microservices
+    status: superseded
+    superseded_by: bellemare-2025-building-event-driven
+    reviewed: 2026-12-30
   bellemare-2023-building-event-driven:
     kind: book
     citation: Bellemare, A. *Building an Event-Driven Data Mesh*. O’Reilly, 2023.
     year: 2023
     title: Building an Event-Driven Data Mesh
+    reviewed: 2026-12-22
   bellemare-2025-building-event-driven:
     kind: book
     citation: Bellemare, A. *Building Event-Driven Microservices*, 2nd ed. O’Reilly, 2025.
     year: 2025
     title: Building Event-Driven Microservices
+    reviewed: 2026-12-30
   bellotti-2021-kill-it-fire:
     kind: book
     citation: 'Bellotti, M. *Kill It with Fire: Manage Aging Computer Systems*. No Starch Press, 2021.'
@@ -1118,6 +1124,7 @@ sources:
     citation: Blank-Edelman, D. N. *Becoming SRE*. O’Reilly, 2024.
     year: 2024
     title: Becoming SRE
+    reviewed: 2026-12-19
   bloom-1970-space-time-trade:
     kind: article
     citation: Bloom, B. H. "Space/Time Trade-offs in Hash Coding with Allowable Errors". *Communications
@@ -1194,6 +1201,7 @@ sources:
     citation: Breshears, C. *The Art of Concurrency*. O’Reilly, 2009.
     year: 2009
     title: The Art of Concurrency
+    reviewed: 2027-01-02
   bresnahan-1995-general-purpose-technologies:
     kind: article
     citation: 'Bresnahan, T. F. and Trajtenberg, M. "General purpose technologies: ''Engines of growth''?"
@@ -1339,6 +1347,7 @@ sources:
       4: A Pattern Language for Distributed Computing*. Wiley, 2007.'
     year: 2007
     title: 'Pattern-Oriented Software Architecture, Volume 4: A Pattern Language for Distributed Computing'
+    reviewed: 2026-12-05
   business-architecture-guild-business-architecture-body:
     kind: web
     citation: Business Architecture Guild. *A Guide to the Business Architecture Body of Knowledge (BIZBOK
@@ -1533,6 +1542,7 @@ sources:
     citation: Chappell, D. A. *Enterprise Service Bus*. O’Reilly, 2004.
     year: 2004
     title: Enterprise Service Bus
+    reviewed: 2026-12-22
   chatlatanagulchai-2025-agent-readmes-empirical:
     kind: article
     citation: 'Chatlatanagulchai, W. et al. "Agent READMEs: An Empirical Study of Context Files for Agentic
@@ -1597,6 +1607,7 @@ sources:
       von Zitzewitz, A., Weiss, R. and Woods, E. *Software Architecture Metrics*. O’Reilly, 2022.
     year: 2022
     title: Software Architecture Metrics
+    reviewed: 2026-12-23
   cihan-2024-automated-code-review:
     kind: article
     citation: Cihan, U. et al. "Automated Code Review in Practice". arXiv 2412.18531, 2024.
@@ -2096,6 +2107,7 @@ sources:
     citation: Currie, A., Hsu, S. and Bergman, S. *Building Green Software*. O’Reilly, 2024.
     year: 2024
     title: Building Green Software
+    reviewed: 2026-11-17
   cvat-ai-cvat-documentation:
     kind: documentation
     citation: CVAT.ai. *CVAT Documentation*. docs.cvat.ai.
@@ -3233,6 +3245,7 @@ sources:
     citation: Fernando, C. *Solution Architecture Patterns for Enterprise*. Apress, 2023.
     year: 2023
     title: Solution Architecture Patterns for Enterprise
+    reviewed: 2026-12-19
   ferraiolo-2007-role-based-access:
     kind: book
     citation: Ferraiolo, D. F., Kuhn, D. R. and Chandramouli, R. *Role-Based Access Control*, 2nd ed.
@@ -3950,6 +3963,7 @@ sources:
     citation: Harmel-Law, A. *Facilitating Software Architecture*. O’Reilly, 2024.
     year: 2024
     title: Facilitating Software Architecture
+    reviewed: 2027-01-02
   hashicorp-vault-documentation:
     kind: documentation
     citation: HashiCorp. *Vault Documentation*. developer.hashicorp.com.
@@ -5438,6 +5452,7 @@ sources:
       Resource Management*. Wiley, 2004.'
     year: 2004
     title: 'Pattern-Oriented Software Architecture, Volume 3: Patterns for Resource Management'
+    reviewed: 2026-12-18
   kleppmann-2017-designing-data-intensive:
     kind: book
     citation: Kleppmann, M. *Designing Data-Intensive Applications*. O’Reilly, 2017.
@@ -5695,6 +5710,7 @@ sources:
     citation: Lauret, A. *The Design of Web APIs*, 2nd ed. Manning, 2025.
     year: 2025
     title: The Design of Web APIs
+    reviewed: 2027-01-02
   lee-2004-trust-automation-designing:
     kind: article
     citation: 'Lee, J. D. and See, K. A. "Trust in Automation: Designing for Appropriate Reliance". *Human
@@ -6170,6 +6186,7 @@ sources:
       first published 2002.'
     year: 2002
     title: 'Agile Software Development: Principles, Patterns, and Practices'
+    reviewed: 2027-01-01
   martin-2008-clean-code-handbook:
     kind: book
     citation: 'Martin, R. C. *Clean Code: A Handbook of Agile Software Craftsmanship*. Prentice Hall,
@@ -6185,6 +6202,7 @@ sources:
       Hall, 2011.'
     year: 2011
     title: 'The Clean Coder: A Code of Conduct for Professional Programmers'
+    reviewed: 2027-01-02
   martin-2013-value-stream-mapping:
     kind: web
     citation: Martin, K. and Osterling, M. *Value Stream Mapping*. McGraw-Hill, 2013.
@@ -6346,6 +6364,16 @@ sources:
     citation: Mezzalira, L. *Building Micro-Frontends*. O’Reilly, 2021.
     year: 2021
     title: Building Micro-Frontends
+    status: superseded
+    superseded_by: mezzalira-2025-building-micro-frontends
+    reviewed: 2026-12-29
+  mezzalira-2025-building-micro-frontends:
+    kind: book
+    citation: Mezzalira, L. *Building Micro-Frontends*, 2nd ed. O'Reilly Media, 2025.
+    year: 2025
+    title: Building Micro-Frontends
+    url: https://www.oreilly.com/library/view/building-micro-frontends-2nd/9781098170776/
+    reviewed: 2026-12-29
   microsoft-2026-agentic-retrieval-azure:
     kind: article
     citation: Microsoft. "Agentic retrieval in Azure AI Search". Microsoft Learn, 2026.
@@ -6563,6 +6591,7 @@ sources:
       Wiley, 2015.
     year: 2015
     title: Patterns, Principles, and Practices of Domain-Driven Design
+    reviewed: 2027-01-02
   milvus-milvus-documentation:
     kind: documentation
     citation: Milvus. *Milvus Documentation*. milvus.io/docs.
@@ -6650,6 +6679,16 @@ sources:
     citation: Molyneaux, I. *The Art of Application Performance Testing*. O’Reilly, 2009.
     year: 2009
     title: The Art of Application Performance Testing
+    status: superseded
+    superseded_by: molyneaux-2014-art-application-performance
+    reviewed: 2026-12-17
+  molyneaux-2014-art-application-performance:
+    kind: book
+    citation: Molyneaux, I. *The Art of Application Performance Testing*, 2nd ed. O'Reilly Media, 2014.
+    year: 2014
+    title: The Art of Application Performance Testing
+    url: https://www.oreilly.com/library/view/the-art-of/9781491900536/
+    reviewed: 2026-12-17
   mongodb-atlas-vector-search:
     kind: documentation
     citation: MongoDB. *Atlas Vector Search*. mongodb.com/docs.
@@ -8313,6 +8352,7 @@ sources:
       Self-published, 2025.'
     year: 2025
     title: 'Architectural Metapatterns: The Pattern Language of Software Architecture'
+    reviewed: 2027-01-02
   polyzotis-2018-data-lifecycle-challenges:
     kind: article
     citation: 'Polyzotis, N., Roy, S., Whang, S. E. and Zinkevich, M. "Data Lifecycle Challenges in Production
@@ -8447,6 +8487,7 @@ sources:
     citation: Rajput, D. *Hands-On Microservices — Monitoring and Testing*. Packt, 2018.
     year: 2018
     title: Hands-On Microservices — Monitoring and Testing
+    reviewed: 2027-01-02
   ray-2024-policy-as-code:
     kind: book
     citation: 'Ray, J. *Policy as Code: Improving Cloud Native Security*. O''Reilly, 2024.'
@@ -8972,6 +9013,7 @@ sources:
     citation: Richards, M. *Microservices Antipatterns and Pitfalls*. O’Reilly, 2016.
     year: 2016
     title: Microservices Antipatterns and Pitfalls
+    reviewed: 2026-12-27
   richards-2020-fundamentals-software-architecture:
     kind: book
     citation: Richards, M. and Ford, N. *Fundamentals of Software Architecture*. O’Reilly, 2020.
@@ -9004,6 +9046,7 @@ sources:
     citation: Riedesel, J. *Software Telemetry*. Manning, 2021.
     year: 2021
     title: Software Telemetry
+    reviewed: 2026-12-07
   risingwave-labs-risingwave-documentation:
     kind: documentation
     citation: RisingWave Labs. *RisingWave Documentation*. docs.risingwave.com.
@@ -9071,6 +9114,7 @@ sources:
     citation: Rozanski, N. and Woods, E. *Software Systems Architecture*, 2nd ed. Addison-Wesley, 2011.
     year: 2011
     title: Software Systems Architecture
+    reviewed: 2027-01-02
   rubrik-documentation:
     kind: documentation
     citation: Rubrik. *Documentation*. docs.rubrik.com.
@@ -9196,6 +9240,7 @@ sources:
       Volume 2: Patterns for Concurrent and Networked Objects*. Wiley, 2000.'
     year: 2000
     title: 'Pattern-Oriented Software Architecture, Volume 2: Patterns for Concurrent and Networked Objects'
+    reviewed: 2026-10-05
   schnepp-2017-incident-management-operations:
     kind: web
     citation: Schnepp, R., Vidal, R. and Hawley, C. *Incident Management for Operations*. O'Reilly, 2017.
@@ -9450,6 +9495,16 @@ sources:
     citation: Smart, J. F. *BDD in Action*. Manning, 2015.
     year: 2015
     title: BDD in Action
+    status: superseded
+    superseded_by: smart-2023-bdd-action
+    reviewed: 2026-12-29
+  smart-2023-bdd-action:
+    kind: book
+    citation: Smart, J. F. and Molak, J. *BDD in Action*, 2nd ed. Manning, 2023.
+    year: 2023
+    title: BDD in Action
+    url: https://www.manning.com/books/bdd-in-action-second-edition
+    reviewed: 2026-12-29
   snia-dictionary:
     kind: documentation
     citation: SNIA. *SNIA Dictionary*. Storage Networking Industry Association.
@@ -9576,6 +9631,7 @@ sources:
       2023.
     year: 2023
     title: arc42 by Example
+    reviewed: 2026-12-20
   starke-arc42-architecture-documentation:
     kind: web
     citation: Starke, G. and Hruschka, P. *arc42 Architecture Documentation Template*. arc42.org.
@@ -10045,12 +10101,14 @@ sources:
       Manning, 2019.'
     year: 2019
     title: 'Dependency Injection: Principles, Practices, and Patterns'
+    reviewed: 2026-12-30
   van-kelle-2024-collaborative-software-design:
     kind: book
     citation: 'van Kelle, E., Verschatse, G. and Baas-Schwegler, K. *Collaborative Software Design: How
       to Facilitate Domain Modeling Decisions*. Manning, 2024.'
     year: 2024
     title: 'Collaborative Software Design: How to Facilitate Domain Modeling Decisions'
+    reviewed: 2027-01-02
   vassilev-2025-adversarial-machine-learning:
     kind: report
     label: NIST AI 100-2
@@ -10377,6 +10435,7 @@ sources:
     citation: Wlaschin, S. *Domain Modeling Made Functional*. Pragmatic Bookshelf, 2018.
     year: 2018
     title: Domain Modeling Made Functional
+    reviewed: 2026-12-18
   wmlcg-2026-webmcp:
     kind: specification
     citation: Web Machine Learning Community Group. *WebMCP*. Draft Community Group Report, December 2026.
