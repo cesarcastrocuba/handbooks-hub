@@ -823,6 +823,7 @@ products:
     category: open-source-policy-engines-for-guardrails
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-02
   open5gs:
     name: Open5GS
     url: https://open5gs.org/
@@ -898,6 +899,7 @@ products:
     category: fleet-gitops-and-configuration
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-02
   red-hat-device-edge:
     name: Red Hat Device Edge
     url: https://www.redhat.com/en/technologies/device-edge
@@ -1103,6 +1105,7 @@ products:
     category: webassembly
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   wasmedge:
     name: 'WasmEdge'
     url: https://wasmedge.org/
@@ -1139,6 +1142,7 @@ products:
     category: kubernetes-fleet
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   rancher:
     name: 'Rancher'
     url: https://www.rancher.com/
@@ -1209,6 +1213,7 @@ products:
     category: kubernetes-storage
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   portworx:
     name: 'Portworx'
     url: https://portworx.com/
@@ -1221,6 +1226,7 @@ products:
     category: kubernetes-storage
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   cloudnativepg:
     name: 'CloudNativePG'
     url: https://cloudnative-pg.io/
@@ -1234,13 +1240,14 @@ products:
     category: database-operator
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   vitess:
     name: 'Vitess'
     url: https://vitess.io/
     category: database-operator
     licence: 'Apache-2.0'
     status: active
-    reviewed: 2027-01-01
+    reviewed: 2027-01-02
   amd-instinct:
     name: 'AMD Instinct'
     url: https://www.amd.com/en/products/accelerators/instinct.html
@@ -1261,12 +1268,14 @@ products:
     category: model-server
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   vllm:
     name: 'vLLM'
     url: https://docs.vllm.ai/
     category: model-server
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   amazon-bedrock-agentcore:
     name: Amazon Bedrock AgentCore Runtime
     url: https://aws.amazon.com/bedrock/agentcore/
@@ -1339,12 +1348,14 @@ products:
     category: edge-inference
     licence: 'MIT'
     status: active
+    reviewed: 2027-01-02
   openvino:
     name: 'OpenVINO'
     url: https://docs.openvino.ai/
     category: edge-inference
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   argo-cd:
     name: 'Argo CD'
     url: https://argo-cd.readthedocs.io/
@@ -1470,6 +1481,7 @@ products:
     category: gateway-api
     licence: 'MIT'
     status: active
+    reviewed: 2027-01-02
   amazon-api-gateway:
     name: 'Amazon API Gateway'
     url: https://aws.amazon.com/api-gateway/
@@ -1662,7 +1674,7 @@ products:
     category: kubernetes-backup
     licence: 'Apache-2.0'
     status: active
-    reviewed: 2027-01-01
+    reviewed: 2027-01-02
   veeam-kasten:
     name: Veeam Kasten
     url: https://www.veeam.com/products/cloud/kubernetes-data-protection.html
@@ -1805,7 +1817,7 @@ products:
     category: cost-management
     licence: 'Apache-2.0'
     status: active
-    reviewed: 2027-01-01
+    reviewed: 2027-01-02
   infracost:
     name: 'Infracost'
     url: https://www.infracost.io/
@@ -1950,6 +1962,7 @@ products:
     category: configuration-management
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   coder:
     name: 'Coder'
     url: https://coder.com/
@@ -2087,6 +2100,7 @@ products:
     category: container-optimized-hosts
     licence: 'MPL-2.0'
     status: active
+    reviewed: 2027-01-02
   buildkit:
     name: 'BuildKit'
     url: https://github.com/moby/buildkit
@@ -2120,12 +2134,14 @@ products:
     category: image-scanners
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   trivy:
     name: 'Trivy'
     url: https://trivy.dev/
     category: image-scanners
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   amazon-ecr:
     name: 'Amazon ECR'
     url: https://aws.amazon.com/ecr/
@@ -2181,18 +2197,21 @@ products:
     category: infrastructure-code-orchestration
     licence: 'MIT'
     status: active
+    reviewed: 2027-01-02
   terramate:
     name: 'Terramate'
     url: https://terramate.io/
     category: infrastructure-code-orchestration
     licence: 'MPL-2.0 and commercial'
     status: active
+    reviewed: 2027-01-02
   terraform-docs:
     name: 'terraform-docs'
     url: https://terraform-docs.io/
     category: infrastructure-code-documentation
     licence: 'MIT'
     status: active
+    reviewed: 2027-01-02
   gitleaks:
     name: 'Gitleaks'
     url: https://gitleaks.io/
@@ -2206,12 +2225,14 @@ products:
     category: encrypted-files
     licence: 'MPL-2.0'
     status: active
+    reviewed: 2027-01-02
   trufflehog:
     name: 'TruffleHog'
     url: https://trufflesecurity.com/trufflehog
     category: secret-scanning
     licence: 'AGPL-3.0'
     status: active
+    reviewed: 2027-01-02
   aws-account-factory-for-terraform:
     name: 'AWS Control Tower Account Factory for Terraform'
     url: https://docs.aws.amazon.com/controltower/latest/userguide/aft-overview.html
@@ -2253,6 +2274,7 @@ products:
     category: infrastructure-linters
     licence: 'MPL-2.0'
     status: active
+    reviewed: 2027-01-02
   checkov:
     name: 'Checkov'
     url: https://www.checkov.io/
@@ -2289,6 +2311,7 @@ products:
     status: active
     aliases:
     - Gatekeeper
+    reviewed: 2027-01-02
   azure-policy:
     name: 'Azure Policy'
     url: https://learn.microsoft.com/azure/governance/policy/
@@ -2302,6 +2325,7 @@ products:
     category: infrastructure-test-frameworks
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   atlantis:
     name: 'Atlantis'
     url: https://www.runatlantis.io/
@@ -2391,6 +2415,7 @@ products:
     category: secrets-management
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   antrea:
     name: 'Antrea'
     url: https://antrea.io/
@@ -2512,7 +2537,7 @@ products:
     category: certificate-authorities
     licence: 'Apache-2.0'
     status: active
-    reviewed: 2027-01-01
+    reviewed: 2027-01-02
   tcpdump:
     name: 'tcpdump'
     url: https://www.tcpdump.org/
@@ -2683,6 +2708,7 @@ products:
     category: dependency-updates
     licence: 'AGPL-3.0'
     status: active
+    reviewed: 2027-01-02
   dependabot:
     name: 'Dependabot'
     url: https://docs.github.com/en/code-security/dependabot
@@ -5287,6 +5313,7 @@ products:
     category: diagrams-as-code
     licence: AGPL-3.0
     status: active
+    reviewed: 2027-01-02
   vmware-tanzu-platform:
     name: VMware Tanzu Platform
     url: https://www.vmware.com/products/app-platform/tanzu-platform
