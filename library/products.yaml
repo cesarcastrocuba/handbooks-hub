@@ -681,18 +681,21 @@ products:
     category: virtual-machines-on-kubernetes
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-02
   lambda-cloud:
     name: Lambda
-    url: https://lambda.ai/
+    url: https://lambda.com/
     category: specialized-gpu-clouds
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   lansweeper:
     name: Lansweeper
     url: https://www.lansweeper.com/
     category: it-asset-and-discovery-suites
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   megaport:
     name: Megaport
     url: https://www.megaport.com/
@@ -1650,6 +1653,7 @@ products:
     category: autoscaling
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   karpenter:
     name: 'Karpenter'
     url: https://karpenter.sh/
@@ -1958,10 +1962,11 @@ products:
     reviewed: 2027-01-02
   lens:
     name: 'Lens'
-    url: https://k8slens.dev/
+    url: https://lenshq.io/
     category: kubernetes-clients
     licence: 'proprietary'
     status: active
+    reviewed: 2027-01-02
   aws-cli:
     name: 'AWS CLI'
     url: https://aws.amazon.com/cli/
@@ -2250,6 +2255,7 @@ products:
     category: kubernetes-admission-policies
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   opa-gatekeeper:
     name: OPA Gatekeeper
     url: https://open-policy-agent.github.io/gatekeeper/
@@ -2311,6 +2317,7 @@ products:
     category: pod-autoscalers
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   aws-controllers-for-kubernetes:
     name: 'AWS Controllers for Kubernetes'
     url: https://aws-controllers-k8s.github.io/community/
@@ -2514,6 +2521,7 @@ products:
     category: network-monitoring
     licence: 'GPL-3.0'
     status: active
+    reviewed: 2027-01-02
   fluent-bit:
     name: 'Fluent Bit'
     url: https://fluentbit.io/
@@ -2624,6 +2632,7 @@ products:
     category: batch-scheduling
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   llm-d:
     name: 'llm-d'
     url: https://llm-d.ai/
