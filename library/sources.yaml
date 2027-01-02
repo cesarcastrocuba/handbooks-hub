@@ -369,6 +369,7 @@ sources:
     kind: framework
     citation: 'Amazon Web Services. *SaaS Lens: AWS Well-Architected Framework*. docs.aws.amazon.com/wellarchitected.'
     title: 'SaaS Lens: AWS Well-Architected Framework'
+    reviewed: 2026-12-31
   amazon-web-services-saas-tenant-isolation:
     kind: web
     citation: Amazon Web Services. *SaaS Tenant Isolation Strategies* (whitepaper).
@@ -431,6 +432,7 @@ sources:
     citation: ANSSI. *SecNumCloud* qualification scheme.
     title: SecNumCloud
     label: SecNumCloud
+    reviewed: 2027-01-02
   anthropic-2024-building-effective-agents:
     kind: article
     citation: Anthropic. "Building Effective Agents". Anthropic Engineering, December 2024.
@@ -617,6 +619,7 @@ sources:
     aliases:
     - Process Classification Framework
     - APQC Process Classification Framework
+    reviewed: 2027-01-01
   arazzo-1-1:
     kind: standard
     citation: OpenAPI Initiative. *Arazzo Specification 1.1.0*. 2026.
@@ -625,6 +628,7 @@ sources:
     label: Arazzo 1.1
     aliases:
     - Arazzo
+    reviewed: 2027-01-02
   archimate-3-2:
     kind: standard
     citation: The Open Group. *ArchiMate 3.2 Specification*. 2022.
@@ -633,6 +637,9 @@ sources:
     label: ArchiMate 3.2
     aliases:
     - ArchiMate
+    reviewed: 2027-01-01
+    status: superseded
+    superseded_by: archimate-4
   archimate-4:
     kind: standard
     citation: The Open Group. *ArchiMate 4 Specification*. The Open Group, 2026.
@@ -641,6 +648,7 @@ sources:
     label: ArchiMate 4
     aliases:
     - ArchiMate 4 Specification
+    reviewed: 2027-01-01
   argo-project-argo-workflows-documentation:
     kind: documentation
     citation: Argo Project. *Argo Workflows Documentation*. argoproj.github.io.
@@ -809,6 +817,7 @@ sources:
     kind: documentation
     citation: Amazon Web Services. *AWS European Sovereign Cloud* documentation.
     title: AWS European Sovereign Cloud
+    reviewed: 2026-12-31
   aws-s3-user-guide:
     kind: documentation
     citation: 'Amazon Web Services. Amazon S3 User Guide: storage classes, lifecycle and Object Lock.'
@@ -1128,6 +1137,7 @@ sources:
   bogard-vertical-slice-architecture:
     kind: article
     citation: Bogard, J. “Vertical Slice Architecture.” Blog article, jimmybogard.com.
+    reviewed: 2027-01-02
   boin-2016-politics-crisis-management:
     kind: book
     citation: 'Boin, A., ''t Hart, P., Stern, E. and Sundelius, B. *The Politics of Crisis Management:
@@ -1536,6 +1546,7 @@ sources:
       Transactions on Software Engineering* 20(6), 1994, pp. 476–493.
     year: 1994
     title: IEEE Transactions on Software Engineering
+    reviewed: 2027-01-02
   chroma-chroma-documentation:
     kind: documentation
     citation: Chroma. *Chroma Documentation*. docs.trychroma.com.
@@ -2300,6 +2311,7 @@ sources:
     kind: documentation
     citation: Delta Lake project. *Delta Lake documentation*.
     title: Delta Lake documentation
+    reviewed: 2027-01-02
   delta-sharing-protocol:
     kind: standard
     citation: Delta Sharing protocol specification. delta.io.
@@ -2433,6 +2445,7 @@ sources:
     citation: Driessen, V. “A successful Git branching model.” nvie.com, 2010 (with a note of reflection
       added in 2020).
     year: 2020
+    reviewed: 2027-01-01
   dssc-data-spaces-blueprint:
     kind: guideline
     citation: Data Spaces Support Centre. *Data Spaces Blueprint*. Current version.
@@ -3385,14 +3398,17 @@ sources:
     kind: web
     citation: Fowler, M. “Event Sourcing.” martinfowler.com, 2005.
     year: 2005
+    reviewed: 2027-01-01
   fowler-2009-technical-debt-quadrant:
     kind: web
     citation: Fowler, M. “Technical Debt Quadrant.” martinfowler.com, 2009.
     year: 2009
+    reviewed: 2027-01-01
   fowler-2011-cqrs:
     kind: web
     citation: Fowler, M. “CQRS.” martinfowler.com, 2011.
     year: 2011
+    reviewed: 2027-01-01
   fowler-2016-evolutionary-database-design:
     kind: article
     citation: Fowler, M. and Sadalage, P. "Evolutionary Database Design". martinfowler.com, 2016.
@@ -3402,6 +3418,7 @@ sources:
     kind: web
     citation: Fowler, M. “What do you mean by ‘Event-Driven’?” martinfowler.com, 2017.
     year: 2017
+    reviewed: 2027-01-02
   fowler-2018-refactoring:
     kind: book
     citation: Fowler, M. *Refactoring*, 2nd ed. Addison-Wesley, 2018.
@@ -3581,6 +3598,7 @@ sources:
     kind: web
     citation: Google. *API Improvement Proposals (AIP)*. aip.dev.
     title: API Improvement Proposals (AIP)
+    reviewed: 2027-01-01
   google-cloud-2026-unit-economics-agentic:
     kind: report
     citation: Google Cloud. *The Unit Economics of Agentic AI*. 2026.
@@ -3707,6 +3725,7 @@ sources:
     year: 2026
     title: 'Google Cloud Well-Architected Framework'
     url: https://cloud.google.com/architecture/framework
+    reviewed: 2026-12-31
   google-cloud-well-architected-framework:
     kind: framework
     citation: 'Google Cloud. *Well-Architected Framework: AI and ML Perspective*. Google Cloud documentation.'
@@ -3731,6 +3750,7 @@ sources:
   google-sovereign-cloud-documentation:
     kind: documentation
     citation: Google Cloud. Documentation of sovereign cloud offerings.
+    reviewed: 2026-10-26
   google-tink-cryptographic-library:
     kind: web
     citation: Google. *Tink Cryptographic Library*. developers.google.com/tink.
@@ -3775,6 +3795,7 @@ sources:
   green-software-foundation-guidance:
     kind: documentation
     citation: Green Software Foundation. Guidance and patterns on software carbon intensity.
+    reviewed: 2027-01-02
   gregg-2020-systems-performance-enterprise:
     kind: book
     citation: 'Gregg, B. *Systems Performance: Enterprise and the Cloud*, 2nd ed. Addison-Wesley, 2020.'
@@ -3952,6 +3973,7 @@ sources:
     kind: web
     citation: Hodgson, P. “Feature Toggles (aka Feature Flags).” martinfowler.com, 2017.
     year: 2017
+    reviewed: 2027-01-02
   hogan-2021-knowledge-graphs:
     kind: article
     citation: Hogan, A. et al. "Knowledge Graphs". *ACM Computing Surveys*, 2021.
@@ -4114,6 +4136,7 @@ sources:
     kind: web
     citation: IANA. *Time Zone Database*. iana.org/time-zones.
     title: Time Zone Database
+    reviewed: 2027-01-02
   iansiti-2020-competing-age-ai:
     kind: book
     citation: Iansiti, M. and Lakhani, K. R. *Competing in the Age of AI*. Harvard Business Review Press,
@@ -4202,6 +4225,7 @@ sources:
     label: IEC 62264
     aliases:
     - ISA-95
+    reviewed: 2026-12-27
   iec-62443:
     kind: standard
     citation: International Electrotechnical Commission. *IEC 62443, Security for industrial automation
@@ -4247,6 +4271,17 @@ sources:
       of Defense*. 2020.'
     year: 2020
     title: 'The IIA''s Three Lines Model: An Update of the Three Lines of Defense'
+    reviewed: 2027-01-02
+    status: superseded
+    superseded_by: iia-2026-three-lines-model
+  iia-2026-three-lines-model:
+    kind: framework
+    citation: Institute of Internal Auditors. *Three Lines Model*. Statement of Position, 2026.
+    year: 2026
+    title: Three Lines Model
+    label: IIA Three Lines Model (2026)
+    url: https://www.theiia.org/en/resources/statements-of-position/
+    reviewed: 2027-01-01
   iia-2024-global-internal-audit-standards:
     kind: standard
     citation: The Institute of Internal Auditors. *Global Internal Audit Standards*. IIA, 2024.
@@ -4305,12 +4340,26 @@ sources:
     citation: 'ISACA. *COBIT 2019 Framework: Governance and Management Objectives*. 2018.'
     year: 2018
     title: 'COBIT 2019 Framework: Governance and Management Objectives'
+    reviewed: 2027-01-02
+    status: superseded
+    superseded_by: isaca-2026-cobit-7
   isaca-2018-cobit-2019-introduction:
     kind: framework
     citation: 'ISACA. *COBIT 2019 Framework: Introduction and Methodology*. ISACA, 2018.'
     year: 2018
     title: 'COBIT 2019 Framework: Introduction and Methodology'
     label: 'COBIT 2019: Introduction and Methodology'
+    reviewed: 2027-01-02
+    status: superseded
+    superseded_by: isaca-2026-cobit-7
+  isaca-2026-cobit-7:
+    kind: framework
+    citation: ISACA. *COBIT 7*. ISACA, 2026.
+    year: 2026
+    title: COBIT 7
+    label: COBIT 7
+    url: https://www.isaca.org/cobit
+    reviewed: 2027-01-02
   isaca-2024-artificial-intelligence-audit:
     kind: web
     citation: ISACA. *Artificial Intelligence Audit Toolkit*. 2024.
@@ -5045,6 +5094,7 @@ sources:
     kind: web
     citation: Jackson, C. “Micro Frontends.” martinfowler.com, 2019.
     year: 2019
+    reviewed: 2027-01-01
   jacobson-2012-apis-strategy:
     kind: book
     citation: 'Jacobson, D., Brail, G. and Woods, D. *APIs: A Strategy Guide*. O’Reilly, 2012.'
@@ -5221,6 +5271,7 @@ sources:
     year: 1994
     title: Proceedings of the 16th International Conference on Software Engineering (ICSE)
     label: SAAM
+    reviewed: 2027-01-02
   kazman-2000-atam:
     kind: report
     citation: 'Kazman, R., Klein, M. and Clements, P. *ATAM: Method for Architecture Evaluation*. Technical
@@ -5230,6 +5281,7 @@ sources:
     label: ATAM
     aliases:
     - Architecture Tradeoff Analysis Method
+    reviewed: 2027-01-01
   kazman-2002-making-architecture-design:
     kind: web
     citation: 'Kazman, R., Asundi, J. and Klein, M. *Making Architecture Design Decisions: An Economic
@@ -5323,6 +5375,7 @@ sources:
       You Own Your Data, in Spite of the Cloud". Onward! 2019.'
     year: 2019
     title: 'Local-First Software: You Own Your Data, in Spite of the Cloud'
+    reviewed: 2027-01-02
   kleppmann-2026-designing-data-intensive:
     kind: book
     citation: Kleppmann, M. and Riccomini, C. *Designing Data-Intensive Applications*, 2nd ed. O'Reilly
@@ -5612,6 +5665,7 @@ sources:
     kind: web
     citation: Lewis, J. and Fowler, M. “Microservices.” martinfowler.com, 2014.
     year: 2014
+    reviewed: 2027-01-01
   lewis-2020-retrieval-augmented-generation:
     kind: article
     citation: Lewis, P. et al. "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks". *Advances
@@ -5912,10 +5966,12 @@ sources:
     citation: 'Vendors and projects, from their documentation: Archi, Ardoq, Avolution ABACUS, Bizzdesign
       Hopex, Bizzdesign Horizzon, Delos Cloud, IONOS, OrbusInfinity, OVHcloud, S3NS, SAP LeanIX, Scaleway, Sparx
       Systems Enterprise Architect, STACKIT, Structurizr, Visual Paradigm.'
+    reviewed: 2026-12-31
   market-front-end-frameworks-sw:
     kind: documentation
     citation: 'Front-end frameworks: Angular, Astro, Next.js, Nuxt, React, React Router, Solid and SolidStart,
       Svelte and SvelteKit, Vue.'
+    reviewed: 2027-01-01
   market-iac-state-documentation:
     kind: documentation
     citation: HashiCorp and OpenTofu project documentation on sensitive values and state, as labelled
@@ -5936,6 +5992,7 @@ sources:
       Kinesis Data Streams, Amazon MSK, Amazon SQS and SNS, Apache Kafka, Apache Pulsar, Azure Event Hubs,
       Azure Service Bus, Confluent Cloud, Google Cloud Managed Service for Apache Kafka, Google Cloud
       Pub/Sub, NATS and JetStream, RabbitMQ, Redpanda.'
+    reviewed: 2026-10-16
   market-model-application-libraries:
     kind: documentation
     citation: 'Libraries for applications with models, from their documentation: Haystack (deepset), LangChain
@@ -5982,6 +6039,7 @@ sources:
   market-specification-languages-sw:
     kind: documentation
     citation: 'Specification languages: Smithy, TypeSpec.'
+    reviewed: 2027-01-01
   market-ssd-vendors:
     kind: documentation
     citation: 'Vendors, from their product documentation: Anthropic (Claude Code), Black Duck, Checkmarx,
@@ -5991,6 +6049,7 @@ sources:
     kind: documentation
     citation: 'Tracking tools: Azure Boards, GitHub Issues and Projects, GitLab, Jira, Linear, OpenProject,
       Plane, Redmine, Taiga, YouTrack.'
+    reviewed: 2026-10-26
   market-vendors-sa:
     kind: documentation
     citation: 'Vendors, from their product documentation: Atlassian Bitbucket, Boomi, Cortex, Databricks,
@@ -6014,6 +6073,7 @@ sources:
     kind: documentation
     citation: 'Workflow engines: AWS Step Functions, Azure Durable Functions and the Durable Task framework,
       Cadence, Camunda, DBOS, Flowable, Google Cloud Workflows, Inngest, Restate, Temporal.'
+    reviewed: 2026-11-30
   marquez-project-marquez:
     kind: web
     citation: Marquez Project. *Marquez*. marquezproject.ai.
@@ -6345,6 +6405,7 @@ sources:
     kind: guideline
     citation: Microsoft. *Microsoft REST API Guidelines*. github.com/microsoft/api-guidelines.
     title: Microsoft REST API Guidelines
+    reviewed: 2026-11-04
   microsoft-noisy-neighbor-antipattern:
     kind: web
     citation: Microsoft. *Noisy Neighbor antipattern*. learn.microsoft.com/azure/architecture/antipatterns/noisy-neighbor/noisy-neighbor.
@@ -6367,6 +6428,7 @@ sources:
   microsoft-sovereign-cloud:
     kind: documentation
     citation: Microsoft. Documentation of Microsoft Sovereign Cloud.
+    reviewed: 2026-12-26
   microsoft-threat-intelligence-2025-think-before-you:
     kind: article
     citation: 'Microsoft Threat Intelligence. "Think Before You Click(Fix): Analyzing the ClickFix Social
@@ -6558,6 +6620,7 @@ sources:
     label: MQTT 5.0
     aliases:
     - MQTT
+    reviewed: 2027-01-01
   muniz-2015-security-operations-center:
     kind: book
     citation: 'Muniz, J., McIntyre, G. and AlFardan, N. *Security Operations Center: Building, Operating,
@@ -6629,6 +6692,17 @@ sources:
     label: NAF
     aliases:
     - NATO Architecture Framework
+    reviewed: 2026-12-31
+    status: superseded
+    superseded_by: nato-architecture-framework-4-1
+  nato-architecture-framework-4-1:
+    kind: framework
+    citation: NATO. *NATO Architecture Framework*, version 4.1 (document version 2026.03). NATO, 2026.
+    year: 2026
+    title: NATO Architecture Framework
+    label: NAF 4.1
+    url: https://www.nato.int/content/dam/nato/webready/documents/publications-and-reports/NATO-Architecture-Framework-v4-1-en.pdf
+    reviewed: 2026-12-31
   naur-1985-programming-as-theory:
     kind: article
     citation: Naur, P. "Programming as Theory Building". *Microprocessing and Microprogramming*, 1985.
@@ -6652,6 +6726,7 @@ sources:
     kind: web
     citation: 'Newman, S. “Pattern: Backends For Frontends.” samnewman.io, 2015.'
     year: 2015
+    reviewed: 2027-01-01
   newman-2019-monolith-microservices:
     kind: book
     citation: Newman, S. *Monolith to Microservices*. O'Reilly Media, 2019.
@@ -6822,6 +6897,7 @@ sources:
     label: NIST IR 8259 Rev. 1
     aliases:
     - NIST IR 8259
+    reviewed: 2026-12-15
   nist-ir-8374:
     kind: guideline
     citation: 'Barker, W. et al. *Ransomware Risk Management: A Cybersecurity Framework Profile*. NIST
@@ -7252,6 +7328,7 @@ sources:
     year: 2003
     title: Integrating the Architecture Tradeoff Analysis Method (ATAM) with the Cost Benefit Analysis
       Method (CBAM)
+    reviewed: 2027-01-02
   nowok-2016-synthpop-bespoke-creation:
     kind: article
     citation: 'Nowok, B., Raab, G. M. and Dibben, C. "synthpop: Bespoke Creation of Synthetic Data in
@@ -7436,6 +7513,7 @@ sources:
     citation: Object Management Group. *ARTS* retail standards.
     title: ARTS
     label: ARTS
+    reviewed: 2027-01-02
   omg-uaf:
     kind: framework
     citation: Object Management Group. *Unified Architecture Framework (UAF)*.
@@ -7443,6 +7521,7 @@ sources:
     label: UAF
     aliases:
     - Unified Architecture Framework
+    reviewed: 2027-01-02
   ong-2024-routellm-learning-route:
     kind: article
     citation: 'Ong, I. et al. "RouteLLM: Learning to Route LLMs with Preference Data". arXiv 2406.18665,
@@ -7601,6 +7680,7 @@ sources:
   opentelemetry-project:
     kind: web
     citation: OpenTelemetry project. opentelemetry.io.
+    reviewed: 2027-01-01
   opentelemetry-semantic-conventions-generative:
     kind: specification
     citation: OpenTelemetry. *Semantic Conventions for Generative AI Systems*. Cloud Native Computing Foundation,
@@ -7632,6 +7712,7 @@ sources:
     kind: framework
     citation: Oracle. *Well-Architected Framework for Oracle Cloud Infrastructure*. docs.oracle.com/en/solutions/oci-best-practices.
     title: Well-Architected Framework for Oracle Cloud Infrastructure
+    reviewed: 2026-12-31
   orc-spec:
     kind: standard
     citation: Apache Software Foundation. *Apache ORC Specification*. orc.apache.org.
@@ -7812,6 +7893,7 @@ sources:
     kind: documentation
     citation: Pact Foundation. *Pact documentation*. docs.pact.io.
     title: Pact documentation
+    reviewed: 2027-01-02
   page-1999-pagerank-citation-ranking:
     kind: article
     citation: 'Page, L. et al. "The PageRank Citation Ranking: Bringing Order to the Web". Stanford InfoLab,
@@ -8003,6 +8085,7 @@ sources:
     label: ITIL (Version 5)
     aliases:
     - ITIL 5
+    reviewed: 2027-01-02
   peoplecert-itil-4:
     kind: web
     citation: PeopleCert. *ITIL 4* and *ITIL (Version 5)*. peoplecert.org.
@@ -8103,6 +8186,9 @@ sources:
     title: The Standard for Project Management and A Guide to the Project Management Body of Knowledge
       (PMBOK Guide)
     label: PMBOK Guide, 7th edition
+    reviewed: 2027-01-02
+    status: superseded
+    superseded_by: pmi-2025-pmbok-guide-8
   pmi-2025-pmbok-guide-8:
     kind: guideline
     citation: Project Management Institute. *A Guide to the Project Management Body of Knowledge (PMBOK
@@ -8113,6 +8199,7 @@ sources:
     aliases:
     - PMBOK Guide, 8th edition
     - PMBOK
+    reviewed: 2027-01-02
   poltorak-2025-architectural-metapatterns-pattern:
     kind: book
     citation: 'Poltorak, D. *Architectural Metapatterns: The Pattern Language of Software Architecture*.
@@ -8913,6 +9000,7 @@ sources:
     label: AI-Native SAFe
     aliases:
     - SAFe
+    reviewed: 2027-01-02
   sahoo-2024-systematic-survey-prompt:
     kind: article
     citation: 'Sahoo, P. et al. "A Systematic Survey of Prompt Engineering in Large Language Models: Techniques
@@ -8948,6 +9036,7 @@ sources:
     label: SAML 2.0
     aliases:
     - SAML
+    reviewed: 2027-01-01
   sarif-2-1-0:
     kind: standard
     citation: OASIS. *Static Analysis Results Interchange Format (SARIF) Version 2.1.0*. OASIS Standard,
@@ -8973,6 +9062,7 @@ sources:
     kind: framework
     citation: Scaled Agile, Inc. *SAFe — Scaled Agile Framework*. scaledagileframework.com.
     title: SAFe — Scaled Agile Framework
+    reviewed: 2027-01-01
   scalefree-datavault4dbt:
     kind: web
     citation: Scalefree. *datavault4dbt*. github.com/ScalefreeCOM/datavault4dbt.
@@ -9013,6 +9103,7 @@ sources:
     label: Scrum Guide
     aliases:
     - The Scrum Guide
+    reviewed: 2027-01-01
   scim-2-0:
     kind: standard
     citation: IETF. RFC 7643 and RFC 7644, *System for Cross-domain Identity Management (SCIM) 2.0*, 2015.
@@ -9022,6 +9113,7 @@ sources:
     aliases:
     - SCIM
     - RFC 7644
+    reviewed: 2027-01-02
   sculley-2015-hidden-technical-debt:
     kind: article
     citation: Sculley, D. et al. "Hidden Technical Debt in Machine Learning Systems". *Advances in Neural
@@ -9695,12 +9787,14 @@ sources:
     aliases:
     - TOGAF
     - TOGAF Standard, 10th Edition
+    reviewed: 2027-01-01
   togaf-10-series-guides:
     kind: framework
     citation: 'The Open Group. *The TOGAF Standard, 10th Edition: Series Guides*. The Open Group, 2025.'
     year: 2025
     title: 'The TOGAF Standard, 10th Edition: Series Guides'
     label: TOGAF Series Guides
+    reviewed: 2027-01-01
   togaf-guide-risk-security:
     kind: guideline
     citation: 'The Open Group. *TOGAF Series Guide: Integrating Risk and Security within a TOGAF Enterprise
@@ -9920,6 +10014,7 @@ sources:
     kind: web
     citation: Vocke, H. “The Practical Test Pyramid.” martinfowler.com, 2018.
     year: 2018
+    reviewed: 2027-01-02
   von-arx-2025-recent-frontier-models:
     kind: article
     citation: Von Arx, S., Chan, L. and Barnes, B. "Recent Frontier Models Are Reward Hacking". METR,
@@ -10065,6 +10160,7 @@ sources:
     citation: WebAssembly Community Group. "Wasm 3.0 Completed". webassembly.org, 17 September 2025.
     year: 2025
     title: Wasm 3.0 Completed
+    reviewed: 2027-01-01
   webauthn-ctap:
     kind: standard
     citation: FIDO Alliance and W3C. *Web Authentication (WebAuthn)* and *Client to Authenticator Protocol
@@ -10100,10 +10196,12 @@ sources:
       13(Suppl II), 2004, pp. ii22–ii27.
     year: 2004
     title: Quality and Safety in Health Care
+    reviewed: 2027-01-02
   whatwg-html-living-standard:
     kind: framework
     citation: WHATWG. *HTML Living Standard*, “Server-sent events.” html.spec.whatwg.org.
     title: HTML Living Standard
+    reviewed: 2027-01-01
   wheeler-sqitch:
     kind: web
     citation: Wheeler, D. E. *Sqitch*. sqitch.org.
@@ -10301,10 +10399,12 @@ sources:
       26(3), 1987, pp. 276–292.
     year: 1987
     title: IBM Systems Journal
+    reviewed: 2027-01-02
   zachman-zachman-framework-enterprise:
     kind: framework
     citation: Zachman, J. A. *The Zachman Framework for Enterprise Architecture*. Zachman International.
     title: The Zachman Framework for Enterprise Architecture
+    reviewed: 2027-01-02
   zaharia-2012-resilient-distributed-datasets:
     kind: article
     citation: 'Zaharia, M. et al. "Resilient Distributed Datasets: A Fault-Tolerant Abstraction for In-Memory

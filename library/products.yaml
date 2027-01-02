@@ -4421,6 +4421,7 @@ products:
     category: functions
     licence: proprietary service
     status: active
+    reviewed: 2026-12-29
   aws-step-functions:
     name: AWS Step Functions
     url: https://aws.amazon.com/step-functions/
@@ -4436,6 +4437,7 @@ products:
     status: active
     aliases:
     - EventBridge
+    reviewed: 2026-12-08
   google-alloydb:
     name: AlloyDB
     url: https://cloud.google.com/alloydb
@@ -4526,6 +4528,7 @@ products:
     category: integration-platforms
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-02
   apache-flink:
     name: Apache Flink
     url: https://flink.apache.org/
@@ -4578,12 +4581,14 @@ products:
     category: version-control
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-02
   azure-app-service:
     name: Azure App Service
     url: https://azure.microsoft.com/en-us/products/app-service
     category: application-platforms
     licence: proprietary service
     status: active
+    reviewed: 2026-10-25
   azure-blob-storage:
     name: Azure Blob Storage
     url: https://azure.microsoft.com/en-us/products/storage/blobs
@@ -4608,6 +4613,7 @@ products:
     category: data-processing
     licence: proprietary service
     status: active
+    reviewed: 2026-10-26
   azure-event-hubs:
     name: Azure Event Hubs
     url: https://azure.microsoft.com/en-us/products/event-hubs
@@ -4621,12 +4627,14 @@ products:
     category: functions
     licence: proprietary service
     status: active
+    reviewed: 2026-10-19
   azure-logic-apps:
     name: Azure Logic Apps
     url: https://azure.microsoft.com/en-us/products/logic-apps
     category: integration-platforms
     licence: proprietary service
     status: active
+    reviewed: 2026-10-26
   azure-sql-database:
     name: Azure SQL Database
     url: https://azure.microsoft.com/en-us/products/azure-sql/database
@@ -4648,6 +4656,7 @@ products:
     category: virtual-machines
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   backstage:
     name: Backstage
     url: https://backstage.io/
@@ -4661,18 +4670,21 @@ products:
     category: infrastructure-code
     licence: MIT
     status: active
+    reviewed: 2026-12-04
   bicep-mcp-server:
     name: Bicep MCP server
     url: https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-mcp-server
     category: infrastructure-code
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   bicep-visualizer:
     name: Bicep Visualizer
     url: https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/visual-studio-code
     category: diagrams-as-code
     licence: MIT
     status: active
+    reviewed: 2026-11-23
   ceph:
     name: Ceph
     url: https://ceph.io/
@@ -4684,7 +4696,8 @@ products:
     url: https://www.cloudfoundry.org/technology/korifi/
     category: application-platforms
     licence: Apache-2.0
-    status: active
+    status: archived
+    reviewed: 2026-12-03
   google-cloud-sql:
     name: Cloud SQL
     url: https://cloud.google.com/sql
@@ -4737,18 +4750,21 @@ products:
     category: observability
     licence: Elastic License 2.0, SSPL or AGPL-3.0; hosted service commercial
     status: active
+    reviewed: 2027-01-02
   forgejo:
     name: Forgejo
     url: https://forgejo.org/
     category: repository-hosting
     licence: GPL-3.0-or-later
     status: active
+    reviewed: 2027-01-01
   git:
     name: Git
     url: https://git-scm.com/
     category: version-control
     licence: GPL-2.0
     status: active
+    reviewed: 2027-01-01
   gitea:
     name: Gitea
     url: https://about.gitea.com/
@@ -4762,6 +4778,7 @@ products:
     category: integration-platforms
     licence: proprietary service
     status: active
+    reviewed: 2026-10-14
   google-cloud-dataproc:
     name: Google Cloud Managed Service for Apache Spark
     url: https://cloud.google.com/dataproc
@@ -4778,18 +4795,21 @@ products:
     category: functions
     licence: proprietary service
     status: active
+    reviewed: 2026-10-17
   google-compute-engine:
     name: Google Compute Engine
     url: https://cloud.google.com/products/compute
     category: virtual-machines
     licence: proprietary service
     status: active
+    reviewed: 2026-10-24
   graphviz:
     name: Graphviz
     url: https://graphviz.org/
     category: diagrams-as-code
     licence: EPL-1.0
     status: active
+    reviewed: 2027-01-02
   hashicorp-nomad:
     name: HashiCorp Nomad
     url: https://www.nomadproject.io/
@@ -4817,6 +4837,7 @@ products:
     category: commercial-virtualization-platforms
     licence: proprietary
     status: active
+    reviewed: 2026-12-24
   informatica-idmc:
     name: Informatica Intelligent Data Management Cloud
     url: https://www.informatica.com/platform.html
@@ -4878,6 +4899,7 @@ products:
     category: version-control
     licence: GPL-2.0-or-later
     status: active
+    reviewed: 2027-01-02
   microsoft-fabric:
     name: Microsoft Fabric
     url: https://www.microsoft.com/en-us/microsoft-fabric
@@ -4891,6 +4913,7 @@ products:
     category: visual-flow-platforms
     licence: proprietary service
     status: active
+    reviewed: 2026-10-27
   grafana-mimir:
     name: Grafana Mimir
     url: https://grafana.com/oss/mimir/
@@ -4899,6 +4922,7 @@ products:
     status: active
     aliases:
     - Mimir
+    reviewed: 2026-12-17
   grafana-tempo:
     name: Grafana Tempo
     url: https://grafana.com/oss/tempo/
@@ -4907,6 +4931,7 @@ products:
     status: active
     aliases:
     - Tempo
+    reviewed: 2026-12-17
   minio:
     name: MinIO
     url: https://github.com/minio/minio
@@ -4920,6 +4945,7 @@ products:
     category: documentation-platforms
     licence: BSD-2-Clause
     status: active
+    reviewed: 2027-01-02
   mysql:
     name: MySQL
     url: https://www.mysql.com/
@@ -4971,12 +4997,14 @@ products:
     category: infrastructure-code
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   quarto:
     name: Quarto
     url: https://quarto.org/
     category: documentation-platforms
     licence: MIT
     status: active
+    reviewed: 2027-01-01
   rabbitmq:
     name: RabbitMQ
     url: https://www.rabbitmq.com/
@@ -5025,6 +5053,7 @@ products:
     category: observability
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   spotify-portal-for-backstage:
     name: Spotify Portal for Backstage
     url: https://backstage.spotify.com/
@@ -5054,18 +5083,21 @@ products:
     - VMware Tanzu
   varnish:
     name: Varnish
-    url: https://varnish-cache.org/
+    url: https://www.varnish.org/
     category: cdn
     licence: BSD-2-Clause
     status: active
     aliases:
+    - Vinyl Cache
     - Varnish Cache
+    reviewed: 2026-12-31
   gcp-workload-identity-federation:
     name: Workload Identity Federation
     url: https://cloud.google.com/iam/docs/workload-identity-federation
     category: workload-identity
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   activemq-artemis:
     name: Apache Artemis
     url: https://artemis.apache.org/components/artemis/
