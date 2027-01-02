@@ -737,24 +737,28 @@ products:
     category: commercial-virtualization-platforms
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   microsoft-intune:
     name: Microsoft Intune
     url: https://www.microsoft.com/security/business/endpoint-management/microsoft-intune
     category: endpoint-management
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   nebius:
     name: Nebius
     url: https://nebius.com/
     category: specialized-gpu-clouds
     licence: proprietary service
     status: active
+    reviewed: 2027-01-02
   netbox:
     name: NetBox
     url: https://github.com/netbox-community/netbox
     category: open-source-asset-and-infrastructure-records
     licence: Apache-2.0
     status: active
+    reviewed: 2027-01-02
   netskope-one:
     name: Netskope One
     url: https://www.netskope.com/netskope-one
@@ -770,6 +774,7 @@ products:
     category: private-cellular-platforms
     licence: proprietary
     status: active
+    reviewed: 2027-01-02
   ntt-global-data-centers:
     name: NTT Global Data Centers
     url: https://services.global.ntt/en-us/services-and-products/global-data-centers
@@ -1314,6 +1319,7 @@ products:
     category: agent-sandbox
     licence: 'proprietary service'
     status: active
+    reviewed: 2027-01-02
   litert:
     name: 'LiteRT'
     url: https://developers.google.com/edge/litert
@@ -1373,6 +1379,7 @@ products:
     category: fabric-os
     licence: 'proprietary'
     status: active
+    reviewed: 2027-01-02
   arista-cloudvision:
     name: 'Arista CloudVision'
     url: https://www.arista.com/en/products/eos/eos-cloudvision
@@ -1393,6 +1400,7 @@ products:
     category: fabric-manager
     licence: 'proprietary'
     status: active
+    reviewed: 2027-01-02
   aws-elastic-load-balancing:
     name: 'Elastic Load Balancing'
     url: https://aws.amazon.com/elasticloadbalancing/
@@ -1451,10 +1459,11 @@ products:
     reviewed: 2027-01-02
   nginx-gateway-fabric:
     name: 'NGINX Gateway Fabric'
-    url: https://docs.nginx.com/nginx-gateway-fabric/
+    url: https://docs.f5.com/nginx-gateway-fabric/2/
     category: gateway-api
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   traefik:
     name: 'Traefik Proxy'
     url: https://doc.traefik.io/traefik/
@@ -2402,18 +2411,21 @@ products:
     category: network-automation
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   napalm:
     name: 'NAPALM'
-    url: https://napalm-automation.net/
+    url: https://github.com/napalm-automation/napalm
     category: network-automation
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   nautobot:
     name: 'Nautobot'
     url: https://networktocode.com/nautobot/
     category: network-source-of-truth
     licence: 'Apache-2.0'
     status: active
+    reviewed: 2027-01-02
   batfish:
     name: 'Batfish'
     url: https://www.batfish.org/
@@ -2474,6 +2486,7 @@ products:
     category: proxies
     licence: 'BSD-2-Clause'
     status: active
+    reviewed: 2027-01-02
   strongswan:
     name: 'strongSwan'
     url: https://www.strongswan.org/
@@ -2518,6 +2531,7 @@ products:
     category: network-diagnostics
     licence: 'GPL-2.0'
     status: active
+    reviewed: 2027-01-02
   iperf3:
     name: 'iperf3'
     url: https://software.es.net/iperf/
